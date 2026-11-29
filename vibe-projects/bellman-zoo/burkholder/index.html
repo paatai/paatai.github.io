@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Burkholder’s inequality for martingale transforms — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-dark.png" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Burkholder’s inequality for martingale transforms</h1>
+<p class="zoo-tag">Entry 3</p>
+<p>Burkholder found the norm of martingale transforms in \(L^p\). In particular, \(p^* - 1\) is the unconditional constant of the Haar system in \(L^p[0,1]\).</p>
+<p>Notation: \(1 &lt; p &lt; \infty\) and \(p^* = \max\{p,\, p/(p-1)\}\), so that \(p^* - 1 = \max\{p - 1,\, 1/(p-1)\}\). The martingales \(f = (f_n)_{n \ge 0}\) and \(g = (g_n)_{n \ge 0}\) are real valued and adapted to the same filtration. Their differences are \(d_0 = f_0\), \(d_k = f_k - f_{k-1}\) and \(e_0 = g_0\), \(e_k = g_k - g_{k-1}\), and \(\|f\|_p = \sup_n \|f_n\|_p\). Let
+\[ V(x, y) = |y|^p - (p^*-1)^p\, |x|^p \]
+and
+\[ u(x, y) = \alpha_p\, \big(|y| - (p^*-1)\,|x|\big)\big(|x| + |y|\big)^{p-1}, \qquad \alpha_p = p\,\Big(1 - \frac{1}{p^*}\Big)^{p-1}. \]</p>
+
+<h2 class="zoo-h">Bellman function</h2>
+<p>For \(1 &lt; p \le 2\),
+\[ B(x, y) = \begin{cases} u(x, y), &amp; |y| \le (p^*-1)\,|x|, \\ V(x, y), &amp; |y| &gt; (p^*-1)\,|x|, \end{cases} \]
+and for \(p \ge 2\) the two formulas change places:
+\[ B(x, y) = \begin{cases} V(x, y), &amp; |y| \le (p^*-1)\,|x|, \\ u(x, y), &amp; |y| &gt; (p^*-1)\,|x|. \end{cases} \]
+For \(p = 2\) both give \(B(x, y) = y^2 - x^2\). Optimization representation:
+\[ B(x, y) = \sup\, \big\{ \|g\|_p^p - (p^*-1)^p\, \|f\|_p^p \big\}, \]
+the supremum over all pairs of martingales, on any probability space and filtration, with \(f_0 \equiv x\), \(g_0 \equiv y\), \(\|f\|_p &lt; \infty\) and \(|e_k| \le |d_k|\) for all \(k \ge 1\).</p>
+<p class="zoo-note">Burkholder’s simpler function \(u\) has the same concavity property, also lies above \(V\) and is \(\le 0\) where \(|y| \le |x|\), so it proves the same theorem. It is not the smallest such function: \(u \ge B\), with equality on the cone where \(B\) is given by \(u\).</p>
+
+<h2 class="zoo-h">Main inequality</h2>
+<p>For all \(x, y, h, k \in \mathbb R\) with \(|k| \le |h|\), the function \(t \mapsto B(x + th,\, y + tk)\) is concave on \(\mathbb R\). In particular, whenever \(|k| \le |h|\),
+\[ B(x, y) \ \ge\ \frac12\, B(x + h,\, y + k) + \frac12\, B(x - h,\, y - k). \]</p>
+
+<h2 class="zoo-h">Domain</h2>
+<p>All \((x, y) \in \mathbb R^2\): the starting point \((f_0, g_0)\) can be any pair of numbers.</p>
+
+<h2 class="zoo-h">Obstacle and boundary condition</h2>
+<p>\(B \ge V\) on \(\mathbb R^2\), with equality on the cone where \(B\) is given by \(V\). Moreover, \(B(x, y) \le 0\) whenever \(|y| \le |x|\).</p>
+
+<h2 class="zoo-h">Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Burkholder). If \(f\) and \(g\) are martingales with \(|e_k| \le |d_k|\) for all \(k \ge 0\), then
+\[ \|g\|_p \ \le\ (p^* - 1)\, \|f\|_p, \]
+and the constant \(p^* - 1\) is best possible. This covers the martingale transforms \(g_n = \sum_{k=0}^{n} v_k d_k\) by predictable sequences with \(|v_k| \le 1\), in particular with \(v_k = \pm 1\), and the same holds for martingales with values in a Hilbert space.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. Burkholder also showed that \(B\) is the smallest majorant of \(V\) that is concave along every line of slope between \(-1\) and \(1\).</p>
+
+<h2 class="zoo-h">Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili, <a href="https://arxiv.org/abs/1402.4751">Inequality for Burkholder’s martingale transform</a>, <a href="https://doi.org/10.2140/apde.2015.8.765">Anal. PDE 8 (2015), 765–806</a>. <span class="zoo-what">Recalls the theorem, and finds the sharp constant in the perturbed inequality \(\|(G^2 + \tau^2 F^2)^{1/2}\|_p \le C\,\|F\|_p\) for \(1 &lt; p &lt; 2\) through a minimal diagonally concave function of three variables.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176993220">Boundary value problems and sharp inequalities for martingale transforms</a>, Ann. Probab. 12 (1984), 647–702. <span class="zoo-what">The theorem for martingale transforms, through a function of three variables found by solving a boundary value problem for a nonlinear partial differential equation.</span></li>
+<li>D. L. Burkholder, <a href="https://www.numdam.org/item/AST_1988__157-158__75_0/">Sharp inequalities for martingales and stochastic integrals</a>, Astérisque 157–158 (1988), 75–94. <span class="zoo-what">Theorem 1.1, for martingales with values in a Hilbert space, and Remark 1.2: the functions \(u\) and \(B\) (called \(U\) there), the concavity property and the supremum formula.</span></li>
+<li>V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/1006.2633">Burkholder’s function via Monge–Ampère equation</a>, <a href="https://doi.org/10.1215/ijm/1348505534">Illinois J. Math. 54 (2010), 1393–1428</a>. <span class="zoo-what">The Bellman function of three variables for this problem, found from a Monge–Ampère equation, and its relation to \(u\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
