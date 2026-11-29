@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The integral John–Nirenberg inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-dark.png" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The integral John–Nirenberg inequality</h1>
+<p class="zoo-tag">Entry 2</p>
+<p>A function of bounded mean oscillation (BMO) is exponentially integrable: this is the John–Nirenberg inequality. The Bellman function below gives the sharp constant in its integral form, for the quadratic BMO norm on an interval.</p>
+<p>Notation: for an interval \(J\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over \(J\). The BMO norm is
+\[ \|\varphi\|_{\mathrm{BMO}(I)}^2 = \sup_{J \subset I}\, \big(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big), \]
+where the supremum runs over all subintervals \(J\) of the interval \(I\), and \(\mathrm{BMO}_\varepsilon(I)\) is the set of functions \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}(I)} \le \varepsilon\).</p>
+
+<h2 class="zoo-h">Bellman function</h2>
+\[ B_\varepsilon(x_1, x_2) = \sup\big\{ \langle e^{\varphi}\rangle_I \,:\, \varphi \in \mathrm{BMO}_\varepsilon(I),\ \langle\varphi\rangle_I = x_1,\ \langle\varphi^2\rangle_I = x_2 \big\}. \]
+<p>It does not depend on the interval \(I\). For \(0 \le \varepsilon &lt; 1\),
+\[ B_\varepsilon(x_1, x_2) = \frac{1 - r}{1 - \varepsilon}\; e^{\,x_1 - \varepsilon + r}, \qquad r = \sqrt{\varepsilon^2 - x_2 + x_1^2}, \]
+while for \(\varepsilon \ge 1\), \(B_\varepsilon = +\infty\) at every point of the domain with \(x_2 &gt; x_1^2\).</p>
+
+<h2 class="zoo-h">Main inequality</h2>
+<p>For \(0 &lt; \varepsilon &lt; 1\), \(B_\varepsilon\) is locally concave in \(\Omega_\varepsilon\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\varepsilon\) and every \(0 \le \lambda \le 1\),
+\[ B_\varepsilon\big((1-\lambda)\,x^- + \lambda\,x^+\big) \ \ge\ (1-\lambda)\,B_\varepsilon(x^-) + \lambda\,B_\varepsilon(x^+). \]
+As \(\Omega_\varepsilon\) is not convex, this is weaker than concavity. Inside \(\Omega_\varepsilon\) the Hessian of \(B_\varepsilon\) is negative semidefinite and degenerate: \(B_\varepsilon\) solves the homogeneous Monge–Ampère equation
+\[ \frac{\partial^2 B_\varepsilon}{\partial x_1^2}\, \frac{\partial^2 B_\varepsilon}{\partial x_2^2} - \Big(\frac{\partial^2 B_\varepsilon}{\partial x_1\,\partial x_2}\Big)^2 = 0. \]</p>
+
+<h2 class="zoo-h">Domain</h2>
+<p>The parabolic strip
+\[ \Omega_\varepsilon = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \big\}. \]
+These are exactly the points \(\big(\langle\varphi\rangle_I, \langle\varphi^2\rangle_I\big)\) with \(\varphi \in \mathrm{BMO}_\varepsilon(I)\).</p>
+
+<h2 class="zoo-h">Boundary condition</h2>
+<p>\(B_\varepsilon(x_1, x_1^2) = e^{x_1}\) on the lower boundary of \(\Omega_\varepsilon\), where \(\varphi\) must be constant.</p>
+
+<h2 class="zoo-h">Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Slavin–Vasyunin). Let \(0 \le \varepsilon &lt; 1\). For every interval \(I\) and every \(\varphi \in \mathrm{BMO}_\varepsilon(I)\),
+\[ \langle e^{\varphi}\rangle_I \ \le\ \frac{e^{-\varepsilon}}{1 - \varepsilon}\, e^{\langle\varphi\rangle_I}. \]
+The constant is sharp, with equality for \(\varphi(t) = \varepsilon \log(1/t)\) on \(I = [0, 1]\), and so is the range of \(\varepsilon\): for \(\varepsilon \ge 1\) no finite constant works.</p>
+</div>
+<p>The inequality is equivalent to the existence of such a \(B\). Precisely, for \(0 &lt; \varepsilon &lt; 1\) and a constant \(C\), the bound \(\langle e^{\varphi}\rangle_I \le C\, e^{\langle\varphi\rangle_I}\) holds for all \(\varphi \in \mathrm{BMO}_\varepsilon(I)\) if and only if there is a continuous, locally concave function \(G\) on \(\Omega_\varepsilon\) with \(G(x_1, x_1^2) = e^{x_1}\) and \(G(x) \le C\, e^{x_1}\) on \(\Omega_\varepsilon\). The Bellman function \(B_\varepsilon\) is the smallest continuous, locally concave function on \(\Omega_\varepsilon\) with this boundary condition (Ivanisvili–Osipov–Stolyarov–Vasyunin–Zatitskiy).</p>
+
+<h2 class="zoo-h">Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili, N. N. Osipov, D. M. Stolyarov, V. I. Vasyunin and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1205.7018">Bellman function for extremal problems in BMO</a>, <a href="https://doi.org/10.1090/tran/6460">Trans. Amer. Math. Soc. 368 (2016), 3415–3468</a>. <span class="zoo-what">The Bellman function is the smallest locally concave function with the given boundary values (Section 1.2 and Statement 2.6); the exponential is Example 1 in Section 3.5.</span></li>
+<li>P. Ivanisvili, D. M. Stolyarov, V. I. Vasyunin and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1510.01010">Bellman function for extremal problems in BMO II: evolution</a>, <a href="https://doi.org/10.1090/memo/1220">Mem. Amer. Math. Soc. 255 (2018), no. 1220</a>. <span class="zoo-what">The theory for general boundary functions and all \(\varepsilon\); the exponential is discussed in Section 3.3.3.</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/0709.4332">Sharp results in the integral-form John–Nirenberg inequality</a>, <a href="https://doi.org/10.1090/S0002-9947-2011-05112-3">Trans. Amer. Math. Soc. 363 (2011), 4135–4169</a>. <span class="zoo-what">Theorems 1c and 2c: the formula for \(B_\varepsilon\) (called \(\boldsymbol{B}^+_\varepsilon\) there), the sharp constant and the sharp range of \(\varepsilon\), with the functions that give equality; also the dyadic case, where the answer is different.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>

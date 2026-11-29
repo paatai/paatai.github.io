@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Bobkov’s isoperimetric inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-dark.png" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Bobkov’s isoperimetric inequality</h1>
+<p class="zoo-tag">Entry 1</p>
+<p>Among all sets of a given Gaussian measure, half-spaces have the smallest Gaussian perimeter. Bobkov’s inequality is a functional form of this fact, for functions with values between 0 and 1.</p>
+<p>Notation: \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\), \(d\gamma_n(x) = (2\pi)^{-n/2} e^{-|x|^2/2}\,dx\). On the line, \(\Phi(t) = \gamma_1((-\infty, t])\) and \(\varphi = \Phi'\), and \(I = \varphi\circ\Phi^{-1}\) is the Gaussian isoperimetric profile on \([0,1]\), with \(I(0) = I(1) = 0\).</p>
+
+<h2 class="zoo-h">Bellman function</h2>
+\[ B(x, y) = -\sqrt{I(x)^2 + y^2}. \]
+<p>The variable \(x\) stands for the value of a function \(f\), and \(y\) for the length of its gradient \(|\nabla f|\).</p>
+
+<h2 class="zoo-h">Main inequality</h2>
+<p>For \(0 &lt; x &lt; 1\) and \(y &gt; 0\), the matrix
+\[ \begin{pmatrix} B_{xx} + \dfrac{B_y}{y} &amp; B_{xy} \\[6pt] B_{xy} &amp; B_{yy} \end{pmatrix} \]
+is negative semidefinite. Its determinant vanishes identically, so \(B\) solves the degenerate equation
+\[ B_{xx}B_{yy} - B_{xy}^2 + \frac{B_y\,B_{yy}}{y} = 0. \]</p>
+<p>Discrete counterpart (Bobkov’s two-point inequality): for \(0 \le a, b \le 1\),
+\[ B\Big(\frac{a+b}{2},\, 0\Big) \ \ge\ \frac12\, B\Big(a,\, \frac{|a-b|}{2}\Big) + \frac12\, B\Big(b,\, \frac{|a-b|}{2}\Big). \]</p>
+
+<h2 class="zoo-h">Domain</h2>
+<p>\(0 \le x \le 1\), \(y \ge 0\).</p>
+
+<h2 class="zoo-h">Boundary condition</h2>
+<p>\(B(x, 0) = -I(x)\) for \(0 \le x \le 1\): on the edge \(y = 0\), \(B\) is minus the isoperimetric profile.</p>
+
+<h2 class="zoo-h">Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Bobkov). For every \(n \ge 1\) and every locally Lipschitz function \(f : \mathbb R^n \to [0,1]\),
+\[ I\Big(\int_{\mathbb R^n} f\,d\gamma_n\Big) \ \le\ \int_{\mathbb R^n} \sqrt{I(f)^2 + |\nabla f|^2}\;d\gamma_n, \]
+that is, \(\int B(f, |\nabla f|)\,d\gamma_n \le B\big(\int f\,d\gamma_n,\, 0\big)\). The inequality is sharp: equality holds for \(f(x) = \Phi(\langle a, x\rangle + b)\) with \(a \in \mathbb R^n\), \(b \in \mathbb R\).</p>
+<p>Applied to smooth approximations of the indicator function of a Borel set \(A \subset \mathbb R^n\), it gives the Gaussian isoperimetric inequality \(\gamma_n^+(A) \ge I(\gamma_n(A))\), with equality for half-spaces. Here \(\gamma_n^+(A) = \liminf_{\varepsilon \to 0} \big(\gamma_n(A_\varepsilon) - \gamma_n(A)\big)/\varepsilon\) is the Gaussian perimeter of \(A\) and \(A_\varepsilon\) is the set of points at distance less than \(\varepsilon\) from \(A\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More generally, if \(\Omega\) is a bounded closed interval and a function \(B\) on \(\Omega \times [0, \infty)\), with \(B(x, \sqrt y)\) of class \(C^2\), satisfies the matrix inequality above, then \(\int B(f, |\nabla f|)\,d\gamma_n \le B\big(\int f\,d\gamma_n,\, 0\big)\) for every smooth \(f : \mathbb R^n \to \Omega\) (Ivanisvili–Volberg, Theorem 1).</p>
+
+<h2 class="zoo-h">Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1511.06895">Isoperimetric functional inequalities via the maximum principle: the exterior differential systems approach</a>, in <a href="https://doi.org/10.1007/978-3-319-59078-3_14">50 Years with Hardy Spaces</a>, Oper. Theory Adv. Appl. 261, Birkhäuser, 2018, 281–305. <span class="zoo-what">Theorem 1; \(B\) is the function \(M\) of (1.13) there, and Section 3.1.3 finds it from the degenerate equation by the exterior differential systems method.</span></li>
+<li>F. Barthe and P. Ivanisvili, <a href="https://arxiv.org/abs/1712.04590">Bobkov’s inequality via optimal control theory</a>, in <a href="https://doi.org/10.1007/978-3-030-36020-7_3">Geometric Aspects of Functional Analysis</a>, Lecture Notes in Math. 2256, Springer, 2020, 49–61. <span class="zoo-what">Another proof, with a Bellman function of three variables defined as the value of an optimal control problem; the smooth functions that give equality.</span></li>
+<li>S. G. Bobkov, <a href="https://doi.org/10.1214/aop/1024404285">An isoperimetric inequality on the discrete cube, and an elementary proof of the isoperimetric inequality in Gauss space</a>, Ann. Probab. 25 (1997), 206–214. <span class="zoo-what">The inequality, proved through the two-point inequality.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
