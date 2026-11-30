@@ -4,9 +4,11 @@ Static HTML/CSS only. Shared stylesheet: `css/site.css`. Shared nav and footer a
 
 ## Portrait
 
+Since Nov 30, 2026 the pages show `images/paata-portrait.jpg`: a 646×800 crop (head and shoulders, outdoor background, metadata stripped) of a newer photo, matching the 134×166 display box. The older files below stay in the repository.
+
 `images/paata.jpg` is a real JPEG portrait (copied from `/workspace/paatai-photo.jpg`, about 20 KB). The Google Sites `googleusercontent` photo URL returned HTTP 403, so that original file was used instead of a monogram placeholder.
 
-The pages show `images/paata-dark.png`: the same 357×357 photo with its white studio background replaced by `#000`, so only the person shows on the black page. It was made with `rembg` (BiRefNet portrait matte). Where the matte is partly transparent (hair, shoulders), the white was un-mixed from each pixel, using I = αF + (1 − α)B with B estimated from nearby pure-background pixels, before compositing on black; that leaves no light halo. Pixels where the matte is fully opaque keep their original values, except within three pixels of the left, right and bottom edges. The JPEG has a thin light line there, which was replaced from the adjacent rows and columns first. The original JPEG stays in the repository.
+Before that, the pages showed `images/paata-dark.png`: the same 357×357 photo with its white studio background replaced by `#000`, so only the person shows on the black page. It was made with `rembg` (BiRefNet portrait matte). Where the matte is partly transparent (hair, shoulders), the white was un-mixed from each pixel, using I = αF + (1 − α)B with B estimated from nearby pure-background pixels, before compositing on black; that leaves no light halo. Pixels where the matte is fully opaque keep their original values, except within three pixels of the left, right and bottom edges. The JPEG has a thin light line there, which was replaced from the adjacent rows and columns first. The original JPEG stays in the repository.
 
 ## Page list
 
