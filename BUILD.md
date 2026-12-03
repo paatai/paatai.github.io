@@ -15,7 +15,7 @@ Before that, the pages showed `images/paata-dark.png`: the same 357×357 photo w
 Root:
 
 - `index.html` — header (bio, links, department)
-- `papers.html` — the papers under two headings, Mathematics (oldest first) and then Astronomy; each heading is an `<h2>` followed by its own `<ol class="papers">`, numbered from 1
+- `papers.html` — the papers under the Mathematics heading (oldest first), an `<h2>` followed by an `<ol class="papers">`, numbered from 1
 - `talks.html` — talks 2012–2026, including 2024 (no traveling due to childbirth)
 - `teaching.html` — courses with cleaned UCI / Canvas / NCSU URLs
 - `math211.html` — MATH 211A (Spring 2020) notes and syllabus
@@ -24,7 +24,7 @@ Root:
 - `coauthors.html` — alphabetical co-authors (Joris Roos, not Joos)
 - `organization.html` — HIM 2024, summer/fall schools, AIM, Clay, Math CEO pentominoes
 - `awards.html` — awards and grants
-- `ai-proofs/index.html` — AI-generated proofs, built from `ai-proofs/entries.json` by `tools/site.py ai-proofs`
+- `ai-proofs/index.html` — AI-generated proofs under the Mathematics heading, built from `ai-proofs/entries.json` by `tools/site.py ai-proofs`; after the generated block, a hand-written Astronomy section (the two catalogues, whose files stay in `papers/`)
 - `vibe-projects/` — interactive projects
 - `clock/` — the point-cloud clock, a stand-alone page without the site header; it can be embedded as `clock/index.html#embed=1` (see README)
 
