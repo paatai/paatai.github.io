@@ -474,6 +474,7 @@
   "date": "2026-11-19",
   "title": "Connecting the Dots: A Folklore Problem in Real Algebraic Geometry",
   "status": "raw draft",
+  "lean": true,
   "line": "AI generated text, which potentially contains proof, but needs human verification.",
   "pdf": "connecting-the-dots/connecting_the_dots.pdf",
   "files": [
