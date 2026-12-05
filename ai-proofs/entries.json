@@ -14,12 +14,17 @@
   "title": "A negative answer to a question of Bourgain on L<sup>1</sup> norms of exponential sums",
   "status": "raw draft",
   "status2": "refereed",
+  "lean": true,
   "line": "A twelve-page note curated by Paata Ivanisvili. <a href=\"bourgain-l1-exponential-sums/bourgain_negative_answer_two_page_proof.pdf\">Simplified two-page proof of the construction</a> (PDF).",
   "pdf": "bourgain-l1-exponential-sums/bourgain_negative_answer.pdf",
   "files": [
    [
     "TeX",
     "bourgain-l1-exponential-sums/bourgain_negative_answer.tex"
+   ],
+   [
+    "Lean formalization",
+    "https://github.com/paatai/BourgainL1NegativeAnswer"
    ]
   ]
  },

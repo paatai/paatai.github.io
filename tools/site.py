@@ -163,7 +163,7 @@ def problems(e, seen):
     elif e.get("lean") and not any("lean" in str(f[0]).lower() for f in files):
         out.append('"lean": true needs the Lean files in files, with "Lean" in their label')
     out += ["missing file ai-proofs/%s" % h for h in [e["pdf"]] + [f[1] for f in files]
-            if not os.path.isfile(os.path.join(ROOT, "ai-proofs", str(h)))]
+            if not str(h).startswith("https://") and not os.path.isfile(os.path.join(ROOT, "ai-proofs", str(h)))]
     return out
 
 
