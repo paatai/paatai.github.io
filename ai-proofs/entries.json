@@ -480,6 +480,10 @@
    [
     "TeX",
     "connecting-the-dots/connecting_the_dots.tex"
+   ],
+   [
+    "Lean formalization",
+    "https://github.com/paatai/ConnectingTheDotsLean"
    ]
   ]
  },
