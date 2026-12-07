@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Doob’s inequality for the dyadic maximal operator — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Doob’s inequality for the dyadic maximal operator</h1>
+<p class="zoo-tag">Entry 4</p>
+<p>The dyadic maximal operator is bounded on \(L^p\) with norm \(p/(p-1)\): this is Doob’s maximal inequality for dyadic averages. The Bellman function below, found by Melas, gives the sharp bound for \(\langle (M\varphi)^p\rangle_Q\) in terms of the averages of \(\varphi\) and \(\varphi^p\) over \(Q\) and the supremum of the averages of \(\varphi\) over the dyadic cubes that contain \(Q\).</p>
+<p>Notation: \(1 &lt; p &lt; \infty\) and \(q = p/(p-1)\). For a cube \(Q\) in \(\mathbb R^n\), \(\langle\varphi\rangle_Q = \frac{1}{|Q|}\int_Q \varphi\) is the average of \(\varphi\) over \(Q\). The dyadic maximal operator is
+\[ M\varphi(x) = \sup_{Q \ni x}\, \langle|\varphi|\rangle_Q, \]
+where the supremum runs over the dyadic cubes \(Q\) that contain \(x\). The function
+\[ H_p(z) = p\,z^{p-1} - (p-1)\,z^p \]
+decreases on \([1, q]\) from \(H_p(1) = 1\) to \(H_p(q) = 0\). Let \(\omega_p : [0, 1] \to [1, q]\) be its inverse; for \(p = 2\), \(\omega_2(s) = 1 + \sqrt{1 - s}\).</p>
+
+<h2 class="zoo-h">Bellman function</h2>
+\[ \mathbf B(f, F, L) = \sup\, \big\langle (M\varphi)^p \big\rangle_Q, \]
+<p>the supremum over all nonnegative \(\varphi \in L^p_{\mathrm{loc}}(\mathbb R^n)\) with \(\langle\varphi\rangle_Q = f\), \(\langle\varphi^p\rangle_Q = F\) and \(\sup_R\, \langle\varphi\rangle_R = L\), where \(R\) runs over the dyadic cubes that contain \(Q\). It depends neither on the cube \(Q\) nor on the dimension \(n\). For \(L/q &lt; f \le L\),
+\[ \mathbf B(f, F, L) = F\, \omega_p\Big( \frac{p\,L^{p-1} f - (p-1)\,L^p}{F} \Big)^{p}, \]
+and for \(0 &lt; f \le L/q\),
+\[ \mathbf B(f, F, L) = L^p + q^p\, \big(F - f^p\big). \]
+For \(p = 2\) the first formula reads
+\[ \mathbf B(f, F, L) = \Big( \sqrt{F} + \sqrt{F - 2fL + L^2}\, \Big)^2, \]
+for \(L/2 &lt; f \le L\), and the second reads \(\mathbf B(f, F, L) = L^2 + 4\,(F - f^2)\), for \(0 &lt; f \le L/2\).</p>
+
+<h2 class="zoo-h">Main inequality</h2>
+<p>Let \((f, F, L) \in \Omega\), and let \((f_-, F_-)\) and \((f_+, F_+)\) be points with midpoint \((f, F)\) such that \(f_\pm &gt; 0\) and \(F_\pm \ge f_\pm^p\). Then
+\[ \mathbf B(f, F, L) \ \ge\ \frac12\, \mathbf B\big(f_-, F_-, \max\{f_-, L\}\big) + \frac12\, \mathbf B\big(f_+, F_+, \max\{f_+, L\}\big). \]
+Here \((f_\pm, F_\pm)\) stand for the averages of \(\varphi\) and \(\varphi^p\) over the two halves of an interval \(Q\), and \(\max\{f_\pm, L\}\) is the new value of \(L\) on each half. In \(\mathbb R^n\) a cube has \(2^n\) dyadic children, and the same inequality holds with \(2^n\) points, each of weight \(2^{-n}\). In particular, for a fixed \(L\), \(\mathbf B\) is concave in \((f, F)\) on \(\{(f, F) : 0 &lt; f \le L,\ f^p \le F\}\). Its Hessian in \((f, F)\) is degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation
+\[ \frac{\partial^2 \mathbf B}{\partial f^2}\, \frac{\partial^2 \mathbf B}{\partial F^2} - \Big( \frac{\partial^2 \mathbf B}{\partial f\, \partial F} \Big)^2 = 0. \]</p>
+
+<h2 class="zoo-h">Domain</h2>
+\[ \Omega = \big\{ (f, F, L) \,:\, 0 &lt; f \le L,\ f^p \le F \big\}. \]
+<p>The face \(f = 0\) is left out: a nonnegative \(\varphi\) with \(\langle\varphi\rangle_Q = 0\) vanishes on \(Q\), and then \(F = 0\) as well.</p>
+
+<h2 class="zoo-h">Boundary condition</h2>
+<p>\(\mathbf B(f, f^p, L) = L^p\) on the lower boundary \(F = f^p\), where \(\varphi\) must be constant on \(Q\). On the face \(f = L\), \(\partial\mathbf B/\partial L = 0\). On all of \(\Omega\), \(\mathbf B \ge L^p\), because \(M\varphi \ge L\) on \(Q\).</p>
+
+<h2 class="zoo-h">Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Melas). Let \(Q\) be a dyadic cube, and let \(M_Q\varphi(x)\) be the supremum of \(\langle\varphi\rangle_R\) over the dyadic cubes \(R \subseteq Q\) that contain \(x\). Let \(\varphi \in L^p(Q)\) be nonnegative and not identically zero, and let \(f = \langle\varphi\rangle_Q\) and \(F = \langle\varphi^p\rangle_Q\). Then
+\[ \big\langle (M_Q\varphi)^p \big\rangle_Q \ \le\ F\, \omega_p\big( f^p/F \big)^{p}, \]
+and for any given \(f\) and \(F\) the bound is sharp. Since \(\omega_p \le q\), it implies Doob’s inequality
+\[ \|M\varphi\|_{L^p(\mathbb R^n)} \ \le\ \frac{p}{p-1}\, \|\varphi\|_{L^p(\mathbb R^n)}, \]
+and the constant \(p/(p-1)\) is best possible. For \(p = 2\) the bound reads
+\[ \big\langle (M_Q\varphi)^2 \big\rangle_Q^{1/2} \ \le\ \sqrt{F} + \sqrt{F - f^2}. \]</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, if a function \(B\) on \(\Omega\) satisfies the main inequality and \(B \ge L^p\), then \(\langle (M\varphi)^p\rangle_Q \le B\big(\langle\varphi\rangle_Q, \langle\varphi^p\rangle_Q, L\big)\) for every nonnegative \(\varphi\) and every dyadic cube \(Q\), where \(L\) is the supremum of the averages of \(\varphi\) over the dyadic cubes that contain \(Q\) (Slavin–Stokolos–Vasyunin, Section 4.1). The theorem is the case \(L = f\), where \(\mathbf B(f, F, f) = F\,\omega_p(f^p/F)^p\). As \(\mathbf B\) itself has both properties, it is the smallest such function.</p>
+<p class="zoo-note">Nazarov and Treil, who introduced this Bellman function for \(p = 2\), gave the simpler function \(4F - 4fL + 2L^2\). It also satisfies the main inequality and is \(\ge L^2\), and at \(L = f\) it is at most \(4F\), which gives the sharp constant 2. For all \(p\), Slavin, Stokolos and Vasyunin quote from them the bound \(\mathbf B \le q^p F - pq\, fL^{p-1} + pL^p\), which already implies Doob’s inequality.</p>
+
+<h2 class="zoo-h">Source</h2>
+<ul class="zoo-sources">
+<li>A. D. Melas, <a href="https://doi.org/10.1016/j.aim.2004.04.013">The Bellman functions of dyadic-like maximal operators and related inequalities</a>, Adv. Math. 192 (2005), 310–340. <span class="zoo-what">Theorem 1: the formula for \(\mathbf B\) (called \(B^{\mathcal T}_p(F, f, L)\) there), which is the same for every tree-like family of sets in a nonatomic probability space and is found from combinatorial properties of the maximal operator rather than from a Bellman equation; (1.12): the sharp bound of the theorem; Corollary 1: the case \(p = 2\).</span></li>
+<li>F. Nazarov and S. Treil, <a href="https://www.mathnet.ru/eng/aa736">The hunt for a Bellman function: applications to estimates for singular integral operators and to other classical problems of harmonic analysis</a>, Algebra i Analiz 8 (1996), no. 5, 32–162 (in Russian); St. Petersburg Math. J. 8 (1997), 721–824. <span class="zoo-what">Section 1.2: the Bellman function of the dyadic maximal operator for \(p = 2\), with its domain, the bound \(B \ge L^2\) and the main inequality; Section 1.3: the function \(4F - 4fL + 2L^2\).</span></li>
+<li>L. Slavin, A. Stokolos and V. Vasyunin, <a href="https://doi.org/10.1016/j.crma.2008.03.003">Monge–Ampère equations and Bellman functions: the dyadic maximal operator</a>, C. R. Math. Acad. Sci. Paris 346 (2008), 585–588. <span class="zoo-what">The definition (1), the main inequality (3) and the boundary conditions; the formula (12), found by solving a Monge–Ampère boundary value problem; the Bellman induction with \(B \ge L^p\) (Section 4.1), the extremal sequences (Section 4.2) and the independence of the dimension (Section 5).</span></li>
+<li>V. Vasyunin, <a href="https://arxiv.org/abs/1508.07668">Cincinnati lectures on Bellman functions</a>, edited by L. Slavin, 2015. <span class="zoo-what">Section 7: the case \(p = 2\) in detail, with the main inequality (Lemma 7.1), the boundary conditions (Corollary 7.3 and Lemma 7.5), the Bellman induction (Lemma 7.8) and the formula (Theorem 7.11).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
