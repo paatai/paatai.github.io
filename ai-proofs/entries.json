@@ -1,5 +1,14 @@
 [
  {
+  "n": 38,
+  "date": "2026-12-08",
+  "title": "Joint convexity of Rademacher moments",
+  "status": "raw draft",
+  "line": "A three-page note curated by Paata Ivanisvili.",
+  "pdf": "rademacher-joint-convexity/joint-convexity-rademacher-moments.pdf",
+  "files": []
+ },
+ {
   "n": 37,
   "date": "2026-12-04",
   "title": "A Non-Gaussian Counterexample to Rigidity for the Set Ehrhard Inequality",
