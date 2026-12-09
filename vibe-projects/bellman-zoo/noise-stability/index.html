@@ -50,14 +50,14 @@
 <p>Among all pairs of sets with given Gaussian measures, parallel half-spaces maximize the probability that two standard Gaussian vectors with correlation \(\rho &gt; 0\) fall into the first and the second set. This is Borell’s noise stability theorem; the inequality below is its functional form, for functions with values between 0 and 1. As \(\rho \to 1\) it gives back the Gaussian isoperimetric inequality of the entry on <a href="../bobkov/index.html">Bobkov’s inequality</a>.</p>
 <p>Notation: \(0 &lt; \rho &lt; 1\) is fixed. \(X\) and \(Y\) are standard Gaussian vectors in \(\mathbb R^n\) with \(\mathbb E\, X_iY_j = \rho\,\delta_{ij}\); equivalently, \(Y = \rho X + \sqrt{1-\rho^2}\,Z\) with \(Z\) a standard Gaussian vector independent of \(X\). \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\). On the line, \(\Phi(t) = \gamma_1((-\infty, t])\) and \(\varphi = \Phi'\), with \(\Phi^{-1}(0) = -\infty\) and \(\Phi^{-1}(1) = +\infty\). If \(\rho = e^{-t}\) and \(P_t\) is the Ornstein–Uhlenbeck semigroup, then \(\mathbb P(X \in A,\, Y \in B) = \int_A P_t\mathbf 1_B\,d\gamma_n\).</p>
 
-<h2 class="zoo-h">Bellman function</h2>
+<h2 class="zoo-h">1. Bellman function</h2>
 \[ J(u, v) = \mathbb P\big(X_1 \le \Phi^{-1}(u),\ Y_1 \le \Phi^{-1}(v)\big) = \int_{-\infty}^{\Phi^{-1}(u)} \Phi\Big(\frac{\Phi^{-1}(v) - \rho s}{\sqrt{1-\rho^2}}\Big)\,\varphi(s)\,ds. \]
 <p>So \(J(u, v)\) is the probability that \(X\) and \(Y\) lie in the parallel half-spaces \(\{x_1 \le \Phi^{-1}(u)\}\) and \(\{x_1 \le \Phi^{-1}(v)\}\), whose Gaussian measures are \(u\) and \(v\). By Borell’s theorem no other pair of sets does better: for every \(n \ge 1\),
 \[ J(u, v) = \sup\big\{\mathbb P(X \in A,\ Y \in B) : \gamma_n(A) = u,\ \gamma_n(B) = v\big\}, \]
 the supremum being over Borel sets \(A, B \subset \mathbb R^n\). For example, \(J(\tfrac12, \tfrac12) = \tfrac14 + \tfrac{1}{2\pi}\arcsin\rho\).</p>
 <p>The variables \(u\) and \(v\) stand for the values of two functions \(f\) and \(g\).</p>
 
-<h2 class="zoo-h">Main inequality</h2>
+<h2 class="zoo-h">2. Main inequality</h2>
 <p>For \(0 &lt; u &lt; 1\) and \(0 &lt; v &lt; 1\), the matrix
 \[ \begin{pmatrix} J_{uu} &amp; \rho\, J_{uv} \\[4pt] \rho\, J_{uv} &amp; J_{vv} \end{pmatrix} \]
 is negative semidefinite; in Ledoux’s terms, \(J\) is \(\rho\)-concave. This matrix is the entrywise product of the Hessian of \(J\) with the covariance matrix of \((X_1, Y_1)\). Explicitly, let \(a = \Phi^{-1}(u)\), \(b = \Phi^{-1}(v)\), and let
@@ -69,13 +69,13 @@ So \(J_{uu} &lt; 0\), \(J_{vv} &lt; 0\), and the determinant vanishes identicall
 For \(-1 &lt; \rho &lt; 0\) the same formulas hold and the matrix is positive semidefinite.</p>
 <p class="zoo-note">Unlike Bobkov’s function, \(J\) has no exact two-point counterpart. For uniform random signs \(\xi, \sigma \in \{-1, 1\}\) with \(\mathbb E\,\xi\sigma = \rho\), the inequality \(\mathbb E\, J(f(\xi), g(\sigma)) \le J(\mathbb E f(\xi), \mathbb E g(\sigma))\) fails for \(f(\xi) = g(\xi) = (1 + \xi)/2\): the left side is \((1 + \rho)/4\), and \(J(\tfrac12, \tfrac12) = \tfrac14 + \tfrac{1}{2\pi}\arcsin\rho\) is smaller. De, Mossel and Neeman proved it up to an error of order \(|f(1) - f(-1)|^3 + |g(1) - g(-1)|^3\) when the values of \(f\) and \(g\) stay away from 0 and 1, which still gives the theorem through tensorization and the central limit theorem (Ledoux, Section 4).</p>
 
-<h2 class="zoo-h">Domain</h2>
+<h2 class="zoo-h">3. Domain</h2>
 <p>\(0 \le u \le 1\), \(0 \le v \le 1\).</p>
 
-<h2 class="zoo-h">Boundary condition</h2>
+<h2 class="zoo-h">4. Boundary condition</h2>
 <p>\(J(u, 0) = J(0, v) = 0\), \(J(u, 1) = u\) and \(J(1, v) = v\) for \(0 \le u, v \le 1\). In particular \(J(s, t) = st\) when \(s, t \in \{0, 1\}\), so that \(J(\mathbf 1_A(X), \mathbf 1_B(Y)) = \mathbf 1_{\{X \in A,\, Y \in B\}}\).</p>
 
-<h2 class="zoo-h">Theorem</h2>
+<h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Borell; functional form, Mossel–Neeman). For every \(n \ge 1\) and all measurable functions \(f, g : \mathbb R^n \to [0, 1]\),
 \[ \mathbb E\, J\big(f(X), g(Y)\big) \ \le\ J\Big(\int_{\mathbb R^n} f\,d\gamma_n,\ \int_{\mathbb R^n} g\,d\gamma_n\Big). \]
@@ -86,7 +86,7 @@ with equality for parallel half-spaces \(A = \{\langle e, x\rangle \le s\}\) and
 </div>
 <p>The existence of \(J\) implies the inequality. More generally, if \(I_1\) and \(I_2\) are open intervals and a \(C^2\) function \(B\) on \(I_1 \times I_2\) satisfies the matrix inequality above, then \(\mathbb E\, B(f(X), g(Y)) \le B\big(\int f\,d\gamma_n, \int g\,d\gamma_n\big)\) for all suitably integrable \(f : \mathbb R^n \to I_1\) and \(g : \mathbb R^n \to I_2\) (Ledoux, Section 1, after Mossel and Neeman).</p>
 
-<h2 class="zoo-h">Source</h2>
+<h2 class="zoo-h">6. Source</h2>
 <ul class="zoo-sources">
 <li>E. Mossel and J. Neeman, <a href="https://arxiv.org/abs/1210.4126">Robust optimality of Gaussian noise stability</a>, <a href="https://doi.org/10.4171/JEMS/507">J. Eur. Math. Soc. 17 (2015), 433–482</a>. <span class="zoo-what">Theorem 1.1: Borell’s theorem for sets; the definition of \(J\) and Theorem 1.2: the functional form, reversed for \(\rho &lt; 0\); Theorem 1.3 and Section 3: the cases of equality; the proof of Lemma 2.1: the integral formula; Section 2: a proof of the theorem by differentiation along the Ornstein–Uhlenbeck semigroup.</span></li>
 <li>M. Ledoux, <a href="https://www.math.univ-toulouse.fr/~ledoux/noise.pdf">Remarks on Gaussian noise stability, Brascamp–Lieb and Slepian inequalities</a>, in <a href="https://doi.org/10.1007/978-3-319-09477-9_20">Geometric Aspects of Functional Analysis</a>, Lecture Notes in Math. 2116, Springer, 2014, 309–333. <span class="zoo-what">Section 1: \(\rho\)-concavity, the second derivatives of \(J\) and the vanishing of the determinant, the case \(\rho &lt; 0\), and the inequality for every \(\rho\)-concave function; Section 4: the two-point space, the value \(J(\tfrac12, \tfrac12)\), and the approximate two-point inequality of De, Mossel and Neeman.</span></li>

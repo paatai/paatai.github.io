@@ -54,7 +54,7 @@ A pair of weights \(u, v\) on \(J\) is admissible if
 \[ m^2 \le \langle u\rangle_I\, \langle v\rangle_I \le M^2 \]
 for every \(I \in \mathcal D(J)\).</p>
 
-<h2 class="zoo-h">Bellman function</h2>
+<h2 class="zoo-h">1. Bellman function</h2>
 \[ \mathbf B(x; m, M) = 4M\sqrt{x_1x_2} - x_1x_2 + m^2 - 4mM, \]
 <p>or, in factored form,
 \[ \mathbf B(x; m, M) = \big(\sqrt{x_1x_2} - m\big)\big(4M - m - \sqrt{x_1x_2}\big). \]
@@ -62,21 +62,21 @@ It depends only on the product \(x_1x_2\). Optimization representation:
 \[ \mathbf B(x; m, M) = \sup\, \frac{1}{|J|} \sum_{I \in \mathcal D(J)} |(u, h_I)|\,|(v, h_I)|, \]
 the supremum over all admissible pairs \(u, v\) on \(J\) with \(\langle u\rangle_J = x_1\) and \(\langle v\rangle_J = x_2\). It does not depend on the interval \(J\).</p>
 
-<h2 class="zoo-h">Main inequality</h2>
+<h2 class="zoo-h">2. Main inequality</h2>
 <p>Let \(x^+, x^- \in \Omega\) and \(\alpha_\pm \ge 0\) with \(\alpha_+ + \alpha_- = 1\), and suppose that \(x = \alpha_+ x^+ + \alpha_- x^-\) also lies in \(\Omega\). Then
 \[ \mathbf B(x) \ \ge\ \alpha_+ \mathbf B(x^+) + \alpha_- \mathbf B(x^-) + \alpha_+\alpha_-\, |x_1^+ - x_1^-|\, |x_2^+ - x_2^-|. \]
 The segment between \(x^-\) and \(x^+\) need not lie in \(\Omega\). The dyadic problem uses only \(\alpha_\pm = 1/2\): then \(x^\pm\) stand for the averages of \(u\) and \(v\) over the two halves \(I_\pm\) of an interval \(I\), and the last term equals \(|(u, h_I)|\,|(v, h_I)|/|I|\). In infinitesimal form, the main inequality says that the matrix
 \[ \begin{pmatrix} \mathbf B_{x_1x_1} &amp; \mathbf B_{x_1x_2} \pm 1 \\ \mathbf B_{x_1x_2} \pm 1 &amp; \mathbf B_{x_2x_2} \end{pmatrix} \]
 is negative semidefinite for both choices of the sign, where the subscripts denote partial derivatives. With \(+1\) it is degenerate everywhere, with kernel along the ray from the origin through \(x\), and for three points on such a ray the main inequality is an equality. With \(-1\) it is degenerate only on the upper boundary \(x_1x_2 = M^2\), and if \(4M\) is replaced by a smaller constant, it is no longer negative semidefinite near that boundary.</p>
 
-<h2 class="zoo-h">Domain</h2>
+<h2 class="zoo-h">3. Domain</h2>
 \[ \Omega = \big\{ x \,:\, x_1 \ge 0,\ x_2 \ge 0,\ m^2 \le x_1x_2 \le M^2 \big\}, \]
 <p>the part of the closed first quadrant between the lower boundary \(x_1x_2 = m^2\) and the upper boundary \(x_1x_2 = M^2\). It is not convex. Every point of \(\Omega\) is the pair of averages \((\langle u\rangle_J, \langle v\rangle_J)\) of some admissible pair.</p>
 
-<h2 class="zoo-h">Boundary condition</h2>
+<h2 class="zoo-h">4. Boundary condition</h2>
 <p>\(\mathbf B = 0\) on the lower boundary \(x_1x_2 = m^2\): for \(m &gt; 0\) the only admissible pairs with these averages are constants, and for \(m = 0\) one of the two weights vanishes. On the upper boundary \(x_1x_2 = M^2\), \(\mathbf B = (M - m)(3M - m)\). In between, \(\mathbf B\) increases with \(x_1x_2\), so \(\mathbf B \ge 0\) on \(\Omega\).</p>
 
-<h2 class="zoo-h">Theorem</h2>
+<h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Vasyunin–Volberg). Let \(u, v\) be an admissible pair of weights on an interval \(J\). Then
 \[ \frac{1}{|J|} \sum_{I \in \mathcal D(J)} |(u, h_I)|\,|(v, h_I)| \ \le\ \mathbf B\big(\langle u\rangle_J, \langle v\rangle_J;\, m, M\big), \]
@@ -89,7 +89,7 @@ Since \(\mathbf B(x; 0, M) = \sqrt{x_1x_2}\,\big(4M - \sqrt{x_1x_2}\big)\), the 
 <p>The existence of \(B\) implies the inequality. More precisely, if a nonnegative function \(B\) on \(\Omega\) satisfies the main inequality with \(\alpha_\pm = 1/2\), then the sum on the left of the first inequality is at most \(B(\langle u\rangle_J, \langle v\rangle_J)\) for every admissible pair \(u, v\) on \(J\) (Vasyunin–Volberg, Lemma 3). As \(\mathbf B\) itself has both properties, it is the smallest such function.</p>
 <p class="zoo-note">Vasyunin and Volberg also allow arbitrary partitions, in which every interval is split into two subintervals of any lengths \(\alpha_-|I|\) and \(\alpha_+|I|\), with Haar functions adapted to the splitting. If \(\langle u\rangle_I\, \langle v\rangle_I \le M^2\) for all subintervals \(I\) of \(J\), the bound \(4M \langle u\rangle_J^{1/2} \langle v\rangle_J^{1/2}\) holds for the sum over any such partition (Corollary 1 there). The Bellman function of that problem is given by the same formula at every point with \(x_1x_2 &lt; M^2\); on the upper boundary they prove only that it is at most \((M - m)(3M - m)\).</p>
 
-<h2 class="zoo-h">Source</h2>
+<h2 class="zoo-h">6. Source</h2>
 <ul class="zoo-sources">
 <li>V. Vasyunin and A. Volberg, <a href="https://www.mathnet.ru/eng/aa67">The Bellman functions for a certain two-weight inequality: a case study</a>, Algebra i Analiz 18 (2006), no. 2, 24–56 (in Russian); <a href="https://doi.org/10.1090/S1061-0022-07-00953-3">St. Petersburg Math. J. 18 (2007), 201–222</a>. <span class="zoo-what">Theorems 1 and 2: the bilinear test and the constant \(16M\); Section 2: the domain \(\Omega\) and the Bellman functions of the dyadic problem and of arbitrary partitions; Theorem 3, (3.1): the formula, proved for the dyadic problem on all of \(\Omega\) and for arbitrary partitions when \(x_1x_2 &lt; M^2\) (Remark 5); Lemma 1: the dependence on \(x_1x_2\) only and the boundary condition; (4.1) and (4.3): the main inequality, with its infinitesimal form (4.4)–(4.5) and the derivation of the formula; Lemma 3: the Bellman induction; Lemma 4: the main inequality for \(\mathbf B\); Corollary 1: the bound \(4M\) for arbitrary partitions; Sections 6 and 7: the two matrices (6.1), the equality along rays and the extremal sequences.</span></li>
 <li>V. Vasyunin, <a href="https://arxiv.org/abs/1508.07668">Cincinnati lectures on Bellman functions</a>, edited by L. Slavin, 2015. <span class="zoo-what">Section 2: the same problem as an exercise, with the Bellman function, its properties, the main inequality in finite and infinitesimal form, and the formula, written as \(2c\sqrt{s} - s + c_1\) with \(s = x_1x_2\), \(c = 2M\) and \(c_1 = m^2 - 2cm\).</span></li>

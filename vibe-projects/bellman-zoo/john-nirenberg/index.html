@@ -52,27 +52,27 @@
 \[ \|\varphi\|_{\mathrm{BMO}(I)}^2 = \sup_{J \subset I}\, \big(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big), \]
 where the supremum runs over all subintervals \(J\) of the interval \(I\), and \(\mathrm{BMO}_\varepsilon(I)\) is the set of functions \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}(I)} \le \varepsilon\).</p>
 
-<h2 class="zoo-h">Bellman function</h2>
+<h2 class="zoo-h">1. Bellman function</h2>
 \[ B_\varepsilon(x_1, x_2) = \sup\big\{ \langle e^{\varphi}\rangle_I \,:\, \varphi \in \mathrm{BMO}_\varepsilon(I),\ \langle\varphi\rangle_I = x_1,\ \langle\varphi^2\rangle_I = x_2 \big\}. \]
 <p>It does not depend on the interval \(I\). For \(0 \le \varepsilon &lt; 1\),
 \[ B_\varepsilon(x_1, x_2) = \frac{1 - r}{1 - \varepsilon}\; e^{\,x_1 - \varepsilon + r}, \qquad r = \sqrt{\varepsilon^2 - x_2 + x_1^2}, \]
 while for \(\varepsilon \ge 1\), \(B_\varepsilon = +\infty\) at every point of the domain with \(x_2 &gt; x_1^2\).</p>
 
-<h2 class="zoo-h">Main inequality</h2>
+<h2 class="zoo-h">2. Main inequality</h2>
 <p>For \(0 &lt; \varepsilon &lt; 1\), \(B_\varepsilon\) is locally concave in \(\Omega_\varepsilon\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\varepsilon\) and every \(0 \le \lambda \le 1\),
 \[ B_\varepsilon\big((1-\lambda)\,x^- + \lambda\,x^+\big) \ \ge\ (1-\lambda)\,B_\varepsilon(x^-) + \lambda\,B_\varepsilon(x^+). \]
 As \(\Omega_\varepsilon\) is not convex, this is weaker than concavity. Inside \(\Omega_\varepsilon\) the Hessian of \(B_\varepsilon\) is negative semidefinite and degenerate: \(B_\varepsilon\) solves the homogeneous Monge–Ampère equation
 \[ \frac{\partial^2 B_\varepsilon}{\partial x_1^2}\, \frac{\partial^2 B_\varepsilon}{\partial x_2^2} - \Big(\frac{\partial^2 B_\varepsilon}{\partial x_1\,\partial x_2}\Big)^2 = 0. \]</p>
 
-<h2 class="zoo-h">Domain</h2>
+<h2 class="zoo-h">3. Domain</h2>
 <p>The parabolic strip
 \[ \Omega_\varepsilon = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \big\}. \]
 These are exactly the points \(\big(\langle\varphi\rangle_I, \langle\varphi^2\rangle_I\big)\) with \(\varphi \in \mathrm{BMO}_\varepsilon(I)\).</p>
 
-<h2 class="zoo-h">Boundary condition</h2>
+<h2 class="zoo-h">4. Boundary condition</h2>
 <p>\(B_\varepsilon(x_1, x_1^2) = e^{x_1}\) on the lower boundary of \(\Omega_\varepsilon\), where \(\varphi\) must be constant.</p>
 
-<h2 class="zoo-h">Theorem</h2>
+<h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Slavin–Vasyunin). Let \(0 \le \varepsilon &lt; 1\). For every interval \(I\) and every \(\varphi \in \mathrm{BMO}_\varepsilon(I)\),
 \[ \langle e^{\varphi}\rangle_I \ \le\ \frac{e^{-\varepsilon}}{1 - \varepsilon}\, e^{\langle\varphi\rangle_I}. \]
@@ -80,7 +80,7 @@ The constant is sharp, with equality for \(\varphi(t) = \varepsilon \log(1/t)\) 
 </div>
 <p>The inequality is equivalent to the existence of such a \(B\). Precisely, for \(0 &lt; \varepsilon &lt; 1\) and a constant \(C\), the bound \(\langle e^{\varphi}\rangle_I \le C\, e^{\langle\varphi\rangle_I}\) holds for all \(\varphi \in \mathrm{BMO}_\varepsilon(I)\) if and only if there is a continuous, locally concave function \(G\) on \(\Omega_\varepsilon\) with \(G(x_1, x_1^2) = e^{x_1}\) and \(G(x) \le C\, e^{x_1}\) on \(\Omega_\varepsilon\). The Bellman function \(B_\varepsilon\) is the smallest continuous, locally concave function on \(\Omega_\varepsilon\) with this boundary condition (Ivanisvili–Osipov–Stolyarov–Vasyunin–Zatitskiy).</p>
 
-<h2 class="zoo-h">Source</h2>
+<h2 class="zoo-h">6. Source</h2>
 <ul class="zoo-sources">
 <li>P. Ivanisvili, N. N. Osipov, D. M. Stolyarov, V. I. Vasyunin and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1205.7018">Bellman function for extremal problems in BMO</a>, <a href="https://doi.org/10.1090/tran/6460">Trans. Amer. Math. Soc. 368 (2016), 3415–3468</a>. <span class="zoo-what">The Bellman function is the smallest locally concave function with the given boundary values (Section 1.2 and Statement 2.6); the exponential is Example 1 in Section 3.5.</span></li>
 <li>P. Ivanisvili, D. M. Stolyarov, V. I. Vasyunin and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1510.01010">Bellman function for extremal problems in BMO II: evolution</a>, <a href="https://doi.org/10.1090/memo/1220">Mem. Amer. Math. Soc. 255 (2018), no. 1220</a>. <span class="zoo-what">The theory for general boundary functions and all \(\varepsilon\); the exponential is discussed in Section 3.3.3.</span></li>

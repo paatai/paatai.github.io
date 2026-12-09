@@ -52,7 +52,7 @@
 <p>On \([0,1)\), \(|A|\) is the Lebesgue measure of \(A\). \(\mathcal D_m\) is the set of dyadic intervals \([j2^{-m}, (j+1)2^{-m})\) in \([0,1)\), \(\mathcal D\) is the union of all \(\mathcal D_m\), \(I_-\) and \(I_+\) are the left and right halves of \(I\), and \(\langle f\rangle_I\) is the average of \(f\) over \(I\). The dyadic martingale of \(f \in L^1([0,1))\) is \(f_m = \sum_{I \in \mathcal D_m} \langle f\rangle_I \mathbf 1_I\), its differences are \(d_m = f_m - f_{m-1}\), and \(S_1(f) = \sum_{m \ge 1} |d_m|\). On each \(I \in \mathcal D_{m-1}\), \(|d_m| = \tfrac12\,|\langle f\rangle_{I_+} - \langle f\rangle_{I_-}|\), so that
 \[ \|S_1(\mathbf 1_A)\|_1 = \sum_{I \in \mathcal D} \frac{|I|}{2}\,\big|\langle \mathbf 1_A\rangle_{I_+} - \langle \mathbf 1_A\rangle_{I_-}\big|. \]</p>
 
-<h2 class="zoo-h">Bellman function</h2>
+<h2 class="zoo-h">1. Bellman function</h2>
 \[ T(x) = \sum_{k=0}^{\infty} \frac{\operatorname{dist}(2^k x, \mathbb Z)}{2^k}. \]
 <p>For every \(0 \le x \le 1\),
 \[ T(x) = \inf\big\{\|S_1(\mathbf 1_A)\|_1 : |A| = x\big\}, \]
@@ -61,18 +61,18 @@ the infimum being over Borel sets \(A \subset [0,1)\); it is attained by \(A = [
 the minimum being over \(A \subset \{0,1\}^n\). The function \(T\) is continuous, \(T(x) = T(1-x)\) and \(2T(x/2) = T(x) + x\). For \(0 &lt; x &lt; 1\), \(T(x) \ge x^* \log_2(1/x^*)\), with equality at \(x = 2^{-k}\) and \(x = 1 - 2^{-k}\) for \(k \ge 1\). For example, \(T(\tfrac12) = \tfrac12\), \(T(2^{-k}) = k\,2^{-k}\) and \(T(\tfrac13) = \tfrac23\).</p>
 <p>The variable \(x\) stands for the average of \(\mathbf 1_A\) over a dyadic interval, or for the proportion \(|A|/2^n\) of the cube taken by \(A\).</p>
 
-<h2 class="zoo-h">Main inequality</h2>
+<h2 class="zoo-h">2. Main inequality</h2>
 <p>For all \(x, y \in [0,1]\),
 \[ T\Big(\frac{x+y}{2}\Big) \ \le\ \frac{T(x) + T(y)}{2} + \frac{|x-y|}{2}. \]
 This is the Boros–Páles inequality. Here \(x\) and \(y\) stand for the averages of \(\mathbf 1_A\) over the two halves of a dyadic interval, and \(|x-y|/2\) is the value of \(|d_m|\) on that interval. With \(y = 0\) it holds with equality, by the identity \(2T(x/2) = T(x) + x\).</p>
 
-<h2 class="zoo-h">Domain</h2>
+<h2 class="zoo-h">3. Domain</h2>
 <p>\(0 \le x \le 1\).</p>
 
-<h2 class="zoo-h">Boundary condition</h2>
+<h2 class="zoo-h">4. Boundary condition</h2>
 <p>\(T(0) = T(1) = 0\). The empty set and the whole cube have no boundary edges, and \(S_1(\mathbf 1_A) = 0\) when \(|A| = 0\) or \(|A| = 1\).</p>
 
-<h2 class="zoo-h">Theorem</h2>
+<h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Harper; Lev). For every \(n \ge 1\) and every nonempty set \(A \subset \{0,1\}^n\),
 \[ |\partial A| \ \ge\ 2^n\, T\Big(\frac{|A|}{2^n}\Big) \ \ge\ |A| \log_2 \frac{2^n}{|A|}. \]
@@ -84,7 +84,7 @@ with equality for \(A = [0, |A|)\). It sharpens the first inequality of the theo
 <p>The existence of \(T\) implies the inequality. More precisely, if a function \(Q\) on \([0,1]\) with \(Q(0) \le 0\) and \(Q(1) \le 0\) satisfies the main inequality, then \(|\partial A| \ge 2^n Q(|A|/2^n)\) for every \(n \ge 1\) and every \(A \subset \{0,1\}^n\) (Lev, Theorem 5). If moreover \(Q\) is continuous and nonnegative, with \(Q(0) = Q(1) = 0\), then \(\|S_1(\mathbf 1_A)\|_1 \ge Q(|A|)\) for every Borel set \(A \subset [0,1)\) (Alpay–Ivanisvili, Lemma 2.1). The Takagi function is the largest function of either kind (Lev, Theorems 6 and 7), so it gives the best bound of this form.</p>
 <p class="zoo-note">For the square function \(S_2(f) = \big(\sum_{m \ge 1} |d_m|^2\big)^{1/2}\), the main inequality is replaced by Bobkov’s two-point inequality from the entry on <a href="../bobkov/index.html">Bobkov’s isoperimetric inequality</a>, and the Gaussian isoperimetric profile \(I\) gives \(\|S_2(\mathbf 1_A)\|_1 \ge I(|A|)\). This bound is not sharp: the sharp one is \(\mathbb E\sqrt{\tau}\), where \(\tau\) is the first exit time from \((0,1)\) of a standard Brownian motion started at \(|A|\) (Alpay–Ivanisvili, Remark 1.5 and Theorem 1.1).</p>
 
-<h2 class="zoo-h">Source</h2>
+<h2 class="zoo-h">6. Source</h2>
 <ul class="zoo-sources">
 <li>N. Alpay and P. Ivanisvili, <a href="https://arxiv.org/abs/2502.16045">Sharp lower bounds for dyadic square functions of indicator functions of sets</a>, arXiv:2502.16045, 2025. <span class="zoo-what">Theorem 1.8, with the two-point inequality (1.3) for \(\alpha = \beta = 1\) and its proof: the dyadic inequality, the infimum formula and the sets \([0, x)\) that give equality; Lemma 2.1: the Bellman induction on the dyadic tree; Theorem 1.9 and (1.6)–(1.7): the formula at dyadic points, the symmetry, the functional equation and the bound \(T(x) \ge x^*\log_2(1/x^*)\); Section 1.1: the comparison with the edge boundary on the cube; Remark 1.5 and Theorem 1.1: the square function \(S_2\).</span></li>
 <li>V. F. Lev, <a href="https://arxiv.org/abs/1202.2566">Edge-isoperimetric problem for Cayley graphs and generalized Takagi functions</a>, <a href="https://doi.org/10.1137/130942796">SIAM J. Discrete Math. 29 (2015), 2389–2411</a>. <span class="zoo-what">Numbered as in the arXiv version. (1): Harper’s theorem; Theorem 2: the first \(k\) vertices have \(2^n T(k/2^n)\) boundary edges; (4): the bound \(T(x) \ge x\log_2(1/x)\), attained at \(x = 2^{-k}\); (9): the main inequality; Theorem 5: the bound \(|\partial A| \ge 2^n Q(|A|/2^n)\) for every \(Q\) that satisfies the main inequality with \(Q(0) \le 0\) and \(Q(1) \le 0\), that is, with \(2Q \in \mathcal F_2\); Theorems 6 and 7: the Takagi function is the largest such \(Q\); Corollary 1: the bound \(|A|\log_2(2^n/|A|)\).</span></li>
