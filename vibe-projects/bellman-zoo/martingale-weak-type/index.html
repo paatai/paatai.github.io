@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The weak-type inequality for martingale transforms — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The weak-type inequality for martingale transforms</h1>
+<p class="zoo-tag">Entry 8</p>
+<p>Martingale transforms are not bounded on \(L^1\), but they are of weak type \((1,1)\), and Burkholder showed that the best constant is 2. For the dyadic martingale transform, the Bellman function below, found by Nazarov, Reznikov, Vasyunin and Volberg and independently by Osękowski, gives the exact bound for the measure of the set where the transform is at least \(\lambda\), in terms of \(\lambda\) and the averages of \(\varphi\) and \(|\varphi|\).</p>
+<p>Notation: \(|E|\) is the Lebesgue measure of \(E \subset [0,1]\), \(\mathcal D\) is the set of dyadic subintervals of \([0,1]\), \(I_-\) and \(I_+\) are the left and right halves of \(I\), and \(\langle\varphi\rangle_I\) is the average of \(\varphi\) over \(I\), with \(\langle\varphi\rangle = \langle\varphi\rangle_{[0,1]}\) and \(\|\varphi\|_1 = \langle|\varphi|\rangle\). The Haar function of \(I \in \mathcal D\) is \(h_I = |I|^{-1/2}\,(\mathbf 1_{I_+} - \mathbf 1_{I_-})\). All functions are dyadic step functions: each is constant on the dyadic intervals of some length \(2^{-n}\). For signs \(\varepsilon_I \in \{-1, 1\}\), the martingale transform of \(\varphi\) is the finite sum
+\[ T_\varepsilon\varphi = \sum_{I \in \mathcal D} \varepsilon_I\, (\varphi, h_I)\, h_I, \]
+which has no constant term. A pair \((\varphi, \psi)\) is admissible if \(\psi = \langle\psi\rangle + T_\varepsilon\varphi\) for some signs \(\varepsilon_I\), that is, if \(|\langle\psi\rangle_{I_+} - \langle\psi\rangle_{I_-}| = |\langle\varphi\rangle_{I_+} - \langle\varphi\rangle_{I_-}|\) for every \(I \in \mathcal D\). Its Bellman point is
+\[ x = (x_1, x_2, x_3) = \big(\langle\varphi\rangle,\ \langle\psi\rangle,\ \langle|\varphi|\rangle\big). \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>\(B(x) = 1\) when \(x_2 + x_3 \ge 0\), and
+\[ B(x) = 1 - \frac{(x_2 + x_3)^2}{x_2^2 - x_1^2} \]
+when \(x_2 + x_3 &lt; 0\). Optimization representation:
+\[ B(x) = \sup\, \big|\{t \in [0,1] : \psi(t) \ge 0\}\big|, \]
+the supremum over all admissible pairs with \(\langle\varphi\rangle = x_1\), \(\langle\psi\rangle = x_2\) and \(\langle|\varphi|\rangle = x_3\). With \(x_2 = -\lambda\) this is the distribution of the transform: for \(\lambda &gt; F\),
+\[ \sup\, \big|\{t \in [0,1] : T_\varepsilon\varphi(t) \ge \lambda\}\big| = B(f, -\lambda, F) = 1 - \frac{(\lambda - F)^2}{\lambda^2 - f^2}, \]
+the supremum over all signs \(\varepsilon_I\) and all \(\varphi\) with \(\langle\varphi\rangle = f\) and \(\langle|\varphi|\rangle = F\); for \(\lambda \le F\) the supremum is 1. The function \(B\) is even in \(x_1\) and homogeneous of degree 0: \(B(sx) = B(x)\) for \(s &gt; 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x^+, x^- \in \Omega\) with \(|x_2^+ - x_2^-| = |x_1^+ - x_1^-|\),
+\[ B\Big(\frac{x^+ + x^-}{2}\Big) \ \ge\ \frac12\, B(x^+) + \frac12\, B(x^-). \]
+Here \(x^\pm\) stand for the Bellman points of an admissible pair on the halves \(I_\pm\) of a dyadic interval \(I\), and \((x^+ + x^-)/2\) is its Bellman point on \(I\). The condition says that \((\psi, h_I) = \pm(\varphi, h_I)\); the averages of \(|\varphi|\) over the two halves are not tied to each other. The inequality also holds when \(|x_2^+ - x_2^-| \le |x_1^+ - x_1^-|\), which corresponds to coefficients \(|\varepsilon_I| \le 1\).</p>
+<p>In the coordinates \(y_1 = (x_1 + x_2)/2\), \(y_2 = (x_2 - x_1)/2\), \(y_3 = x_3\),
+\[ (x_2^+ - x_2^-)^2 - (x_1^+ - x_1^-)^2 = 4\,(y_1^+ - y_1^-)(y_2^+ - y_2^-), \]
+so the main inequality says that \(B\) is concave on every plane \(y_1 = \mathrm{const}\) and on every plane \(y_2 = \mathrm{const}\). In these coordinates
+\[ B = 1 - \frac{(y_1 + y_2 + y_3)^2}{4\,y_1 y_2} \]
+where \(y_1 + y_2 + y_3 &lt; 0\), and there \(y_1 &lt; 0\) and \(y_2 &lt; 0\). In a plane \(y_2 = c\) with \(c &lt; 0\), this part is covered by the segments \(y_3 = k y_1 - c\) with \(-1 &lt; k \le 1\), which fan out from the point \((y_1, y_3) = (0, -c)\), and on each of them \(B = 1 - (k+1)^2 y_1/(4c)\) is linear. So the Hessian of \(B\) in \((y_1, y_3)\) is degenerate, and \(B\) solves the homogeneous Monge–Ampère equation
+\[ \frac{\partial^2 B}{\partial y_1^2}\, \frac{\partial^2 B}{\partial y_3^2} - \Big(\frac{\partial^2 B}{\partial y_1\, \partial y_3}\Big)^2 = 0; \]
+the same holds in the planes \(y_1 = \mathrm{const}\), with \(y_1\) and \(y_2\) exchanged.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{x \in \mathbb R^3 : |x_1| \le x_3\}. \]
+<p>These are the possible Bellman points: \(|\langle\varphi\rangle| \le \langle|\varphi|\rangle\), and \(\langle\psi\rangle\) can be any number.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(B \ge 0\) on \(\Omega\), and \(B \ge 1\) on the part of \(\Omega\) where \(x_2 \ge 0\). On the boundary \(x_3 = |x_1|\), where \(\varphi\) does not change sign, the constant pair \(\varphi = x_1\), \(\psi = x_2\) is admissible, and
+\[ B(x_1, x_2, |x_1|) = \frac{2|x_1|}{|x_1| - x_2} \]
+for \(x_2 &lt; -|x_1|\), while \(B(x_1, x_2, |x_1|) = 1\) for \(x_2 \ge -|x_1|\). At the vertex \(x_1 = x_3 = 0\) only \(\varphi = 0\) is possible, and \(B(0, x_2, 0) = 0\) for \(x_2 &lt; 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Burkholder; Nazarov–Reznikov–Vasyunin–Volberg; Osękowski). Let \(\varphi\) be a dyadic step function on \([0,1]\), let \(\varepsilon_I \in \{-1, 1\}\) for \(I \in \mathcal D\), and let \(\lambda &gt; 0\). Then
+\[ \big|\{t \in [0,1] : T_\varepsilon\varphi(t) \ge \lambda\}\big| \ \le\ B\big(\langle\varphi\rangle, -\lambda, \langle|\varphi|\rangle\big) \ \le\ \frac{2\,\|\varphi\|_1}{\lambda}, \]
+and for any given \(\langle\varphi\rangle\), \(\langle|\varphi|\rangle\) and \(\lambda\) the first bound is sharp. For \(\langle\varphi\rangle = 0\) and \(\langle|\varphi|\rangle = F \le \lambda\) it equals \((F/\lambda)(2 - F/\lambda)\), so the constant 2 in
+\[ \lambda\, \big|\{t \in [0,1] : T_\varepsilon\varphi(t) \ge \lambda\}\big| \ \le\ 2\, \|\varphi\|_1 \]
+is best possible. The two-sided bound \(\lambda\, |\{t \in [0,1] : |T_\varepsilon\varphi(t)| \ge \lambda\}| \le 2\, \|\varphi\|_1\) is a special case of Burkholder’s inequality for arbitrary real martingales: if \(g\) is the transform of a martingale \(f\) by a predictable sequence with values in \([-1, 1]\), then \(\lambda\, P(\sup_n |g_n| \ge \lambda) \le 2 \sup_n \|f_n\|_1\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, if a function \(U\) on \(\Omega\) satisfies the main inequality, \(U \ge 0\) on \(\Omega\) and \(U \ge 1\) where \(x_2 \ge 0\), then \(|\{t \in [0,1] : \psi(t) \ge 0\}| \le U(\langle\varphi\rangle, \langle\psi\rangle, \langle|\varphi|\rangle)\) for every admissible pair \((\varphi, \psi)\) (Osękowski, Theorem 2.1). The theorem is the case \(\psi = T_\varepsilon\varphi - \lambda\). As \(B\) itself has these properties, it is the smallest such function.</p>
+<p class="zoo-note">The function \(B\) is also the Bellman function when the signs are replaced by coefficients \(\varepsilon_I \in [-1, 1]\), so the theorem holds for these transforms as well (Nazarov–Reznikov–Vasyunin–Volberg, Theorem 2.4). Osękowski also found the Bellman function of the two-sided problem, for the supremum of \(|\{t \in [0,1] : |\psi(t)| \ge 1\}|\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>F. Nazarov, A. Reznikov, V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/1612.03958">On weak weighted estimates of the martingale transform and a dyadic shift</a>, <a href="https://doi.org/10.2140/apde.2018.11.2089">Anal. PDE 11 (2018), 2089–2109</a>. <span class="zoo-what">Numbered as in the arXiv version, whose Section 2 treats this problem in full: the Bellman function (2.2), for signs and for coefficients in \([-1, 1]\); the boundary condition (2.3) and the obstacle condition (2.4); the main inequality (Lemma 2.1); the Bellman induction (Lemma 2.2); the values on the boundary (Proposition 2.3); the formula, its fan of extremal segments and the proof that it is the Bellman function (Theorem 2.4). The journal version states the formula as Theorem 2.14.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.7146/math.scand.a-18006">Some sharp estimates for the Haar system and other bases in \(L^1(0,1)\)</a>, Math. Scand. 115 (2014), 123–142. <span class="zoo-what">Theorem 2.1: the Bellman function is the smallest function that lies above the obstacle and satisfies the main inequality, called diagonal concavity there. Section 3: the formula for the supremum of \(|\{g \ge 1\}|\), which is \(B(F, G - 1, M)\) in the notation here, where \(F\) and \(G\) are the starting values of \(f\) and \(g\) and \(M\) bounds \(\|f\|_1\) (Section 3.1); its proof (Theorems 3.1 and 3.2); its derivation from a fan of segments (Section 3.2). Section 4: the two-sided problem.</span></li>
+<li>A. Reznikov, V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/1311.2133">Extremizers and Bellman function for martingale weak type inequality</a>, arXiv:1311.2133, 2013. <span class="zoo-what">Theorems 2.1 and 2.2: the formula, as a function of \((\lambda, f, F)\) and of \((g, f, F) = (x_2, x_1, x_3)\); Corollary 2.3: the constant 2; Lemma 3.1 and Theorem 3.2: the main inequality and the Bellman induction; Section 4: extremal sequences, built from a self-similarity condition; Section 5: the derivation of the formula from the homogeneous Monge–Ampère equation, whose characteristics form a fan.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176993220">Boundary value problems and sharp inequalities for martingale transforms</a>, Ann. Probab. 12 (1984), 647–702. <span class="zoo-what">Theorem 1.3 for \(p = 1\): the inequality \(\lambda P(g^* \ge \lambda) \le 2\|f\|_1\), with 2 best possible, which is credited there to Burkholder’s papers of 1966 and 1979; Section 8: a new and elementary proof of it, (8.1).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
