@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The dyadic Carleson embedding theorem — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The dyadic Carleson embedding theorem</h1>
+<p class="zoo-tag">Entry 10</p>
+<p>If nonnegative numbers \(\alpha_J\), one for each dyadic interval \(J\), satisfy the Carleson condition, then \(\sum_J \alpha_J \langle\varphi\rangle_J^2 \le 4\int\varphi^2\), and the constant 4 is sharp. Nazarov and Treil introduced the Bellman function below to prove this embedding theorem. Melas found its exact formula, and Vasyunin and Volberg derived it again from the homogeneous Monge–Ampère equation. It gives the sharp bound for the sum in terms of the averages of \(\varphi\) and \(\varphi^2\) over an interval and the total Carleson mass on it.</p>
+<p>Notation: \(I\) is an interval and \(\mathcal D(I)\) is the set of its dyadic subintervals, \(I\) included. For \(J \in \mathcal D(I)\), \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over \(J\). A Carleson sequence is a family \(\{\alpha_J\}_{J \in \mathcal D(I)}\) of nonnegative numbers such that
+\[ \sum_{\ell \in \mathcal D(J)} \alpha_\ell \ \le\ |J| \]
+for every \(J \in \mathcal D(I)\). Points of \(\mathbb R^3\) are written \(x = (x_1, x_2, x_3)\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(x_1, x_2, x_3) = \sup\, \frac{1}{|I|} \sum_{J \in \mathcal D(I)} \alpha_J \langle\varphi\rangle_J^2, \]
+<p>the supremum over all real \(\varphi \in L^2(I)\) and all Carleson sequences \(\{\alpha_J\}\) with \(\langle\varphi\rangle_I = x_1\), \(\langle\varphi^2\rangle_I = x_2\) and \(\frac{1}{|I|}\sum_{J \in \mathcal D(I)} \alpha_J = x_3\). It does not depend on \(I\). For \(x_2 &gt; 0\) and \(0 &lt; x_3 \le 1\),
+\[ \mathbf B(x_1, x_2, x_3) = \frac{x_2\, x_3}{(1 - 2a)^2\, \big(1 - 4a(1 - x_3)\big)}, \]
+where \(a\) is the unique root in \([0, 1/4]\) of the cubic equation
+\[ \frac{x_1^2}{x_2} = \Big( \frac{1 - 2a(1 - x_3)}{1 - 2a} \Big)^2\, \frac{1 - 4a}{1 - 4a(1 - x_3)}. \]
+On the face \(x_3 = 1\) the cubic can be solved, and
+\[ \mathbf B(x_1, x_2, 1) = \Big( \sqrt{x_2} + \sqrt{x_2 - x_1^2}\, \Big)^2. \]
+If \(x_1 = 0\) and \(x_3 &gt; 0\), then \(a = 1/4\) and \(\mathbf B(0, x_2, x_3) = 4x_2\). The function \(\mathbf B\) is even in \(x_1\) and homogeneous: \(\mathbf B(t x_1, t^2 x_2, x_3) = t^2\, \mathbf B(x_1, x_2, x_3)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(x, x^-, x^+ \in \Omega\) with \(x_1 = \frac12(x_1^- + x_1^+)\), \(x_2 = \frac12(x_2^- + x_2^+)\) and \(x_3 \ge \frac12(x_3^- + x_3^+)\). Then
+\[ \mathbf B(x) \ \ge\ \frac12\, \mathbf B(x^-) + \frac12\, \mathbf B(x^+) + x_1^2 \Big( x_3 - \frac{x_3^- + x_3^+}{2} \Big). \]
+Here \(x^-\) and \(x^+\) stand for the triples \(\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J, \frac{1}{|J|}\sum_{\ell \in \mathcal D(J)} \alpha_\ell\big)\) of the two halves \(J\) of \(I\), and \(x_3 - \frac12(x_3^- + x_3^+) = \alpha_I/|I|\) is the mass at \(I\) itself. The main inequality is equivalent to two infinitesimal conditions: concavity on \(\Omega\) and \(\partial B/\partial x_3 \ge x_1^2\). For \(\mathbf B\),
+\[ \frac{\partial \mathbf B}{\partial x_3} = \frac{x_1^2}{\big(1 - 2a(1 - x_3)\big)^2}. \]
+The Hessian of \(\mathbf B\) is degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation
+\[ \det\big( d^2 \mathbf B \big) = 0. \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ x \,:\, x_1^2 \le x_2,\ 0 \le x_3 \le 1 \big\}. \]
+<p>The bound \(x_1^2 \le x_2\) is the Cauchy–Schwarz inequality, and \(x_3 \le 1\) is the Carleson condition for \(J = I\). On the face \(x_3 = 0\) all \(\alpha_J\) vanish and \(\mathbf B = 0\), although \(\mathbf B(x) \to 4(x_2 - x_1^2)\) as \(x_3 \to 0\) with \(x_3 &gt; 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B(x_1, x_1^2, x_3) = x_1^2\, x_3\) on the lower boundary \(x_2 = x_1^2\), where \(\varphi\) is constant on \(I\). On the upper face \(x_3 = 1\), \(\partial\mathbf B/\partial x_3 = x_1^2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Melas; Vasyunin–Volberg). Let \(\varphi \in L^2(I)\) be real and let \(\{\alpha_J\}\) be a Carleson sequence. Let \(x_1 = \langle\varphi\rangle_I\), \(x_2 = \langle\varphi^2\rangle_I\) and \(x_3 = \frac{1}{|I|}\sum_{J \in \mathcal D(I)} \alpha_J\). Then
+\[ \frac{1}{|I|} \sum_{J \in \mathcal D(I)} \alpha_J \langle\varphi\rangle_J^2 \ \le\ \mathbf B(x_1, x_2, x_3), \]
+and for any given \(x_1\), \(x_2\) and \(x_3\) the bound is sharp. Since \(\mathbf B \le 4x_2\), with equality when \(x_1 = 0\) and \(x_3 &gt; 0\), it implies the dyadic Carleson embedding theorem
+\[ \sum_{J \in \mathcal D(I)} \alpha_J \langle\varphi\rangle_J^2 \ \le\ 4 \int_I \varphi^2, \]
+and the constant 4 is best possible. For \(x_3 = 1\) the bound reads
+\[ \Big( \frac{1}{|I|} \sum_{J \in \mathcal D(I)} \alpha_J \langle\varphi\rangle_J^2 \Big)^{1/2} \ \le\ \sqrt{x_2} + \sqrt{x_2 - x_1^2}. \]</p>
+</div>
+<p>The inequality is equivalent to the existence of such a \(B\). Precisely, the dyadic Carleson embedding theorem holds with a constant \(C\) if and only if there is a function \(B\) on \(\Omega\) with \(0 \le B \le C x_2\) that satisfies the main inequality (Nazarov–Treil, Sections 1.1.2, 1.1.3 and 1.1.6). Every nonnegative function \(B\) on \(\Omega\) that satisfies the main inequality bounds \(\frac{1}{|I|}\sum_{J \in \mathcal D(I)} \alpha_J \langle\varphi\rangle_J^2\) by \(B(x_1, x_2, x_3)\) (Nazarov–Treil, Section 1.1.3; Vasyunin–Volberg, Theorem 7). As \(\mathbf B\) itself has both properties, it is the smallest such function.</p>
+<p class="zoo-note">Nazarov and Treil, who introduced this Bellman function, gave the simpler function \(4\big(x_2 - \frac{x_1^2}{1 + x_3}\big)\) and left finding the exact one to the reader. Their function is nonnegative, satisfies the main inequality and is at most \(4x_2\), which gives the sharp constant 4. It is not the Bellman function: on the lower boundary it equals \(4x_1^2 x_3/(1 + x_3)\), not \(x_1^2 x_3\).</p>
+<p class="zoo-note">On the face \(x_3 = 1\), \(\mathbf B\) is also the Bellman function of Doob’s inequality for \(p = 2\): \(\big(\sqrt{x_2} + \sqrt{x_2 - x_1^2}\big)^2\) is the sharp bound for \(\langle (M\varphi)^2 \rangle_I\) with nonnegative \(\varphi\) in the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>, at \(L = f\). Lai proves that the two Bellman functions agree in this way for every \(p &gt; 1\), and that both stay the same on every infinitely refining filtration (Lai, Theorems 1.7 and 1.9).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>F. Nazarov and S. Treil, <a href="https://www.mathnet.ru/eng/aa736">The hunt for a Bellman function: applications to estimates for singular integral operators and to other classical problems of harmonic analysis</a>, Algebra i Analiz 8 (1996), no. 5, 32–162 (in Russian); St. Petersburg Math. J. 8 (1997), 721–824. <span class="zoo-what">Section 1.1: the Bellman function of the dyadic Carleson embedding theorem (called \(\mathcal B(F, f, M)\) there, with \(F = x_2\), \(f = x_1\) and \(M = x_3\)); its domain, its range and the main inequality, with proof (Section 1.1.2); the Bellman induction (Section 1.1.3); the equivalent infinitesimal form \(d^2\mathcal B \le 0\), \(\partial\mathcal B/\partial M \ge f^2\) (Section 1.1.4); the homogeneity (Section 1.1.5); and the remark that the theorem holds exactly when such a function exists (Section 1.1.6). Section 1.3: the function \(4\big(F - f^2/(1 + M)\big)\).</span></li>
+<li>A. D. Melas, <a href="https://doi.org/10.1016/j.aim.2004.04.013">The Bellman functions of dyadic-like maximal operators and related inequalities</a>, Adv. Math. 192 (2005), 310–340. <span class="zoo-what">As described by Vasyunin–Volberg (Section 1.1) and Lai (Section 1): the first computation of \(\mathbf B\), by combinatorial arguments, for every tree-like family of sets and for every \(p &gt; 1\), that is, for the sums of \(\alpha_J \langle\varphi\rangle_J^p\) with \(\varphi \ge 0\).</span></li>
+<li>V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/0803.2247">Monge–Ampère equation and Bellman optimization of Carleson embedding theorems</a>, <a href="https://doi.org/10.1090/trans2/226/16">Amer. Math. Soc. Transl. (2) 226 (2009), 195–238</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.4), with \(m = 0\) and \(M = 1\), and (1.5): the domain and the definition; Theorem 2: the formula; (4.2)–(4.4): the boundary conditions and the homogeneity; (4.6): the Monge–Ampère equation, solved in Sections 4 and 5 by extremal lines that join the face \(x_3 = 1\) to the points \((\xi, \xi^2, 0)\); (6.1): the limit as \(x_3 \to 0\); Theorems 5 and 6: concavity and \(\partial\mathbf B/\partial x_3 \ge x_1^2\); Theorem 7: the main inequality (8.6) and the Bellman induction; Theorem 9 and Section 9.1: the extremal sequences. Theorem 3 solves the more general problem (1.3), with the Carleson masses between two bounds \(m\) and \(M\).</span></li>
+<li>J. Lai, <a href="https://arxiv.org/abs/1411.5408">The Bellman functions of the Carleson embedding theorem and the Doob’s martingale inequality</a>, preprint, 2014. <span class="zoo-what">Proposition 3.1: the main inequality for the sums of \(\alpha_J \langle\varphi\rangle_J^p\) with \(\varphi \ge 0\); (4.2) and Remark 4.3: the function of Nazarov and Treil for every \(p\), which is not the Bellman function; Theorems 1.7 and 1.9: the Bellman function is the same on every infinitely refining filtration, and on the face \(x_3 = 1\) it is the Bellman function of Doob’s inequality.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
