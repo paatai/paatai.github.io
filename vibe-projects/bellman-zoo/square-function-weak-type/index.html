@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The weak-type inequality for the dyadic square function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The weak-type inequality for the dyadic square function</h1>
+<p class="zoo-tag">Entry 9</p>
+<p>The dyadic square function of \(\varphi\) adds up, over the dyadic intervals that contain a point, the squared differences between the averages of \(\varphi\) over their two halves. It is of weak type \((1,1)\). Bollobás found the constant \(\Psi(1) = e^{-1/2} + \int_0^1 e^{-s^2/2}\,ds = 1.4621\ldots\) and the Bellman function below, the least average of \(|\varphi|\) over the functions \(\varphi\) with a given average whose square function is at least \(\sqrt\lambda\) almost everywhere, and conjectured that this constant is sharp. Osękowski proved that it is, and that the function is the Bellman function; Holmes, Ivanisvili and Volberg gave a new proof with Bellman functions.</p>
+<p>Notation: \(J\) is an interval, its dyadic subintervals are \(J\) and the intervals obtained from it by repeated halving, \(I_-\) and \(I_+\) are the left and right halves of \(I\), and \(\langle\varphi\rangle_I = |I|^{-1}\int_I \varphi\) is the average of \(\varphi\) over \(I\). For \(\varphi \in L^1(J)\) and a dyadic subinterval \(I\) of \(J\),
+\[ \Delta_I\varphi = \tfrac12\big(\langle\varphi\rangle_{I_+} - \langle\varphi\rangle_{I_-}\big)\big(\mathbf 1_{I_+} - \mathbf 1_{I_-}\big), \]
+so on \(I\), \(|\Delta_I\varphi|\) is half the difference between the averages of \(\varphi\) over the two halves of \(I\), and off \(I\) it is 0. The dyadic square function of \(\varphi\) is
+\[ S_J\varphi = \Big(\sum_I |\Delta_I\varphi|^2\Big)^{1/2}, \]
+the sum over all dyadic subintervals \(I\) of \(J\). Finally,
+\[ \Phi(\tau) = \int_0^\tau e^{-s^2/2}\,ds, \qquad \Psi(\tau) = \tau\,\Phi(\tau) + e^{-\tau^2/2}, \]
+so that \(\Psi' = \Phi\) and \(\Psi'' = e^{-\tau^2/2}\); \(\Psi\) is even and increasing on \([0, \infty)\), with \(\Psi(0) = 1\) and \(\Psi(1) = e^{-1/2} + \Phi(1) = 1.4621\ldots\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(|f| &lt; \sqrt\lambda\),
+\[ L(f, \lambda) = \frac{\sqrt\lambda}{\Psi(1)}\, \Psi\Big(\frac{|f|}{\sqrt\lambda}\Big), \]
+and \(L(f, \lambda) = |f|\) for \(|f| \ge \sqrt\lambda\). Optimization representation:
+\[ L(f, \lambda) = \inf\, \langle|\varphi|\rangle_J, \]
+the infimum over all \(\varphi \in L^1(J)\) with \(\langle\varphi\rangle_J = f\) and \(S_J^2\varphi \ge \lambda\) almost everywhere on \(J\); it does not depend on \(J\). The function \(L\) is even and convex in \(f\), nondecreasing in \(\lambda\), and smallest at \(f = 0\), where \(L(0, \lambda) = \sqrt\lambda/\Psi(1)\). It is homogeneous: \(L(tf, t^2\lambda) = |t|\,L(f, \lambda)\) for \(t \ne 0\). So \(L(f, \lambda) = \sqrt\lambda\, b(f/\sqrt\lambda)\), where \(b(\tau) = \Psi(\tau)/\Psi(1)\) for \(|\tau| &lt; 1\) and \(b(\tau) = |\tau|\) for \(|\tau| \ge 1\); this \(b\) is the function proposed by Bollobás.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(f \in \mathbb R\), \(\lambda &gt; 0\) and \(|a| &lt; \sqrt\lambda\),
+\[ 2L(f, \lambda) \ \le\ L(f - a, \lambda - a^2) + L(f + a, \lambda - a^2). \]
+Here \(f - a\) and \(f + a\) stand for the averages of \(\varphi\) over the two halves \(J_\mp\) of \(J\). Then \(|\Delta_J\varphi|^2 = a^2\) on \(J\) and \(S_J^2\varphi = a^2 + S_{J_\pm}^2\varphi\) on \(J_\pm\), so the condition \(S_J^2\varphi \ge \lambda\) on \(J\) becomes \(S_{J_\pm}^2\varphi \ge \lambda - a^2\) on each half.</p>
+<p>In terms of \(b\), the main inequality gives
+\[ b''(\tau) + \tau\, b'(\tau) - b(\tau) \ \ge\ 0 \]
+in the sense of distributions, that is, \(\partial^2 L/\partial f^2 \ge 2\,\partial L/\partial\lambda\). Both \(\Psi(\tau)\) and \(\tau\) solve \(z'' + \tau z' - z = 0\), so \(L\) solves the heat equation \(\partial^2 L/\partial f^2 = 2\,\partial L/\partial\lambda\) off the lines \(|f| = \sqrt\lambda\). Across these lines \(L\) is continuous, and its slope in \(|f|\) jumps from \(\Phi(1)/\Psi(1) = 0.585\ldots\) up to 1.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(f, \lambda) : f \in \mathbb R,\ \lambda &gt; 0\}. \]
+<p>Every point of \(\Omega\) occurs: \(\varphi = f + \sqrt\lambda\,(\mathbf 1_{J_-} - \mathbf 1_{J_+})\) has \(\langle\varphi\rangle_J = f\) and \(S_J^2\varphi = \lambda\) on \(J\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ |f| \ \le\ L(f, \lambda) \ \le\ \max\{|f|, \sqrt\lambda\}. \]
+The lower bound holds because \(\langle|\varphi|\rangle_J \ge |\langle\varphi\rangle_J|\), and the upper bound is \(\langle|\varphi|\rangle_J\) for the function \(\varphi = f + \sqrt\lambda\,(\mathbf 1_{J_-} - \mathbf 1_{J_+})\). For \(|f| \ge \sqrt\lambda\) this function does not change sign, the two bounds coincide, and
+\[ L(f, \lambda) = |f|. \]
+For \(|f| &lt; \sqrt\lambda\) the formula gives \(L(f, \lambda) &gt; |f|\), so \(L\) meets the obstacle \(|f|\) exactly where \(|f| \ge \sqrt\lambda\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Bollobás; Osękowski; Holmes–Ivanisvili–Volberg). Let \(J\) be an interval, \(\lambda &gt; 0\) and \(\varphi \in L^1(J)\). If \(S_J^2\varphi \ge \lambda\) almost everywhere on \(J\), then
+\[ \langle|\varphi|\rangle_J \ \ge\ L\big(\langle\varphi\rangle_J, \lambda\big), \]
+and for any given \(\langle\varphi\rangle_J\) and \(\lambda\) this bound is sharp. For every \(\varphi \in L^1(J)\),
+\[ \frac{1}{|J|}\, \big|\{x \in J : S_J^2\varphi(x) \ge \lambda\}\big| \ \le\ \frac{\Psi(1)}{\sqrt\lambda}\, \langle|\varphi|\rangle_J, \]
+and the constant \(\Psi(1) = e^{-1/2} + \int_0^1 e^{-s^2/2}\,ds = 1.4621\ldots\) is best possible. Over all \(\varphi\) with \(\langle\varphi\rangle_J = 0\) and \(\langle|\varphi|\rangle_J = F\), the supremum of the left-hand side is \(\min\{\Psi(1)F/\sqrt\lambda,\ 1\}\).</p>
+</div>
+<p>The existence of \(L\) implies the inequality. More precisely, if a continuous nonnegative function \(\ell\) on \(\Omega\) satisfies the main inequality and \(\ell(f, \lambda) \le \max\{|f|, \sqrt\lambda\}\), then \(\langle|\varphi|\rangle_J \ge \ell(\langle\varphi\rangle_J, \lambda)\) for every \(\varphi\) with \(S_J^2\varphi \ge \lambda\) almost everywhere on \(J\) (Holmes–Ivanisvili–Volberg, Theorem 2.5 and Section 5.2). As \(L\) itself has these properties, it is the largest such function. The weak-type bound follows from the value \(L(0, \lambda) = \sqrt\lambda/\Psi(1)\): if \(\langle\varphi\rangle_J = 0\), then
+\[ \frac{1}{|J|}\, \big|\{x \in J : S_J^2\varphi(x) \ge \lambda\}\big| \ \le\ \frac{\langle|\varphi|\rangle_J}{L(0, \lambda)} \]
+(Lemma 2 of Bollobás; Holmes–Ivanisvili–Volberg, Theorem 4.1), and the supremum of the left-hand side over the \(\varphi\) with given \(\langle\varphi\rangle_J\) and \(\langle|\varphi|\rangle_J\) is largest when \(\langle\varphi\rangle_J = 0\) (Holmes–Ivanisvili–Volberg, Proposition 2.1).</p>
+<p class="zoo-note">For nonnegative functions the companion Bellman function is explicit too: for \(f \ge 0\), the supremum of \(|\{x \in J : S_J^2\varphi(x) \ge \lambda\}|/|J|\) over all \(\varphi \ge 0\) with \(\langle\varphi\rangle_J = f\) is \(\min\{\Phi(f/\sqrt\lambda)/\Phi(1),\ 1\}\) (Holmes–Ivanisvili–Volberg, Theorem 3.2).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>I. Holmes, P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1710.01346">The sharp constant in the weak (1,1) inequality for the square function: a new proof</a>, <a href="https://doi.org/10.4171/rmi/1147">Rev. Mat. Iberoam. 36 (2020), 741–770</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 3.3: the formula for \(L\), written \(\mathbb L_b\) there. Section 5.2: its domain, range and main inequality (5.13), the greatest-subsolution property, the differential inequality (5.23), the candidate (5.25) of Bollobás, and the proof that it is the Bellman function. Proposition 2.2 and Theorem 2.5: the same properties for the Bellman function \(\mathbb L(f, p, \lambda)\), the infimum over the \(\varphi\) for which the set where \(S_J^2\varphi \ge \lambda\) has measure \(p|J|\); \(L\) is the case \(p = 1\). Section 4: the weak-type bound (Theorem 4.1), the values at \(f = 0\) (Proposition 4.2) and the sharp constant (Corollary 4.3). Theorem 3.2: the companion function for nonnegative \(\varphi\).</span></li>
+<li>B. Bollobás, <a href="https://doi.org/10.1017/S0305004100056802">Martingale inequalities</a>, Math. Proc. Cambridge Philos. Soc. 87 (1980), 377–382. <span class="zoo-what">According to Holmes, Ivanisvili and Volberg: the function \(b\), the proof of its main inequality, the reduction of the weak-type bound to \(L(0, \lambda)\) (Lemma 2), and the conjecture that \(\Psi(1)\) is the best constant.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.1016/j.spl.2009.03.017">On the best constant in the weak type inequality for the square function of a conditionally symmetric martingale</a>, Statist. Probab. Lett. 79 (2009), 1536–1538. <span class="zoo-what">According to Holmes, Ivanisvili and Volberg: the proof that \(\Psi(1)\) is the best constant and that the function of Bollobás is the Bellman function.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
