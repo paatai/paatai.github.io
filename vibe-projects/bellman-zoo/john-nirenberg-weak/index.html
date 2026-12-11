@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The weak-form John–Nirenberg inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The weak-form John–Nirenberg inequality</h1>
+<p class="zoo-tag">Entry 12</p>
+<p>The distribution of a function of bounded mean oscillation (BMO) decays exponentially: this is the John–Nirenberg inequality in its weak form,
+\[ \frac{1}{|J|}\,\big|\{s \in J : |\varphi(s) - \langle\varphi\rangle_J| \ge \lambda\}\big| \ \le\ c_1\, e^{-c_2\lambda/\|\varphi\|}. \]
+The Bellman function below, found by Vasyunin and Volberg, gives the sharp bound for every \(\lambda\), for the quadratic BMO norm on an interval. The entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a> treats the integral form.</p>
+<p>Notation: for an interval \(I\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_I = \frac{1}{|I|}\int_I \varphi\) is the average of \(\varphi\) over \(I\). For an interval \(J\) of the real line, the BMO norm is
+\[ \|\varphi\|_{\mathrm{BMO}(J)}^2 = \sup_{I \subset J}\, \big(\langle\varphi^2\rangle_I - \langle\varphi\rangle_I^2\big), \]
+where the supremum runs over all subintervals \(I\) of \(J\), and \(\mathrm{BMO}_\varepsilon(J)\) is the set of functions \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}(J)} \le \varepsilon\). The numbers \(\varepsilon &gt; 0\) and \(\lambda &gt; 0\) are fixed. For a point \((x_1, x_2)\) of the domain below, let
+\[ r = \sqrt{\varepsilon^2 - x_2 + x_1^2}, \qquad \ell_\pm(t) = 2(\lambda \pm \varepsilon)\,t - \lambda^2 \mp 2\varepsilon\lambda. \]
+The line \(x_2 = \ell_\pm(x_1)\) passes through the points of the parabola \(x_2 = x_1^2\) with \(x_1 = \lambda\) and \(x_1 = \lambda \pm 2\varepsilon\), and it touches the parabola \(x_2 = x_1^2 + \varepsilon^2\) at \(x_1 = \lambda \pm \varepsilon\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(x_1, x_2) = \sup\Big\{ \frac{1}{|J|}\,\big|\{s \in J : |\varphi(s)| \ge \lambda\}\big| \,:\, \varphi \in \mathrm{BMO}_\varepsilon(J),\ \langle\varphi\rangle_J = x_1,\ \langle\varphi^2\rangle_J = x_2 \Big\}. \]
+<p>It does not depend on the interval \(J\), and it is even in \(x_1\). For \(0 &lt; \lambda \le \varepsilon\),
+\[ \mathbf B(x_1, x_2) = \frac{x_2 - x_1^2}{x_2 + \lambda^2 - 2\lambda|x_1|} \]
+where \(x_2 \le \lambda|x_1|\), \(\mathbf B(x_1, x_2) = x_2/\lambda^2\) where \(\lambda|x_1| \le x_2 \le \lambda^2\), and \(\mathbf B = 1\) where \(x_2 \ge \lambda^2\). The denominator vanishes only at the points \((\pm\lambda, \lambda^2)\), where \(\mathbf B = 1\).</p>
+<p>For \(\varepsilon &lt; \lambda \le 2\varepsilon\), \(\mathbf B\) is given by the same quotient where \(x_2 \le \lambda|x_1|\), and \(\mathbf B(x_1, x_2) = x_2/\lambda^2\) where \(x_2 \ge \lambda|x_1|\) and, in case \(|x_1| &gt; \lambda - \varepsilon\), also \(x_2 \le \ell_-(|x_1|)\). On the two angles where \(\lambda - \varepsilon \le |x_1| \le \lambda + \varepsilon\) and \(x_2 \ge \max\{\ell_+(|x_1|), \ell_-(|x_1|)\}\),
+\[ \mathbf B(x_1, x_2) = \frac{2(\lambda^2 - \varepsilon^2)|x_1| - (\lambda - \varepsilon)\,x_2 + \lambda(2\varepsilon^2 + \varepsilon\lambda - \lambda^2)}{2\varepsilon\lambda^2}, \]
+and \(\mathbf B = 1\) on the rest of the domain, where \(|x_1| \ge \lambda + \varepsilon\), or \(|x_1| \ge \lambda\) and \(x_2 \le \ell_+(|x_1|)\).</p>
+<p>For \(\lambda &gt; 2\varepsilon\), \(\mathbf B\) is given by the same quotient where \(x_2 \le \ell_-(|x_1|)\),
+\[ \mathbf B(x_1, x_2) = \frac{e}{2}\Big(1 - \frac{r}{\varepsilon}\Big) \exp\Big(\frac{|x_1| - \lambda + r}{\varepsilon}\Big) \]
+where \(\varepsilon \le |x_1| + r \le \lambda - \varepsilon\), and
+\[ \mathbf B(x_1, x_2) = \frac{x_2}{4\varepsilon^2}\, e^{2 - \lambda/\varepsilon} \]
+where \(|x_1| + r \le \varepsilon\), that is, where \(|x_1| \le \varepsilon\) and \(x_2 \ge 2\varepsilon|x_1|\). On the same two angles as before,
+\[ \mathbf B(x_1, x_2) = 1 - \frac{x_2 - 2(\lambda + \varepsilon)|x_1| + \lambda^2 + 2\varepsilon\lambda}{8\varepsilon^2}, \]
+and \(\mathbf B = 1\) on the same set as before.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(\mathbf B\) is locally concave in \(\Omega_\varepsilon\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\varepsilon\) and all \(\alpha^\pm \ge 0\) with \(\alpha^- + \alpha^+ = 1\),
+\[ \mathbf B(\alpha^- x^- + \alpha^+ x^+) \ \ge\ \alpha^- \mathbf B(x^-) + \alpha^+ \mathbf B(x^+). \]
+As \(\Omega_\varepsilon\) is not convex, this is weaker than concavity. Take \(\lambda &gt; 2\varepsilon\) and \(x_1 &gt; 0\). Where \(x_2 &lt; \ell_-(x_1)\), the quadratic form of the Hessian of \(\mathbf B\) is
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = -\frac{2\big((\lambda^2 - x_2)\Delta_1 - (\lambda - x_1)\Delta_2\big)^2}{(x_2 + \lambda^2 - 2\lambda x_1)^3}, \]
+and where \(\varepsilon &lt; x_1 + r &lt; \lambda - \varepsilon\) it is
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = -\frac{e^{1 + (x_1 + r - \lambda)/\varepsilon}}{8\varepsilon^3\, r}\, \big(2(x_1 + r)\Delta_1 - \Delta_2\big)^2; \]
+in the other regions \(\mathbf B\) is affine. So the Hessian is negative semidefinite and degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation. It is linear on each chord of the lower boundary through \((\lambda, \lambda^2)\) that lies below the line \(x_2 = \ell_-(x_1)\), and on each segment of a tangent line to the upper boundary from the point of tangency \((u, u^2 + \varepsilon^2)\), \(\varepsilon \le u \le \lambda - \varepsilon\), to the point \((u - \varepsilon, (u - \varepsilon)^2)\) of the lower boundary; the point \((x_1, x_2)\) lies on the segment with \(u = x_1 + r\). The gradient of \(\mathbf B\) is continuous except on the two sides of the angle with vertex \((\lambda, \lambda^2)\), where it jumps so that \(\mathbf B\) stays locally concave.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The parabolic strip
+\[ \Omega_\varepsilon = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \big\}. \]
+These are exactly the points \(\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J\big)\) with \(\varphi \in \mathrm{BMO}_\varepsilon(J)\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>On the lower boundary of \(\Omega_\varepsilon\), where \(\varphi\) must be constant, \(\mathbf B(x_1, x_1^2) = 1\) for \(|x_1| \ge \lambda\) and \(\mathbf B(x_1, x_1^2) = 0\) for \(|x_1| &lt; \lambda\). So \(\mathbf B\) is discontinuous at the two points \((\pm\lambda, \lambda^2)\); it is continuous on the rest of \(\Omega_\varepsilon\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Vasyunin–Volberg). Let \(\varepsilon &gt; 0\). For every interval \(J\), every \(\varphi \in \mathrm{BMO}_\varepsilon(J)\) and every \(\lambda \ge 2\varepsilon\),
+\[ \frac{1}{|J|}\,\big|\{s \in J : |\varphi(s) - \langle\varphi\rangle_J| \ge \lambda\}\big| \ \le\ \frac{e^2}{4}\, e^{-\lambda/\varepsilon}, \]
+and for \(\varepsilon \le \lambda \le 2\varepsilon\) the left-hand side is at most \(\varepsilon^2/\lambda^2\). Both bounds are sharp, and so is the trivial bound 1 for \(0 \le \lambda \le \varepsilon\). For \(\lambda &gt; 2\varepsilon\), equality holds for the function \(\varphi\) on \(J = [0, 1]\) with \(\varphi(1 - t) = -\varphi(t)\) that equals \(-\lambda\) on \((0, a)\), \(-\lambda + 2\varepsilon\) on \((a, 2a)\), \(-\lambda + 2\varepsilon + \varepsilon\log\frac{t}{2a}\) on \((2a, \frac14)\) and \(0\) on \((\frac14, \frac12)\), where \(a = \frac18\, e^{2 - \lambda/\varepsilon}\). In particular, every nonconstant \(\varphi \in \mathrm{BMO}(J)\) satisfies
+\[ \frac{1}{|J|}\,\big|\{s \in J : |\varphi(s) - \langle\varphi\rangle_J| \ge \lambda\}\big| \ \le\ e \cdot e^{-\lambda/\|\varphi\|_{\mathrm{BMO}(J)}} \]
+for every \(\lambda \ge 0\): the John–Nirenberg inequality holds with the best exponent \(c_2 = 1\) and, for it, the best constant \(c_1 = e\).</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, for every \(\varphi \in \mathrm{BMO}_\varepsilon(J)\),
+\[ \frac{1}{|J|}\,\big|\{s \in J : |\varphi(s)| \ge \lambda\}\big| \ \le\ \mathbf B\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J\big). \]
+Vasyunin and Volberg prove this bound by Bellman induction from the main inequality and the boundary condition: each interval is split into two parts so that the segment between their points \(\big(\langle\varphi\rangle, \langle\varphi^2\rangle\big)\) lies in a slightly larger domain \(\Omega_\delta\), \(\delta &gt; \varepsilon\); this gives the bound with the Bellman function for \(\delta\) in place of \(\varepsilon\), and then \(\delta \to \varepsilon\) (Lemmas 3 and 4). Applied to \(\varphi - \langle\varphi\rangle_J\), whose point \(\big(0, \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big)\) lies on the segment from \((0, 0)\) to \((0, \varepsilon^2)\), it gives the theorem, as \(\mathbf B(0, x_2)\) increases with \(x_2\) and \(\mathbf B(0, \varepsilon^2)\) is the bound in the theorem ((2.4) and the corollary). Conversely, for every point of \(\Omega_\varepsilon\) there is a function in \(\mathrm{BMO}_\varepsilon(J)\) with that point for which the supremum is attained. Vasyunin and Volberg write these functions down for \(\lambda &gt; 2\varepsilon\): step functions in the regions where the formula for \(\mathbf B\) has no exponential, and functions with logarithmic pieces in the other two (Section 3); the function in the theorem is the one for the point \((0, \varepsilon^2)\).</p>
+<p class="zoo-note">Vasyunin and Volberg also find the Bellman function \(\mathbf B_{\max}\) of the one-sided problem, the supremum of \(\frac{1}{|J|}\,|\{s \in J : \varphi(s) \ge \lambda\}|\) over the same functions, for every real \(\lambda\) (Theorem 2). It is given by the formulas above for \(\lambda &gt; 2\varepsilon\) with \(x_1\) in place of \(|x_1|\), except that \(\frac{e}{2}\big(1 - \frac{r}{\varepsilon}\big) \exp\big(\frac{x_1 - \lambda + r}{\varepsilon}\big)\) holds on the whole region where \(x_1 + r \le \lambda - \varepsilon\), and the formula \(\frac{x_2}{4\varepsilon^2}\, e^{2 - \lambda/\varepsilon}\) does not appear.</p>
+<p class="zoo-note">The best exponent \(c_2\) depends on the norm. For the classical norm \(\sup_{I \subset J} \langle|\varphi - \langle\varphi\rangle_I|\rangle_I\) it is \(2/e\) (Korenovskii). Slavin finds it for the norms \(\sup_{I \subset J} \langle|\varphi - \langle\varphi\rangle_I|^p\rangle_I^{1/p}\) with \(1 \le p \le 2\), and shows that for \(1 &lt; p \le 2\) the inequality holds with it (Slavin, Theorems 1.1 and 1.3).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/1204.1782">Sharp constants in the classical weak form of the John–Nirenberg inequality</a>, <a href="https://doi.org/10.1112/plms/pdt063">Proc. Lond. Math. Soc. (3) 108 (2014), no. 6, 1417–1434</a>. <span class="zoo-what">Numbered as in the arXiv version. The definition (2.3) and Theorem 1, formulas (2.5)–(2.7) with Figures 1–3: the Bellman function; in (2.7), \(\Omega_4\) and \(\Omega_5\) are the regions shown in Figure 3. (2.4) and the corollary: the sharp bounds; Lemmas 3 and 4: the Bellman induction; Section 3: the derivatives (3.3) and the Hessians, and the extremal functions, among them the one for the point \((0, \varepsilon^2)\); Theorem 2, formula (2.8): the one-sided Bellman function \(\mathbf B_{\max}\).</span></li>
+<li>L. Slavin, <a href="https://arxiv.org/abs/1506.04969">The John–Nirenberg constant of \(\mathrm{BMO}^p\), \(1 \le p \le 2\)</a>, preprint (2015). <span class="zoo-what">Section 1.1: by the result of Vasyunin and Volberg, the inequality holds with the best exponent \(c_2 = 1\), and the best constant for it is \(c_1 = e\); Theorems 1.1 and 1.3: the best exponent for the norms based on \(L^p\), \(1 \le p \le 2\).</span></li>
+<li>F. John and L. Nirenberg, <a href="https://doi.org/10.1002/cpa.3160140317">On functions of bounded mean oscillation</a>, Comm. Pure Appl. Math. 14 (1961), no. 3, 415–426. <span class="zoo-what">According to Vasyunin and Volberg: the inequality, with some constants \(c_1\) and \(c_2\).</span></li>
+<li>A. A. Korenovskii, On the connection between mean oscillation and exact integrability classes of functions, Mat. Sb. 181 (1990), no. 12, 1721–1727 (in Russian); English translation in <a href="https://doi.org/10.1070/SM1992v071n02ABEH001409">Math. USSR-Sb. 71 (1992), no. 2, 561–567</a>. <span class="zoo-what">According to Vasyunin–Volberg and Slavin: the best exponent \(c_2 = 2/e\) for the classical norm, found with equimeasurable rearrangements and the rising sun lemma, and the inequality holds with it.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
