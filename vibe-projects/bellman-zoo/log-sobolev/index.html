@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Gross’s logarithmic Sobolev inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Gross’s logarithmic Sobolev inequality</h1>
+<p class="zoo-tag">Entry 14</p>
+<p>For the Gaussian measure, the entropy of \(f^2\) is at most twice the Dirichlet energy of \(f\), with a constant that does not depend on the dimension. This is Gross’s logarithmic Sobolev inequality; Stam found it independently in information theory. As in the entry on <a href="../bobkov/index.html">Bobkov’s inequality</a>, the Bellman function depends on the value of a function and the length of its gradient.</p>
+<p>Notation: \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\), \(d\gamma_n(x) = (2\pi)^{-n/2} e^{-|x|^2/2}\,dx\), and \(\log\) is the natural logarithm, with \(0 \log 0 = 0\). The entropy of a nonnegative function \(g\) is \(\int g\log g\,d\gamma_n - \int g\,d\gamma_n\,\log\int g\,d\gamma_n\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, y) = x\log x - \frac{y^2}{2x}. \]
+<p>The variable \(x\) stands for the value of a positive function \(g\), and \(y\) for the length of its gradient \(|\nabla g|\). The inequality is applied to \(g = f^2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(x &gt; 0\) and \(y &gt; 0\), the matrix
+\[ \begin{pmatrix} B_{xx} + \dfrac{B_y}{y} &amp; B_{xy} \\[6pt] B_{xy} &amp; B_{yy} \end{pmatrix} = \begin{pmatrix} -\dfrac{y^2}{x^3} &amp; \dfrac{y}{x^2} \\[6pt] \dfrac{y}{x^2} &amp; -\dfrac{1}{x} \end{pmatrix} \]
+is negative semidefinite: its quadratic form at \((\xi, \eta)\) is \(-(y\xi - x\eta)^2/x^3\). Its determinant vanishes identically, so \(B\) solves the degenerate equation
+\[ B_{xx}B_{yy} - B_{xy}^2 + \frac{B_y\,B_{yy}}{y} = 0. \]</p>
+<p class="zoo-note">Ivanisvili and Volberg find \(B\) from this equation and the boundary condition. A change of variables turns the equation into the backward heat equation \(u_t + u_{pp} = 0\), and the boundary condition into \(u(p, 0) = e^{p-1}\). They take the solution \(u(p, t) = e^{p-t-1}\), and \(B\) is given by the parametrization \(x = u_p\), \(y = q\,u_t\), \(B = p\,u_p + q^2 u_t - u\), with \(u\) and its derivatives evaluated at \((p, q^2/2)\); here \(p = B_x\) and \(q = B_y = -y/x\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(x &gt; 0\), \(y \ge 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(x, 0) = x\log x\) for \(x &gt; 0\): on the edge \(y = 0\), \(B\) is the convex function whose Jensen gap \(\int B(g, 0)\,d\gamma_n - B\big(\int g\,d\gamma_n,\, 0\big)\) is the entropy of \(g\). Also \(B_y(x, 0) = 0\), as for every function with \(B(x, \sqrt y)\) of class \(C^2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Gross). For every \(n \ge 1\) and every smooth function \(f : \mathbb R^n \to \mathbb R\) such that \(f\) and \(|\nabla f|\) are square integrable with respect to \(\gamma_n\),
+\[ \int_{\mathbb R^n} f^2 \log f^2\,d\gamma_n - \int_{\mathbb R^n} f^2\,d\gamma_n\,\log\int_{\mathbb R^n} f^2\,d\gamma_n \ \le\ 2\int_{\mathbb R^n} |\nabla f|^2\,d\gamma_n, \]
+that is, with \(g = f^2\), \(\int B(g, |\nabla g|)\,d\gamma_n \le B\big(\int g\,d\gamma_n,\, 0\big)\). The constant 2 is sharp: equality holds when \(f^2 = e^{\langle a, x\rangle + b}\) with \(a \in \mathbb R^n\) and \(b \in \mathbb R\), and by a theorem of Carlen these are the only cases of equality besides \(f = 0\).</p>
+<p>Applied to \(f = 1 + \varepsilon h\) with \(\varepsilon \to 0\), it gives the Gaussian Poincaré inequality \(\int h^2\,d\gamma_n - \big(\int h\,d\gamma_n\big)^2 \le \int |\nabla h|^2\,d\gamma_n\). Gross’s inequality is equivalent to the hypercontractivity of the Ornstein–Uhlenbeck semigroup \(P_t = e^{t(\Delta - x\cdot\nabla)}\): \(\|P_t f\|_{L^q(\gamma_n)} \le \|f\|_{L^p(\gamma_n)}\) whenever \(1 &lt; p &lt; q &lt; \infty\) and \(e^{-2t} \le (p-1)/(q-1)\). Differentiating this at \(t = 0\) with \(q = 2\) gives the inequality.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More generally, if \(\Omega\) is a bounded closed interval and a function \(B\) on \(\Omega \times [0, \infty)\), with \(B(x, \sqrt y)\) of class \(C^2\), satisfies the matrix inequality above, then \(\int B(g, |\nabla g|)\,d\gamma_n \le B\big(\int g\,d\gamma_n,\, 0\big)\) for every smooth \(g : \mathbb R^n \to \Omega\) (Ivanisvili–Volberg, Theorem 1). For the function above, \(B(x, \sqrt y) = x\log x - y/(2x)\) is smooth when \(x &gt; 0\); a function \(g \ge 0\) with zeros is replaced by \(g + \varepsilon\), and \(\varepsilon \to 0\) (Remark 1). If \(d\mu = e^{-U}dx\) is a probability measure on \(\mathbb R^n\) with \(\operatorname{Hess} U \ge R\cdot\mathrm{Id}\) for some \(R &gt; 0\), the integral inequality holds with \(\mu\) in place of \(\gamma_n\) and \(|\nabla g|/\sqrt R\) in place of \(|\nabla g|\) (Corollary 1). For the function above this is the inequality of Bakry and Émery: Gross’s inequality with \(\mu\) in place of \(\gamma_n\) and \(2/R\) in place of 2.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1511.06895">Isoperimetric functional inequalities via the maximum principle: the exterior differential systems approach</a>, in <a href="https://doi.org/10.1007/978-3-319-59078-3_14">50 Years with Hardy Spaces</a>, Oper. Theory Adv. Appl. 261, Birkhäuser, 2018, 281–305. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1 and Corollary 1; Section 1.1.1: the inequality, hypercontractivity and the inequality of Bakry and Émery, \(B\) as the function \(M\) of (1.7), its matrix (1.8), and Remark 1; Section 1.1.3: the Poincaré inequality as a consequence; Section 1.1.8: the degenerate equation, which \(B\) solves; Section 3: the reduction to the backward heat equation, and Section 3.1.1: the derivation of \(B\), called the Gross function there.</span></li>
+<li>L. Gross, <a href="https://doi.org/10.2307/2373688">Logarithmic Sobolev inequalities</a>, Amer. J. Math. 97 (1975), 1061–1083. <span class="zoo-what">The inequality. According to Ivanisvili and Volberg, the proof goes through a two-point inequality, the central limit theorem and hypercontractivity.</span></li>
+<li>E. A. Carlen, <a href="https://doi.org/10.1016/0022-1236(91)90155-X">Superadditivity of Fisher’s information and logarithmic Sobolev inequalities</a>, J. Funct. Anal. 101 (1991), 194–211. <span class="zoo-what">According to Eldan, Lehec and Shenfeld: the cases of equality.</span></li>
+<li>R. Eldan, J. Lehec and Y. Shenfeld, <a href="https://arxiv.org/abs/1903.04522">Stability of the logarithmic Sobolev inequality via the Föllmer process</a>, <a href="https://doi.org/10.1214/19-AIHP1038">Ann. Inst. Henri Poincaré Probab. Stat. 56 (2020), 2253–2269</a>. <span class="zoo-what">Section 1.1: the inequality in the form \(H(\mu \mid \gamma_n) \le \tfrac12 I(\mu \mid \gamma_n)\) for probability measures \(\mu\), with \(H\) the relative entropy and \(I\) the relative Fisher information, proved independently by Stam and by Gross; translates of \(\gamma_n\), which correspond to \(f^2 = e^{\langle a, x\rangle + b}\), give equality, and by Carlen’s theorem only they do.</span></li>
+<li>M. Ledoux, <a href="https://www.math.univ-toulouse.fr/~ledoux/noise.pdf">Remarks on Gaussian noise stability, Brascamp–Lieb and Slepian inequalities</a>, in <a href="https://doi.org/10.1007/978-3-319-09477-9_20">Geometric Aspects of Functional Analysis</a>, Lecture Notes in Math. 2116, Springer, 2014, 309–333. <span class="zoo-what">Section 1: the logarithmic Sobolev inequality for the Gaussian measure is equivalent to hypercontractivity.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
