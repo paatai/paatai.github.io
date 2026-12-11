@@ -40,11 +40,13 @@
       <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
   </ul>
 </header>
-<!-- NEWS: newest first, five items. To add news, copy one <li> block to the top of the list
-     and delete the last one. Each item: headline link, date (datetime="YYYY-MM-DD"),
-     and an optional one-line comment (<p class="news-note">, may be omitted). -->
+<!-- NEWS: the complete history, newest first. To add news, copy one <li> block to the top of the list.
+     Each item: headline link, date (datetime="YYYY-MM-DD"), and an optional one-line comment
+     (<p class="news-note">, may be omitted). The first 7 items show at first (also without JavaScript);
+     scrolling to the end of the box shows the next 7, until the list runs out. -->
 <section class="news" aria-labelledby="news-title">
   <h2 id="news-title">News</h2>
+  <div class="news-feed" tabindex="0" aria-labelledby="news-title">
   <ol class="news-list">
     <li>
       <a class="news-title" href="https://github.com/paatai/bourgain-problems/blob/main/problems/p252-bdfkk-c0/problem.pdf">Bourgain hunt: problem P252 is now solved</a>
@@ -57,9 +59,29 @@
       <p class="news-note">The sharp constant 4. The <a href="vibe-projects/bellman-zoo/index.html">Bellman Zoo</a> now has ten entries.</p>
     </li>
     <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/square-function-weak-type/index.html">Bellman Zoo #9: the weak-type inequality for the dyadic square function</a>
+      <time datetime="2026-12-10">Dec 10, 2026</time>
+      <p class="news-note">The sharp weak-type (1,&nbsp;1) bound.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/martingale-weak-type/index.html">Bellman Zoo #8: the weak-type inequality for martingale transforms</a>
+      <time datetime="2026-12-09">Dec 9, 2026</time>
+      <p class="news-note">The sharp weak-type (1,&nbsp;1) bound, with constant 2.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/edge-isoperimetric/index.html">Bellman Zoo #7: the edge-isoperimetric inequality on the Hamming cube</a>
+      <time datetime="2026-12-09">Dec 9, 2026</time>
+      <p class="news-note">The Takagi function counts the fewest edges leaving a set of given size in the discrete cube.</p>
+    </li>
+    <li>
       <a class="news-title" href="vibe-projects/human-dna/index.html">New Vibe project: Human DNA, five notable properties</a>
       <time datetime="2026-12-08">Dec 8, 2026</time>
-      <p class="news-note">Five short narrated animations about patterns in the human DNA letter string.</p>
+      <p class="news-note">Five short narrated animations about patterns in the human DNA letter string, and an introduction video.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/rademacher-joint-convexity/joint-convexity-rademacher-moments.pdf">Vibe proofs #38: Joint convexity of Rademacher moments</a>
+      <time datetime="2026-12-08">Dec 8, 2026</time>
+      <p class="news-note">Proves the Khinchin–Hanner inequality for n functions in L<sup>p</sup>, 1&nbsp;&lt;&nbsp;p&nbsp;&lt;&nbsp;2.</p>
     </li>
     <li>
       <a class="news-title" href="vibe-projects/mars/index.html">New videos: “How we found these”</a>
@@ -67,12 +89,371 @@
       <p class="news-note">How the candidates were found, for <a href="vibe-projects/mars/index.html">Mars impact sites</a> and the <a href="vibe-projects/galaxy/index.html">Galaxy hunt</a>.</p>
     </li>
     <li>
-      <a class="news-title" href="ai-proofs/rademacher-joint-convexity/joint-convexity-rademacher-moments.pdf">Vibe proofs #38: Joint convexity of Rademacher moments</a>
+      <a class="news-title" href="vibe-projects/bellman-zoo/noise-stability/index.html">Bellman Zoo #6: Borell’s noise stability inequality</a>
       <time datetime="2026-12-08">Dec 8, 2026</time>
-      <p class="news-note">Proves the Khinchin–Hanner inequality for n functions in L<sup>p</sup>, 1&nbsp;&lt;&nbsp;p&nbsp;&lt;&nbsp;2.</p>
+      <p class="news-note">Parallel half-spaces are the most noise stable pairs of sets in Gauss space.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/hunt-for-open-problems/index.html">New Vibe project: Hunt for open problems</a>
+      <time datetime="2026-12-07">Dec 7, 2026</time>
+      <p class="news-note">Open problems posed by <a href="https://github.com/paatai/bourgain-problems">Jean Bourgain</a> and <a href="https://github.com/paatai/nazarov-problems">Fedor Nazarov</a>, with their current status.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/bourgain-problems/blob/main/papers/p327-local-global-conjecture-traces.pdf">Bourgain hunt: P327, a counterexample to the local-global conjecture for traces of thin semigroups</a>
+      <time datetime="2026-12-07">Dec 7, 2026</time>
+      <p class="news-note">The Bourgain–Kontorovich conjecture is false.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/two-weight/index.html">Bellman Zoo #5: a two-weight inequality for Haar coefficients</a>
+      <time datetime="2026-12-07">Dec 7, 2026</time>
+      <p class="news-note">The sharp constant 4M.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/dyadic-maximal/index.html">Bellman Zoo #4: Doob’s inequality for the dyadic maximal operator</a>
+      <time datetime="2026-12-06">Dec 6, 2026</time>
+      <p class="news-note">The sharp L<sup>p</sup> bound, with constant p/(p&nbsp;−&nbsp;1).</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/bourgain-problems/blob/main/papers/p417-bourgain-demeter-cap-conjecture.pdf">Bourgain hunt: P417, lattice points in spherical caps</a>
+      <time datetime="2026-12-06">Dec 6, 2026</time>
+      <p class="news-note">The Bourgain–Demeter cap conjecture holds for every n&nbsp;≥&nbsp;3.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/BourgainL1NegativeAnswer">Lean formalization for Vibe proofs #36</a>
+      <time datetime="2026-12-05">Dec 5, 2026</time>
+      <p class="news-note">For <a href="ai-proofs/index.html#36">a negative answer to a question of Bourgain on L<sup>1</sup> norms of exponential sums</a>.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/ConnectingTheDotsLean">Lean formalization for Vibe proofs #31</a>
+      <time datetime="2026-12-05">Dec 5, 2026</time>
+      <p class="news-note">For <a href="ai-proofs/index.html#31">Connecting the Dots: A Folklore Problem in Real Algebraic Geometry</a>.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/bourgain-problems/blob/main/problems/p328-sl2-energy/problem.pdf">Bourgain hunt: P328, additive energy of norm balls in SL<sub>2</sub>(Z)</a>
+      <time datetime="2026-12-05">Dec 5, 2026</time>
+      <p class="news-note">The full Bourgain–Kontorovich conjecture E(S<sub>N</sub>)&nbsp;≪&nbsp;N<sup>4+ε</sup>.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/bourgain-problems/blob/main/problems/p127-abghv-interp/problem.pdf">Bourgain hunt: P127, interpolation constant of porous sets</a>
+      <time datetime="2026-12-05">Dec 5, 2026</time>
+      <p class="news-note">The Aleksandrov–Bourgain–Giesecke–Havin–Vymenets conjecture is false.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/ehrhard-non-gaussian-counterexample/Ehrhard_Counterexample_Research_Note.pdf">Vibe proofs #37: A Non-Gaussian Counterexample to Rigidity for the Set Ehrhard Inequality</a>
+      <time datetime="2026-12-04">Dec 4, 2026</time>
+      <p class="news-note">Status: raw output.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://github.com/paatai/LandisCounterexamples">Lean formalization: Counterexamples to the Landis conjecture in dimensions three and higher</a>
+      <time datetime="2026-12-04">Dec 4, 2026</time>
+      <p class="news-note">For the <a href="https://arxiv.org/abs/2608.00802">paper</a> with R.&nbsp;L.&nbsp;Frank.</p>
+    </li>
+    <li>
+      <a class="news-title" href="papers/maximal-relevant-variables.pdf">New paper: The maximal number of relevant variables of a Boolean function</a>
+      <time datetime="2026-12-03">Dec 3, 2026</time>
+      <p class="news-note">With F.&nbsp;Barthe, A.&nbsp;Malliaris and X.&nbsp;Xie, and a <a href="https://github.com/paatai/MaximalRelevantVariables">Lean formalization</a>.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/bellman-zoo/index.html">New Vibe project: Bellman Zoo</a>
+      <time datetime="2026-11-29">Nov 29, 2026</time>
+      <p class="news-note">A zoo of Bellman functions, starting with three entries.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/image-compression/index.html">New Vibe project: Image compression</a>
+      <time datetime="2026-11-28">Nov 28, 2026</time>
+      <p class="news-note">Komla makes existing JPEG files smaller and restores them byte for byte.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/columbus/index.html?lang=ru">The Columbus cartoon in Russian</a>
+      <time datetime="2026-11-28">Nov 28, 2026</time>
+      <p class="news-note">A Russian version, with an English / Русский switch.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer.pdf">Vibe proofs #36: A negative answer to a question of Bourgain on L<sup>1</sup> norms of exponential sums</a>
+      <time datetime="2026-11-27">Nov 27, 2026</time>
+      <p class="news-note">With a <a href="ai-proofs/bourgain-l1-exponential-sums/bourgain_negative_answer_two_page_proof.pdf">simplified two-page proof</a> of the construction.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/columbus/index.html">New Vibe project: The Four Voyages of Christopher Columbus</a>
+      <time datetime="2026-11-27">Nov 27, 2026</time>
+      <p class="news-note">A 9:46-minute cartoon based on a true story.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://arxiv.org/abs/2608.07805">Accepted: A counterexample to the Kato conjecture for positive commutators</a>
+      <time datetime="2026-11-27">Nov 27, 2026</time>
+      <p class="news-note">With R.&nbsp;L.&nbsp;Frank, accepted to Letters in Mathematical Physics.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/sarnak-mobius-disjointness/sarnak_report_A.pdf">Vibe proofs #34: Sarnak&rsquo;s M&ouml;bius disjointness conjecture: two research reports</a>
+      <time datetime="2026-11-26">Nov 26, 2026</time>
+      <p class="news-note">Two research reports, neither of which proves the conjecture.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/rank-one-convex-obstacle/rank_one_convex_obstacle.pdf">Vibe proofs #32: Convexity of the obstacle does not restore unique continuation of rank at most one</a>
+      <time datetime="2026-11-21">Nov 21, 2026</time>
+      <p class="news-note">Status: verified.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/connecting-the-dots/connecting_the_dots.pdf">Vibe proofs #31: Connecting the Dots: A Folklore Problem in Real Algebraic Geometry</a>
+      <time datetime="2026-11-19">Nov 19, 2026</time>
+      <p class="news-note">Status: raw draft. With a Lean formalization.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/square-root-log-degree-gap/square_root_log_degree_gap.pdf">Vibe proofs #33: A square-root logarithmic bound for the degree gap of symmetric Boolean functions</a>
+      <time datetime="2026-11-18">Nov 18, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/minzer-five-atom-counterexample/minzer-five-atom-counterexample.pdf">Vibe proofs #30: A five-atom counterexample to Minzer&rsquo;s inverse conjecture</a>
+      <time datetime="2026-11-18">Nov 18, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/bohnenblust-hille-degree-three-halves/bohnenblust-hille-degree-three-halves.pdf">Vibe proofs #29: A degree-3/2 bound for the Bohnenblust&ndash;Hille inequality on the cube</a>
+      <time datetime="2026-11-18">Nov 18, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/markov-bernstein-heat-smoothing-below-L2/markov-bernstein-heat-smoothing-below-L2.pdf">Vibe proofs #28: Markov–Bernstein inequalities and heat smoothing below L2</a>
+      <time datetime="2026-11-18">Nov 18, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/keller-klein-full/keller_klein_full_solution.pdf">Vibe proofs #27: A full solution of the Keller&ndash;Klein conjecture: a simplified proof and a complete Lean formalization</a>
+      <time datetime="2026-11-09">Nov 9, 2026</time>
+      <p class="news-note">Status: raw draft. With a Lean formalization.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/boolean-bohnenblust-hille/boolean-bohnenblust-hille.pdf">Vibe proofs #25: A short proof that the Boolean Bohnenblust&ndash;Hille constant is at most d<sup>2</sup>(log d)<sup>3/2+o(1)</sup></a>
+      <time datetime="2026-11-06">Nov 6, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/aaronson-ambainis-quasipolynomial/aaronson-ambainis-quasipolynomial.pdf">Vibe proofs #24: On the Aaronson&ndash;Ambainis conjecture: a quasi-polynomial bound</a>
+      <time datetime="2026-11-06">Nov 6, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="papers/galaxy-58-candidates-paper.pdf">New paper: A catalogue of 58 candidate stellar anomalies from Gaia and public time-domain surveys</a>
+      <time datetime="2026-11-03">Nov 3, 2026</time>
+      <p class="news-note">The <a href="vibe-projects/galaxy/index.html">Galaxy hunt</a> catalogue.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/bmw-maurey-pisier/bmw-maurey-pisier.pdf">Vibe proofs #23: The Maurey&ndash;Pisier problem for Bourgain&ndash;Milman&ndash;Wolfson type</a>
+      <time datetime="2026-11-03">Nov 3, 2026</time>
+      <p class="news-note">Status: verified.</p>
+    </li>
+    <li>
+      <a class="news-title" href="papers/mars-new-impacts-catalogue.pdf">New paper: A catalogue of 166 candidate new impact sites on Mars from repeat Context Camera imaging</a>
+      <time datetime="2026-11-02">Nov 2, 2026</time>
+      <p class="news-note">The <a href="vibe-projects/mars/index.html">Mars</a> catalogue.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/reverse-khinchin-biased-bits/lean-formalization.zip">Lean formalization for Vibe proofs #12</a>
+      <time datetime="2026-11-02">Nov 2, 2026</time>
+      <p class="news-note">For <a href="ai-proofs/index.html#12">the sharp reverse Khinchin-type inequality for biased bits</a>.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/galaxy/index.html">New Vibe project: Galaxy hunt</a>
+      <time datetime="2026-11-01">Nov 1, 2026</time>
+      <p class="news-note">Stars that seem to have brightened, faded or wobbled in ways not yet in the published record.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/mars/index.html">New Vibe project: Possible new impact sites on Mars</a>
+      <time datetime="2026-11-01">Nov 1, 2026</time>
+      <p class="news-note">166 spots where older and newer orbiter images of the same ground differ.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/knots/index.html">New Vibe project: Knots</a>
+      <time datetime="2026-10-29">Oct 29, 2026</time>
+      <p class="news-note">Five examples where it is hard to guess whether two knots are the same, each with an animation.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/gaussian-comparison-product-functions/gaussian-comparison-product-functions.pdf">Vibe proofs #22: A comparison inequality for Gaussian vectors and product functions</a>
+      <time datetime="2026-10-28">Oct 28, 2026</time>
+      <p class="news-note">Status: partial result.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/forward-real-hypercontractivity-alpha-lt-1/forward-real-hypercontractivity-alpha-lt-1.pdf">Vibe proofs #21: Correlated forward hypercontractivity with outer exponent &alpha;&lt;1</a>
+      <time datetime="2026-10-28">Oct 28, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/lieb-gaussian-maximizers-below-diagonal/lieb-gaussian-maximizers-below-diagonal.pdf">Vibe proofs #20: A non-degenerate Gaussian kernel without Gaussian maximisers: Lieb&rsquo;s formula fails below the diagonal</a>
+      <time datetime="2026-10-28">Oct 28, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/complex-hypercontractivity-correlated-gaussian/complex-hypercontractivity-correlated-gaussian.pdf">Vibe proofs #19: Complex hypercontractivity for several correlated Gaussian functions below the diagonal</a>
+      <time datetime="2026-10-28">Oct 28, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/barvinok-lee-novik/barvinok-lee-novik.pdf">Vibe proofs #18: The local neighborliness threshold of the symmetric moment curve, and the Barvinok&ndash;Lee&ndash;Novik conjecture for k&le;440 and all sufficiently large k</a>
+      <time datetime="2026-10-27">Oct 27, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/amendola-lee-meroni/amendola-lee-meroni.pdf">Vibe proofs #17: On the Améndola&ndash;Lee&ndash;Meroni conjecture: the signature volume formula on all subpaths does not characterize cyclic curves</a>
+      <time datetime="2026-10-27">Oct 27, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/caratheodory-orbitopes/caratheodory-orbitopes.pdf">Vibe proofs #16: Carathéodory numbers of the Barvinok&ndash;Novik orbitopes, of all four-dimensional SO(2)-orbitopes, and of a further family</a>
+      <time datetime="2026-10-27">Oct 27, 2026</time>
+      <p class="news-note">Status: raw draft.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/rosenthal-3-4/rosenthal-exact-bound.pdf">Vibe proofs #15: The exact Rosenthal bound for independent zero-mean summands when 3&le;p&le;4, and in the two extreme regimes when 4&lt;p&lt;5</a>
+      <time datetime="2026-10-26">Oct 26, 2026</time>
+      <p class="news-note">Status: partial result.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/equiangular-lines/equiangular-lines-upper-bounds.pdf">Vibe proofs #14: No 421 equiangular lines in R<sup>44</sup>, no 94 in R<sup>20</sup>, no 74 in R<sup>19</sup> and no 59 in R<sup>18</sup></a>
+      <time datetime="2026-10-24">Oct 24, 2026</time>
+      <p class="news-note">Status: partial result.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/sharp-L1-poincare/sharp_L1_Poincare_Hamming_cube.pdf">Vibe proofs #13: Sharp L<sup>1</sup> Poincaré inequality on the Hamming cube</a>
+      <time datetime="2026-10-23">Oct 23, 2026</time>
+      <p class="news-note">Status: polished.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/reverse-khinchin-biased-bits/reverse-khinchin-biased-bits.pdf">Vibe proofs #12: A sharp reverse Khinchin-type inequality for biased bits: the optimal constant R(q) for every q&isin;(0,1)</a>
+      <time datetime="2026-10-22">Oct 22, 2026</time>
+      <p class="news-note">Status: refereed. With a Lean formalization.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/minimal-surfaces/index.html">New Vibe project: Minimal surfaces</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/approximate-polymorphisms/approximate-polymorphisms.pdf">Vibe proofs #11: List-decoding thresholds of approximate polymorphisms</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/keller-klein/keller-klein.pdf">Vibe proofs #10: The Keller&ndash;Klein Berry&ndash;Esseen conjecture: the reachable half for all Rademacher sums, and the full conjecture for a<sub>1</sub>&ge;0.07</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+      <p class="news-note">Status: partial result.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/and-testing/and-testing-sqrt-eps.pdf">Vibe proofs #9: AND testing with square-root loss: the optimal &epsilon;&ndash;&delta; dependence is &Theta;(&radic;&epsilon;), and polynomial bounds for all approximate polymorphisms</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/ball-inequality/ball-inequality.pdf">Vibe proofs #8: Ball&rsquo;s integral inequality via weighted level sets</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/sinomial-integral/proof-a.pdf">Vibe proofs #7: The sin-omial integral: a one-page elementary proof</a>
+      <time datetime="2026-10-21">Oct 21, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/sanchez-ruiz-entropy/sanchez-ruiz-entropy.pdf">Vibe proofs #6: The Sánchez-Ruiz entropy bound for all harmonic-oscillator eigenstates: a proof of his Eqs. (30) and (37)</a>
+      <time datetime="2026-10-19">Oct 19, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/nvv-inequalities/nvv-short-proofs.pdf">Vibe proofs #5: Short, computer-free proofs of three nonlinear-mean inequalities of Nazarov, Vasyunin and Volberg</a>
+      <time datetime="2026-10-15">Oct 15, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="clock/index.html">New Vibe project: Point-cloud clock</a>
+      <time datetime="2026-10-14">Oct 14, 2026</time>
+      <p class="news-note">Six balls of points that show the current time; drag a ball to spin it.</p>
+    </li>
+    <li>
+      <a class="news-title" href="3dpoints/index.html">New Vibe project: A–Z point-cloud sphere</a>
+      <time datetime="2026-10-13">Oct 13, 2026</time>
+      <p class="news-note">A cloud of points that spells every letter A to Z when viewed from different directions.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://sphere-filling-ropes.grok.me/">New Vibe project: The longest thick curve on a sphere</a>
+      <time datetime="2026-10-04">Oct 4, 2026</time>
+    </li>
+    <li>
+      <a class="news-title" href="counterexample-sedykh-shapiro.pdf">Vibe proofs #4: Counterexample to Sedykh and Shapiro conjecture</a>
+      <time datetime="2026-10-02">Oct 2, 2026</time>
+      <p class="news-note">Status: refereed.</p>
+    </li>
+    <li>
+      <a class="news-title" href="sharp-linear-hypercontractivity.pdf">Vibe proofs #3: Sharp linear hypercontractivity for ultraspherical measures</a>
+      <time datetime="2026-10-02">Oct 2, 2026</time>
+      <p class="news-note">Status: polished.</p>
+    </li>
+    <li>
+      <a class="news-title" href="vibe-projects/shortest-flight/index.html">New Vibe project: Shortest flight around a spherical planet</a>
+      <time datetime="2026-10-02">Oct 2, 2026</time>
+    </li>
+    <li>
+      <a class="news-title" href="ai-proofs/bellman-n3/bellman-n3.pdf">Vibe proofs #2: An explicit Bellman function for disjoint partitions: the sharp logarithmic gain for three families</a>
+      <time datetime="2026-09-23">Sep 23, 2026</time>
+      <p class="news-note">Status: polished.</p>
+    </li>
+    <li>
+      <a class="news-title" href="sharp-markov-bernstein-gauss.pdf">Vibe proofs #1: Sharp Markov&ndash;Bernstein inequality in Gauss space for p&ge;2</a>
+      <time datetime="2026-09-18">Sep 18, 2026</time>
+      <p class="news-note">Status: verified.</p>
+    </li>
+    <li>
+      <a class="news-title" href="https://navier-stokes.grok.me">New Vibe project: Navier–Stokes equation (2D incompressible)</a>
+      <time datetime="2026-09-05">Sep 5, 2026</time>
+    </li>
+    <li>
+      <a class="news-title" href="https://percolation.grok.me">New Vibe project: Percolation</a>
+      <time datetime="2026-09-02">Sep 2, 2026</time>
     </li>
   </ol>
+  <p class="news-status" role="status" aria-live="polite" hidden></p>
+  </div>
 </section>
+<script>
+(function () {
+  var BATCH = 7, DELAY = 600;
+  var feed = document.querySelector('.news-feed');
+  if (!feed) return;
+  var items = feed.querySelectorAll('.news-list > li');
+  var status = feed.querySelector('.news-status');
+  var shown = Math.min(BATCH, items.length), loading = false, touchY = null;
+  feed.classList.add('news-js');
+  for (var i = 0; i < items.length; i++) items[i].hidden = i >= shown;
+
+  function end() {
+    status.hidden = false;
+    status.className = 'news-status news-end';
+    status.textContent = 'No more news';
+  }
+  function atBottom() { return feed.scrollTop + feed.clientHeight >= feed.scrollHeight - 24; }
+  function more() {
+    if (loading || shown >= items.length || !atBottom()) return;
+    loading = true;
+    status.hidden = false;
+    status.className = 'news-status news-loading';
+    status.textContent = 'Loading';
+    setTimeout(function () {
+      var next = Math.min(shown + BATCH, items.length);
+      for (; shown < next; shown++) items[shown].hidden = false;
+      loading = false;
+      if (shown >= items.length) end(); else status.hidden = true;
+    }, DELAY);
+  }
+  if (shown >= items.length) end();
+  feed.addEventListener('scroll', more, { passive: true });
+  feed.addEventListener('wheel', function (e) { if (e.deltaY > 0) more(); }, { passive: true });
+  feed.addEventListener('touchstart', function (e) { touchY = e.touches[0].clientY; }, { passive: true });
+  feed.addEventListener('touchmove', function (e) {
+    if (touchY !== null && e.touches[0].clientY < touchY) more();
+  }, { passive: true });
+  feed.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'End' || e.key === ' ') setTimeout(more, 50);
+  });
+})();
+</script>
 <footer class="site">
   <p>This site was created with AI and is maintained by the author’s assistants.</p>
 </footer>

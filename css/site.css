@@ -430,19 +430,23 @@ ul.school-nav a[aria-current="page"]::after {
   background: var(--link);
 }
 
-/* Homepage News card: the one raised surface on the home page, so secondary text uses --mute-raised */
+/* Homepage News card: the one raised surface on the home page, so secondary text uses --mute-raised.
+   The list scrolls inside a fixed-height window; the script in index.html reveals 7 more items at its end. */
 .news {
   margin: 2rem 0 0;
-  padding: 1.1rem 1.25rem 0.35rem;
+  padding: 1.1rem 0 0;
   background: var(--raised);
   border: 1px solid var(--line);
   border-radius: 16px;
+  overflow: hidden;
 }
 .news h2 {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  margin: 0 0 0.35rem;
+  margin: 0;
+  padding: 0 1.25rem 0.55rem;
+  border-bottom: 1px solid var(--line);
   font-size: 1.15rem;
 }
 .news h2::before {
@@ -452,7 +456,19 @@ ul.school-nav a[aria-current="page"]::after {
   border-radius: 50%;
   background: var(--link);
 }
+.news-feed {
+  height: min(26rem, 70vh);
+  padding: 0 1.25rem;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.news-feed:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
 ol.news-list { list-style: none; margin: 0; padding: 0; }
+ol.news-list > li[hidden],
+.news-feed:not(.news-js) ol.news-list > li:nth-child(n+8) { display: none; }
 ol.news-list > li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -469,7 +485,6 @@ ol.news-list > li + li { border-top: 1px solid var(--line); }
   font-weight: 600;
   line-height: 1.4;
   text-decoration: none;
-  text-wrap: pretty;
 }
 .news-title:hover { color: var(--link-hover); text-decoration: underline; }
 .news time {
@@ -480,6 +495,29 @@ ol.news-list > li + li { border-top: 1px solid var(--line); }
   white-space: nowrap;
 }
 .news-note { grid-area: note; margin: 0.2rem 0 0; font-size: 0.9rem; line-height: 1.5; color: var(--mute-raised); }
+.news-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.9rem 0 1.1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--mute-raised);
+}
+.news-status[hidden] { display: none; }
+.news-loading::before {
+  content: "";
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid var(--line);
+  border-top-color: var(--link);
+  border-radius: 50%;
+  animation: news-spin 0.7s linear infinite;
+}
+@keyframes news-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .news-loading::before { animation-duration: 2s; } }
 
 footer.site {
   margin: 3rem 0 0;
@@ -594,7 +632,9 @@ a.ap-n:hover { color: var(--link-hover); text-decoration: underline; }
     column-gap: 0.7rem;
   }
   .ap-side { flex-direction: row; align-items: baseline; gap: 0.6rem; margin-top: 0.35rem; }
-  .news { margin-top: 1.5rem; padding: 0.95rem 1rem 0.25rem; }
+  .news { margin-top: 1.5rem; padding-top: 0.95rem; }
+  .news h2 { padding: 0 1rem 0.5rem; }
+  .news-feed { height: min(28rem, 65vh); padding: 0 1rem; }
   ol.news-list > li { grid-template-columns: minmax(0, 1fr); grid-template-areas: "date" "title" "note"; }
   .news time { margin-bottom: 0.15rem; }
 }
@@ -618,6 +658,7 @@ a.ap-n:hover { color: var(--link-hover); text-decoration: underline; }
   .badge { color: #000; background: none; border-color: #999; }
   ol.ap-list, ol.ap-list > li, h2.year, footer.site { border-color: #ccc; }
   .news { background: none; border-color: #ccc; }
+  .news-feed { height: auto; overflow: visible; }
   ol.news-list > li + li { border-color: #ccc; }
   .news-title { color: #000; }
   .news time, .news-note { color: #444; }
