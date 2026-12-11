@@ -419,44 +419,82 @@
 </section>
 <script>
 (function () {
-  var BATCH = 7, DELAY = 600;
+  var BATCH = 7, DELAY = 600, GAP = 250;
   var feed = document.querySelector('.news-feed');
   if (!feed) return;
   var items = feed.querySelectorAll('.news-list > li');
   var status = feed.querySelector('.news-status');
-  var shown = Math.min(BATCH, items.length), loading = false, touchY = null;
+  var shown, loading = false, touchY = null, touchAtEnd = false, lastWheel = 0, wheelAtEnd = false, endSince = 0;
   feed.classList.add('news-js');
-  for (var i = 0; i < items.length; i++) items[i].hidden = i >= shown;
 
+  function reset() {
+    shown = Math.min(BATCH, items.length);
+    for (var i = 0; i < items.length; i++) items[i].hidden = i >= shown;
+    status.hidden = true;
+    if (shown >= items.length) end();
+    fit();
+    feed.scrollTop = 0;
+    endSince = 0;
+  }
+  /* The window ends partway through item 7, so the first batch always needs scrolling;
+     on short screens it is capped at 70% of the viewport. */
+  function fit() {
+    var last = items[Math.min(BATCH, items.length) - 1];
+    if (!last) return;
+    var h = last.offsetTop + last.offsetHeight * 0.6;
+    feed.style.height = Math.round(Math.min(h, window.innerHeight * 0.7)) + 'px';
+  }
   function end() {
     status.hidden = false;
     status.className = 'news-status news-end';
     status.textContent = 'No more news';
   }
-  function atBottom() { return feed.scrollTop + feed.clientHeight >= feed.scrollHeight - 24; }
+  function atEnd() { return feed.scrollTop + feed.clientHeight >= feed.scrollHeight - 4; }
+  /* Loads only on a new scroll movement that starts after the box has rested at its end,
+     never from scrolling that merely arrives there (a flick, or a page scroll passing over the box).
+     Wheel listeners are passive, so the box may already have scrolled when the event arrives;
+     the time of arrival at the end therefore comes from scroll events. */
+  function restingAtEnd() { return atEnd() && endSince > 0 && Date.now() - endSince > GAP; }
   function more() {
-    if (loading || shown >= items.length || !atBottom()) return;
+    if (loading || shown >= items.length) return;
     loading = true;
     status.hidden = false;
     status.className = 'news-status news-loading';
-    status.textContent = 'Loading';
+    status.innerHTML = '<svg class="news-spinner" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">' +
+      '<circle cx="16" cy="16" r="14" fill="none" stroke-width="4"></circle>' +
+      '<circle cx="16" cy="16" r="14" fill="none" stroke-width="4" stroke-dasharray="80" stroke-dashoffset="60"></circle>' +
+      '</svg><span class="news-sr">Loading more news</span>';
+    feed.scrollTop = feed.scrollHeight;
     setTimeout(function () {
       var next = Math.min(shown + BATCH, items.length);
       for (; shown < next; shown++) items[shown].hidden = false;
       loading = false;
+      endSince = 0;
       if (shown >= items.length) end(); else status.hidden = true;
     }, DELAY);
   }
-  if (shown >= items.length) end();
-  feed.addEventListener('scroll', more, { passive: true });
-  feed.addEventListener('wheel', function (e) { if (e.deltaY > 0) more(); }, { passive: true });
-  feed.addEventListener('touchstart', function (e) { touchY = e.touches[0].clientY; }, { passive: true });
+  feed.addEventListener('scroll', function () {
+    if (!atEnd()) endSince = 0; else if (!endSince) endSince = Date.now();
+  }, { passive: true });
+  feed.addEventListener('wheel', function (e) {
+    var now = Date.now();
+    if (now - lastWheel > GAP) wheelAtEnd = restingAtEnd();
+    lastWheel = now;
+    if (e.deltaY > 0 && wheelAtEnd && atEnd()) more();
+  }, { passive: true });
+  feed.addEventListener('touchstart', function (e) {
+    touchY = e.touches[0].clientY;
+    touchAtEnd = restingAtEnd();
+  }, { passive: true });
   feed.addEventListener('touchmove', function (e) {
-    if (touchY !== null && e.touches[0].clientY < touchY) more();
+    if (touchAtEnd && touchY !== null && e.touches[0].clientY < touchY - 10 && atEnd()) more();
   }, { passive: true });
   feed.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === 'End' || e.key === ' ') setTimeout(more, 50);
+    if (/^(ArrowDown|PageDown|End| )$/.test(e.key) && restingAtEnd()) more();
   });
+  window.addEventListener('resize', fit);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) reset(); });
+  reset();
 })();
 </script>
 <footer class="site">
