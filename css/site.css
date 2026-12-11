@@ -430,6 +430,57 @@ ul.school-nav a[aria-current="page"]::after {
   background: var(--link);
 }
 
+/* Homepage News card: the one raised surface on the home page, so secondary text uses --mute-raised */
+.news {
+  margin: 2rem 0 0;
+  padding: 1.1rem 1.25rem 0.35rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.news h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+.news h2::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--link);
+}
+ol.news-list { list-style: none; margin: 0; padding: 0; }
+ol.news-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "title date" "note note";
+  column-gap: 1rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.75rem 0 0.8rem;
+}
+ol.news-list > li + li { border-top: 1px solid var(--line); }
+.news-title {
+  grid-area: title;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+.news-title:hover { color: var(--link-hover); text-decoration: underline; }
+.news time {
+  grid-area: date;
+  font-size: 0.8rem;
+  color: var(--mute-raised);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.news-note { grid-area: note; margin: 0.2rem 0 0; font-size: 0.9rem; line-height: 1.5; color: var(--mute-raised); }
+
 footer.site {
   margin: 3rem 0 0;
   padding: 1.1rem 0 0;
@@ -543,6 +594,9 @@ a.ap-n:hover { color: var(--link-hover); text-decoration: underline; }
     column-gap: 0.7rem;
   }
   .ap-side { flex-direction: row; align-items: baseline; gap: 0.6rem; margin-top: 0.35rem; }
+  .news { margin-top: 1.5rem; padding: 0.95rem 1rem 0.25rem; }
+  ol.news-list > li { grid-template-columns: minmax(0, 1fr); grid-template-areas: "date" "title" "note"; }
+  .news time { margin-bottom: 0.15rem; }
 }
 
 /* High Contrast: forced colours drop backgrounds, so repaint the bars and bullets */
@@ -563,5 +617,9 @@ a.ap-n:hover { color: var(--link-hover); text-decoration: underline; }
   .meta, .dept, .note, .vibe-date, footer.site, .ap-cite, .ap-legend, .ap-count, .ap-n, .ap-side, .ap-note, ol.papers li::before { color: #444; }
   .badge { color: #000; background: none; border-color: #999; }
   ol.ap-list, ol.ap-list > li, h2.year, footer.site { border-color: #ccc; }
+  .news { background: none; border-color: #ccc; }
+  ol.news-list > li + li { border-color: #ccc; }
+  .news-title { color: #000; }
+  .news time, .news-note { color: #444; }
   ol.papers li, ol.ap-list > li, ul > li { break-inside: avoid; }
 }
