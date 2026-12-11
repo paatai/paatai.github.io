@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The reverse Hölder inequality for A∞ weights — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The reverse Hölder inequality for A<sub>∞</sub> weights</h1>
+<p class="zoo-tag">Entry 11</p>
+<p>Coifman and Fefferman proved that every Muckenhoupt weight \(w\) satisfies a reverse Hölder inequality \(\langle w^q\rangle_I \le C\,\langle w\rangle_I^q\) for some \(q &gt; 1\). The Bellman function below, found by Vasyunin, gives the sharp constant and the sharp range of exponents \(q\) for weights on an interval of the line that satisfy the \(A_\infty\) condition in Hruščev’s form.</p>
+<p>Notation: for an interval \(I\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_I = \frac{1}{|I|}\int_I \varphi\) is the average of \(\varphi\) over \(I\). For an interval \(J\) of the real line and \(\delta &gt; 1\), \(A_\infty^\delta(J)\) is the set of nonnegative functions \(w \in L^1(J)\) with
+\[ \sup_{I \subset J}\, \langle w\rangle_I\, e^{-\langle\log w\rangle_I} \le \delta, \]
+where the supremum runs over all subintervals \(I\) of \(J\); by Jensen’s inequality the left-hand side is at least 1. The function \(u \mapsto (1 - u)\,e^{u}\) decreases from 1 to 0 on \([0, 1]\), and \(s\) is the number in \((0, 1)\) with
+\[ (1 - s)\, e^{s} = \frac{1}{\delta}. \]
+The exponent \(q &gt; 1\) is fixed.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(x_1, x_2) = \sup\big\{ \langle w^q\rangle_J \,:\, w \in A_\infty^\delta(J),\ \langle w\rangle_J = x_1,\ \langle\log w\rangle_J = x_2 \big\}. \]
+<p>It does not depend on the interval \(J\). For \(1 &lt; q &lt; 1/s\),
+\[ \mathbf B(x_1, x_2) = x_1^q \Big(\frac{1 - s}{1 - r}\Big)^{q}\, \frac{1 - qr}{1 - qs}, \]
+where \(r\) is the root in \([0, s]\) of the equation
+\[ (1 - r)\, e^{r} = \frac{x_1\, e^{-x_2}}{\delta}. \]
+For \(q \ge 1/s\), \(\mathbf B = +\infty\) at every point of the domain with \(x_1 &gt; e^{x_2}\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(1 &lt; q &lt; 1/s\), \(\mathbf B\) is locally concave in \(\Omega_\delta\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\delta\) and all \(\alpha^\pm \ge 0\) with \(\alpha^- + \alpha^+ = 1\),
+\[ \mathbf B(\alpha^- x^- + \alpha^+ x^+) \ \ge\ \alpha^- \mathbf B(x^-) + \alpha^+ \mathbf B(x^+). \]
+As \(\Omega_\delta\) is not convex, this is weaker than concavity. Inside \(\Omega_\delta\) the quadratic form of the Hessian of \(\mathbf B\) is a negative multiple of a square,
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = -\frac{q^2 (q - 1)\, x_1^{q-2}}{r\,(1 - qs)} \Big(\frac{1 - s}{1 - r}\Big)^{q} \big((1 - r)\Delta_1 - x_1 \Delta_2\big)^2, \]
+so the Hessian is negative semidefinite and degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation. It is linear on each segment of a tangent line to the upper boundary, \(x_1 = \delta\, e^{b}(x_2 - b + 1)\), from the point of tangency \((\delta e^{b}, b)\) to the point \((e^{b - s}, b - s)\) of the lower boundary.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The curved strip
+\[ \Omega_\delta = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, 1 \le x_1\, e^{-x_2} \le \delta \big\} \]
+between the lower boundary \(x_1 = e^{x_2}\) and the upper boundary \(x_1 = \delta\, e^{x_2}\). These are exactly the points \(\big(\langle w\rangle_J, \langle\log w\rangle_J\big)\) with \(w \in A_\infty^\delta(J)\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B(x_1, \log x_1) = x_1^q\) on the lower boundary of \(\Omega_\delta\), where \(w\) must be constant. On the upper boundary \(r = 0\), and there \(\mathbf B = \frac{(1 - s)^q}{1 - qs}\, x_1^q\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Vasyunin). Let \(\delta &gt; 1\) and \(1 &lt; q &lt; 1/s\). For every interval \(J\) and every \(w \in A_\infty^\delta(J)\),
+\[ \langle w^q\rangle_J \ \le\ \frac{(1 - s)^q}{1 - qs}\, \langle w\rangle_J^q. \]
+The constant is sharp, with equality for \(w(t) = t^{-s}\) on \(J = [0, 1]\), and so is the range of \(q\): for \(q \ge 1/s\) no finite constant works.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, \(\mathbf B/x_1^q\) increases with \(x_1 e^{-x_2}\), from 1 on the lower boundary to \((1 - s)^q/(1 - qs)\) on the upper one, and \(\langle w^q\rangle_J \le \mathbf B\big(\langle w\rangle_J, \langle\log w\rangle_J\big)\) for every \(w \in A_\infty^\delta(J)\). Vasyunin proves this bound by Bellman induction from the main inequality and the boundary condition: each interval is split into two parts so that the segment between their points \(\big(\langle w\rangle, \langle\log w\rangle\big)\) lies in a slightly larger domain \(\Omega_\varepsilon\), \(\varepsilon &gt; \delta\), and then \(\varepsilon \to \delta\) (Lemmas 2<sub>∞</sub>–4<sub>∞</sub>). Conversely, the weights equal to \(c\,(a/t)^{s}\) on \((0, a]\) and to \(c\) on \([a, 1]\), with \(0 &lt; a \le 1\) and \(c &gt; 0\), lie in \(A_\infty^\delta([0, 1])\); for \(a = 1 - r/s\) and \(c = e^{x_2 - as}\) such a weight has \(\langle w\rangle = x_1\), \(\langle\log w\rangle = x_2\) and \(\langle w^q\rangle = \mathbf B(x_1, x_2)\) (Lemma 1<sub>∞</sub> and Appendix 3).</p>
+<p class="zoo-note">For negative exponents the theorem has the same form, with the negative root \(s^- &lt; 0\) of \((1 - s^-)\,e^{s^-} = 1/\delta\) in place of \(s\): \(\langle w^q\rangle_J \le \frac{(1 - s^-)^q}{1 - qs^-}\, \langle w\rangle_J^q\) for \(1/s^- &lt; q &lt; 0\), and no finite constant works for \(q \le 1/s^-\). With \(q = -1/(p - 1)\) this is the sharp Muckenhoupt condition for these weights: every \(w \in A_\infty^\delta(J)\) satisfies
+\[ \sup_{I \subset J}\, \langle w\rangle_I\, \big\langle w^{-1/(p-1)}\big\rangle_I^{\,p-1} \ \le\ \frac{1}{(1 - s^-)\big(1 + \frac{s^-}{p - 1}\big)^{p-1}} \]
+for every \(p &gt; 1 - s^-\), with the best constant, and the range of \(p\) is sharp (Vasyunin, Theorem 1<sub>∞</sub> and its corollary).</p>
+<p class="zoo-note">Vasyunin also finds the Bellman functions for the classes \(A_p\), \(1 \le p &lt; \infty\). For instance, if \(\langle w\rangle_I \sup_{t \in I} \frac{1}{w(t)} \le \delta\) for every subinterval \(I\) of \(J\) (the class \(A_1\)), then \(\langle w^q\rangle_J \le \frac{\delta^{1-q}}{q + (1 - q)\delta}\, \langle w\rangle_J^q\) for \(1 &lt; q &lt; \frac{\delta}{\delta - 1}\), with the best constant, and no finite constant works for \(q \ge \frac{\delta}{\delta - 1}\) (Theorem 1<sub>1</sub>).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>V. I. Vasyunin, <a href="https://www.mathnet.ru/eng/aa766">The sharp constant in the reverse Hölder inequality for Muckenhoupt weights</a>, Algebra i Analiz 15 (2003), no. 1, 73–117 (in Russian); English translation in <a href="https://doi.org/10.1090/S1061-0022-03-00802-1">St. Petersburg Math. J. 15 (2004), no. 1, 49–79</a>. <span class="zoo-what">The definition (28) and Theorem 2<sub>∞</sub>, formula (30): the Bellman function (called \(\mathbf B_{\max}(x; q, \delta)\) there); Theorem 1<sub>∞</sub>: the sharp constants and the sharp range of \(q\), with the corollary on the \(A_p\) condition; Lemma 3<sub>∞</sub> and (33): the main inequality and the Hessian; Lemmas 2<sub>∞</sub> and 4<sub>∞</sub>: the Bellman induction; Lemma 1<sub>∞</sub> and Appendix 3: the extremal weights and their \(A_\infty\) constant \(e^{-s}/(1 - s)\); Appendix 2: the segments on which \(\mathbf B\) is linear. Theorems 1, 2 and 1<sub>1</sub> treat the classes \(A_p\), \(1 \le p &lt; \infty\).</span></li>
+<li>R. R. Coifman and C. Fefferman, <a href="https://doi.org/10.4064/sm-51-3-241-250">Weighted norm inequalities for maximal functions and singular integrals</a>, Studia Math. 51 (1974), no. 3, 241–250. <span class="zoo-what">According to Vasyunin: the reverse Hölder inequality, with some exponent \(q &gt; 1\) and some constant, for weights that satisfy the Muckenhoupt condition.</span></li>
+<li>S. V. Hruščev, <a href="https://doi.org/10.1090/S0002-9939-1984-0727244-4">A description of weights satisfying the \(A_\infty\) condition of Muckenhoupt</a>, Proc. Amer. Math. Soc. 90 (1984), no. 2, 253–257. <span class="zoo-what">According to Vasyunin: the form of the \(A_\infty\) condition used here, equivalent to Muckenhoupt’s definition.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
