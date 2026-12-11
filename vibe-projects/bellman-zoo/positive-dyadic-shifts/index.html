@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The weak-type inequality for positive dyadic shifts — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The weak-type inequality for positive dyadic shifts</h1>
+<p class="zoo-tag">Entry 13</p>
+<p>A positive dyadic shift adds up the averages of a nonnegative function over dyadic intervals, with weights that form a Carleson sequence. Sparse operators, which Lerner used to bound Calderón–Zygmund operators, are the case of weights 0 and 1. Positive dyadic shifts are bounded on \(L^2\) and of weak type \((1,1)\). The Bellman function below, found by Rey and Reznikov, gives the exact bound for the measure of the set where the operator exceeds \(\lambda\), in terms of \(\lambda\), the average of the function and the total Carleson mass. It shows that the best weak-type \((1,1)\) constant is 2.</p>
+<p>Notation: \(I\) is an interval, \(\mathcal D(I)\) is the set of its dyadic subintervals, \(I\) included, and \(|E|\) is the Lebesgue measure of a set \(E\). For \(J \in \mathcal D(I)\), \(\langle f\rangle_J = \frac{1}{|J|}\int_J f\) is the average of \(f\) over \(J\), and \(\mathbf 1_J\) is the indicator function of \(J\). A Carleson sequence is a family \(\{\alpha_J\}_{J \in \mathcal D(I)}\) of nonnegative numbers such that
+\[ \sum_{K \in \mathcal D(J)} \alpha_K\, |K| \ \le\ |J| \]
+for every \(J \in \mathcal D(I)\), that is, with Carleson constant at most 1. Its total mass is \(\frac{1}{|I|}\sum_{J \in \mathcal D(I)} \alpha_J\, |J|\), which is at most 1. The positive dyadic shift of a nonnegative function \(f\) on \(I\) is
+\[ \mathcal A f = \sum_{J \in \mathcal D(I)} \alpha_J\, \langle f\rangle_J\, \mathbf 1_J. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(t, A, \lambda) = \sup\, \frac{|\{x \in I : \mathcal A f(x) &gt; \lambda\}|}{|I|}, \]
+<p>the supremum over all nonnegative \(f \in L^1(I)\) with \(\langle f\rangle_I = t\) and all Carleson sequences with total mass \(A\). It does not depend on \(I\). Let \(\lambda &gt; 0\) and \(0 &lt; A \le 1\). Then
+\[ \mathbf B(t, A, \lambda) = \frac{2At}{t + A\lambda} \]
+for \(0 \le t \le A\lambda\),
+\[ \mathbf B(t, A, \lambda) = \sqrt{\frac{At}{\lambda}} \]
+for \(A\lambda \le t \le \lambda/A\), and \(\mathbf B(t, A, \lambda) = 1\) for \(t \ge \lambda/A\). The function is homogeneous: \(\mathbf B(st, A, s\lambda) = \mathbf B(t, A, \lambda)\) for \(s &gt; 0\). So \(\mathbf B(t, A, \lambda) = M(t/\lambda, A)\), where \(M(x, y) = \mathbf B(x, y, 1)\) is the harmonic mean
+\[ M(x, y) = \frac{2xy}{x + y} \]
+for \(0 \le x \le y \le 1\), the geometric mean
+\[ M(x, y) = \sqrt{xy} \]
+for \(0 \le y \le \min(x, 1/x)\), and \(M(x, y) = 1\) for \(xy \ge 1\). The two means agree, together with their gradients, on the diagonal \(x = y\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((t_1, A_1, \lambda_0)\) and \((t_2, A_2, \lambda_0)\) be points of \(\Omega\), let \(\alpha \ge 0\) with \(\frac12(A_1 + A_2) + \alpha \le 1\), and let
+\[ t = \frac{t_1 + t_2}{2}, \qquad A = \frac{A_1 + A_2}{2} + \alpha, \qquad \lambda = \lambda_0 + \alpha t. \]
+Then
+\[ \mathbf B(t, A, \lambda) \ \ge\ \frac12\, \mathbf B(t_1, A_1, \lambda_0) + \frac12\, \mathbf B(t_2, A_2, \lambda_0). \]
+Here \((t_1, A_1)\) and \((t_2, A_2)\) are the averages of \(f\) and the total masses of the Carleson sequence on the two halves of \(I\), and \(\alpha = \alpha_I\) is the weight of \(I\) itself. The term \(\alpha_I \langle f\rangle_I = \alpha t\) of \(\mathcal A f\) is constant on \(I\), so on the halves the level \(\lambda\) becomes \(\lambda_0 = \lambda - \alpha t\).</p>
+<p>With \(\alpha = 0\) the main inequality says that \(\mathbf B\) is concave in \((t, A)\), and with equal halves it says that \(\mathbf B\) increases in the direction \((0, 1, t)\). For smooth nonnegative homogeneous functions, the main inequality together with the obstacle condition is equivalent to these two conditions together with the obstacle condition. For \(M\) they read: \(M\) is concave, and
+\[ \frac{\partial M}{\partial y} - x^2\, \frac{\partial M}{\partial x} \ \ge\ 0, \]
+so \(M\) increases along the curves \(\dot x = -x^2\), \(\dot y = 1\). For the harmonic mean this is an equality on the edge \(y = 1\). Both means are homogeneous of degree 1, so \(M\) is linear on each segment that joins the origin to the curve \(xy = 1\) or to the edge \(y = 1\), and its Hessian is degenerate in both regions.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(t, A, \lambda) : t \ge 0,\ 0 \le A \le 1,\ \lambda \in \mathbb R\}. \]
+<p>The bound \(A \le 1\) is the Carleson condition for \(J = I\). Every point of \(\Omega\) occurs: take \(f = t\) on \(I\), \(\alpha_I = A\) and \(\alpha_J = 0\) for \(J \ne I\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(\mathbf B = 1\) where \(\lambda &lt; 0\), since \(\mathcal A f \ge 0\). Where \(At &gt; \lambda\), the constant function \(f = t\) with \(\alpha_I = A\) and \(\alpha_J = 0\) for \(J \ne I\) gives \(\mathcal A f = At\) on \(I\), so \(\mathbf B = 1\) there. In terms of \(M\): \(M = 1\) where \(xy \ge 1\), and \(M(x, y) \to 1\) as \(x \to \infty\) for \(y &gt; 0\). For \(\lambda &gt; 0\), \(\mathbf B(t, 0, \lambda) = 0\), since all \(\alpha_J\) vanish, and \(\mathbf B(0, A, \lambda) = 0\), since \(f = 0\) almost everywhere.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Rey–Reznikov). Let \(f \ge 0\) be integrable on \(I\), let \(\{\alpha_J\}\) be a Carleson sequence, and let \(\lambda &gt; 0\). Let \(t = \langle f\rangle_I\) and let \(A\) be the total mass of \(\{\alpha_J\}\). Then
+\[ \frac{|\{x \in I : \mathcal A f(x) &gt; \lambda\}|}{|I|} \ \le\ \mathbf B(t, A, \lambda), \]
+and for any given \(t\), \(A\) and \(\lambda\) the bound is sharp. As \(\mathbf B\) increases in \(A\), the largest bound is the one for \(A = 1\): for \(I = [0, 1)\) and \(\|f\|_1 \le \lambda\),
+\[ \big|\{x \in [0, 1) : \mathcal A f(x) &gt; \lambda\}\big| \ \le\ \frac{2\, \|f\|_1}{\lambda + \|f\|_1}. \]
+Hence
+\[ \lambda\, \big|\{x \in [0, 1) : \mathcal A f(x) &gt; \lambda\}\big| \ \le\ 2\, \|f\|_1, \]
+and the constant 2 is best possible.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, if a nonnegative continuous function \(F\) on \(\Omega\) satisfies the main inequality and \(F = 1\) where \(\lambda &lt; 0\), then \(\frac{1}{|I|}\,|\{x \in I : \mathcal A f(x) &gt; \lambda\}| \le F(t, A, \lambda)\) for all \(f\) and \(\{\alpha_J\}\) as in the theorem, so \(F \ge \mathbf B\) (Rey–Reznikov, Proposition 2.2). The formula above is such a function. Rey and Reznikov also describe pairs that come arbitrarily close to it: on the curve \(At = \lambda\), multiples of the indicator function of \([0, 1 - 2^{-n})\), with \(\alpha_J\) constant on the dyadic intervals of length \(2^{-n}\) inside it; on the edge \(A = 1\), self-similar pairs built by iterating the main inequality (Rey–Reznikov, Section 4).</p>
+<p class="zoo-note">If the Carleson constant is at most \(C\), that is, \(\sum_{K \in \mathcal D(J)} \alpha_K\, |K| \le C\, |J|\) for every \(J \in \mathcal D(I)\), then dividing the weights by \(C\) shows that the best weak-type \((1,1)\) constant is \(2C\). For sparse operators, whose weights are 0 and 1, with Carleson constant at most 2, the best weak-type \((1,1)\) constant is 3, not \(2C = 4\), and the Bellman function is piecewise linear (Holmes Fay–Pence–Small–Zhou, Theorem 1 and Proposition 1).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>G. Rey and A. Reznikov, <a href="https://arxiv.org/abs/1311.2046">Extremizers and sharp weak-type estimates for positive dyadic shifts</a>, <a href="https://doi.org/10.1016/j.aim.2013.12.030">Adv. Math. 254 (2014), 664–681</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1.1: the formula; Corollary 1.2: the bound for \(A = 1\) and the constant 2; Section 2: the domain and the definition, the main inequality (Lemma 2.1), the obstacle condition (2.2) and the Bellman induction (Proposition 2.2); Section 3: the homogeneity, the equivalent infinitesimal conditions, and the derivation of \(M\), the geometric mean from the segments that join the origin to the curve \(xy = 1\) and the harmonic mean from homogeneity and equality on the edge \(y = 1\); Section 4: superlinearity on segments (Lemma 4.1), the extremal pairs on and below the curve \(xy = 1\) (Corollary 4.2 and Remark 4.3), and the self-similar extremal pairs on the edge \(y = 1\) (Theorems 4.4 and 4.5, Lemma 4.6).</span></li>
+<li>A. K. Lerner, <a href="https://arxiv.org/abs/1202.2824">A simple proof of the \(A_2\) conjecture</a>, <a href="https://doi.org/10.1093/imrn/rns145">Int. Math. Res. Not. IMRN 2013, no. 14, 3159–3170</a>. <span class="zoo-what">(1.2): in every Banach function space, the norm of a maximal Calderón–Zygmund operator applied to \(f\) is at most a constant times the supremum of the norms of the sparse operators \(\sum_{Q \in \mathcal S} \langle f\rangle_Q\, \mathbf 1_Q\) applied to \(|f|\), which are positive dyadic shifts with weights 0 and 1.</span></li>
+<li>I. Holmes Fay, Z. H. Pence, J. F. Small and X. Zhou, <a href="https://arxiv.org/abs/2506.12315">The Bellman function for level sets of sparse operators</a>, preprint, 2025. <span class="zoo-what">For weights 0 and 1 with Carleson constant at most 2, and the case \(r = 1\) there: the Bellman function, which is piecewise linear (Theorem 1), and the best weak-type \((1,1)\) constant 3 (Proposition 1).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
