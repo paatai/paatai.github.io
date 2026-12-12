@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The Kahn–Park isoperimetric inequality on the Hamming cube — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The Kahn–Park isoperimetric inequality on the Hamming cube</h1>
+<p class="zoo-tag">Entry 19</p>
+<p>For a set \(A\) of vertices of the discrete cube \(\{0,1\}^n\), the function \(h_A\) counts, at each vertex of \(A\), the edges that leave \(A\). Its mean \(\mathbb E\, h_A\) is the number of edges between \(A\) and its complement, divided by \(2^n\), and the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a> bounds it from below. Talagrand bounded \(\mathbb E \sqrt{h_A}\) from below, and Kahn and Park proved that \(\mathbb E\, h_A^{\beta_0} \ge 2\mu(A)(1 - \mu(A))\) for the exponent \(\beta_0 = \log_2(3/2)\), with equality for subcubes of codimension 1 and 2. Beltran, Ivanisvili and Madrid combined the quadratic \(2t(1 - t)\) with \(t\, (\log_2(1/t))^{\beta_0}\) into the Bellman function below, and the resulting inequality is an equality for every subcube.</p>
+<p>Notation: two vertices of \(\{0,1\}^n\) are joined by an edge when they differ in exactly one coordinate. \(\mu\) is the uniform probability measure on \(\{0,1\}^n\) and \(\mathbb E\) is the expectation with respect to \(\mu\), so that \(\mu(A) = |A|/2^n\), where \(|A|\) is the number of elements of \(A\). For \(A \subset \{0,1\}^n\), \(h_A(x)\) is the number of neighbours of \(x\) outside \(A\) if \(x \in A\), and \(h_A(x) = 0\) if \(x \notin A\). A subcube of codimension \(k\) is a set given by fixing \(k\) of the \(n\) coordinates; it has measure \(2^{-k}\), and each of its vertices has exactly \(k\) neighbours outside it. Further, \(t^* = \min\{t, 1 - t\}\), so that \(\mu(A)^* = \min\{\mu(A), 1 - \mu(A)\}\), and
+\[ \beta_0 = \log_2 \frac32 = 0.5849\ldots, \]
+so that \(2^{\beta_0} = \frac32\) and \(2^{\beta_0} - 1 = \frac12\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>
+\[ B(t) = \max\{ B_1(t),\, B_2(t) \}, \]
+where
+\[ B_1(t) = t^* (\log_2(1/t^*))^{\beta_0} \]
+and \(B_2(t) = 2t(1 - t)\). Thus \(B(t) = t\, (\log_2(1/t))^{\beta_0}\) for \(0 &lt; t \le 1/4\), \(B(t) = 2t(1 - t)\) for \(1/4 \le t \le 3/4\), and \(B(t) = (1 - t)(\log_2(1/(1 - t)))^{\beta_0}\) for \(3/4 \le t &lt; 1\), with \(B(0) = B(1) = 0\). The functions \(B_1\) and \(B_2\) are equal at \(t = 1/4\), \(1/2\) and \(3/4\), where \(B\) takes the values \(3/8\), \(1/2\) and \(3/8\). The variable \(t\) stands for the measure \(\mu(A)\).</p>
+<p>For every \(n \ge 1\) and every \(A \subset \{0,1\}^n\), \(\mathbb E\, h_A^{\beta_0} \ge B(\mu(A))\). When \(\mu(A) = 2^{-k}\), with \(0 \le k \le n\), the subcubes of codimension \(k\) give equality. So the smallest value of \(\mathbb E\, h_A^{\beta_0}\) over the sets \(A \subset \{0,1\}^n\) with \(\mu(A) = 2^{-k}\) is \(B(2^{-k}) = 2^{-k} k^{\beta_0}\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(0 \le x \le y \le 1\),
+\[ \max\{P, R\} + B(x) \ \ge\ 2B\Big( \frac{x + y}{2} \Big), \]
+where
+\[ P = \big( (y - x)^{1/\beta_0} + B(y)^{1/\beta_0} \big)^{\beta_0} \]
+and \(R = y - x + \tfrac12\, B(y)\). The maximum is \(P\) when \(B(y) \ge y - x\), and \(R\) when \(B(y) \le y - x\). Here \(x\) and \(y\) stand for the measures of the two halves of a set \(A \subset \{0,1\}^{n+1}\) cut by a coordinate hyperplane, each measured in its own copy of \(\{0,1\}^n\), and \((x + y)/2\) is the measure of \(A\). A vertex of the larger half whose neighbour across the hyperplane is not in \(A\) has one more edge leaving \(A\) than it has inside its copy, and these vertices have measure at least \(y - x\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(0 \le t \le 1\), and \(0 \le x \le y \le 1\) in the main inequality. The measures of the subsets of \(\{0,1\}^n\) are the numbers \(m/2^n\) with \(0 \le m \le 2^n\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(0) = B(1) = 0\) and \(B(1/2) = 1/2\). The Bellman induction asks for \(B(0) = B(1) = 0\) and \(B(1/2) \le 1/2\), which say that the theorem holds for \(n = 1\): in \(\{0,1\}\), the empty set and the whole cube have \(h_A = 0\), and a single vertex has one neighbour outside, so that \(\mathbb E\, h_A^{\beta_0} = 1/2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Kahn–Park; Beltran–Ivanisvili–Madrid). For every \(n \ge 1\) and every \(A \subset \{0,1\}^n\),
+\[ \mathbb E\, h_A^{\beta_0} \ \ge\ B(\mu(A)). \]
+In particular,
+\[ \mathbb E\, h_A^{\beta_0} \ \ge\ 2\mu(A)\big( 1 - \mu(A) \big), \]
+with equality for subcubes of codimension 1 and 2 (Kahn–Park), and
+\[ \mathbb E\, h_A^{\beta_0} \ \ge\ \mu(A)^* \Big( \log_2 \frac{1}{\mu(A)^*} \Big)^{\beta_0}, \]
+with equality for every subcube (Beltran–Ivanisvili–Madrid). If \(\mu(A) \le 1/2\), then also
+\[ \mathbb E\, h_A^{\beta} \ \ge\ \mu(A) \Big( \log_2 \frac{1}{\mu(A)} \Big)^{\beta} \]
+for every \(\beta \ge \beta_0\), with equality for subcubes.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(\frac12 \le \beta \le 1\), and let \(Q : [0, 1] \to [0, \infty)\) be a function with \(Q(0) = Q(1) = 0\) and \(Q(1/2) \le 1/2\). Suppose that for all \(0 \le x \le y \le 1\),
+\[ \max\{P, R\} + Q(x) \ \ge\ 2Q\Big( \frac{x + y}{2} \Big), \]
+where now \(P = \big( (y - x)^{1/\beta} + Q(y)^{1/\beta} \big)^{\beta}\) and \(R = y - x + (2^{\beta} - 1)\, Q(y)\). Then \(\mathbb E\, h_A^{\beta} \ge Q(\mu(A))\) for every \(n \ge 1\) and every \(A \subset \{0,1\}^n\). This is Lemma 2.1 of Beltran, Ivanisvili and Madrid, who credit it to Kahn and Park; its proof is an induction on \(n\) that cuts \(A\) by a coordinate hyperplane as in Section 2. Kahn and Park used \(Q(t) = 2t(1 - t)\) with \(\beta = \beta_0\). With \(Q = B\) and \(\beta = \beta_0\) the lemma gives the theorem, since \(B \ge B_2\) and \(B \ge B_1\). The last inequality of the theorem follows from the one before it by Hölder’s inequality.</p>
+<p class="zoo-note">The constant 2 cannot be improved for any exponent: a half-cube has \(\mathbb E\, h_A^{\beta} = \frac12 = 2\mu(A)(1 - \mu(A))\). A subcube of codimension 2 has \(\mathbb E\, h_A^{\beta} = 2^{\beta}/4\), which is less than \(2\mu(A)(1 - \mu(A)) = 3/8\) when \(\beta &lt; \beta_0\), so \(\beta_0\) is the smallest exponent with the constant 2. For \(\frac12 \le \beta \le \beta_0\), Beltran, Ivanisvili and Madrid prove that \(\mathbb E\, h_A^{\beta} \ge 2\sqrt{2^{\beta + 1} - 2}\; \mu(A)(1 - \mu(A))\). For \(\beta = \frac12\) the constant is \(2\sqrt{2^{3/2} - 2} = 1.82\ldots\), which improves the constants \(\sqrt2\) of Talagrand and \(\sqrt3\) of Bobkov and Götze. For \(\beta &lt; \frac12\) no bound of this kind holds, as Hamming balls of radius \(n/2\) show.</p>
+<p class="zoo-note">For \(\beta = 1\), the last inequality of the theorem is the classical edge-isoperimetric inequality \(\mathbb E\, h_A \ge \mu(A) \log_2(1/\mu(A))\) for \(\mu(A) \le 1/2\). The sharp bound for every value of \(\mu(A)\) is given by the Takagi function, in the entry on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality on the Hamming cube</a>.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>D. Beltran, P. Ivanisvili and J. Madrid, <a href="https://arxiv.org/abs/2303.06738">On sharp isoperimetric inequalities on the hypercube</a>, <a href="https://doi.org/10.1090/tran/9743">Trans. Amer. Math. Soc.</a>, published online 2026. <span class="zoo-what">Numbered as in the arXiv version. (1.3): the classical isoperimetric inequality; (1.7): Talagrand’s inequality and the constant \(\sqrt3\) of Bobkov and Götze; (1.8): the Kahn–Park inequality, with equality for subcubes of codimension 1 and 2, the constant 2 and the exponent \(\beta_0\); Theorem 1.1, with (1.9) and (1.10): the theorem, with equality for every subcube, and the value of the minimum at \(t = 2^{-k}\); Theorem 1.3: the constant \(2\sqrt{2^{\beta + 1} - 2}\); (1.4) and Section 3: Hamming balls for \(\beta &lt; 1/2\); Lemma 2.1, with (2.1), and Remark 5: the Bellman induction and the two cases of the maximum; (2.11): the function \(B\); Lemmas 2.2–2.4 and the six cases after (2.12): the main inequality for \(B\); the end of the proof of Theorem 1.1: the bound \(\mathbb E\, h_A^{\beta_0} \ge B(\mu(A))\) and Hölder’s inequality.</span></li>
+<li>J. Kahn and J. Park, <a href="https://doi.org/10.1090/proc/15105">An isoperimetric inequality for the Hamming cube and some consequences</a>, Proc. Amer. Math. Soc. 148 (2020), 4213–4224; <a href="https://arxiv.org/abs/1909.04274">arXiv:1909.04274</a>. <span class="zoo-what">Theorem 1.1: \(\mathbb E\, h_A^{\beta_0} \ge 2\mu(A)(1 - \mu(A))\), with equality for subcubes of codimension 1 and 2, and false for smaller exponents on subcubes of codimension 2. Section 2: the proof by induction on \(n\), with the cut by a coordinate hyperplane; its two cases give the two expressions in the maximum of the main inequality.</span></li>
+<li>M. Talagrand, <a href="https://doi.org/10.1007/BF01895691">Isoperimetry, logarithmic Sobolev inequalities on the discrete cube, and Margulis’ graph connectivity theorem</a>, Geom. Funct. Anal. 3 (1993), 295–314. <span class="zoo-what">According to Kahn–Park and Beltran–Ivanisvili–Madrid: \(\mathbb E \sqrt{h_A} \ge \sqrt2\, \mu(A)(1 - \mu(A))\).</span></li>
+<li>S. G. Bobkov and F. Götze, <a href="https://doi.org/10.1007/s004400050225">Discrete isoperimetric and Poincaré-type inequalities</a>, Probab. Theory Related Fields 114 (1999), 245–277. <span class="zoo-what">According to Beltran–Ivanisvili–Madrid: the constant \(\sqrt3\) in place of \(\sqrt2\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
