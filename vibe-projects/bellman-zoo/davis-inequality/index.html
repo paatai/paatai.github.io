@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Davis’s inequality for the martingale square function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Davis’s inequality for the martingale square function</h1>
+<p class="zoo-tag">Entry 17</p>
+<p>For every martingale, the square function and the maximal function have comparable expectations: this is Davis’s inequality. Burkholder found the best constant on one side, \(E\, S(f) \le \sqrt3\, E f^*\), with the explicit function below of the current value of the martingale, the square of its square function and its running maximum. With another parameter the same function gives \(L^p\) bounds for \(1 \le p \le 2\), and it embeds the martingale \(B_t^2 - t\) of a Brownian motion in a family of submartingales.</p>
+<p>Notation: \(\mathbb H\) is a real or complex Hilbert space, and \(x \cdot s\) is the real part of the inner product of \(x, s \in \mathbb H\). A martingale \(f = (f_n)_{n \ge 0}\) with values in \(\mathbb H\) has differences \(d_0 = f_0\) and \(d_k = f_k - f_{k-1}\), and
+\[ S_n(f) = \Big( \sum_{k=0}^{n} |d_k|^2 \Big)^{1/2}, \qquad f_n^* = \max_{0 \le m \le n}\, |f_m|. \]
+The square function \(S(f)\) and the maximal function \(f^*\) are their limits as \(n \to \infty\). The martingale is simple if each \(f_n\) takes finitely many values and, for some \(m\), \(f_n = f_m\) for all \(n \ge m\). Finally, \(a \vee b = \max\{a, b\}\), \(1 \le p \le 2\), and
+\[ \gamma_p^2 = 1 + \sup_{y &gt; 1}\, \frac{(2y - 1)(1 - y^{p-2})}{y^p - 1}. \]
+For \(p = 1\) the quotient is \(2 - 1/y\), so \(\gamma_1 = \sqrt3\), and for \(p = 2\) it is 0, so \(\gamma_2 = 1\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(\gamma &gt; 0\) and \(\alpha = \frac p2\, \gamma^{p-2}\), Burkholder’s function is
+\[ U(x, t, z) = \alpha\, (|x| \vee z)^p \Big[ \frac{t - |x|^2}{(|x| \vee z)^2} - \gamma^2 + 1 \Big]. \]
+The variables \(x\), \(t\) and \(z\) stand for the current value \(f_n\), the square \(S_n^2(f)\) of the square function and the running maximum \(f_n^*\). For \(p = 1\) and \(\gamma = \sqrt3\), where \(\alpha = 1/(2\sqrt3)\),
+\[ U(x, t, z) = \frac{t - |x|^2 - 2\,(|x| \vee z)^2}{2\sqrt3\, (|x| \vee z)}. \]
+Where \(|x| \le z\), \(U(x, t, z) = \alpha z^{p-2} \big( t - |x|^2 - (\gamma^2 - 1) z^2 \big)\) is affine in \(t - |x|^2\). Everywhere, \(U(x, t, z) = z^p\, U(x/z, t/z^2, 1)\).</p>
+<p>Optimization representation: \(U\) is not itself a supremum. Let \(V\) be the obstacle of Section 4. The least function \(W \ge V\) on \(\Omega\) such that \(W(x, t, z) = W(x, t, |x| \vee z)\) and \(E\, W(x + d, t + |d|^2, z) \le W(x, t, z)\) whenever \(|x| \le z\) and \(d\) is a simple function with \(E\, d = 0\) is
+\[ \mathbf U(x, t, z) = \sup\, E\, V\big( f_\infty,\ t - |x|^2 + S^2(f),\ f^* \vee z \big), \]
+the supremum over all simple martingales \(f\) on \([0, 1)\) with Lebesgue measure such that \(f_0 = x\), where \(f_\infty\) is the final value of \(f\) (Lemma 4.1, Lemma 8.1 and the remark after it). So \(\mathbf U \le U\) when \(\gamma \ge \gamma_p\).</p>
+<p class="zoo-note">Burkholder calls \(U\) the most convenient majorant of \(V\) and notes that it is not the least one. For real martingales, \(p = 1\) and \(\gamma\) large enough that \(\mathbf U\) is finite, his computations suggest that \(\mathbf U(1, t, 1) = \sqrt t - \gamma\) for \(t &gt; \gamma^2\) and \(\mathbf U(1, t, 1) = (t - \gamma^2)/(2\gamma)\) for \(0 \le t \le \gamma^2\), while \(U(1, t, 1) = (t - \gamma^2)/(2\gamma)\) for all \(t \ge 0\) (Section 8).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(\gamma \ge \gamma_p\) and \(|x| \le z\). For every \(s \in \mathbb H\),
+\[ U\big( x + s,\ t + |s|^2,\ z \big) \ \le\ U(x, t, z) - 2\alpha\, z^{p-2}\, x \cdot s, \]
+with equality when \(|x + s| \le z\). Hence, for every integrable function \(d\) with values in \(\mathbb H\) and \(E\, d = 0\),
+\[ E\, U\big( x + d,\ t + |d|^2,\ z \big) \ \le\ U(x, t, z). \]
+Here \(x + d\) is the next value of the martingale and \(t + |d|^2\) the next value of \(S^2\). The running maximum is updated through
+\[ U(x, t, z) = U(x, t, |x| \vee z), \]
+which holds because \(U\) depends on \(z\) only through \(|x| \vee z\). For \(p = 1\) and \(\gamma = \sqrt3\) the first inequality reads
+\[ U\big( x + s,\ t + |s|^2,\ z \big) \ \le\ U(x, t, z) - \frac{x \cdot s}{\sqrt3\, z}. \]</p>
+<p class="zoo-note">This is where \(\sqrt3\) comes from. On the line and for \(p = 1\), Burkholder reduces the search for \(U\) to the search for a majorant \(u(x, t)\) of \(\sqrt t - \gamma\) on \([-1, 1] \times [0, \infty)\) with four properties (Lemma 8.2). One of them is
+\[ u(x, t) \ \ge\ u(x - h,\ t + h^2) + h\, u(1, 1) \]
+for \(0 &lt; h \le 1 + x\). It comes from a step from \(x\) down to \(x - h\) or up to a new maximum \(r\), with probabilities \((r - x)/(r - x + h)\) and \(h/(r - x + h)\), in the limit \(r \to \infty\). Burkholder’s \(u(x, t) = U(x, t, 1) = \alpha\,(t - x^2 - \gamma^2 + 1)\) is a majorant of \(\sqrt t - \gamma\) with the other three properties for every \(\gamma &gt; 0\), and it has this one if and only if \(\gamma \ge \sqrt3\) (Theorem 8.1).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \mathbb H \times [0, \infty) \times (0, \infty) = \big\{ (x, t, z) : x \in \mathbb H,\ t \ge 0,\ z &gt; 0 \big\}. \]
+<p>Because \(U(x, t, z) = U(x, t, |x| \vee z)\), only the part where \(|x| \le z\) matters, and the point \(\big( f_n, S_n^2(f), f_n^* \vee z \big)\) always lies there. The variable \(t\) is not tied to \(x\): \(S_n^2(f)\) can be larger or smaller than \(|f_n|^2\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(U \ge V\) on \(\Omega\), where
+\[ V(x, t, z) = t^{p/2} - \gamma^p\, (|x| \vee z)^p. \]
+For fixed \(x\) and \(z\), \(V\) is concave in \(t\) and \(U\) is affine in \(t\); they have the same derivative at \(t = \gamma^2 (|x| \vee z)^2\), and there \(V = 0 \le U\). For \(p = 1\) and \(\gamma = \sqrt3\), with \(w = |x| \vee z\),
+\[ U(x, t, z) - V(x, t, z) = \frac{\big( \sqrt t - \sqrt3\, w \big)^2 + w^2 - |x|^2}{2\sqrt3\, w}, \]
+so \(U = V\) exactly where \(|x| \ge z\) and \(t = 3|x|^2\). At the starting points, where \(t = |x|^2\),
+\[ U(x, |x|^2, z) = \alpha\, (1 - \gamma^2)\, (|x| \vee z)^p, \]
+which is \(\le 0\) for \(\gamma \ge 1\). In particular \(U(0, 0, z) = \alpha\,(1 - \gamma^2)\, z^p\), which is \(-z/\sqrt3\) for \(p = 1\) and \(\gamma = \sqrt3\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Burkholder). If \(f\) is a martingale with values in a Hilbert space \(\mathbb H\), then
+\[ E\, S(f) \ \le\ \sqrt3\; E f^*, \]
+and the constant \(\sqrt3\) is best possible, already for real-valued simple martingales with \(f_0 = 0\). If \(1 \le p \le 2\), then
+\[ \|S(f)\|_p \ \le\ \gamma_p\, \|f^*\|_p, \]
+and \(\gamma_p\) is the best constant for \(p = 1\) and \(p = 2\). The same holds in continuous time, for local martingales with values in \(\mathbb H\).</p>
+</div>
+<p>The existence of \(U\) implies the inequality. More precisely, suppose that functions \(U\) and \(V\) on \(\Omega\) satisfy \(V \le U\), \(U(x, t, z) = U(x, t, |x| \vee z)\), and \(E\, U(x + d, t + |d|^2, z) \le U(x, t, z)\) whenever \(|x| \le z\) and \(d\) is a simple function with \(E\, d = 0\). Then
+\[ E\, V\big( f_n,\ t - |x|^2 + S_n^2(f),\ f_n^* \vee z \big) \ \le\ U(x, t, z) \]
+for every simple martingale \(f\) with \(f_0 = x\) and every \(n\) (Theorem 2.1). With Burkholder’s \(U\), \(\gamma = \gamma_p\), \(f_0 = 0\) and \(t = 0\), this gives
+\[ E\, S_n(f)^p - \gamma_p^p\, E\, (f_n^* \vee z)^p \ \le\ U(0, 0, z) = \alpha\, (1 - \gamma_p^2)\, z^p \ \le\ 0, \]
+and letting \(z \downarrow 0\) proves the inequality for simple martingales with \(f_0 = 0\), which is enough (Section 3 and Lemma 2.2).</p>
+<p>For the sharpness of \(\sqrt3\), Burkholder takes \(V(x, t, z) = \sqrt t - \gamma\, (|x| \vee z)\) on the line and the least function \(\mathbf U\) of Section 1, which has the same properties and scales like \(V\). He applies the main inequality to steps that go from the maximum 1 to 0 or to a new maximum \(1 + r\), with probabilities \(r/(1 + r)\) and \(1/(1 + r)\), lets \(r \to \infty\), and shows that if \(E\, S(f) \le \gamma\, E f^*\) for all real simple martingales with \(f_0 = 0\), then \(\gamma \ge \sqrt3\) (Section 5).</p>
+<p class="zoo-note">For \(1 &lt; p &lt; 2\), Burkholder did not know whether \(\gamma_p\) is the best constant, but some computation suggested that it is not far away. For a real Brownian motion \(B\) started at 0, with \(B_t^* = \max_{s \le t} |B_s|\), \(\gamma \ge \gamma_p\) and \(z &gt; 0\), the process
+\[ Y_t = U\big( B_t,\ t,\ B_t^* \vee z \big) = \alpha \big[ (1 - \gamma^2)(B_t^* \vee z)^p - (B_t^2 - t)(B_t^* \vee z)^{p-2} \big] \]
+is a supermartingale (Section 1 and Theorem 7.1). For \(p = 2\) and \(\gamma = 1\) it is \(-(B_t^2 - t)\), the negative of Lévy’s martingale.</p>
+<p class="zoo-note">Osękowski writes Burkholder’s function for \(p = 1\) in terms of \(y = S_n(f)\) as
+\[ \frac{y^2 - |x|^2 - 2\,(|x| \vee z)^2}{|x| \vee z} = 2\sqrt3\, U(x, y^2, z), \]
+and uses it as the model for a function of five variables. With that function he proved \(\|S(f)\|_{L^1(w)} \le \sqrt5\, [w]_{A_1}^{1/2}\, \|Mf\|_{L^1(w)}\) for dyadic \(A_1\) weights \(w\) on \([0, 1)^d\), where \(S(f)\) and \(Mf\) are the dyadic square and maximal functions, and the exponent \(1/2\) cannot be lowered. Wollgast and Zorin-Kranich, building on Burkholder’s proof, showed that
+\[ E\Big( |f_0| + \frac13 \sum_{n=1}^{N} \frac{|d_n|^2}{f_n^*} \Big) \ \le\ E f_N^*. \]
+For \(f_0 = 0\) it gives \(E\, S(f) \le \sqrt3\, E f^*\) by the Cauchy–Schwarz inequality, so the constant \(1/3\) is sharp.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>D. L. Burkholder, <a href="https://doi.org/10.1090/S0002-9947-01-02887-2">The best constant in the Davis inequality for the expectation of the martingale square function</a>, Trans. Amer. Math. Soc. 354 (2002), 91–105. <span class="zoo-what">Theorem 1.1: the inequalities (1.3) and (1.4), the constant (1.5) and the sharpness of \(\sqrt3\). Theorem 2.1: the Bellman induction (2.4) from the conditions (2.1)–(2.3). Lemma 2.1: the functions \(U\) and \(V\), (2.6) and (2.7), and in its proof the affine majorant \(\Psi\) of \(\Phi(s) = \alpha^{-1} U(x + s, t + |s|^2, 1)\), which gives the main inequality after scaling. Section 3: the proof of (1.4). Lemma 4.1: the supremum (4.2). Section 5: the proof that \(\sqrt3\) is best possible. Theorem 6.1: continuous time. Section 1 and Theorem 7.1: the supermartingales. Section 8: the search for \(U\), with the least majorant (Lemma 8.1), the reduction to the line (Lemma 8.2), the form (8.13) of the least majorant suggested by computation, and Theorem 8.1.</span></li>
+<li>B. Davis, <a href="https://doi.org/10.1007/BF02771313">On the integrability of the martingale square function</a>, Israel J. Math. 8 (1970), 187–190. <span class="zoo-what">According to Burkholder: the inequality \(c\, E f^* \le E\, S(f) \le C\, E f^*\) for all martingales, proved through a decomposition of the martingale.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.5565/PUBLMAT6211804">Weighted square function inequalities</a>, Publ. Mat. 62 (2018), 75–94. <span class="zoo-what">Section 2.1: Burkholder’s function, written as a function of \(y = S_n(f)\), and its three properties; Theorem 1.2: the weighted inequality for dyadic \(A_1\) weights, with the best exponent \(1/2\), proved with the function of Section 2.2.</span></li>
+<li>D. Wollgast and P. Zorin-Kranich, <a href="https://arxiv.org/abs/2106.11279">Weighted Davis inequalities for martingale square functions</a>, <a href="https://doi.org/10.1007/s10959-022-01204-x">J. Theoret. Probab. 36 (2023), 1520–1533</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1.1: the inequality (1.1) and its weighted form (1.2); Section 1.1: the derivation of \(E\, S(f) \le \sqrt3\, E f^*\) from (1.1), which shows that \(1/3\) is sharp.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
