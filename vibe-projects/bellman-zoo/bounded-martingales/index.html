@@ -62,7 +62,8 @@ where \(r = |x| + |y| &gt; 1\). The variables \(x\) and \(y\) stand for the curr
 \[ A(t) = \frac{e^{a(t-1)}}{1 - a} - 1 - at \]
 and \(A(1) = a^2/(1 - a)\); where \(r = |x| + |y| &gt; 1\),
 \[ u(x, y) = \frac{1 - a|x|}{1 - a}\, e^{a(r - 1)} - 1 - a|y|. \]
-For \(\Phi(t) = t^p\) with \(p &gt; 2\), \(A(t) = e^{t-1}\, \Gamma(p + 1, t - 1)\), where \(\Gamma(s, w) = \int_w^\infty v^{s-1} e^{-v}\, dv\) is the incomplete gamma function, and \(A(1) = \Gamma(p + 1)\). For \(p = 3\), \(A(t) = (t - 1)^3 + 3(t - 1)^2 + 6(t - 1) + 6\).</p>
+For \(\Phi(t) = t^p\) with \(p &gt; 2\), \(A(t) = e^{t-1}\, \Gamma(p + 1, t - 1)\), where \(\Gamma(s, w) = \int_w^\infty v^{s-1} e^{-v}\, dv\) is the incomplete gamma function, and \(A(1) = \Gamma(p + 1)\). For \(p = 3\),
+\[ A(t) = (t - 1)^3 + 3(t - 1)^2 + 6(t - 1) + 6. \]</p>
 <p class="zoo-note">Burkholder notes that \(u(x, y) = u^0(|y| + |x|,\, |y| - |x|)\), where \(u^0\) is the function of Section 6 of his 1984 paper on martingale transforms, and that this is one way to see the majorization of Section 4.</p>
 
 <h2 class="zoo-h">2. Main inequality</h2>
@@ -87,11 +88,11 @@ with strict inequality when \(|x| + |y| &gt; 1\); the value \(u(0, 0) = \frac12\
 <h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Burkholder). Let \(f\) and \(g\) be martingales with values in \(\mathbb H\), adapted to the same filtration, such that \(g\) is differentially subordinate to \(f\) and \(\|f\|_\infty \le 1\). Then
-\[ \sup_n\, E\, \Phi(|g_n|) \ &lt;\ \frac12 \int_0^\infty \Phi(t)\, e^{-t}\, dt, \]
+\[ \sup_n E\, \Phi(|g_n|) &lt; \frac12 \int_0^\infty \Phi(t)\, e^{-t}\, dt, \]
 and the constant on the right is best possible. For \(\Phi(t) = t^p\) with \(p &gt; 2\) this reads
-\[ \|g\|_p^p \ &lt;\ \frac12\, \Gamma(p + 1). \]
+\[ \|g\|_p^p &lt; \frac12\, \Gamma(p + 1). \]
 For \(0 &lt; a &lt; 1\),
-\[ \sup_n\, E\, e^{a|g_n|} + a\, \big( 1 - \|g\|_1 \big) \ &lt;\ \frac{1 - a^2/2}{1 - a}, \]
+\[ \sup_n E\, e^{a|g_n|} + a\, \big( 1 - \|g\|_1 \big) &lt; \frac{1 - a^2/2}{1 - a}, \]
 and the constant on the right is best possible; here \(\|g\|_1 \le \|g\|_2 \le \|f\|_2 \le 1\).</p>
 </div>
 <p>The existence of \(u\) implies the inequality. More precisely, Burkholder proves that \(E\, \Phi(|g_n|) \le E\, u(f_n, g_n)\) for \(n \ge 0\), that
