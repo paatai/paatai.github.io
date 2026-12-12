@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Ehrhard’s inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Ehrhard’s inequality</h1>
+<p class="zoo-tag">Entry 16</p>
+<p>Among all pairs of sets with given Gaussian measures, parallel half-spaces, one containing the other, minimize the Gaussian measure of the Minkowski combination \(aA + bB\). This is Ehrhard’s inequality, the Gaussian analogue of the Brunn–Minkowski inequality. Ehrhard proved it for convex sets, Latała when one of the two sets is convex, and Borell for all Borel sets; Borell also found all \(a\) and \(b\) for which it holds. Ivanisvili characterized the smooth functions for which the functional form below holds by a partial differential inequality, the main inequality of this page, and Ehrhard’s function satisfies it with equality. The inequality contains the Gaussian isoperimetric inequality of the entry on <a href="../bobkov/index.html">Bobkov’s isoperimetric inequality</a>.</p>
+<p>Notation: \(a, b &gt; 0\) are fixed. \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\). On the line, \(\Phi(t) = \gamma_1((-\infty, t])\) and \(\varphi = \Phi'\), with \(\Phi(-\infty) = 0\), \(\Phi(+\infty) = 1\), \(\Phi^{-1}(0) = -\infty\) and \(\Phi^{-1}(1) = +\infty\). For sets \(A, B \subset \mathbb R^n\), \(aA + bB = \{az + bw : z \in A,\ w \in B\}\), and \(z_1\) is the first coordinate of \(z \in \mathbb R^n\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ H(x, y) = \Phi\big(a\,\Phi^{-1}(x) + b\,\Phi^{-1}(y)\big) \]
+<p>for \(0 \le x \le 1\) and \(0 \le y \le 1\), except at the corners \((0, 1)\) and \((1, 0)\), where \(H = 0\). So \(H(x, y)\) is the Gaussian measure of \(aA + bB = \{z_1 \le a\Phi^{-1}(x) + b\Phi^{-1}(y)\}\) for the half-spaces \(A = \{z_1 \le \Phi^{-1}(x)\}\) and \(B = \{z_1 \le \Phi^{-1}(y)\}\), whose Gaussian measures are \(x\) and \(y\). By Ehrhard’s inequality no other pair of sets does better: for \(0 &lt; x &lt; 1\), \(0 &lt; y &lt; 1\) and every \(n \ge 1\),
+\[ H(x, y) = \inf\big\{\gamma_n(aA + bB) : \gamma_n(A) = x,\ \gamma_n(B) = y\big\}, \]
+the infimum being over Borel sets \(A, B \subset \mathbb R^n\) such that \(aA + bB\) is measurable.</p>
+<p>The variables \(x\) and \(y\) stand for the values of two functions \(f\) and \(g\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 &lt; x &lt; 1\) and \(0 &lt; y &lt; 1\),
+\[ a^2\,\frac{H_{xx}}{H_x^2} + (1 - a^2 - b^2)\,\frac{H_{xy}}{H_xH_y} + b^2\,\frac{H_{yy}}{H_y^2} \ \ge\ 0. \]
+The theorem also needs
+\[ |1 - a^2 - b^2| \le 2ab, \]
+that is, \(a + b \ge 1\) and \(|a - b| \le 1\). Ehrhard’s function satisfies the main inequality with equality, for all \(a, b &gt; 0\). Let \(u = \Phi^{-1}(x)\) and \(v = \Phi^{-1}(y)\), so that \(H = \Phi(au + bv)\). Then
+\[ H_x = a\,\frac{\varphi(au + bv)}{\varphi(u)} &gt; 0, \qquad H_y = b\,\frac{\varphi(au + bv)}{\varphi(v)} &gt; 0, \]
+and \(\varphi(au + bv)\) times the left side of the main inequality is
+\[ -a\,\frac{\varphi'(u)}{\varphi(u)} - b\,\frac{\varphi'(v)}{\varphi(v)} + \frac{\varphi'(au + bv)}{\varphi(au + bv)}, \]
+which vanishes because \(\varphi'(s) = -s\,\varphi(s)\).</p>
+<p class="zoo-note">With \(=\) in place of \(\ge\), the main inequality is a Monge–Ampère type equation, and Ivanisvili linearizes it: if \(x = U_p\), \(y = U_q\) and \(H = px + qy - U(p, q)\), it becomes a linear equation for \(U\) (Ivanisvili, Section 3.1). For \(a = b = \tfrac12\) it reduces to the heat equation, and Ehrhard’s function comes from the solution of the heat equation with initial data \((\cosh s - 1)\,\mathbf 1_{(0, \infty)}(s)\) (Proposition 1 and Section 3.2). In general the linear equation reduces to an elliptic equation when \(|1 - a^2 - b^2| &lt; 2ab\) and to the heat equation when \(|1 - a^2 - b^2| = 2ab\) (Remark 1).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(0 \le x \le 1\), \(0 \le y \le 1\). The function \(H\) is smooth inside the square and lower semicontinuous on the closed square (Ivanisvili, Section 3.6); it is discontinuous only at the corners \((0, 1)\) and \((1, 0)\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(H(x, 0) = H(0, y) = 0\) for \(0 \le x, y \le 1\), and \(H(x, 1) = H(1, y) = 1\) for \(0 &lt; x, y \le 1\). In particular \(H(s, t) = st\) when \(s, t \in \{0, 1\}\), so that \(H(\mathbf 1_A(z), \mathbf 1_B(w)) = \mathbf 1_A(z)\,\mathbf 1_B(w)\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Ehrhard, Latała, Borell; in this functional form, Ivanisvili). Let \(a + b \ge 1\) and \(|a - b| \le 1\). For every \(n \ge 1\) and all Borel functions \(f, g : \mathbb R^n \to [0, 1]\), let
+\[ h(z) = \operatorname*{ess\,sup}_{w \in \mathbb R^n} H\Big(f\Big(\frac{z - w}{a}\Big),\ g\Big(\frac{w}{b}\Big)\Big), \]
+the essential supremum being taken with respect to Lebesgue measure. Then
+\[ \int_{\mathbb R^n} h\,d\gamma_n \ \ge\ H\Big(\int_{\mathbb R^n} f\,d\gamma_n,\ \int_{\mathbb R^n} g\,d\gamma_n\Big). \]
+For the indicator functions of Borel sets \(A, B \subset \mathbb R^n\) such that \(aA + bB\) is measurable, this gives Ehrhard’s inequality
+\[ \gamma_n(aA + bB) \ \ge\ \Phi\big(a\,\Phi^{-1}(\gamma_n(A)) + b\,\Phi^{-1}(\gamma_n(B))\big), \]
+with equality for parallel half-spaces \(A = \{\langle e, z\rangle \le s\}\) and \(B = \{\langle e, z\rangle \le t\}\), where \(|e| = 1\), and, if \(a + b = 1\), for \(A = B\) convex. For \(a = \lambda\) and \(b = 1 - \lambda\), \(0 &lt; \lambda &lt; 1\), it reads
+\[ \Phi^{-1}\big(\gamma_n(\lambda A + (1 - \lambda)B)\big) \ \ge\ \lambda\,\Phi^{-1}(\gamma_n(A)) + (1 - \lambda)\,\Phi^{-1}(\gamma_n(B)), \]
+with \(\infty - \infty = -\infty\). If \(a + b &lt; 1\) or \(|a - b| &gt; 1\), Ehrhard’s inequality fails for some Borel sets \(A, B \subset \mathbb R^n\), in every dimension.</p>
+</div>
+<p>The existence of \(H\) implies the inequality. More precisely, let \(I\) and \(J\) be closed intervals and let \(G\) be a \(C^3\) function on \(I \times J\) whose partial derivatives \(G_x\) and \(G_y\) never vanish. By Ivanisvili’s Theorem 1, the functional inequality with \(G\) in place of \(H\) holds for all Borel functions \(f : \mathbb R^n \to I\) and \(g : \mathbb R^n \to J\) if and only if \(G\) satisfies the main inequality on \(I \times J\) and \(|1 - a^2 - b^2| \le 2ab\). Ehrhard’s function is not smooth up to the boundary of the square, and the theorem follows by applying this to \(H(\varepsilon + \delta x, \varepsilon + \delta y)\) and letting first \(\varepsilon \to 0\) and then \(\delta \to 1\). Since \(H\) satisfies the main inequality for all \(a, b &gt; 0\), the functional inequality holds for all Borel \(f, g : \mathbb R^n \to [0, 1]\) if and only if \(a + b \ge 1\) and \(|a - b| \le 1\) (Ivanisvili, Theorem 2).</p>
+<p class="zoo-note">The condition \(|1 - a^2 - b^2| \le 2ab\) says that \(\rho = (1 - a^2 - b^2)/(2ab)\) lies in \([-1, 1]\). Exactly then there are standard Brownian motions \(W\) and \(\widetilde W\) in \(\mathbb R^n\) with \(\langle W^i, \widetilde W^j\rangle_t = \rho\, t\,\delta_{ij}\), and \(aW + b\widetilde W\) is again a standard Brownian motion. Van Handel uses such a pair to derive Borell’s theorem from a stochastic game whose value satisfies Borell’s nonlinear heat equation (van Handel, Sections 2 and 3.2). On the line, if \(\gamma_1\) is replaced by an even probability measure with density \(e^{-V}\), \(V \in C^2\), and finite fifth absolute moment, and \(\Phi\) by its distribution function, then the functional inequality with \(n = 1\) holds for some \(a, b &gt; 0\) only if the measure is Gaussian (Ivanisvili, Corollary 4).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili, <a href="https://arxiv.org/abs/1605.04840">A boundary value problem and the Ehrhard inequality</a>, <a href="https://doi.org/10.4064/sm170730-22-1">Studia Math. 246 (2019), 257–293</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1: for a \(C^3\) function with nonvanishing partial derivatives on a closed rectangle and an absolutely continuous probability measure \(\mu\) in place of \(\gamma_n\), the main inequality (2), \(|1 - a^2 - b^2| \le 2ab\) and, if \(a + b &gt; 1\), \(\int x\,d\mu = 0\) are necessary for the functional inequality (1), and sufficient when \(\mu\) is Gaussian. Section 3.6: the smoothness and lower semicontinuity of \(H\), the inequality (54) for sets with equality for half-spaces one containing the other, the upper bound by half-lines, the Gaussian isoperimetric inequality as a consequence, and the history. Theorem 2: Ehrhard’s function, the formula for the left side of the main inequality, and the functional inequality (56) for all Borel \(f, g\) exactly when \(a + b \ge 1\) and \(|a - b| \le 1\); its proof: the approximation (58). Corollary 4: among even measures on the line with smooth positive density, only the Gaussian measures satisfy (56) with their own distribution function. Section 3.1, Proposition 1, Remark 1 and Section 3.2: the linearization, and Ehrhard’s function from the heat equation.</span></li>
+<li>C. Borell, <a href="https://doi.org/10.5802/afst.1137">Minkowski sums and Brownian exit times</a>, Ann. Fac. Sci. Toulouse Math. (6) 16 (2007), 37–47. <span class="zoo-what">Theorem 1.2: Ehrhard’s inequality holds for all Borel sets if and only if \(a + b \ge 1\) and \(|a - b| \le 1\), with equality for parallel half-spaces and, if \(a + b = 1\), for \(A = B\) convex; the convention \(\infty - \infty = -\infty\).</span></li>
+<li>R. van Handel, <a href="https://arxiv.org/abs/1605.00285">The Borell–Ehrhard game</a>, <a href="https://doi.org/10.1007/s00440-017-0762-4">Probab. Theory Related Fields 170 (2018), 555–585</a>. <span class="zoo-what">Section 1: the history of the inequality. Sections 1.2 and 2: a stochastic game whose value satisfies Borell’s nonlinear heat equation, as its Bellman–Isaacs equation. Section 3: Ehrhard’s inequality and Borell’s extension as corollaries; Section 3.2: the correlated Brownian motions behind the condition \(|1 - a^2 - b^2| \le 2ab\).</span></li>
+<li>A. Ehrhard, <a href="https://doi.org/10.7146/math.scand.a-12035">Symétrisation dans l’espace de Gauss</a>, Math. Scand. 53 (1983), 281–301. <span class="zoo-what">According to Ivanisvili and van Handel: the inequality for convex sets, with \(a + b = 1\), by a Gaussian analogue of Steiner symmetrization.</span></li>
+<li>R. Latała, <a href="https://doi.org/10.4064/sm-118-2-169-174">A note on the Ehrhard inequality</a>, Studia Math. 118 (1996), 169–174. <span class="zoo-what">According to Ivanisvili and van Handel: the inequality, with \(a + b = 1\), when one of the two sets is convex.</span></li>
+<li>C. Borell, <a href="https://doi.org/10.1016/j.crma.2003.09.031">The Ehrhard inequality</a>, C. R. Math. Acad. Sci. Paris 337 (2003), 663–666. <span class="zoo-what">According to Ivanisvili, van Handel and Borell (2007): the inequality for all Borel sets, with \(a + b = 1\), and its functional form, by a nonlinear heat equation and a maximum principle.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
