@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>M. Riesz’s conjugate function theorem — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">M. Riesz’s conjugate function theorem</h1>
+<p class="zoo-tag">Entry 15</p>
+<p>By a theorem of M. Riesz, an analytic function in the unit disc is controlled in \(L^p\), \(1 &lt; p &lt; \infty\), by its real part. Essén proved this with two explicit superharmonic functions, one for \(1 &lt; p \le 2\) and one for \(p \ge 2\), which give the best constant in each range without a duality argument. For \(1 &lt; p \le 2\) the result also gives Pichorides’ best constant for the conjugate function.</p>
+<p>Notation: \(\mathbb D\) is the open unit disc, \(1 &lt; p &lt; \infty\) and \(q = p/(p-1)\). The function \(F = f + i\tilde f\) is analytic in \(\mathbb D\), with \(f = \mathrm{Re}\,F\), \(\tilde f = \mathrm{Im}\,F\) and \(\tilde f(0) = 0\), and
+\[ \|F\|_p^p = \sup_{0 &lt; r &lt; 1}\, \frac{1}{2\pi} \int_0^{2\pi} |F(re^{it})|^p\, dt, \]
+and similarly for \(f\) and \(\tilde f\). Points of the plane are written \(w = u + iv\), with \(\theta = \arg w \in (-\pi, \pi]\). Let
+\[ \alpha = \frac{\pi}{2p}, \qquad \beta = \frac{\pi}{2q} = \frac{\pi}{2} - \alpha. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(1 &lt; p \le 2\), let
+\[ G(w) = |w|^p - (\cos\alpha)^{-p}\, |u|^p \]
+where \(\alpha \le |\theta| \le \pi - \alpha\),
+\[ G(w) = -\tan\alpha\, |w|^p \cos p\theta \]
+where \(|\theta| &lt; \alpha\), and
+\[ G(w) = -\tan\alpha\, |w|^p \cos p(\pi - |\theta|) \]
+where \(\pi - |\theta| &lt; \alpha\). For \(p \ge 2\), let
+\[ J(w) = |w|^p - (\cos\beta)^{-p}\, |u|^p \]
+where \(|u| &gt; |w| \cos\beta\), and
+\[ J(w) = \tan\beta\, |w|^p \cos p\big(|\theta| - \pi/2\big) \]
+where \(\big|\,|\theta| - \pi/2\,\big| \le \alpha\).</p>
+<p>The first expression in each definition is the obstacle of section 4. So \(G\) equals the obstacle in the two sectors of opening \(\pi - 2\alpha\) around the imaginary axis, and it is harmonic in the two sectors of opening \(2\alpha\) around the real axis, where it is \(-\tan\alpha\) times \(\mathrm{Re}\,(w^p)\) or \(\mathrm{Re}\,((-w)^p)\). The function \(J\) equals the obstacle near the real axis and is harmonic in the two sectors of opening \(2\alpha\) around the imaginary axis. For \(p = 2\) both give \(v^2 - u^2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(G\) and \(J\) are superharmonic in the whole plane:
+\[ \Delta G \le 0, \qquad \Delta J \le 0, \]
+in the sense of distributions. Both functions are \(C^1\) on \(\mathbb C\). The function \(G\) is harmonic where \(|\theta| &lt; \alpha\) or \(\pi - |\theta| &lt; \alpha\), and on the rest of the plane
+\[ \Delta G(w) = p^2\, |w|^{p-2} - p(p-1)(\cos\alpha)^{-p}\, |u|^{p-2} \le 0. \]
+The function \(J\) is harmonic where \(\big|\,|\theta| - \pi/2\,\big| &lt; \alpha\), and where \(|u| &gt; |w|\cos\beta\),
+\[ \Delta J(w) = p^2\, |w|^{p-2} - p(p-1)(\cos\beta)^{-p}\, |u|^{p-2} \le 0. \]
+Hence \(G \circ F\) and \(J \circ F\) are superharmonic for every analytic function \(F\) in \(\mathbb D\), so that
+\[ \frac{1}{2\pi} \int_0^{2\pi} G\big(F(re^{it})\big)\, dt \ \le\ G\big(F(0)\big) \]
+for \(0 &lt; r &lt; 1\), and the same holds for \(J\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The whole plane, \(w = u + iv \in \mathbb C\): the values of an analytic function can be any complex numbers. The starting point \(F(0) = f(0)\) lies on the real axis.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For \(1 &lt; p \le 2\),
+\[ G(w) \ \ge\ |w|^p - (\cos\alpha)^{-p}\, |u|^p \]
+on \(\mathbb C\), with equality where \(\alpha \le |\theta| \le \pi - \alpha\). For \(p \ge 2\),
+\[ J(w) \ \ge\ |w|^p - (\cos\beta)^{-p}\, |u|^p \]
+on \(\mathbb C\), with equality where \(|u| \ge |w| \cos\beta\). On the real axis both functions are \(\le 0\): \(G(u) = -\tan\alpha\, |u|^p\) and \(J(u) = \big(1 - (\cos\beta)^{-p}\big)\, |u|^p\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Essén; Verbitsky). Let \(F = f + i\tilde f\) be analytic in \(\mathbb D\) with \(\tilde f(0) = 0\). For \(1 &lt; p \le 2\),
+\[ \|F\|_p \ \le\ \frac{1}{\cos(\pi/2p)}\, \|f\|_p, \]
+and for \(2 \le p &lt; \infty\),
+\[ \|F\|_p \ \le\ \frac{1}{\cos(\pi/2q)}\, \|f\|_p = \frac{1}{\sin(\pi/2p)}\, \|f\|_p. \]
+Both constants are best possible. In both ranges the constant is \(1/\sin(\pi/2p^*)\), where \(p^* = \max\{p, q\}\). For \(1 &lt; p \le 2\) the theorem implies Pichorides’ inequality
+\[ \|\tilde f\|_p \ \le\ \tan(\pi/2p)\, \|f\|_p, \]
+with the best constant.</p>
+</div>
+<p>The existence of \(G\) implies the inequality for \(1 &lt; p \le 2\), and the existence of \(J\) implies it for \(p \ge 2\). Essén shows that the constants are best possible with conformal maps of \(\mathbb D\) onto sectors of opening \(\pi/s\), as \(s\) decreases to \(p\): onto \(|\arg w| &lt; \pi/2s\) when \(p \le 2\), and onto \(|\arg w - \pi/2| &lt; \pi/2s\), taking \(0\) to \(i\) and then subtracting \(i\), when \(p \ge 2\). Pichorides’ inequality follows from the case \(p \le 2\) of the theorem (Essén, Remark 2). Pichorides found the best constant in \(\|\tilde f\|_p \le C\, \|f\|_p\) for all \(1 &lt; p &lt; \infty\): it is \(\cot(\pi/2p^*)\).</p>
+<p class="zoo-note">The same functions give the theorem, with the same constants, on other plane domains, with the norms taken with respect to harmonic measure (Essén, Section 3). Bañuelos and Wang proved the martingale versions of the theorem and of Pichorides’ inequality, for orthogonal martingales under differential subordination.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>M. Essén, <a href="https://doi.org/10.1007/BF02384381">A superharmonic proof of the M. Riesz conjugate function theorem</a>, Ark. Mat. 22 (1984), 241–249. <span class="zoo-what">Section 1: the function \(G\), its superharmonicity (claim I, with the Laplacian (1.1)) and the obstacle inequality (claim II), the theorem for \(1 &lt; p \le 2\) and the extremal sector maps. Section 2: the function \(J\), with the same claims, and the case \(p &gt; 2\). Remark 2: Pichorides’ constant for \(1 &lt; p \le 2\) as a consequence. Section 3: other plane domains.</span></li>
+<li>R. Bañuelos, <a href="https://arxiv.org/abs/1012.4850">The foundational inequalities of D. L. Burkholder and some of their ramifications</a>, <a href="https://doi.org/10.1215/ijm/1336049979">Illinois J. Math. 54 (2010), 789–868</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 3.1: Pichorides’ best constant \(\cot(\pi/2p^*)\) in M. Riesz’s inequality for the Hilbert transform \(H\) on the line, and the inequality (3.1.3) of Verbitsky and Essén, \(\|(|Hf|^2 + |f|^2)^{1/2}\|_p \le \csc(\pi/2p^*)\, \|f\|_p\), the analogue of the theorem on the line. Theorem 2.2.1: both inequalities for orthogonal martingales under differential subordination, from the work of Bañuelos and Wang.</span></li>
+<li>S. K. Pichorides, <a href="https://doi.org/10.4064/sm-44-2-165-179">On the best values of the constants in the theorem of M. Riesz, Zygmund and Kolmogorov</a>, Studia Math. 44 (1972), 165–179. <span class="zoo-what">According to Essén and Bañuelos: the best constant in \(\|\tilde f\|_p \le C\, \|f\|_p\), which is \(\cot(\pi/2p^*)\).</span></li>
+<li>I. E. Verbitsky, An estimate of the norm of a function in a Hardy space in terms of the norms of its real and imaginary parts, Mat. Issled. 54 (1980), 16–20 (in Russian); English translation in <a href="https://doi.org/10.1090/trans2/124/02">Amer. Math. Soc. Transl. (2) 124 (1984), 11–15</a>. <span class="zoo-what">According to Bañuelos: the sharp inequality with constant \(\csc(\pi/2p^*)\), proved by Verbitsky and by Essén.</span></li>
+<li>R. Bañuelos and G. Wang, <a href="https://doi.org/10.1215/S0012-7094-95-08020-X">Sharp inequalities for martingales with applications to the Beurling–Ahlfors and Riesz transforms</a>, Duke Math. J. 80 (1995), 575–600. <span class="zoo-what">According to Bañuelos: the martingale versions of the theorem and of Pichorides’ inequality.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
