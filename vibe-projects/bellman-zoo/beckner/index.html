@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Beckner’s generalized Poincaré inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Beckner’s generalized Poincaré inequality</h1>
+<p class="zoo-tag">Entry 20</p>
+<p>For the Gaussian measure and \(1 \le p \le 2\), the squared \(L^2\) norm of a function minus its squared \(L^p\) norm is at most \(2 - p\) times its Dirichlet energy, with a constant that does not depend on the dimension. This is Beckner’s inequality. It interpolates between the Gaussian Poincaré inequality, the case \(p = 1\), and <a href="../log-sobolev/index.html">Gross’s logarithmic Sobolev inequality</a>, the limit \(p \to 2\). As in the entry on Gross’s inequality, the Bellman function depends on the value of a function and the length of its gradient.</p>
+<p>Notation: \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\), \(d\gamma_n(x) = (2\pi)^{-n/2} e^{-|x|^2/2}\,dx\), and \(p\) is a fixed number with \(1 \le p \le 2\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, y) = x^{2/p} - \frac{2-p}{p^2}\, x^{2/p-2}\, y^2. \]
+<p>The variable \(x\) stands for the value of a positive function \(g\), and \(y\) for the length of its gradient \(|\nabla g|\). The inequality is applied to \(g = |f|^p\). For \(p = 1\), \(B(x, y) = x^2 - y^2\), and for \(p = 2\), \(B(x, y) = x\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(x &gt; 0\) and \(y &gt; 0\), the matrix
+\[ \begin{pmatrix} B_{xx} + \dfrac{B_y}{y} &amp; B_{xy} \\[6pt] B_{xy} &amp; B_{yy} \end{pmatrix} \]
+equals \(c\,x^{2/p-4}\) times
+\[ \begin{pmatrix} -(p-1)(3p-2)y^2 &amp; 2p(p-1)xy \\[6pt] 2p(p-1)xy &amp; -p^2x^2 \end{pmatrix}, \]
+where \(c = 2(2-p)/p^4\). It is negative semidefinite: its quadratic form at \((\xi, \eta)\) is \(-c\,x^{2/p-4}\) times
+\[ \big(p\,x\eta - 2(p-1)\,y\xi\big)^2 + (p-1)(2-p)\,y^2\xi^2. \]
+Its determinant is \(4(2-p)^3(p-1)\,p^{-6}\,x^{4/p-6}\,y^2\), which vanishes identically only for \(p = 1\) and \(p = 2\).</p>
+<p class="zoo-note">In (1.20) of the arXiv version of the paper of Ivanisvili and Volberg, the lower right entry is printed as \(-4(2-p)\,p^{-2}x^{2/p-2}\). Differentiating \(B\) gives \(-2(2-p)\,p^{-2}x^{2/p-2}\), as above; the other entries agree.</p>
+<p class="zoo-note">Since the determinant does not vanish for \(1 &lt; p &lt; 2\), Ivanisvili and Volberg expect that \(B\) can be improved, and they improve it. For \(p = 4/3\), where \(B(x, y) = x^{3/2} - \frac38 x^{-1/2}y^2\), they use instead
+\[ \tilde B(x, y) = \frac{1}{\sqrt 2}\Big(2x - \sqrt{x^2 + y^2}\Big)\sqrt{x + \sqrt{x^2 + y^2}}, \]
+which has the same boundary values, satisfies the matrix inequality with zero determinant and is at least \(B\), so it gives a stronger inequality. For the other \(p\) with \(1 &lt; p &lt; 2\), the improved function is built from Hermite functions.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(x &gt; 0\), \(y \ge 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(x, 0) = x^{2/p}\) for \(x &gt; 0\): on the edge \(y = 0\), \(B\) is the convex function whose Jensen gap \(\int g^{2/p}\,d\gamma_n - \big(\int g\,d\gamma_n\big)^{2/p}\) is the left side of the inequality below when \(g = |f|^p\). Also \(B_y(x, 0) = 0\), as for every function with \(B(x, \sqrt y)\) of class \(C^2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Beckner). Let \(1 \le p \le 2\). For every \(n \ge 1\) and every smooth function \(f : \mathbb R^n \to \mathbb R\) such that \(f\) and \(|\nabla f|\) are square integrable with respect to \(\gamma_n\),
+\[ \int_{\mathbb R^n} f^2\,d\gamma_n - \Big(\int_{\mathbb R^n} |f|^p\,d\gamma_n\Big)^{2/p} \ \le\ (2-p)\int_{\mathbb R^n} |\nabla f|^2\,d\gamma_n. \]
+For positive \(f\) this is \(\int B(g, |\nabla g|)\,d\gamma_n \le B\big(\int g\,d\gamma_n,\, 0\big)\) with \(g = f^p\). The constant \(2 - p\) is sharp when \(p &lt; 2\): for \(f = e^{\varepsilon x_1}\) the ratio of the two sides tends to 1 as \(\varepsilon \to 0\).</p>
+<p>For \(p = 1\) and \(f \ge 0\) it is the Gaussian Poincaré inequality \(\int f^2\,d\gamma_n - \big(\int f\,d\gamma_n\big)^2 \le \int |\nabla f|^2\,d\gamma_n\). As \(p \to 2\), the left side divided by \(2 - p\) tends to half the entropy of \(f^2\), so dividing by \(2 - p\) and letting \(p \to 2\) gives Gross’s logarithmic Sobolev inequality.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. By Theorem 1 of Ivanisvili and Volberg, stated in the entry on <a href="../log-sobolev/index.html">Gross’s inequality</a>, \(\int B(g, |\nabla g|)\,d\gamma_n \le B\big(\int g\,d\gamma_n,\, 0\big)\) for every smooth \(g\) with values in a closed interval \([a, b]\) with \(a &gt; 0\), because \(B(x, \sqrt y) = x^{2/p} - (2-p)\,p^{-2}x^{2/p-2}\,y\) is smooth when \(x &gt; 0\). They apply this to \(g = |f|^p\) and use \(|\nabla |f|| \le |\nabla f|\) (Section 1.1.3). If \(d\mu = e^{-U}dx\) is a probability measure on \(\mathbb R^n\) with \(\operatorname{Hess} U \ge R\cdot\mathrm{Id}\) for some \(R &gt; 0\), the same argument with their Corollary 1 gives the inequality with \(\mu\) in place of \(\gamma_n\) and \((2-p)/R\) in place of \(2 - p\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1511.06895">Isoperimetric functional inequalities via the maximum principle: the exterior differential systems approach</a>, in <a href="https://doi.org/10.1007/978-3-319-59078-3_14">50 Years with Hardy Spaces</a>, Oper. Theory Adv. Appl. 261, Birkhäuser, 2018, 281–305. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1 and Corollary 1; Section 1.1.3: the inequality for the measures \(\mu\) above, called the Beckner–Sobolev inequality there (1.18), \(B\) as the function \(M\) of (1.19), its matrix (1.20), and the substitution \(g = |f|^p\) in (1.21); Section 1.1.4: the inequality in the form (1.22), with \(2/p\) in place of \(p\), and its improvement (1.23)–(1.24) when \(2/p = 3/2\); Section 1.1.8: the determinant of (1.20) vanishes only for \(p = 1\) and \(p = 2\), which indicates that \(B\) can be improved.</span></li>
+<li>W. Beckner, <a href="https://doi.org/10.1090/S0002-9939-1989-0954373-7">A generalized Poincaré inequality for Gaussian measures</a>, Proc. Amer. Math. Soc. 105 (1989), 397–400. <span class="zoo-what">Theorem 1, inequality (3): the inequality, which follows from inequality (2) there by Nelson’s hypercontractive estimates.</span></li>
+<li>P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1606.08500">Improving Beckner’s bound via Hermite functions</a>, <a href="https://doi.org/10.2140/apde.2017.10.929">Anal. PDE 10 (2017), 929–942</a>. <span class="zoo-what">Section 1.1: the inequality for \(g = |f|^p\), in the form (2) with \(2/p\) in place of \(p\), and the sharpness of its constant, with \(g = e^{\varepsilon x}\); Theorem 1 and Section 2: an inequality with any real exponent outside \([0, 1]\) in place of \(2/p\), from a Bellman function built from Hermite functions whose matrix has zero determinant; by Proposition 1 it is stronger than the inequality above when \(1 &lt; p &lt; 2\); Section 1.2: the function \(F_2\), which gives \(\tilde B(x, y) = x^{3/2} F_2(y/x)\).</span></li>
+<li>R. Latała and K. Oleszkiewicz, <a href="https://arxiv.org/abs/math/0003043">Between Sobolev and Poincaré</a>, in <a href="https://doi.org/10.1007/BFb0107213">Geometric Aspects of Functional Analysis</a>, Lecture Notes in Math. 1745, Springer, 2000, 147–168. <span class="zoo-what">Definition 1: for \(f \ge 0\), the left side of the inequality is the variance of \(f\) when \(p = 1\), and divided by \(2 - p\) it tends to half the entropy of \(f^2\) as \(p \to 2\); Corollary 2: the inequality on the real line for \(f \ge 0\), from the logarithmic Sobolev inequality through hypercontractivity (Lemma 2).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
