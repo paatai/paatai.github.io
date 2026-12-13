@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Gehring’s lemma for reverse Hölder weights — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Gehring’s lemma for reverse Hölder weights</h1>
+<p class="zoo-tag">Entry 23</p>
+<p>Gehring proved that a weight satisfying a reverse Hölder inequality \(\langle w^p\rangle_I^{1/p} \le C\,\langle w\rangle_I\) on all subintervals \(I\) satisfies one with a larger exponent: the inequality improves itself. The Bellman function below, found by Dindoš and Wall, gives the sharp constant in this self-improvement for weights on an interval of the line, together with the sharp range of exponents, which Korenovskii had found earlier; with the other root of the same equation it gives the sharp Muckenhoupt constants of these weights. Dindoš and Wall describe their result as the reverse direction of Vasyunin’s work, which passes from Muckenhoupt conditions to reverse Hölder inequalities; its case of \(A_\infty\) weights is <a href="../reverse-holder/index.html">entry 11</a>.</p>
+<p>Notation: for an interval \(I\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_I = \frac{1}{|I|}\int_I \varphi\) is the average of \(\varphi\) over \(I\). For an interval \(J\) of the real line, \(1 &lt; p &lt; \infty\) and \(\delta &gt; 1\), \(\mathrm{RH}_p^\delta(J)\) is the set of nonnegative functions \(w \in L^p(J)\) with
+\[ \langle w^p\rangle_I^{1/p} \le \delta\, \langle w\rangle_I \]
+for every subinterval \(I\) of \(J\); by Hölder’s inequality the left-hand side is at least \(\langle w\rangle_I\). For \(\nu &gt; -1/p\) the power weight \(\tau^\nu\) on \([0, 1]\) has \(\langle w^p\rangle^{1/p}/\langle w\rangle = (1 + \nu)/(1 + p\nu)^{1/p}\), which decreases from \(+\infty\) to 1 on \((-1/p, 0]\) and increases from 1 to \(+\infty\) on \([0, \infty)\). So the equation
+\[ (1 + \nu)^p = \delta^p\, (1 + p\nu) \]
+has exactly two roots, \(\nu_- \in (-1/p, 0)\) and \(\nu_+ &gt; 0\). Put \(t^* = -1/\nu_-\); then \(t^* &gt; p\). The exponent \(t &gt; p\) is fixed.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(x_1, x_2) = \sup\big\{ \langle w^t\rangle_J : w \in \mathrm{RH}_p^\delta(J),\, \langle w\rangle_J = x_1,\, \langle w^p\rangle_J = x_2 \big\}. \]
+<p>It does not depend on the interval \(J\). For \(p &lt; t &lt; t^*\),
+\[ \mathbf B(x_1, x_2) = \Big(\frac{(1 + \nu_-)\, x_1}{1 + \rho}\Big)^{t}\, \frac{1 + t\rho}{1 + t\nu_-}, \]
+where \(\rho\) is the root in \([\nu_-, 0]\) of the equation
+\[ (1 + \rho)^p\, x_2 = (\delta x_1)^p\, (1 + p\rho); \]
+the function \(\rho \mapsto (1 + \rho)^p/(1 + p\rho)\) decreases from \(\delta^p\) to 1 on \([\nu_-, 0]\). For \(t \ge t^*\), \(\mathbf B = +\infty\) at every point of the domain with \(x_2 &gt; x_1^p\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(p &lt; t &lt; t^*\), \(\mathbf B\) is locally concave in \(\Omega_\delta\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\delta\) and all \(\alpha^\pm \ge 0\) with \(\alpha^- + \alpha^+ = 1\),
+\[ \mathbf B(\alpha^- x^- + \alpha^+ x^+) \ \ge\ \alpha^- \mathbf B(x^-) + \alpha^+ \mathbf B(x^+). \]
+As \(\Omega_\delta\) is not convex, this is weaker than concavity. Inside \(\Omega_\delta\) the quadratic form of the Hessian of \(\mathbf B\) is a multiple of a square,
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = \frac{t(t - 1)(t - p)\, \mathbf B}{(p - 1)^2\, \rho\, (1 + t\rho)\, x_1^2} \Big((1 + \rho)\Delta_1 - \frac{(1 + p\rho)\, x_1}{p\, x_2}\, \Delta_2\Big)^2, \]
+and the factor in front of the square is negative, because \(\nu_- \le \rho &lt; 0\) there and \(1 + t\rho \ge 1 - t/t^* &gt; 0\). So the Hessian is negative semidefinite and degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation. It is linear on each segment of a tangent line to the upper boundary, \(x_2 = p\,\delta^p b^{p-1} x_1 - (p - 1)\,\delta^p b^p\), from the point of tangency \((b, (\delta b)^p)\) to the point \(\big((1 + \nu_-)b, ((1 + \nu_-)b)^p\big)\) of the lower boundary. The points of this segment are \(\big(b(1 + \rho), (\delta b)^p (1 + p\rho)\big)\) with \(\nu_- \le \rho \le 0\), and at them \(\mathbf B = ((1 + \nu_-)b)^t\, (1 + t\rho)/(1 + t\nu_-)\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The curved region
+\[ \Omega_\delta = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1 &gt; 0,\ x_1^p \le x_2 \le \delta^p x_1^p \big\} \]
+between the lower boundary \(x_2 = x_1^p\) and the upper boundary \(x_2 = \delta^p x_1^p\). These are exactly the points \(\big(\langle w\rangle_J, \langle w^p\rangle_J\big)\) with \(w \in \mathrm{RH}_p^\delta(J)\) not identically zero.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B(x_1, x_1^p) = x_1^t\) on the lower boundary of \(\Omega_\delta\), where \(w\) must be constant. On the upper boundary \(\rho = 0\), and there \(\mathbf B = \frac{(1 + \nu_-)^t}{1 + t\nu_-}\, x_1^t\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dindoš–Wall). Let \(1 &lt; p &lt; \infty\), \(\delta &gt; 1\) and \(p &lt; t &lt; t^*\). For every interval \(J\) and every \(w \in \mathrm{RH}_p^\delta(J)\),
+\[ \langle w^t\rangle_J^{1/t} \ \le\ \frac{1 + \nu_-}{(1 + t\nu_-)^{1/t}}\, \langle w\rangle_J. \]
+The constant is sharp, with equality for \(w(\tau) = \tau^{\nu_-}\) on \(J = [0, 1]\), and so is the range of \(t\): for \(t \ge t^*\) no finite constant works.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, \(\mathbf B/x_1^t\) increases with \(x_2/x_1^p\), from 1 on the lower boundary to \((1 + \nu_-)^t/(1 + t\nu_-)\) on the upper one, and \(\langle w^t\rangle_J \le \mathbf B\big(\langle w\rangle_J, \langle w^p\rangle_J\big)\) for every \(w \in \mathrm{RH}_p^\delta(J)\). Dindoš and Wall prove this bound by Bellman induction from the main inequality and the boundary condition, following Vasyunin’s proof for Muckenhoupt weights: each interval is split into two parts so that the segment between their points \(\big(\langle w\rangle, \langle w^p\rangle\big)\) lies in a slightly larger domain \(\Omega_\varepsilon\), \(\varepsilon &gt; \delta\), and then \(\varepsilon \to \delta\) (Lemmas 1, 3 and 4). Conversely, the weights equal to \(c\,(\tau/a)^{\nu_-}\) on \((0, a]\) and to \(c\) on \([a, 1]\), with \(0 &lt; a \le 1\) and \(c &gt; 0\), lie in \(\mathrm{RH}_p^\delta([0, 1])\); for a point \(x\) of \(\Omega_\delta\) above the lower boundary, \(a = 1 - \rho/\nu_-\) and \(c = (1 + \nu_-)\,x_1/(1 + \rho)\) give such a weight with \(\langle w\rangle = x_1\), \(\langle w^p\rangle = x_2\) and \(\langle w^t\rangle = \mathbf B(x_1, x_2)\) (Lemmas 2 and 7). In the notation of Dindoš and Wall the constant is \(\frac{t^* - 1}{t^*}\big(\frac{t^*}{t^* - t}\big)^{1/t}\), where \(t^*\) is the root greater than \(p\) of \(\big(\frac{\delta x}{x - 1}\big)^p\, \frac{x - p}{x} = 1\) (Theorem 3).</p>
+<p class="zoo-note">For negative exponents the theorem has the same form, with the positive root \(\nu_+\) in place of \(\nu_-\) and \(\rho\) the root in \([0, \nu_+]\): \(\langle w^t\rangle_J \le \frac{(1 + \nu_+)^t}{1 + t\nu_+}\, \langle w\rangle_J^t\) for \(-1/\nu_+ &lt; t &lt; 0\), and no finite constant works for \(t \le -1/\nu_+\). With \(t = -1/(q - 1)\) this is the sharp Muckenhoupt condition for these weights: every \(w \in \mathrm{RH}_p^\delta(J)\) satisfies
+\[ \sup_{I \subset J}\, \langle w\rangle_I\, \big\langle w^{-1/(q-1)}\big\rangle_I^{\,q-1} \ \le\ \frac{1}{1 + \nu_+} \Big(\frac{q - 1}{q - 1 - \nu_+}\Big)^{q-1} \]
+for every \(q &gt; 1 + \nu_+\), with the best constant, and the range of \(q\) is sharp. In the limit \(q \to \infty\), \(\langle w\rangle_I\, e^{-\langle\log w\rangle_I} \le e^{\nu_+}/(1 + \nu_+)\), again with the best constant (Theorem 1, where \(q^* = 1 + \nu_+\)).</p>
+<p class="zoo-note">Dindoš and Wall also treat the limit class \(p = \infty\): the weights with \(\operatorname{ess\,sup}_I w \le \delta\, \langle w\rangle_I\) for every subinterval \(I\) of \(J\). With \(x_2 = \operatorname{ess\,sup}_J w\) in place of \(\langle w^p\rangle_J\), the Bellman function for \(\big\langle w^{-1/(q-1)}\big\rangle_J\) is explicit, \(x_2^{-1/(q-1)}\, \frac{q - \delta x_1/x_2}{q - \delta}\) for \(q &gt; \delta\), and every such weight satisfies \(\langle w\rangle_I \big\langle w^{-1/(q-1)}\big\rangle_I^{\,q-1} \le \frac{1}{\delta} \big(\frac{q - 1}{q - \delta}\big)^{q-1}\) for \(q &gt; \delta\), with the best constant; for \(1 &lt; q \le \delta\) no finite constant works (Theorems 2 and 6). Its main inequality is of another kind, since the essential supremum over the union of two intervals is the larger of the two (Lemma 1, Case 2).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>M. Dindoš and T. Wall, <a href="https://arxiv.org/abs/0709.0243">The sharp \(A_p\) constant for weights in a reverse-Hölder class</a>, <a href="https://doi.org/10.4171/rmi/576">Rev. Mat. Iberoam. 25 (2009), no. 2, 559–594</a>. <span class="zoo-what">Numbered as in the arXiv version. The definition (12) and Theorem 6, formula (14): the Bellman function (called \(\mathbb B(x; p, q, \delta)\) there, with \(t = 1 - q'\)), written in the variables \(s = \nu/(1 + p\nu)\) and \(r = \rho/(1 + p\rho)\), which are the roots of \((1 - pu)^{p-1}/(1 - (p - 1)u)^p = \delta^{-p}\) and \(= x_2/(\delta x_1)^p\); Theorem 3: the sharp constants for \(p \le t &lt; t^*\) and the sharp range of \(t\); Lemma 1, Case 1, and (35): the main inequality and the Hessian; Section 7 and (40): the segments on which \(\mathbf B\) is linear; Lemmas 3 and 4: the Bellman induction; Lemma 2, (44) and Lemma 7: the extremal weights and their reverse Hölder constant \((1 + \nu)/(1 + p\nu)^{1/p}\); Theorem 1 and (5): the Muckenhoupt constants, with \(q^* = 1 + \nu_+\); Theorems 2 and 6, formula (15): the class \(p = \infty\). Theorems 4 and 5 treat cubes and rectangles in \(\mathbb R^n\).</span></li>
+<li>F. W. Gehring, <a href="https://doi.org/10.1007/BF02392268">The \(L^p\)-integrability of the partial derivatives of a quasiconformal mapping</a>, Acta Math. 130 (1973), 265–277. <span class="zoo-what">According to Dindoš and Wall: the higher integrability of weights in a reverse Hölder class, without sharp constants.</span></li>
+<li>A. A. Korenovskii, The exact continuation of a reverse Hölder inequality and Muckenhoupt’s conditions, Mat. Zametki 52 (1992), no. 6, 32–44 (in Russian); English translation in <a href="https://doi.org/10.1007/BF01209371">Math. Notes 52 (1992), no. 6, 1192–1201</a>. <span class="zoo-what">According to Dindoš and Wall: the sharp range \(p \le t &lt; t^*\) of exponents on the line, without the constants.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
