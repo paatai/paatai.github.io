@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Osękowski’s L log L inequality for martingale transforms — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Osękowski’s L log L inequality for martingale transforms</h1>
+<p class="zoo-tag">Entry 21</p>
+<p>Martingale transforms are not bounded on \(L^1\), but the first moment of a transform is controlled by \(E\,|y_n| \log |y_n|\): if \(x\) is differentially subordinate to \(y\), then \(E\,|x_n| \le K\, E\,|y_n| \log |y_n| + L\). For every \(K\), Osękowski found the best constant \(L = L(K)\), with the explicit function below of the current values of the two martingales. He obtained it by integrating rescaled copies of Burkholder’s function for the weak-type inequality. The answer changes at \(K = 2\): for \(K \ge 2\) constant martingales give equality, for \(1 &lt; K &lt; 2\) the inequality is strict in all nontrivial cases, and for \(K \le 1\) no constant \(L\) works.</p>
+<p>Notation: \(H\) is a separable Hilbert space with norm \(|\cdot|\) and scalar product \(x \cdot y\). The martingales \(x = (x_n)_{n \ge 0}\) and \(y = (y_n)_{n \ge 0}\) take values in \(H\) and are adapted to the same filtration. Their differences are \(dx_0 = x_0\), \(dx_n = x_n - x_{n-1}\) and \(dy_0 = y_0\), \(dy_n = y_n - y_{n-1}\). The martingale \(x\) is differentially subordinate to \(y\) if \(|dx_n| \le |dy_n|\) almost surely, for all \(n \ge 0\). This covers the transforms \(dx_n = v_n\, dy_n\) by predictable sequences with \(|v_n| \le 1\), in particular the \(\pm 1\) transforms, where every \(v_n\) is a constant \(1\) or \(-1\). The logarithm is natural, and \(0 \log 0 = 0\). For \(K &gt; 1\), let
+\[ L(K) = \frac{K^2}{2(K - 1)}\, e^{-1/K} \]
+for \(1 &lt; K &lt; 2\), and
+\[ L(K) = K\, e^{1/K - 1} \]
+for \(K \ge 2\); both formulas give \(L(2) = 2e^{-1/2}\). Burkholder’s function for the weak-type inequality \(\lambda\, P(|x_n| \ge \lambda) \le 2\, E\,|y_n|\), with \(\lambda = 1\), is
+\[ b(x, y) = |y|^2 - |x|^2 \]
+where \(|x| + |y| \le 1\), and \(b(x, y) = 2|y| - 1\) where \(|x| + |y| &gt; 1\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is
+\[ u(x, y) = \int_1^\infty b\Big(\frac{x}{t}, \frac{y}{t}\Big)\, dt, \]
+that is,
+\[ u(x, y) = |y|^2 - |x|^2 \]
+where \(|x| + |y| \le 1\), and
+\[ u(x, y) = 2|y| \log\big(|x| + |y|\big) - 2|x| + 1 \]
+where \(|x| + |y| &gt; 1\). The variables \(x\) and \(y\) stand for the current values \(x_n\) and \(y_n\). Where \(|x| + |y| = 1\), both expressions equal \(2|y| - 1\), so \(u\) is continuous. On each set where \(|x| + |y|\) is constant, \(u\) is affine in \(|x|\).</p>
+<p class="zoo-note">This is Osękowski’s integration method, which he introduced in an earlier paper on dominated martingales: the special function is an integral of rescaled copies of a known one against a positive kernel, and most of its properties follow from those of the known function. Here the known function is Burkholder’s \(b\), which gives the constant 2 of the <a href="../martingale-weak-type/index.html">weak-type inequality for martingale transforms</a>.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x, y \in H\) there are \(A, B \in H\) such that
+\[ u(x + h,\ y + k) \ \ge\ u(x, y) + A \cdot h + B \cdot k \]
+for all \(h, k \in H\) with \(|h| \le |k|\). Where \(u\) is differentiable, \(A\) and \(B\) are its derivatives in \(x\) and in \(y\). Here \(x + h\) and \(y + k\) are the next values of the martingales, and \(|h| \le |k|\) is the differential subordination. Burkholder’s function \(b\) has this property, and so has each rescaled copy \(b(x/t, y/t)\); integration in \(t\) gives it for \(u\). Hence, if \(x\) is differentially subordinate to \(y\), then
+\[ E\, u(x_{n-1}, y_{n-1}) \ \le\ E\, u(x_n, y_n) \]
+for \(n \ge 1\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = H \times H. \]
+<p>The function \(u\) depends only on \(|x|\) and \(|y|\). The starting point \((x_0, y_0)\) lies in the part where \(|x| \le |y|\), since \(|dx_0| \le |dy_0|\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(u(x, y) \ge 0\) where \(|x| \le |y|\), since \(b\) has this property. For \(1 &lt; K &lt; 2\) and \(L = L(K)\),
+\[ u(x, y) \ \le\ 2|y| \log\frac{2L|y|}{K} - \frac{2}{K}\, |x| + 1, \]
+and for \((x, y) \ne (0, 0)\) this is an equality if and only if \(|x| + |y| \ge 1\) and \(|x| = |y|/(K - 1)\). For \(K \ge 2\) and \(L = L(K)\),
+\[ u(x, y) \ \le\ K|y| \log\frac{2L|y|}{K} - |x| + \frac{K}{2}, \]
+with equality at \(|x| = |y| = 1/2\). In both cases the right-hand side is a positive multiple of \(K|Y| \log |Y| - |X| + L\), where \(X = 2Lx/K\) and \(Y = 2Ly/K\): the multiple is \(1/L\) for \(1 &lt; K &lt; 2\) and \(K/(2L)\) for \(K \ge 2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(x\) and \(y\) be martingales with values in \(H\), adapted to the same filtration, such that \(x\) is differentially subordinate to \(y\), and let \(K &gt; 1\). Then
+\[ E\,|x_n| \ \le\ K\, E\,|y_n| \log |y_n| + L(K) \]
+for \(n \ge 0\), and the constant \(L(K)\) is best possible, already for \(H = \mathbb R\) and \(\pm 1\) transforms. For \(1 &lt; K &lt; 2\) the inequality is strict unless \(x_n = y_n = 0\) almost surely, and for \(K \ge 2\) it is an equality for the constant martingales \(x_n = y_n = e^{1/K - 1}\). For \(K \le 1\), no constant \(L\) makes \(E\,|x_n| \le K\, E\,|y_n| \log |y_n| + L\) true for all \(\pm 1\) transforms.</p>
+</div>
+<p>The existence of \(u\) implies the inequality. More precisely, let \(L = L(K)\); the martingales \(x' = Kx/(2L)\) and \(y' = Ky/(2L)\) are again differentially subordinate. At the point \((x_n', y_n')\), the variables \(X\) and \(Y\) of Section 4 are \(x_n\) and \(y_n\), so the obstacle condition gives
+\[ E\, u(x_n', y_n') \ \le\ c\, \big( K\, E\,|y_n| \log |y_n| - E\,|x_n| + L \big), \]
+with \(c = 1/L\) for \(1 &lt; K &lt; 2\) and \(c = K/(2L)\) for \(K \ge 2\). By the main inequality and the boundary condition,
+\[ E\, u(x_n', y_n') \ \ge\ E\, u(x_0', y_0') \ \ge\ 0. \]
+For \(K \ge 2\), \(L(K)\) is the maximum of \(t - Kt \log t\) over \(t &gt; 0\), attained at \(t = e^{1/K - 1}\); the rescaled constant martingales \(x_n' = y_n' = 1/2\) sit where the obstacle condition is an equality. For \(1 &lt; K &lt; 2\), \(L(K)\) is larger than this maximum. Osękowski’s extremal \(\pm 1\) transforms then put almost all of their mass on the ray \(|x| = |y|/(K - 1)\), where the obstacle condition is an equality, while \(E\, u(x_n', y_n')\) stays close to 0.</p>
+<p class="zoo-note">Osękowski proves the same bound for harmonic functions. Let \(v\) and \(w\) be harmonic functions with values in \(H\) on an open set \(\mathcal O \subset \mathbb R^d\), let \(D\) be a subdomain of \(\mathcal O\) with \(0 \in D\) and \(\partial D \subset \mathcal O\), and let \(\mu\) be the harmonic measure on \(\partial D\) with respect to 0. If \(|\nabla v| \le |\nabla w|\) on \(\mathcal O\) and \(|v(0)| \le |w(0)|\), then for \(K &gt; 1\)
+\[ \int_{\partial D} |v|\, d\mu \ \le\ K \int_{\partial D} |w| \log |w|\, d\mu + L(K), \]
+and \(L(K)\) is best possible for \(K \ge 2\); for \(1 &lt; K &lt; 2\) the best constant is not known there. Theorem 1.4 there does not state the condition \(|v(0)| \le |w(0)|\), but its proof uses it at the point 0, and without it the constant functions \(v = c\) and \(w = 0\) with \(|c| &gt; L(K)\) would violate the bound.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1215/ijm/1254403712">Sharp LlogL inequalities for differentially subordinated martingales and harmonic functions</a>, Illinois J. Math. 52 (2008), 745–756. <span class="zoo-what">Theorem 1.1: Burkholder’s weak-type and \(L^p\) inequalities, (1.2) and (1.3). Theorem 1.2: the inequality (1.4) with the constants (1.5) and (1.6), their sharpness, the strictness for \(1 &lt; K &lt; 2\), the equality for \(K \ge 2\) and the failure for \(K \le 1\). Theorems 1.3 and 1.4: Burkholder’s weak-type inequality (1.7) and the inequality (1.9) for harmonic functions. Section 2: Burkholder’s method, with the conditions 1°, 2° and 3° and the chain (2.2), and Burkholder’s function \(b\) (2.4). Section 3: the integration method and the function \(u\) (3.1); Lemma 3.1; Lemma 3.2: \(E\, u(x_n, y_n) \ge 0\); Lemma 3.3: the obstacle conditions (3.3) and (3.5), with the equality case (3.4); the scaling (3.8). Section 4: the linearity of \(u\) along the segments where \(|x| + |y|\) is constant (Lemma 4.1) and the extremal martingales (Lemmas 4.2 and 4.3). Section 5: the strictness for \(1 &lt; K &lt; 2\) and the case \(K \le 1\).</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1007/BFb0086792">Differential subordination of harmonic functions and martingales</a>, in Harmonic Analysis and Partial Differential Equations (El Escorial, 1987), Lecture Notes in Math. 1384, Springer, Berlin, 1989, 1–23. <span class="zoo-what">According to Osękowski: the function \(b\), with the conditions 1°, 2° and 3° and the harmonic analogue of 3°, which give the weak-type inequalities (1.2) and (1.7).</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.3150/07-BEJ5151">Inequalities for dominated martingales</a>, Bernoulli 13 (2007), 54–79. <span class="zoo-what">According to Osękowski (2008): the integration method.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
