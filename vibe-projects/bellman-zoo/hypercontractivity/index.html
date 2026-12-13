@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Nelson’s hypercontractive inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Nelson’s hypercontractive inequality</h1>
+<p class="zoo-tag">Entry 22</p>
+<p>The Ornstein–Uhlenbeck semigroup maps \(L^p\) of the Gaussian measure into \(L^r\) with norm one when \(1 &lt; p &lt; r\) and \(e^{-2t} \le (p-1)/(r-1)\). This is Nelson’s hypercontractive inequality. By duality it is equivalent to the bound \(\mathbb E\, f(X)g(Y) \le \|f\|_p\|g\|_q\), with \(q = r/(r-1)\), for standard Gaussian vectors \(X\) and \(Y\) with correlation \(\rho = e^{-t}\). The Bellman function is a product of two powers, and its main inequality holds exactly when \(\rho^2 \le (p-1)(q-1)\), which is Nelson’s condition. In Ledoux’s note on Gaussian noise stability it is the first of two examples of \(\rho\)-concave functions; the second is the function of the entry on <a href="../noise-stability/index.html">Borell’s noise stability inequality</a>. Hypercontractivity is equivalent to <a href="../log-sobolev/index.html">Gross’s logarithmic Sobolev inequality</a>.</p>
+<p>Notation: \(p \ge 1\) and \(q \ge 1\) are fixed, and \(0 \le \rho \le 1\). \(X\) and \(Y\) are standard Gaussian vectors in \(\mathbb R^n\) with \(\mathbb E\, X_iY_j = \rho\,\delta_{ij}\); equivalently, \(Y = \rho X + \sqrt{1-\rho^2}\,Z\) with \(Z\) a standard Gaussian vector independent of \(X\). \(\gamma_n\) is the standard Gaussian measure on \(\mathbb R^n\), and \(\|f\|_p = \big(\int_{\mathbb R^n} |f|^p\,d\gamma_n\big)^{1/p}\). If \(\rho = e^{-t}\), then \(\mathbb E\, f(X)g(Y) = \int_{\mathbb R^n} f\,P_tg\,d\gamma_n\), where \(P_tg(x) = \mathbb E\, g\big(e^{-t}x + \sqrt{1-e^{-2t}}\,Z\big)\) defines the Ornstein–Uhlenbeck semigroup.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ J(u, v) = u^{1/p}\, v^{1/q}. \]
+<p>The variables \(u\) and \(v\) stand for the values of two nonnegative functions \(F\) and \(G\); the inequality is applied to \(F = |f|^p\) and \(G = |g|^q\). Ledoux calls \(J\), written \(u^\alpha v^\beta\), the hypercontractive function. If \(\rho^2 \le (p-1)(q-1)\), then by the theorem below, for every \(n \ge 1\),
+\[ J(u, v) = \sup\big\{\mathbb E\, J\big(F(X), G(Y)\big) : \mathbb E\, F(X) = u,\ \mathbb E\, G(Y) = v\big\}, \]
+the supremum being over measurable functions \(F, G : \mathbb R^n \to [0, \infty)\); the constant functions \(F = u\) and \(G = v\) attain it. If \(\rho^2 &gt; (p-1)(q-1)\), the supremum is infinite for all \(u, v &gt; 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(u &gt; 0\) and \(v &gt; 0\), the matrix
+\[ \begin{pmatrix} J_{uu} &amp; \rho\, J_{uv} \\[4pt] \rho\, J_{uv} &amp; J_{vv} \end{pmatrix} \]
+is negative semidefinite; in Ledoux’s terms, \(J\) is \(\rho\)-concave. As in the entry on Borell’s inequality, this matrix is the entrywise product of the Hessian of \(J\) with the covariance matrix of \((X_1, Y_1)\). Here
+\[ J_{uu} = -\frac{p-1}{p^2}\, u^{1/p-2}\, v^{1/q}, \qquad J_{vv} = -\frac{q-1}{q^2}\, u^{1/p}\, v^{1/q-2}, \qquad J_{uv} = \frac{1}{pq}\, u^{1/p-1}\, v^{1/q-1}, \]
+so the quadratic form of the matrix at \((\xi, \eta)\) is \(-J(u, v)\) times
+\[ (p-1)\,s^2 - 2\rho\, st + (q-1)\,t^2, \]
+where \(s = \xi/(pu)\) and \(t = \eta/(qv)\). This form is nonnegative for all \(s\) and \(t\) exactly when \(\rho^2 \le (p-1)(q-1)\). So the matrix is negative semidefinite at every point of the open quadrant if \(\rho^2 \le (p-1)(q-1)\), and at no point otherwise. Its determinant is
+\[ \frac{(p-1)(q-1) - \rho^2}{p^2q^2}\; u^{2/p-2}\, v^{2/q-2}, \]
+which vanishes identically when \(\rho^2 = (p-1)(q-1)\); then \(J\), like Borell’s function, solves the degenerate equation \(J_{uu}J_{vv} - \rho^2 J_{uv}^2 = 0\).</p>
+<p class="zoo-note">In (9) of Ledoux’s paper, with \(\alpha = 1/p\) and \(\beta = 1/q\), the condition for \(\rho\)-concavity is printed as \((\alpha - 1)(\beta - 1) \le \rho^2\alpha\beta\), and it is printed the same way in Section 2 (ii). The inequality should go the other way: by the determinant above, the condition is \((\alpha - 1)(\beta - 1) \ge \rho^2\alpha\beta\), since the left side minus the right side is \(\big((p-1)(q-1) - \rho^2\big)/(pq)\). This agrees with the matrix condition of Corollary 4 there and with the exponents of Chen, Dafnis and Paouris. In the applications to hypercontractivity in Ledoux’s paper the two sides are equal, so they are not affected.</p>
+<p class="zoo-note">The main inequality has an exact two-point counterpart. For uniform random signs \(\xi, \sigma \in \{-1, 1\}\) with \(\mathbb E\,\xi\sigma = \rho\), the inequality \(\mathbb E\, J(F(\xi), G(\sigma)) \le J(\mathbb E F(\xi), \mathbb E G(\sigma))\) for nonnegative \(F\) and \(G\) reads
+\[ \frac{1+\rho}{4}\big(J(u, v) + J(u', v')\big) + \frac{1-\rho}{4}\big(J(u, v') + J(u', v)\big) \le J\Big(\frac{u+u'}{2}, \frac{v+v'}{2}\Big) \]
+for \(u, u', v, v' \ge 0\); Ledoux calls this strong \(\rho\)-concavity. For \(J\) it holds when \(\rho^2 \le (p-1)(q-1)\): this is the two-function form of the Bonami–Beckner hypercontractivity theorem for a single bit. It passes to the discrete cube \(\{-1, 1\}^n\) by induction on \(n\), and the central limit theorem then gives the Gaussian theorem below (O’Donnell). Ledoux remarks that he could not prove the strong \(\rho\)-concavity of \(J\) directly.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(u \ge 0\), \(v \ge 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(J(u, 0) = J(0, v) = 0\) for \(u, v \ge 0\), and \(J(1, 1) = 1\). In particular \(J(s, t) = st\) when \(s, t \in \{0, 1\}\), so that \(J(\mathbf 1_A(X), \mathbf 1_B(Y)) = \mathbf 1_{\{X \in A,\, Y \in B\}}\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Nelson; two-function form, Neveu). Let \(\rho^2 \le (p-1)(q-1)\). For every \(n \ge 1\) and all measurable functions \(f, g : \mathbb R^n \to \mathbb R\) with \(\|f\|_p &lt; \infty\) and \(\|g\|_q &lt; \infty\),
+\[ \mathbb E\, f(X)\,g(Y) \ \le\ \|f\|_p\, \|g\|_q. \]
+For nonnegative \(f\) and \(g\) this is
+\[ \mathbb E\, J\big(F(X), G(Y)\big) \ \le\ J\Big(\int_{\mathbb R^n} F\,d\gamma_n,\ \int_{\mathbb R^n} G\,d\gamma_n\Big) \]
+with \(F = f^p\) and \(G = g^q\). For the indicator functions of Borel sets \(A, B \subset \mathbb R^n\) it gives
+\[ \mathbb P(X \in A,\ Y \in B) \ \le\ \gamma_n(A)^{1/p}\, \gamma_n(B)^{1/q}. \]
+The condition on \(\rho\) is sharp: if \(\rho^2 &gt; (p-1)(q-1)\), the inequality fails for some pair \(f(x) = e^{\langle a, x\rangle}\), \(g(y) = e^{\langle b, y\rangle}\) with \(a, b \in \mathbb R^n\), and the ratio of its two sides is unbounded on such pairs. If \(\rho^2 = (p-1)(q-1)\) and \(\rho &gt; 0\), equality holds for \(f(x) = e^{\rho\langle a, x\rangle}\) and \(g(y) = e^{(p-1)\langle a, y\rangle}\), for every \(a \in \mathbb R^n\). If \(\rho^2 &lt; (p-1)(q-1)\), equality for nonnegative \(f\) and \(g\) with \(0 &lt; \|f\|_p &lt; \infty\) and \(0 &lt; \|g\|_q &lt; \infty\) holds only when both are constant almost everywhere.</p>
+<p>By duality, with \(q = r/(r-1)\), the inequality is the hypercontractivity of the Ornstein–Uhlenbeck semigroup: \(\|P_tf\|_r \le \|f\|_p\) whenever \(1 &lt; p &lt; r &lt; \infty\) and \(e^{-2t} \le (p-1)/(r-1)\). For \(\rho = 1\) and \(1/p + 1/q = 1\) the two-function inequality is Hölder’s inequality, and for \(\rho = 0\) it holds for all \(p, q \ge 1\); in between, the smaller the correlation, the smaller the exponents may be. For \(0 &lt; p &lt; 1\) and \(0 &lt; q &lt; 1\), with \(\|f\|_p\) defined by the same formula, the inequality reverses: if \(\rho^2 \le (1-p)(1-q)\), then \(J\) is \(\rho\)-convex, its matrix above being positive semidefinite, and \(\mathbb E\, f(X)g(Y) \ge \|f\|_p\|g\|_q\) for nonnegative \(f\) and \(g\).</p>
+</div>
+<p>The existence of \(J\) implies the inequality. By Theorem 1 of Ledoux, due to Mossel and Neeman and stated in the entry on <a href="../noise-stability/index.html">Borell’s inequality</a>, every \(\rho\)-concave function on a product of two open intervals satisfies the integral inequality; Ledoux applies it to the hypercontractive function on \((0, \infty)^2\) and deduces hypercontractivity by duality. He notes that, conversely, the integral inequality for \(J\) is equivalent to hypercontractivity, and, after an observation of O’Donnell, that the integral inequality for a function implies its \(\rho\)-concavity, by taking \(f(x) = a + \varepsilon x\) and \(g(y) = b + \varepsilon y\) and letting \(\varepsilon \to 0\). Chen, Dafnis and Paouris prove the two-function inequality and its reverse form for Gaussian vectors with any covariance matrix. Here their condition is that the covariance matrix of \((X_1, Y_1)\) is at most \(\operatorname{diag}(p, q)\), that is, \(\rho^2 \le (p-1)(q-1)\), or at least \(\operatorname{diag}(p, q)\) for the reverse form. Exponential functions show that the condition is necessary and give the cases of equality.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>M. Ledoux, <a href="https://www.math.univ-toulouse.fr/~ledoux/noise.pdf">Remarks on Gaussian noise stability, Brascamp–Lieb and Slepian inequalities</a>, in <a href="https://doi.org/10.1007/978-3-319-09477-9_20">Geometric Aspects of Functional Analysis</a>, Lecture Notes in Math. 2116, Springer, 2014, 309–333. <span class="zoo-what">Numbered as in the preprint at the link. Section 1: \(\rho\)-concavity, the hypercontractive function \(J^H(u, v) = u^\alpha v^\beta\), its second derivatives and condition (9); Theorem 1, due to Mossel and Neeman, its application to \(J^H\), which gives hypercontractivity by duality, and the equivalence of the two; the equivalence of hypercontractivity with the logarithmic Sobolev inequality; O’Donnell’s observation that the conclusion of Theorem 1 implies \(\rho\)-concavity. Section 2 (ii): Corollary 4, \(\mathbb E \prod_k g_k(X_k)^{c_k} \le \prod_k \big(\mathbb E\, g_k(X_k)\big)^{c_k}\) for a Gaussian vector with covariance matrix \(\Gamma \le \Delta_c = \operatorname{diag}(1/c_k)\), reversed when \(\Gamma \ge \Delta_c\). Section 4: strong \(\rho\)-concavity (22), Lemma 13, Proposition 14 on the discrete cube, and the remark that the strong \(\rho\)-concavity of \(J^H\) is the Bonami–Beckner theorem, which the author could not establish directly.</span></li>
+<li>W.-K. Chen, N. Dafnis and G. Paouris, <a href="https://arxiv.org/abs/1306.2410">Improved Hölder and reverse Hölder inequalities for Gaussian random vectors</a>, <a href="https://doi.org/10.1016/j.aim.2014.09.029">Adv. Math. 280 (2015), 643–689</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1: for a Gaussian vector \((X_1, \dots, X_m)\) with covariance matrix \(T\) and \(P = \operatorname{diag}(p_1T_{11}, \dots, p_mT_{mm})\), \(\mathbb E \prod_i f_i(X_i) \le \prod_i \big(\mathbb E\, f_i(X_i)^{p_i}\big)^{1/p_i}\) for nonnegative \(f_i\) when \(T \le P\), reversed when \(T \ge P\); Remarks 1–3: strict inequality when \(T &lt; P\) unless the functions are constant, the necessity of \(T \le P\) through the formula (1.6) for exponential functions, and equality for exponential functions; Section 3.2: the pairs \((1/p, 1/q)\) allowed in Theorem 1 for two standard Gaussian variables with correlation \(t\), which satisfy \((p-1)(q-1) \ge t^2\); Section 3.3: Nelson’s hypercontractivity (3.13) and its reverse (3.14), which they attribute to Borell and to Mossel, Oleszkiewicz and Sen, deduced from Theorem 1 by duality.</span></li>
+<li>E. Nelson, <a href="https://doi.org/10.1016/0022-1236(73)90025-6">The free Markoff field</a>, J. Funct. Anal. 12 (1973), 211–227. <span class="zoo-what">According to O’Donnell and to Chen, Dafnis and Paouris: the hypercontractivity of the Ornstein–Uhlenbeck semigroup, \(\|P_tf\|_r \le \|f\|_p\) when \(e^{-2t} \le (p-1)/(r-1)\).</span></li>
+<li>R. O’Donnell, <a href="https://arxiv.org/abs/2105.10386">Analysis of Boolean Functions</a>, <a href="https://doi.org/10.1017/CBO9781139814782">Cambridge University Press, 2014</a>. <span class="zoo-what">Chapter 9.4: the two-function hypercontractivity induction theorem; Chapter 10.1: the two-function hypercontractivity theorem on the discrete cube, for \(0 \le \rho \le \sqrt{(p-1)(q-1)} \le 1\) (for larger \((p-1)(q-1)\) it follows from this case, since \(\|f\|_p\) increases with \(p\)), its equivalence with the one-function form (Proposition 10.4), its reading between Hölder’s inequality and independence, and its application to two sets; Chapter 11.1: the Gaussian hypercontractivity theorem, deduced from the discrete one by the central limit theorem; Notes to Chapter 9: Nelson’s theorem, and the two-function form, due to Neveu.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
