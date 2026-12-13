@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Carleson sequences of dyadic A₂ weights — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Carleson sequences of dyadic A<sub>2</sub> weights</h1>
+<p class="zoo-tag">Entry 24</p>
+<p>For a dyadic Muckenhoupt \(A_2\) weight \(w\), the jumps of the averages of \(w\) and of \(w^{-1}\) between the two halves of each dyadic interval \(J\), measured relative to the averages over \(J\), form a Carleson sequence. Such sequences appear in estimates of dyadic paraproducts on \(L^2(w)\), and Wittwer showed that the Carleson norm of the part coming from \(w\) alone is at most \(8\log[w]_{A_2^d}\). Slavin found the exact Bellman functions for the sum of both parts, multiplied by a power of \(\langle w\rangle_J\langle w^{-1}\rangle_J\), and with them the sharp Carleson norms in terms of the \(A_2\) characteristic of \(w\). Without the power, the sharp bound for the sum of both parts is again \(8\log[w]_{A_2^d}\).</p>
+<p>Notation: for an interval \(I\), \(\mathcal D(I)\) is the set of dyadic subintervals of \(I\), with \(I\) included, and \(J^-\) and \(J^+\) are the left and right halves of \(J\). For a function \(\varphi\), \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is its average over \(J\) and \(\Delta_J\varphi = \langle\varphi\rangle_{J^-} - \langle\varphi\rangle_{J^+}\). A weight is a locally integrable function that is positive almost everywhere. For \(Q \ge 1\), \(A_2^{d,Q}(I)\) is the set of weights \(w\) on \(I\) with
+\[ \langle w\rangle_J\, \langle w^{-1}\rangle_J \le Q \]
+for every \(J \in \mathcal D(I)\); by the Cauchy–Schwarz inequality the left-hand side is at least 1. For a weight \(w\) on the line, the dyadic \(A_2\) characteristic \([w]_{A_2^d}\) is the supremum of \(\langle w\rangle_J\langle w^{-1}\rangle_J\) over all dyadic intervals \(J\). For a real number \(\alpha\), let
+\[ c_J^{(\alpha)}(w) = |J|\, \big(\langle w\rangle_J\, \langle w^{-1}\rangle_J\big)^{\alpha}\, R_J(w), \]
+where
+\[ R_J(w) = \frac{(\Delta_J w)^2}{\langle w\rangle_J^2} + \frac{(\Delta_J w^{-1})^2}{\langle w^{-1}\rangle_J^2}. \]
+The Carleson norm of a sequence \(\{c_J\}\) of nonnegative numbers indexed by the dyadic intervals of the line is the supremum of \(\frac{1}{|I|}\sum_{J \in \mathcal D(I)} c_J\) over all dyadic intervals \(I\), and the sequence is a Carleson sequence if this norm is finite. Throughout, \(s = \sqrt{x_1x_2}\) and \(L = \sqrt Q\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B_{Q,\alpha}(x_1, x_2) = \sup\, \frac{1}{|I|} \sum_{J \in \mathcal D(I)} c_J^{(\alpha)}(w), \]
+<p>the supremum over all \(w \in A_2^{d,Q}(I)\) with \(\langle w\rangle_I = x_1\) and \(\langle w^{-1}\rangle_I = x_2\). It does not depend on the interval \(I\). The sum does not change when \(w\) is multiplied by a positive constant, so \(\mathbf B_{Q,\alpha}\) depends only on \(s = \sqrt{x_1x_2}\). With \(Q\) and \(\alpha\) fixed, write \(\mathbf B = \mathbf B_{Q,\alpha}\). For \(0 &lt; \alpha &lt; \frac12\), for \(\frac12 &lt; \alpha \le 1\) and for \(\alpha \ge \frac32\),
+\[ \mathbf B(x_1, x_2) = \frac{8}{\alpha(2\alpha - 1)}\, \big(1 - s^{2\alpha}\big) + \frac{32\alpha}{2\alpha - 1}\, L^{2\alpha - 1}\, (s - 1). \]
+For \(\alpha = \frac12\),
+\[ \mathbf B(x_1, x_2) = 32\,(s - 1) - 16\log L + 16\, s\log\frac{L}{s}, \]
+for \(\alpha = 0\),
+\[ \mathbf B(x_1, x_2) = 16\log s = 8\log(x_1x_2), \]
+and for \(\alpha &lt; 0\),
+\[ \mathbf B(x_1, x_2) = \frac{8}{\alpha}\, \big(s^{2\alpha} - 1\big). \]
+For \(\alpha \le 0\), \(Q\) enters only through the domain. For \(1 &lt; \alpha &lt; \frac32\) the Bellman function is not known; Slavin proves the bound \(\mathbf B_{Q,\alpha} \le \mathbf B_{Q,1}^{\,3 - 2\alpha}\, \mathbf B_{Q,3/2}^{\,2\alpha - 2}\).</p>
+<p class="zoo-note">More generally, Slavin replaces \(\big(\langle w\rangle_J\langle w^{-1}\rangle_J\big)^{\alpha}\) by \(\Phi\big(\langle w\rangle_J\langle w^{-1}\rangle_J\big)\) for a nonnegative function \(\Phi\) on \([1, \infty)\). Put \(f(z) = \Phi(z^2)\). If \(\Phi\) is increasing and \(f(z)/z^2\) is convex, the Bellman function is
+\[ 16\Big[\frac{f(L)}{L} + \int_1^L \frac{f(z)}{z^2}\, dz\Big](s - 1) - 16\int_1^s \frac{f(z)}{z^2}\, (s - z)\, dz, \]
+and if \(\Phi\) is decreasing, it is
+\[ 16\int_1^s \frac{f(z)}{z}\, dz. \]
+For \(\Phi(t) = t^\alpha\) these are the formulas above; the case \(1 &lt; \alpha &lt; \frac32\) left open there is the one in which \(f(z)/z^2 = z^{2\alpha - 2}\) is concave. In each of the two cases the extremal weights are the same for all \(\Phi\), so the Bellman function is linear in \(\Phi\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x^-, x^+ \in \Omega_Q\) such that \(x = \frac12(x^- + x^+)\) is also in \(\Omega_Q\),
+\[ \mathbf B(x) \ \ge\ \frac12\, \mathbf B(x^-) + \frac12\, \mathbf B(x^+) + (x_1x_2)^{\alpha} \Big[\frac{(x_1^- - x_1^+)^2}{x_1^2} + \frac{(x_2^- - x_2^+)^2}{x_2^2}\Big]. \]
+Here \(x^\pm\) stand for \(\big(\langle w\rangle_{J^\pm}, \langle w^{-1}\rangle_{J^\pm}\big)\) and \(x\) for \(\big(\langle w\rangle_J, \langle w^{-1}\rangle_J\big)\), so that the expression in brackets is \(R_J(w)\) and the last term is \(c_J^{(\alpha)}(w)/|J|\); the segment between \(x^-\) and \(x^+\) need not lie in \(\Omega_Q\). As \(\mathbf B\) depends only on \(s\), the main inequality involves only \(s^\pm = \sqrt{x_1^\pm x_2^\pm}\) and \(s\): the expression in brackets equals
+\[ 8 - 4\, \frac{(s^-)^2 + (s^+)^2}{s^2} + \frac{\big((s^-)^2 - (s^+)^2\big)^2}{s^4}, \]
+and the inequality has to hold for \(s^-, s^+ \in [1, L]\) and \(\frac12(s^- + s^+) \le s \le L\). The smallest \(s\) for given \(s^\pm\) occurs when \(x^-\), \(x^+\) and \(x\) lie on one ray from the origin.</p>
+<p>In infinitesimal form the main inequality says that, for every \(x\) in \(\Omega_Q\) and every \(\xi = (\xi_1, \xi_2)\),
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \xi_i \xi_j + 8\,(x_1x_2)^{\alpha} \Big(\frac{\xi_1^2}{x_1^2} + \frac{\xi_2^2}{x_2^2}\Big) \le 0. \]
+For \(\mathbf B\) the quadratic form on the left is degenerate at every point. For \(\alpha &lt; 0\) it vanishes for \(\xi\) tangent to the hyperbola \(x_1x_2 = s^2\) through \(x\). For \(\alpha &gt; 0\) it vanishes for \(\xi\) along the ray from the origin through \(x\), and at the points of the upper boundary \(x_1x_2 = Q\) it vanishes for every \(\xi\). For \(\alpha = 0\) it vanishes identically. Writing \(\mathbf B = \mathcal A(s)\), the form is degenerate exactly when \(\mathcal A'(s) = 16\, s^{2\alpha - 1}\) or \(\mathcal A''(s) = -16\, s^{2\alpha - 2}\). With \(\mathcal A(1) = 0\), the first equation gives the formula for \(\alpha \le 0\); the second leaves the coefficient of \(s - 1\) free, and the formula for \(\alpha &gt; 0\) has the smallest coefficient for which the form is nonpositive in all of \(\Omega_Q\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The region
+\[ \Omega_Q = \big\{ x \,:\, x_1 &gt; 0,\ 1 \le x_1x_2 \le Q \big\} \]
+between the hyperbolas \(x_1x_2 = 1\) and \(x_1x_2 = Q\) in the first quadrant; it is not convex. These are exactly the points \(\big(\langle w\rangle_I, \langle w^{-1}\rangle_I\big)\) with \(w \in A_2^{d,Q}(I)\). For a given \(x \in \Omega_Q\), the weight equal to \(x_1\big(1 - \sqrt{1 - 1/(x_1x_2)}\big)\) on \(I^-\) and to \(x_1\big(1 + \sqrt{1 - 1/(x_1x_2)}\big)\) on \(I^+\) gives this point.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B = 0\) on the lower boundary \(x_1x_2 = 1\), where \(w\) must be constant. For \(\alpha \le 1\) and for \(\alpha \ge \frac32\), \(\mathbf B\) increases with \(s\), so its largest value is taken on the upper boundary \(x_1x_2 = Q\); this value is the constant \(K_\alpha(Q)\) of the theorem below.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Slavin). Let \(Q \ge 1\), and let \(\alpha \le 1\) or \(\alpha \ge \frac32\). Then \(\mathbf B = \mathbf B_{Q,\alpha}\) is given by the formulas above: for every interval \(I\) and every \(w \in A_2^{d,Q}(I)\),
+\[ \frac{1}{|I|} \sum_{J \in \mathcal D(I)} c_J^{(\alpha)}(w) \ \le\ \mathbf B\big(\langle w\rangle_I, \langle w^{-1}\rangle_I\big), \]
+and the bound is sharp for every pair of values of \(\langle w\rangle_I\) and \(\langle w^{-1}\rangle_I\). Consequently, for every weight \(w\) on the line with \([w]_{A_2^d} = Q\), the Carleson norm of \(\{c_J^{(\alpha)}(w)\}\) is at most \(K_\alpha(Q)\), the value of \(\mathbf B\) at \(s = \sqrt Q\). For \(0 &lt; \alpha &lt; \frac12\), for \(\frac12 &lt; \alpha \le 1\) and for \(\alpha \ge \frac32\),
+\[ K_\alpha(Q) = \frac{8(2\alpha + 1)}{\alpha}\, Q^{\alpha} - \frac{32\alpha}{2\alpha - 1}\, Q^{\alpha - 1/2} + \frac{8}{\alpha(2\alpha - 1)}; \]
+moreover, \(K_{1/2}(Q) = 32\sqrt Q - 8\log Q - 32\), \(K_0(Q) = 8\log Q\), and \(K_\alpha(Q) = \frac{8}{\alpha}\big(Q^{\alpha} - 1\big)\) for \(\alpha &lt; 0\). These constants are best possible: \(K_\alpha(Q)\) is the supremum of the Carleson norms of \(\{c_J^{(\alpha)}(w)\}\) over all weights \(w\) with \([w]_{A_2^d} = Q\).</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, if a function \(B\) on \(\Omega_Q\) satisfies the main inequality and vanishes on the lower boundary, then for every interval \(I\) and every \(w \in A_2^{d,Q}(I)\) the sum \(\frac{1}{|I|}\sum_{J \in \mathcal D(I)} c_J^{(\alpha)}(w)\) is at most \(B\big(\langle w\rangle_I, \langle w^{-1}\rangle_I\big)\) (Slavin, Lemma 4.2). As \(\mathbf B\) itself has both properties (Lemma 4.1), it is the smallest such function; for the formulas above, Slavin checks the main inequality in the variables \(s^-\), \(s^+\) and \(s\) (Section 5). Conversely, he builds weights on which the sums approach \(\mathbf B\), by splitting points in the directions in which the quadratic form of Section 2 vanishes (Lemmas 7.1 and 7.3). For \(\alpha \le 0\), a point is split again and again into two nearby points along the tangent to the hyperbola through it, until the lower boundary is reached. For \(\alpha &gt; 0\), points of the diagonal \(x_1 = x_2\) are split along the diagonal inside \(\Omega_Q\), and the point \((L, L)\) of the upper boundary along the tangent to that boundary. The sharp constants follow at \(s = \sqrt Q\), by extending these weights periodically to the line.</p>
+<p class="zoo-note">For \(\alpha = 0\), \(c_J^{(0)}(w) = a_J(w) + a_J(w^{-1})\) with \(a_J(w) = |J|\,(\Delta_J w)^2/\langle w\rangle_J^2\), and \(K_0(Q) = 8\log Q\) is the constant that Wittwer obtained for the Carleson norm of \(\{a_J(w)\}\) alone, so \(a_J(w)\) and \(a_J(w^{-1})\) cannot be large at the same time (Remark 2.5). For \(\alpha &gt; 0\) outside \((1, \frac32)\), \(K_\alpha(Q)/Q^{\alpha} \to 8\,(2 + 1/\alpha)\) as \(Q \to \infty\). For \(\alpha = 1\), \(\mathbf B_{Q,1} = 8\,(s - 1)(4L - s - 1)\), which is 8 times the Bellman function of <a href="../two-weight/index.html">entry 5</a> with \(m = 1\) and \(M = L\), and \(K_1(Q) = 8\,(\sqrt Q - 1)(3\sqrt Q - 1)\).</p>
+<p class="zoo-note">Slavin also finds the infimum of the same sums. For \(\alpha \ge 1\) the lower Bellman function is \(\frac{8}{\alpha}\big(s^{2\alpha} - 1\big)\), which satisfies the main inequality with \(\ge\) replaced by \(\le\) (Theorem 2.11). The smallest Carleson norm of \(\{c_J^{(\alpha)}(w)\}\) among weights with \([w]_{A_2^d} = Q\) is \(\frac{8}{\alpha}\big(Q^{\alpha} - 1\big)\) for \(\alpha \ge 1\) and \(8\big(Q^{\alpha} - Q^{\alpha - 1}\big)\) for \(\alpha &lt; 1\) (Theorem 2.3). So for \(\alpha &gt; 0\) a weight whose sequence \(\{c_J^{(\alpha)}(w)\}\) is a Carleson sequence is a dyadic \(A_2\) weight, with a sharp bound for \([w]_{A_2^d}\) in terms of the Carleson norm; for \(\alpha \le 0\) this fails (Corollary 2.7).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. Slavin, <a href="https://arxiv.org/abs/1501.00093">Best constants for a family of Carleson sequences</a>, <a href="https://doi.org/10.1016/j.aim.2015.11.004">Adv. Math. 289 (2016), 685–724</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.4), (2.1) and (2.2): the sequences \(c_J^\Phi(w)\), with \(f(s) = \Phi(s^2)\), \(L\) and \(R_J(w)\); (2.3): the Bellman function (called \(\mathbf B_{Q,\Phi}\) there) and the domain \(\Omega_Q\); (2.5), (2.6) and Theorem 2.10: the formulas for general \(\Phi\); Corollary 2.13: the formulas for \(\Phi(t) = t^\alpha\) and the bound for \(1 &lt; \alpha &lt; \frac32\); (1.5), Theorem 2.1 and Corollary 2.4: the sharp constants \(K_\Phi(Q)\) and \(K_\alpha(Q)\); Remark 2.5: the comparison with Wittwer’s constant and the growth for large \(Q\); Lemma 4.1, (4.1) and (4.3)–(4.5): the main inequality, the boundary condition, the dependence on \(\sqrt{x_1x_2}\) only and the weight with given averages; Lemma 4.2: the Bellman induction; (4.10)–(4.19): the infinitesimal form, the two linear equations and the choice of the coefficient of \(s - 1\); Section 5, (5.1) and (5.3): the main inequality in the variables \(s^-\), \(s^+\), \(s\) and their range; Section 7, Lemmas 7.1 and 7.3: the extremal weights and their independence of \(\Phi\); Section 3: the periodic extension to the line; Theorems 2.3 and 2.11 and Corollaries 2.4, 2.7 and 2.13: the lower Bellman function, the smallest Carleson norms and the characterization of dyadic \(A_2\) weights.</span></li>
+<li>J. Wittwer, <a href="https://doi.org/10.4310/MRL.2000.v7.n1.a1">A sharp estimate on the norm of the martingale transform</a>, Math. Res. Lett. 7 (2000), no. 1, 1–12. <span class="zoo-what">According to Slavin: the bound \(8\log[w]_{A_2^d}\) for the Carleson norm of \(\{a_J(w)\}\), (1.3).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
