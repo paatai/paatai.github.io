@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>A weak-type inequality for the square function and the one-sided maximum — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">A weak-type inequality for the square function and the one-sided maximum</h1>
+<p class="zoo-tag">Entry 27</p>
+<p>If a martingale starts at a nonnegative value, the probability that its square function reaches a level \(\lambda\) is controlled by the expectation of its one-sided maximal function: \(\lambda\, P(S(f) \ge \lambda) \le e\, E \sup_n f_n\). Osękowski proved this weak-type inequality with the explicit function below of the current value of the martingale, its square function and its running maximum, and showed that the constant \(e\) is best possible. For a fixed running maximum \(z\), the function equals \(1 - ez\) outside a quarter disc of radius 1 in the other two variables and is exponential inside it. Like Burkholder’s function for <a href="../davis-inequality/index.html">Davis’s inequality</a>, it follows the current value, the square function and the running maximum. For the two-sided bound \(\lambda\, P(S(f) \ge \lambda) \le C \sup_n E|f_n|\), Cox found the best constant \(C = \sqrt e\).</p>
+<p>Notation: \(f = (f_n)_{n \ge 0}\) is a real-valued martingale with differences \(df_0 = f_0\) and \(df_n = f_n - f_{n-1}\), and
+\[ S_n(f) = \Big( \sum_{k=0}^{n} |df_k|^2 \Big)^{1/2}, \qquad f_n^* = \max_{0 \le k \le n} f_k. \]
+The square function \(S(f)\) and the one-sided maximal function \(f^* = \sup_{n \ge 0} f_n\) are their limits as \(n \to \infty\); unlike the maximal function in Davis’s inequality, \(f^*\) has no absolute value. Finally, \(a \vee b = \max\{a, b\}\), and \(\mathbf 1_{\{y \ge 1\}}\) is 1 if \(y \ge 1\) and 0 otherwise.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is defined for \(x \le z\), \(y \ge 0\) and \(z \ge 0\) by
+\[ U(x, y, z) = 1 - ez \]
+where \((x - z)^2 + y^2 \ge 1\), and
+\[ U(x, y, z) = 1 - \sqrt{1 - y^2}\, \exp\Big( -\frac{x - z}{\sqrt{1 - y^2}} \Big) - ex \]
+where \((x - z)^2 + y^2 &lt; 1\). For \(x &gt; z\) it is extended by
+\[ U(x, y, z) = U(x, y, x \vee z), \]
+which then holds everywhere. The variables \(x\), \(y\) and \(z\) stand for the current value \(f_n\), the square function \(S_n(f)\) and the running maximum \(f_n^*\). On the circle \((x - z)^2 + y^2 = 1\), where \(x = z - \sqrt{1 - y^2}\), the exponential equals \(e\) and both formulas give \(1 - ez\), so \(U\) is continuous. Inside the circle, with \(u = (z - x)/\sqrt{1 - y^2}\), which lies in \([0, 1)\), \(U(x, y, z)\) equals
+\[ 1 - ez - \sqrt{1 - y^2}\, \big( e^u - eu \big), \]
+and \(e^u &gt; eu\) for \(u &lt; 1\), so \(U &lt; 1 - ez\) inside the circle.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(x \le z\) and \(y \ge 0\), let
+\[ A(x, y, z) = \exp\Big( -\frac{x - z}{\sqrt{1 - y^2}} \Big) - e \]
+where \((x - z)^2 + y^2 &lt; 1\), and \(A(x, y, z) = 0\) where \((x - z)^2 + y^2 \ge 1\). Wherever \(U\) is differentiable in \(x\), \(A\) is its derivative in \(x\), and \(1 - e \le A \le 0\). For \(x \le z\), \(y \ge 0\) and every \(d \in \mathbb R\),
+\[ U\big( x + d,\ \sqrt{y^2 + d^2},\ z \big) \ \le\ U(x, y, z) + A(x, y, z)\, d. \]
+Here \(x + d\) is the next value of the martingale and \(\sqrt{y^2 + d^2}\) the next value of its square function. If \(x + d &gt; z\), the running maximum is updated through the extension, which replaces \(z\) by \(x + d\). Hence, for every integrable random variable \(d\) with \(E\, d = 0\),
+\[ E\, U\big( x + d,\ \sqrt{y^2 + d^2},\ z \big) \ \le\ U(x, y, z). \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{ (x, y, z) : x \le z,\ y \ge 0,\ z \ge 0 \}. \]
+<p>The extension \(U(x, y, z) = U(x, y, x \vee z)\) defines \(U\) on \(\mathbb R \times [0, \infty) \times [0, \infty)\). If \(f_0 \ge 0\), the point \(\big( f_n, S_n(f), f_n^* \big)\) lies in \(\Omega\) for every \(n\), since \(f_n \le f_n^*\) and \(f_n^* \ge f_0 \ge 0\). The condition \(z \ge 0\) plays no role in the formulas: if \(x\) and \(z\) are both increased by the same number \(c\), then \(U\) decreases by \(ec\) and \(A\) does not change.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all \(x \in \mathbb R\) and \(y, z \ge 0\),
+\[ \mathbf 1_{\{y \ge 1\}} - e\, (x \vee z) \ \le\ U(x, y, z) \ \le\ 1 - e\, (x \vee z). \]
+The left inequality is the obstacle condition: at the point \(\big( f_n, S_n(f), f_n^* \big)\) it says that \(U\) is at least \(\mathbf 1_{\{S_n(f) \ge 1\}} - e f_n^*\). Where \(x \le z\), \(U\) meets the obstacle exactly where \(y \ge 1\) and at the points where \(x = z\) and \(y = 0\), and it equals the upper bound exactly where \((x - z)^2 + y^2 \ge 1\). At the origin,
+\[ U(0, 0, 0) = 0, \qquad A(0, 0, 0) = 1 - e. \]
+If \(f_0 \ge 0\), the starting point is \(\big( f_0, S_0(f), f_0^* \big) = (f_0, f_0, f_0)\), and the main inequality with \(x = y = z = 0\) and \(d = f_0\) gives \(U(f_0, f_0, f_0) \le (1 - e) f_0 \le 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(f\) be a real-valued martingale with \(f_0 \ge 0\) almost surely. Then
+\[ \lambda\, P\big( S(f) \ge \lambda \big) \ \le\ e\, E f^* \]
+for every \(\lambda &gt; 0\), where \(f^* = \sup_{n \ge 0} f_n\), and the constant \(e\) is best possible. The condition \(f_0 \ge 0\) cannot be dropped, even with \(|E f^*|\) on the right-hand side: for every \(x &lt; 0\) there is a nonpositive martingale with \(f_0 = x\), \(f^* = 0\) almost surely and \(P(S(f) \ge 1) &gt; 0\).</p>
+</div>
+<p>The existence of \(U\) implies the inequality. More precisely, if \(E f^* &lt; \infty\), the main inequality with \(x = f_n\), \(y = S_n(f)\), \(z = f_n^*\) and \(d = df_{n+1}\), together with \(U(x, y, z) = U(x, y, x \vee z)\), shows that \(U\big( f_n, S_n(f), f_n^* \big)\) is a supermartingale. By the obstacle and boundary conditions,
+\[ P\big( S_n(f) \ge 1 \big) - e\, E f_n^* \ \le\ E\, U\big( f_n, S_n(f), f_n^* \big) \ \le\ E\, U\big( f_0, S_0(f), f_0^* \big) \ \le\ U(0, 0, 0) = 0. \]
+This is the inequality for \(\lambda = 1\) and the martingale stopped at time \(n\). Applied to \(f/\lambda\), with a limiting argument as \(n \to \infty\), it gives the theorem.</p>
+<p>For the sharpness, fix a positive integer \(N\). Let \(\xi_1, \dots, \xi_N\) be independent with \(P(\xi_i = -1/N) = N/(N + 1)\) and \(P(\xi_i = 1) = 1/(N + 1)\), let \(\xi_{N+1}\) be independent of them and equal to \(1\) or \(-1\) with probability \(1/2\) each, let \(\tau = \min\{n : |\xi_n| = 1\}\), and let \(f_0 = 0\) and \(f_n = \xi_1 + \dots + \xi_{\tau \wedge n}\) for \(1 \le n \le N + 1\). The martingale moves down in steps of \(1/N\) until its first jump of size 1, so \(S(f) \ge 1\) almost surely, while
+\[ E f^* = \Big( \frac{N}{N + 1} \Big)^N, \]
+which tends to \(1/e\). So the ratio of \(P(S(f) \ge 1) = 1\) to \(E f^*\) is \((1 + 1/N)^N\), which tends to \(e\), and the supremum of \(P(S(f) \ge 1) - e\, E f^*\) over the martingales with \(f_0 = 0\) is \(U(0, 0, 0) = 0\).</p>
+<p class="zoo-note">Without the condition \(f_0 \ge 0\) and with \(\sup_n E|f_n|\) on the right-hand side, the best constant is \(\sqrt e = 1.6487\ldots\): Cox proved that \(\lambda\, P(S(f) \ge \lambda) \le \sqrt e\, \sup_n E|f_n|\) for real-valued martingales, and that for martingales \(f_0, \dots, f_{n-1}\), that is, with \(n\) differences, the best constant is \(\big( n/(n - 1) \big)^{(n-1)/2}\), which increases to \(\sqrt e\). For \(n = 3\) it is \(3/2\), attained by a martingale with \(S(f) = 1\) and \(E|f_2| = 2/3\). Cox’s proof goes by induction on \(n\), with methods from the theory of moments; Osękowski’s one-sided inequality is proved with a single explicit function.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://www.mimuw.edu.pl/~ados/publications/papers/square_one.pdf">A weak-type inequality for the martingale square function</a>, <a href="https://doi.org/10.1016/j.spl.2014.08.019">Statist. Probab. Lett. 95 (2014), 139–143</a>. <span class="zoo-what">Numbered as in the preprint at the link. Theorem 1.1: the inequality (2), the best constant \(e\), and the remark after it that the condition \(f_0 \ge 0\) cannot be dropped. Section 2: the function \(U\), its extension (3) and its continuity; Lemma 2.1: the majorizations (4); the function \(A\), which coincides with \(U_x\) where the derivative exists; Lemma 2.2: the main inequality (5); the proof of (2) through the supermartingale \(U(f_n, S_n(f), f_n^*)\) and the bound \(U(f_0, S_0(f), f_0^*) \le U(0, 0, 0) = 0\). Section 3: the extremal martingales and the value \(E f^* = (N/(N + 1))^N\).</span></li>
+<li>D. C. Cox, <a href="https://doi.org/10.1090/S0002-9939-1982-0656117-9">The best constant in Burkholder’s weak-L<sup>1</sup> inequality for the martingale square function</a>, Proc. Amer. Math. Soc. 85 (1982), 427–433. <span class="zoo-what">Introduction: the inequality (1) with the best constant \(C = e^{1/2}\), and the sharp inequality (2) for martingales with \(n\) differences, proved by induction with methods from the theory of moments; Example 2.1: the extremal martingale for \(n = 3\), with \(S = 1\) and \(E|f_2| = 2/3\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
