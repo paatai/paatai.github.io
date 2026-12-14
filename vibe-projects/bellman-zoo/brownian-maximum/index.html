@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The expected maximum of a stopped Brownian motion — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The expected maximum of a stopped Brownian motion</h1>
+<p class="zoo-tag">Entry 26</p>
+<p>For a Brownian motion \(B\) started at 0 and a stopping time \(\tau\) with \(E\tau &lt; \infty\), Doob’s maximal inequality and Wald’s identity \(E B_\tau^2 = E\tau\) give \(E \max_{t \le \tau} |B_t| \le 2\sqrt{E\tau}\). Dubins and Schwarz found the best constant, \(\sqrt2\), and the best constant 1 in \(E \max_{t \le \tau} B_t \le \sqrt{E\tau}\). Dubins, Shepp and Shiryaev derived both inequalities from an optimal stopping problem: stop the process so as to maximize the expected value of its running maximum at the time of stopping, minus \(c\) times the expected time spent. The value of this problem, the Bellman function below, is an explicit function of the current value of the process and of its running maximum, quadratic in the first variable. It solves a free-boundary problem with smooth fit, and the optimal rule stops as soon as the process has fallen \(1/(2c)\) below its maximum.</p>
+<p>Notation: \(B = (B_t)_{t \ge 0}\) is a standard Brownian motion with \(B_0 = 0\), and \(\tau\) always denotes a stopping time of \(B\). \(c &gt; 0\) is a constant, the cost of observation per unit of time, and \(u \vee v = \max\{u, v\}\). For a starting point \((x, s)\) with \(0 \le x \le s\), the process
+\[ X_t = |x + B_t| \]
+is a Brownian motion started at \(x\) and reflected at 0, and
+\[ S_t = s \vee \max_{0 \le r \le t} X_r \]
+is its running maximum, started at \(s\). While \(X_t &lt; S_t\), the maximum \(S_t\) does not change; it grows only when \(X_t = S_t\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(0 \le x \le s\),
+\[ \mathbf B(x, s) = \sup_\tau\, E\big[ S_\tau - c\,\tau \big], \]
+the supremum over all stopping times \(\tau\) with \(E\tau &lt; \infty\). If \(0 \le x \le s \le 1/(2c)\), then
+\[ \mathbf B(x, s) = c\,x^2 + \frac{1}{2c}; \]
+if \(s \ge 1/(2c)\) and \(s - 1/(2c) \le x \le s\), then
+\[ \mathbf B(x, s) = c\,(x - s)^2 + x + \frac{1}{4c} = s + c\,\Big(x - s + \frac{1}{2c}\Big)^2; \]
+and if \(s \ge 1/(2c)\) and \(0 \le x \le s - 1/(2c)\), then \(\mathbf B(x, s) = s\). The supremum is attained at
+\[ \tau_* = \inf\Big\{ t \ge 0 \,:\, S_t - X_t \ge \frac{1}{2c} \Big\}, \]
+the first time at which the process has fallen \(1/(2c)\) below its running maximum. At the origin, \(\mathbf B(0, 0) = 1/(2c)\), \(E\tau_* = 1/(2c^2)\) and \(E S_{\tau_*} = 1/c\).</p>
+<p>For the Brownian motion itself, without reflection, let \(x \le s\) be real numbers, \(X_t = x + B_t\) and \(S_t = s \vee \max_{0 \le r \le t} X_r\), and let
+\[ \mathbf W(x, s) = \sup_\tau\, E\big[ S_\tau - c\,\tau \big], \]
+the supremum over the same stopping times. If \(s - 1/(2c) \le x \le s\), then
+\[ \mathbf W(x, s) = c\,(x - s)^2 + x + \frac{1}{4c}, \]
+and if \(x \le s - 1/(2c)\), then \(\mathbf W(x, s) = s\). The supremum is attained at the stopping time given by the same formula \(\tau_*\). At the origin, \(\mathbf W(0, 0) = 1/(4c)\), \(E\tau_* = 1/(4c^2)\) and \(E S_{\tau_*} = 1/(2c)\). Thus \(\mathbf W = \mathbf B\) where \(s \ge 1/(2c)\) and \(0 \le x \le s\): from such a point the process stays nonnegative up to the time \(\tau_*\), and the reflection at 0 plays no role.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For every \(s\), the function \(\mathbf B(\cdot, s)\) is continuously differentiable on \([0, s]\) and twice differentiable except at \(x = s - 1/(2c)\), and
+\[ \frac12\, \frac{\partial^2 \mathbf B}{\partial x^2} \ \le\ c, \]
+with equality where \(s - x &lt; 1/(2c)\), while \(\partial^2 \mathbf B/\partial x^2 = 0\) where \(s - x &gt; 1/(2c)\). Here \(\frac12\, \partial^2/\partial x^2\) is the generator of \(X\); it acts on the first variable only, because \(S\) does not change while \(X_t &lt; S_t\). By Itô’s formula, the main inequality and the conditions on the diagonal and at \(x = 0\) in Section 4 make \(\mathbf B(X_t, S_t) - ct\) a local supermartingale, and this process stopped at \(\tau_*\) is a local martingale. The same holds for \(\mathbf W\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ (x, s) \,:\, 0 \le x \le s \big\} \]
+<p>is the domain of \(\mathbf B\), and \(\{(x, s) : x \le s\}\) is that of \(\mathbf W\); the pair \((X_t, S_t)\) never leaves it. The line \(s - x = 1/(2c)\) divides \(\Omega\) into the continuation region, where \(s - x &lt; 1/(2c)\) and \(\mathbf B &gt; s\), and the stopping region, where \(s - x \ge 1/(2c)\) and \(\mathbf B = s\). The continuation region consists of the triangle \(0 \le x \le s &lt; 1/(2c)\), where the first formula for \(\mathbf B\) holds, and the strip where \(s \ge 1/(2c)\) and \(s - 1/(2c) &lt; x \le s\), where the second holds.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(\mathbf B(x, s) \ge s\) on \(\Omega\): stopping at once, at \(\tau = 0\), gives \(S_0 = s\). Equality holds exactly on the stopping region; in the strip, \(\mathbf B(x, s) - s = c\,\big(x - s + 1/(2c)\big)^2\). On the free boundary \(x = s - 1/(2c)\), \(s \ge 1/(2c)\), which separates the stopping region from the strip,
+\[ \mathbf B(x, s) = s, \qquad \frac{\partial \mathbf B}{\partial x}(x, s) = 0, \]
+the conditions of instantaneous stopping and of smooth fit. On the diagonal and on the side \(x = 0\),
+\[ \frac{\partial \mathbf B}{\partial s}(s, s) = 0, \qquad \frac{\partial \mathbf B}{\partial x}(0, s) = 0. \]
+The first is the condition of normal reflection on the diagonal, where \(S\) grows; the second comes from the reflection of \(X\) at 0. The two formulas for \(\mathbf B\) agree on the segment where \(s = 1/(2c)\). \(\mathbf W\) satisfies the same conditions, except the one at \(x = 0\).</p>
+<p class="zoo-note">These conditions determine \(\mathbf B\) in the strip. For a fixed \(s\), the solutions of \(\frac12\, \partial^2 V/\partial x^2 = c\) are the functions \(c\,x^2 + a(s)\,x + b(s)\). If the free boundary is \(x = g(s)\), instantaneous stopping and smooth fit give \(V(x, s) = s + c\,\big(x - g(s)\big)^2\), and then normal reflection on the diagonal gives the differential equation
+\[ 2c\, g'(s)\, \big(s - g(s)\big) = 1. \]
+Its solutions are given by \(s = g + 1/(2c) + K e^{2cg}\), with a constant \(K\). Dubins, Shepp and Shiryaev choose \(K = 0\), the only solution with \(g(s)/s \to 1\) as \(s \to \infty\), which gives \(g(s) = s - 1/(2c)\). It is also the largest solution that stays below the diagonal, the stopping boundary chosen by Peskir’s maximality principle.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dubins–Schwarz; Dubins–Shepp–Shiryaev). Let \(\tau\) be a stopping time with \(E\tau &lt; \infty\). Then
+\[ E \max_{0 \le t \le \tau} |B_t| \ \le\ \sqrt{2\,E\tau} \]
+and
+\[ E \max_{0 \le t \le \tau} B_t \ \le\ \sqrt{E\tau}. \]
+Both constants are best possible. For \(T &gt; 0\), equality holds in the first inequality when \(\tau\) is the first time \(t\) at which \(\max_{r \le t} |B_r| - |B_t| = \sqrt{T/2}\), and in the second when \(\tau\) is the first time \(t\) at which \(\max_{r \le t} B_r - B_t = \sqrt T\); in both cases \(E\tau = T\). In linear form, for every \(c &gt; 0\),
+\[ E \max_{0 \le t \le \tau} |B_t| - c\,E\tau \ \le\ \frac{1}{2c}, \qquad E \max_{0 \le t \le \tau} B_t - c\,E\tau \ \le\ \frac{1}{4c}, \]
+with equality when \(\tau\) is the first time at which the corresponding gap reaches \(1/(2c)\). As \(\tau\) runs over all stopping times with \(E\tau &lt; \infty\), randomized ones included, the points \(\big(E\tau,\, E \max_{t \le \tau} |B_t|\big)\) fill the set of the points \((x, y)\) with \(x &gt; 0\) and \(0 &lt; y \le \sqrt{2x}\), together with the origin.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, let \(V\) be a function on \(\Omega\) that is as smooth as \(\mathbf B\), has a bounded derivative \(\partial V/\partial x\), and satisfies the main inequality, the conditions on the diagonal and at \(x = 0\), and \(V(x, s) \ge s\). Then, for every starting point \((x, s) \in \Omega\) and every stopping time \(\tau\) with \(E\tau &lt; \infty\),
+\[ E\big[ S_\tau - c\,\tau \big] \ \le\ V(x, s) \]
+(Dubins–Shepp–Shiryaev, Section 4; Peskir, (3.35)–(3.37)). \(\mathbf B\) is such a function, with \(|\partial \mathbf B/\partial x| \le 1\). At \((x, s) = (0, 0)\), where \(S_\tau = \max_{t \le \tau} |B_t|\), this is the first linear inequality, and the choice \(c = (2E\tau)^{-1/2}\) turns it into \(E \max_{t \le \tau} |B_t| \le \sqrt{2E\tau}\). In the same way \(\mathbf W\) gives the second linear inequality, and \(c = (4E\tau)^{-1/2}\) gives \(E \max_{t \le \tau} B_t \le \sqrt{E\tau}\). Equality holds at \(\tau_*\), where \(\mathbf B(X_{\tau_*}, S_{\tau_*}) = S_{\tau_*}\) and \(\mathbf B(X_t, S_t) - ct\), stopped at \(\tau_*\), is a martingale; for \(c = 1/\sqrt{2T}\), Section 1 gives \(E\tau_* = T\) and \(E S_{\tau_*} = \sqrt{2T}\).</p>
+<p class="zoo-note">Dubins and Schwarz state their results for martingales. Over all martingales with mean 0 and variance \(v\), the largest expected supremum is \(\sqrt v\); it is attained by a Brownian motion stopped at the first time the gap between its maximum and its current value reaches \(\sqrt v\). For a nonnegative submartingale with a last term, the expected supremum is at most \(\sqrt2\) times the \(L^2\) norm of the last term, and \(\sqrt2\) is attained, where Doob’s inequality gives 2. They also show that the stopping times with a constant gap solve the linear problems, with the gap \(1/(2c)\).</p>
+<p class="zoo-note">Dubins, Shepp and Shiryaev solve the same problem for a Bessel process \(X\) of any dimension \(\alpha\) in place of \(|x + B_t|\), which is the case \(\alpha = 1\); for an integer \(\alpha = d \ge 2\), \(X\) is the norm of a \(d\)-dimensional Brownian motion. For \(\alpha \ne 1\) the stopping boundary \(g_*\) solves a nonlinear differential equation, apparently without a closed-form solution in general, and the Bellman function is given in terms of \(g_*\). For \(X\) started at 0 and \(\alpha &gt; 0\), they obtain \(E \max_{t \le \tau} X_t \le \sqrt{4 s_1(\alpha)\, E\tau}\), where \(s_1(\alpha)\) is the point at which \(g_*\), computed for \(c = 1\), vanishes, and \(\sqrt{4 s_1(\alpha)} \sim \sqrt\alpha\) as \(\alpha \to \infty\). For \(\alpha = 1\), \(s_1 = 1/2\), and this is the first inequality of the theorem.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. E. Dubins, L. A. Shepp and A. N. Shiryaev, <a href="https://www.mathnet.ru/eng/tvp3941">Optimal stopping rules and maximal inequalities for Bessel processes</a>, Teor. Veroyatnost. i Primenen. 38 (1993), no. 2, 288–330 (in Russian); <a href="https://doi.org/10.1137/1138024">Theory Probab. Appl. 38 (1993), 226–261</a>. <span class="zoo-what">(1.3) and (1.4): the problem; Theorem 1 and its case \(\alpha = 1\), (1.10) and (1.11): the equation \(2cg' = 1/(s - g)\), its solutions, the boundary \(g_*(s) = s - 1/(2c)\) and the rule \(\tau_*\); (3.16)–(3.18) and (4.15): instantaneous stopping, smooth fit and normal reflection on the diagonal; Section 4: the case \(\alpha = 1\), \(X_t = |x + B_t|\), solved with a drift \(\mu &lt; c\), here \(\mu = 0\): Theorem 3, the upper bound proved by Itô’s formula from \(LV \le c\) and the conditions on the diagonal and at 0, (4.29)–(4.33), and \(E\tau_* = 1/(2c^2)\), (4.36); Theorem 4: Brownian motion on the line; (4.41) and (4.42): the formulas for \(\mathbf B\) and \(\mathbf W\), called \(V_0\) and \(W_0\) there; (4.43)–(4.46): the values at the origin, the expected optimal times and the two suprema. Section 6: Theorem 5 for Bessel processes, the inequality (6.11) for \(\alpha = 1\), its sharpness and the set (6.12), and the one-sided inequalities (6.13)–(6.15); both inequalities are credited to Dubins and Schwarz.</span></li>
+<li>L. E. Dubins and G. Schwarz, <a href="https://www.numdam.org/item/AST_1988__157-158__129_0/">A sharp inequality for sub-martingales and stopping-times</a>, Astérisque 157–158 (1988), 129–145. <span class="zoo-what">Section 0: the constant \(\sqrt2\) in place of Doob’s 2 for submartingales; Section 1: the bound \(\sqrt v\) for martingales with mean 0 and variance \(v\), attained by Brownian motion stopped when the gap between its maximum and its current value reaches \(\sqrt v\), the set of attainable pairs, and the constant gap \(1/(2c)\) in the linear problem; Section 4: the set of pairs \((E T, E\max_{t \le T}|B_t|)\), the bound \(\sqrt{2v}\), attained with the gap \(\sqrt{2v}/2\), and the linear problem for \(|B|\), with gap and value \(1/(2c)\); Section 5: the bound for nonnegative submartingales.</span></li>
+<li>G. Peskir, <a href="https://doi.org/10.1214/aop/1022855875">Optimal stopping of the maximum process: the maximality principle</a>, Ann. Probab. 26 (1998), 1614–1640. <span class="zoo-what">(2.4): the problem \(\sup_\tau E\big(S_\tau - \int_0^\tau c(X_t)\,dt\big)\) for a diffusion \(X\) and a cost function \(c\); (3.8)–(3.11): the equation in the continuation region, normal reflection, instantaneous stopping and smooth fit; (3.21): the equation for the boundary; Theorem 3.1: the maximality principle, the formula (3.30), the optimal time (3.31) and the local supermartingale (3.35)–(3.37); Figure 1: for Brownian motion and \(c \equiv 1/2\) the maximal solution is linear; Corollary 3.2, (3.55)–(3.57): diffusions reflected at 0, which for Brownian motion, with scale function \(x\), speed measure \(2\,dx\) and a constant cost, give \(\mathbf B\); Example 4.1: the sharp inequalities (4.6) for \(E\max_{t \le \tau}|B_t|^p\), and the history of \(\gamma^*_{1,1} = \sqrt2\): Jacka and Gilat found \(\gamma^*_{1,q}\) for all \(q &gt; 0\), and \(\sqrt2\) was obtained independently by Dubins and Schwarz and later again by Dubins, Shepp and Shiryaev.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
