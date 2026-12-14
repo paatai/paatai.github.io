@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The norm of the Riesz projection — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The norm of the Riesz projection</h1>
+<p class="zoo-tag">Entry 28</p>
+<p>The Riesz projection \(P_+\) keeps the Fourier coefficients of a function on the unit circle with index \(k \ge 0\) and removes the others. Hollenbeck and Verbitsky proved that its norm on \(L^p\) is \(1/\sin(\pi/p)\) for \(1 &lt; p &lt; \infty\), as Gohberg and Krupnik had conjectured in 1968. For \(1 &lt; p \le 2\) they proved a stronger inequality, for \(\max(|P_+f|, |P_-f|)\), with an explicit plurisubharmonic function of two complex variables, \(b_p\, \mathrm{Re}\,[(wz)^{p/2}]\), which lies below \(a_p |w + \bar z|^p - \max(|w|^p, |z|^p)\). The case \(p &gt; 2\) follows by duality. For real-valued functions of mean zero the best constant is smaller; it comes from the superharmonic functions of one variable in <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a>.</p>
+<p>Notation: \(\mathbb T = \{\zeta \in \mathbb C : |\zeta| = 1\}\) is the unit circle with normalized arc length \(m\), and \(\|f\|_p^p = \int_{\mathbb T} |f|^p\, dm\). A complex-valued function \(f \in L^p(\mathbb T)\) has Fourier coefficients \(\hat f(k)\), \(k \in \mathbb Z\), and
+\[ P_+ f(\zeta) = \sum_{k \ge 0} \hat f(k)\, \zeta^k, \qquad P_- f(\zeta) = \sum_{k &lt; 0} \hat f(k)\, \zeta^k, \]
+so that \(P_- = I - P_+\). In sections 1–4, \(1 &lt; p \le 2\), and
+\[ a_p = \frac{1}{\sin^p(\pi/p)}, \qquad b_p = \frac{2\, |\cos(\pi/p)|^{1 - p/2}}{\sin(\pi/p)}, \]
+with \(b_2 = 2\). Powers are principal branches: \(\zeta^{p/2} = r^{p/2} e^{ipt/2}\) for \(\zeta = re^{it}\) with \(-\pi &lt; t \le \pi\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \((w, z) \in \mathbb C^2\), let
+\[ B(w, z) = b_p\, \mathrm{Re}\,\big[ (wz)^{p/2} \big]. \]
+With \(w = \rho e^{i\theta}\) and \(z = re^{it}\), where \(-\pi &lt; \theta \le \pi\) and \(-\pi &lt; t \le \pi\),
+\[ B(w, z) = b_p\, (\rho r)^{p/2} \cos\big( p(t + \theta)/2 \big) \]
+if \(|t + \theta| \le \pi\); if \(t + \theta &gt; \pi\), then \(t + \theta\) is replaced by \(t + \theta - 2\pi\), and if \(t + \theta &lt; -\pi\), by \(t + \theta + 2\pi\). The variables stand for the values of \(P_\pm f\) at a point \(\zeta\) of \(\mathbb T\): \(w = P_+f(\zeta)\) and \(\bar z = P_-f(\zeta)\), so that \(w + \bar z = f(\zeta)\). Thus \(B(w, z) = b_p\, \varphi(wz)\), where
+\[ \varphi(\zeta) = \mathrm{Re}\, \zeta^{p/2} = r^{p/2} \cos(pt/2) \]
+for \(\zeta = re^{it}\) with \(|t| \le \pi\). The function \(B\) is continuous and symmetric in \(w\) and \(z\), it vanishes where \(w = 0\) or \(z = 0\), and \(B(\lambda w, \bar\lambda z) = |\lambda|^p B(w, z)\) for every \(\lambda \in \mathbb C\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(B\) is plurisubharmonic on \(\mathbb C^2\): its restriction to every complex line is subharmonic, so that
+\[ B(w, z) \ \le\ \frac{1}{2\pi} \int_0^{2\pi} B\big( w + e^{is} u,\ z + e^{is} v \big)\, ds \]
+for all \((w, z)\) and \((u, v)\) in \(\mathbb C^2\). Here \(B = b_p\, \varphi(wz)\), where \(wz\) is holomorphic and \(\varphi\) is subharmonic on \(\mathbb C\). The function \(\varphi\) is harmonic off the half-line \((-\infty, 0]\), and in the left half-plane it is the larger of the two branches of \(\mathrm{Re}\, \zeta^{p/2}\) that are harmonic there. Its mean over the circle \(|\zeta| = r\) is \(\frac{2\sin(p\pi/2)}{p\pi}\, r^{p/2} \ge 0 = \varphi(0)\). Where \(wz\) is not in \((-\infty, 0]\), \(B\) is the real part of the holomorphic function \(b_p (wz)^{p/2}\), so it is pluriharmonic there. Consequently, for analytic polynomials \(w(\zeta)\) and \(z(\zeta)\),
+\[ \int_{\mathbb T} B\big( w(\zeta), z(\zeta) \big)\, dm(\zeta) \ \ge\ B\big( w(0), z(0) \big). \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>All of \(\mathbb C^2\): the values \(P_+f(\zeta)\) and \(P_-f(\zeta)\) can be any two complex numbers. If \(f\) is a trigonometric polynomial, then the functions \(w = P_+f\) and \(z\), with \(\bar z = P_-f\), are, on \(\mathbb T\), analytic polynomials in \(\zeta\), and their values at \(\zeta = 0\) are \(w(0) = \hat f(0)\) and \(z(0) = 0\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all \((w, z) \in \mathbb C^2\),
+\[ \max\big( |w|^p, |z|^p \big) \ \le\ a_p\, |w + \bar z|^p - B(w, z), \]
+so \(B\) is a minorant of \(a_p |w + \bar z|^p - \max(|w|^p, |z|^p)\), and the constants \(a_p\) and \(b_p\) are sharp. Both sides are symmetric in \(w\) and \(z\), so the inequality amounts to \(|w|^p \le a_p |w + \bar z|^p - B(w, z)\). Both sides of this are multiplied by \(|\lambda|^p\) under \((w, z) \mapsto (\lambda w, \bar\lambda z)\), and with \(\lambda = 1/w\) and \(\zeta = z/\bar w\) it becomes
+\[ 1 \ \le\ a_p\, |1 + \zeta|^p - b_p\, \varphi(\zeta), \]
+which holds for every \(\zeta \in \mathbb C\) and is strict unless \(\zeta = -\cos(\pi/p)\, e^{\pm i\pi/p}\). Hence, away from the origin, equality holds exactly where \(z = c\, \bar w\) or \(w = c\, \bar z\), with \(c = -\cos(\pi/p)\, e^{i\pi/p}\) or \(c = -\cos(\pi/p)\, e^{-i\pi/p}\). At these points \(B = 0\) and \(|w + \bar z| = \sin(\pi/p) \max(|w|, |z|)\), and since \(|c| &lt; 1\), they lie off the diagonal \(w = z\). For \(p = 2\), \(c = 0\), and the inequality reads \(\max(|w|^2, |z|^2) \le |w|^2 + |z|^2\). The boundary condition is
+\[ B(w, 0) = 0 \]
+for every \(w \in \mathbb C\); the starting point \(\big( w(0), z(0) \big) = \big( \hat f(0), 0 \big)\) lies on this line.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Hollenbeck–Verbitsky). Let \(1 &lt; p \le 2\). For every complex-valued \(f \in L^p(\mathbb T)\),
+\[ \big\| \max\big( |P_+ f|, |P_- f| \big) \big\|_p \ \le\ \frac{1}{\sin(\pi/p)}\, \|f\|_p. \]
+For \(1 &lt; p &lt; \infty\), the norms of \(P_+\) and \(P_-\) on \(L^p(\mathbb T)\) are
+\[ \|P_+\|_p = \|P_-\|_p = \frac{1}{\sin(\pi/p)}. \]</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(f\) be a trigonometric polynomial, and let \(w = P_+f\) and \(\bar z = P_-f\), so that \(w + \bar z = f\) on \(\mathbb T\). The obstacle condition at every point of \(\mathbb T\) gives
+\[ \int_{\mathbb T} \max\big( |P_+f|^p, |P_-f|^p \big)\, dm \ \le\ a_p \int_{\mathbb T} |f|^p\, dm - \int_{\mathbb T} B(w, z)\, dm, \]
+and by the main inequality and the boundary condition the last integral is at least \(B\big( \hat f(0), 0 \big) = 0\). This is the inequality for trigonometric polynomials, which are dense in \(L^p(\mathbb T)\). For \(p &gt; 2\), the bound for \(\|P_\pm\|_p\) follows by duality, since \(\sin(\pi/p)\) does not change when \(p\) is replaced by \(p/(p - 1)\). The lower bound \(\|P_\pm\|_p \ge 1/\sin(\pi/p)\) is due to Gohberg and Krupnik, who proved it for the essential norm, the distance from \(P_\pm\) to the compact operators, with the Fredholm theory of Toeplitz operators with piecewise continuous symbols.</p>
+<p>Hollenbeck and Verbitsky also show directly that the constant cannot be smaller. For \(0 &lt; \gamma &lt; \pi/(2p)\), let
+\[ g_\gamma(\zeta) = \Big( \frac{1 + \zeta}{1 - \zeta} \Big)^{2\gamma/\pi}, \qquad f_\gamma = \sin^2\gamma\; \mathrm{Re}\, g_\gamma + i\cos^2\gamma\; \mathrm{Im}\, g_\gamma. \]
+On \(\mathbb T\), \(|\mathrm{Im}\, g_\gamma| = \tan\gamma\; \mathrm{Re}\, g_\gamma\), and \(P_+ f_\gamma = (g_\gamma - \cos 2\gamma)/2\). As \(\gamma\) increases to \(\pi/(2p)\), \(\|g_\gamma\|_p\) tends to infinity and \(\|P_+ f_\gamma\|_p / \|f_\gamma\|_p\) tends to \(1/\sin(\pi/p)\). With \(w = P_+ f_\gamma\) and \(\bar z = P_- f_\gamma\), the ratio \(z/\bar w\) tends to \(-\cos 2\gamma\, e^{\pm 2i\gamma}\) where \(|g_\gamma|\) tends to infinity, and these values tend to the equality points \(-\cos(\pi/p)\, e^{\pm i\pi/p}\) of section 4.</p>
+<p class="zoo-note">Hollenbeck and Verbitsky note that the equality points lie off the diagonal \(w = z\), and that this explains why the best constants for real-valued and complex-valued functions differ. For a real-valued \(f\) with \(\hat f(0) = 0\), \(P_- f\) is the complex conjugate of \(P_+ f\), so \(w = z = P_+ f\) and the point \((w, z)\) stays on the diagonal; here \(P_+ f = (f + i\tilde f)/2\), where \(\tilde f\) is the conjugate function. For these functions the best constant in \(\|P_+ f\|_p \le C\, \|f\|_p\) is \(1/(2\cos(\pi/2p))\) for \(p \le 2\) and \(1/(2\sin(\pi/2p))\) for \(p \ge 2\), by the theorem of Essén and Verbitsky in <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a>; for \(p = 2\) it is \(1/\sqrt 2\).</p>
+<p class="zoo-note">The constant \(1/\sin(\pi/p)\) is also the norm of the half-line Fourier multiplier on \(\mathbb R\) and of the half-space Fourier multipliers on \(\mathbb R^n\). For \(-1 &lt; \alpha &lt; p - 1\), the norm of \(P_\pm\) on \(L^p(\mathbb R, |x|^\alpha)\) is the larger of \(1/\sin(\pi/p)\) and \(1/\sin(\pi(1 + \alpha)/p)\). Later, Hollenbeck and Verbitsky proved the inequality for \(\max(|P_+f|, |P_-f|)\) for all \(1 &lt; p &lt; \infty\), with a different plurisubharmonic minorant for \(p &gt; 2\), and conjectured the best constants \(A_{p,s}\) in \(\|(|P_+f|^s + |P_-f|^s)^{1/s}\|_p \le A_{p,s}\, \|f\|_p\) for a range of \(s\). Melentijević found \(A_{p,s}\) for \(p \ge 2\) and all \(s &gt; 0\), which proves the conjecture for \(p \ge 2\). He also proved the conjectured value for \(1 &lt; p \le 4/3\) and \(s \le \sec^2(\pi/2p)\), and showed that this cutoff for \(s\) is sharp.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>B. Hollenbeck and I. E. Verbitsky, <a href="https://doi.org/10.1006/jfan.2000.3616">Best constants for the Riesz projection</a>, J. Funct. Anal. 175 (2000), 370–392. <span class="zoo-what">Introduction: the conjecture of Gohberg and Krupnik, their lower bound (1.5) for the essential norm, the best constant for real-valued \(f\), the inequality (1.12) with the constants (1.13), and the remark that its extremal points lie off the diagonal \(w = z\). Theorem 2.1: the inequality for \(\max(|P_+f|, |P_-f|)\), and its proof with \(w = P_+f\) and \(\bar z = P_-f\). Lemma 2.2: the inequality (2.1) and the piecewise formula for \(\mathrm{Re}\,[(wz)^{p/2}]\); Remark 2.3: its plurisubharmonicity. The reduction (2.3)–(2.4), and Lemma 2.4: the inequality (2.5) and its equality points. Corollary 2.5: the norms of \(P_\pm\); Remark 2.7: the functions \(f_\gamma\). Theorem 3.1 and Corollary 3.2: the line and \(\mathbb R^n\); Theorem 4.1: the power weights.</span></li>
+<li>B. Hollenbeck and I. E. Verbitsky, <a href="https://doi.org/10.1007/978-3-0346-0158-0_15">Best constant inequalities involving the analytic and co-analytic projection</a>, in Topics in Operator Theory, Vol. 1, Oper. Theory Adv. Appl. 202, Birkhäuser, Basel (2010), 285–295. <span class="zoo-what">According to its abstract: the inequality for \(\max(|P_+f|, |P_-f|)\) with the sharp constant \(\csc(\pi/p)\) for all \(1 &lt; p &lt; \infty\), from an explicit plurisubharmonic minorant of the difference of \(\csc^p(\pi/p)\, |w + \bar z|^p\) and \(\max(|w|, |z|)^p\), and the problem of the best constant for \((|P_+f|^s + |P_-f|^s)^{1/s}\). According to Melentijević: the minorant for \(p &gt; 2\) and the conjectured values of \(A_{p,s}\).</span></li>
+<li>P. Melentijević, <a href="https://arxiv.org/abs/2203.14364">Hollenbeck–Verbitsky conjecture on best constant inequalities for analytic and co-analytic projections</a>, <a href="https://doi.org/10.1007/s00208-023-02639-1">Math. Ann. 388 (2024), 4405–4448</a>. <span class="zoo-what">Numbered as in the arXiv version. Abstract and Introduction: the inequality (3) of Hollenbeck and Verbitsky, with the letters \(w\) and \(z\) exchanged, so that \(z = P_+f\) and \(\bar w = P_-f\); the formulas for \(P_\pm f_\gamma\), the conjecture (5)–(6), the best constants for \(p \ge 2\) and all \(s &gt; 0\), and the conjectured values for \(1 &lt; p \le 4/3\) and \(s \le \sec^2(\pi/2p)\), with this cutoff sharp.</span></li>
+<li>I. Gohberg and N. Krupnik, Norm of the Hilbert transformation in the L<sup>p</sup> space, Funktsional. Anal. i Prilozhen. 2 (1968), 91–92 (in Russian); English translation in <a href="https://doi.org/10.1007/BF01075955">Funct. Anal. Appl. 2 (1968), 180–181</a>. <span class="zoo-what">According to Hollenbeck and Verbitsky: the lower bound \(\|P_\pm\|_p \ge 1/\sin(\pi/p)\) and the conjecture that it is the norm.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
