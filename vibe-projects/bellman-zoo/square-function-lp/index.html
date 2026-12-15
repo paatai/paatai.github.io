@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Davis’s Lᵖ bound for the dyadic square function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Davis’s L<sup>p</sup> bound for the dyadic square function</h1>
+<p class="zoo-tag">Entry 33</p>
+<p>For \(p \ge 2\) the \(L^p\) norm of the dyadic square function of \(\varphi\) is at most \(1/c_p\) times the \(L^p\) norm of \(\varphi\): \(c_p\|S_J\varphi\|_p \le \|\varphi\|_p\). Davis found the best constant \(c_p\), the smallest positive zero of a confluent hypergeometric function, first for a Brownian motion \(W\) stopped at a time \(T\), with \(T^{1/2}\) in place of the square function, and then for the dyadic square function. In the Brownian case he used an explicit function of the position and the elapsed time, the exact Bellman function of that problem. Holmes and Volberg proved that the same function, with the time replaced by the square of the square function, is the exact Bellman function of the dyadic problem: the largest average of \(c_p^p\big(y^2 + (S_J\varphi)^2\big)^{p/2} - |\varphi|^p\) over the functions \(\varphi\) with a given average, for a parameter \(y \ge 0\).</p>
+<p>Notation: \(p \ge 2\). \(J\) is an interval, its dyadic subintervals are \(J\) and the intervals obtained from it by repeated halving, \(I_-\) and \(I_+\) are the left and right halves of \(I\), and \(\langle\varphi\rangle_I = |I|^{-1}\int_I \varphi\) is the average of \(\varphi\) over \(I\). A dyadic step function on \(J\) is a function that, for some \(n\), is constant on each dyadic subinterval of \(J\) of length \(2^{-n}|J|\). For \(\varphi \in L^1(J)\) and a dyadic subinterval \(I\) of \(J\),
+\[ \Delta_I\varphi = \tfrac12\big(\langle\varphi\rangle_{I_+} - \langle\varphi\rangle_{I_-}\big)\big(\mathbf 1_{I_+} - \mathbf 1_{I_-}\big), \]
+and the dyadic square function of \(\varphi\) is
+\[ S_J\varphi = \Big(\sum_I |\Delta_I\varphi|^2\Big)^{1/2}, \]
+the sum over all dyadic subintervals \(I\) of \(J\). Finally,
+\[ N_p(t) = {}_1F_1\Big({-\frac p2};\ \frac12;\ \frac{t^2}{2}\Big) = \sum_{m=0}^\infty \frac{(-2t^2)^m}{(2m)!}\,\frac p2\Big(\frac p2 - 1\Big)\cdots\Big(\frac p2 - m + 1\Big) = 1 - \frac p2\,t^2 + \frac p{12}\Big(\frac p2 - 1\Big)t^4 + \cdots \]
+is the confluent hypergeometric function, the even solution of the Hermite equation \(N'' - tN' + pN = 0\) with \(N(0) = 1\). Let \(c_p\) be its smallest positive zero, and
+\[ \kappa_p = -\frac{p\,c_p^{p-1}}{N_p'(c_p)}. \]
+Then \(0 &lt; c_p \le 1\), \(c_p\) decreases as \(p\) increases, \(N_p\) is decreasing and concave on \([0, c_p]\), and \(\kappa_p &gt; 0\). For even \(p\) the series terminates, \(N_p\) is a multiple of the Hermite polynomial \(He_p\), and \(c_p\) is the smallest positive zero of \(He_p\): \(N_2(t) = 1 - t^2\) and \(c_2 = 1\); \(N_4(t) = 1 - 2t^2 + t^4/3\), \(c_4 = (3 - \sqrt6)^{1/2} = 0.7419\ldots\) and \(\kappa_4 = \tfrac32\sqrt6 - 3 = 0.6742\ldots\). For \(p = 3\), \(c_3 = 0.8424\ldots\)</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(y &gt; 0\),
+\[ B(x, y) = \kappa_p\, y^p\, N_p\Big(\frac xy\Big) \]
+when \(|x| \le c_p y\), and
+\[ B(x, y) = c_p^p\, y^p - |x|^p \]
+when \(|x| \ge c_p y\); on the line \(y = 0\), \(B(x, 0) = -|x|^p\). Optimization representation:
+\[ B(x, y) = \sup\, \Big\langle c_p^p\big(y^2 + (S_J\varphi)^2\big)^{p/2} - |\varphi|^p \Big\rangle_J, \]
+the supremum over all dyadic step functions \(\varphi\) on \(J\) with \(\langle\varphi\rangle_J = x\); it does not depend on \(J\). The function \(B\) is even in \(x\) and homogeneous: \(B(tx, ty) = t^p B(x, y)\) for \(t &gt; 0\). So \(B(x, y) = y^p\,u_p(|x|/y)\) for \(y &gt; 0\), where \(u_p(t) = \kappa_p N_p(t)\) for \(0 \le t \le c_p\) and \(u_p(t) = c_p^p - t^p\) for \(t \ge c_p\). The function \(u_p\) is concave and continuously differentiable: the two pieces vanish at \(t = c_p\), and the choice of \(\kappa_p\) gives them the same slope \(-p\,c_p^{p-1}\) there. For every \(x\), the function \(t \mapsto B(x, \sqrt t)\) is convex on \([0, \infty)\). For \(p = 2\), \(B(x, y) = y^2 - x^2\); for \(p = 4\), \(B(x, y) = \big(\tfrac32\sqrt6 - 3\big)\big(y^4 - 2x^2y^2 + \tfrac13 x^4\big)\) when \(|x| \le c_4 y\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x, a \in \mathbb R\) and \(y \ge 0\),
+\[ 2B(x, y) \ \ge\ B\big(x - a, \sqrt{y^2 + a^2}\big) + B\big(x + a, \sqrt{y^2 + a^2}\big). \]
+Here \(x - a\) and \(x + a\) stand for the averages of \(\varphi\) over the two halves \(J_\mp\) of \(J\). Then \(|\Delta_J\varphi| = |a|\) on \(J\) and \((S_J\varphi)^2 = a^2 + (S_{J_\pm}\varphi)^2\) on \(J_\pm\), so each half carries the parameter \(\sqrt{y^2 + a^2}\) in place of \(y\).</p>
+<p>The infinitesimal form of the main inequality is
+\[ \frac{\partial^2 B}{\partial x^2} + \frac1y\,\frac{\partial B}{\partial y} \ \le\ 0. \]
+In the cone \(|x| &lt; c_p y\) it holds with equality, by the Hermite equation for \(N_p\). Where \(|x| &gt; c_p y\), the left-hand side is \(p\big(c_p^p\,y^{p-2} - (p - 1)|x|^{p-2}\big)\), which is negative for \(p &gt; 2\) and zero for \(p = 2\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y) : x \in \mathbb R,\ y \ge 0\}. \]
+<p>The variable \(x\) stands for \(\langle\varphi\rangle_J\), and \(y\) for the part of the square function that comes from intervals larger than \(J\). In the cone \(|x| &lt; c_p y\), \(B\) solves \(\partial^2 B/\partial x^2 + y^{-1}\,\partial B/\partial y = 0\); on the rest of \(\Omega\), it coincides with the obstacle below.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ B(x, y) \ \ge\ c_p^p\, y^p - |x|^p, \]
+with equality where \(|x| \ge c_p y\). The right-hand side is the average in section 1 for the constant function \(\varphi = x\). For \(p &gt; 2\) the inequality is strict in the cone \(|x| &lt; c_p y\); on its axis, \(B(0, y) = \kappa_p\,y^p\), while the obstacle is \(c_p^p\,y^p\). On the boundary line of \(\Omega\),
+\[ B(x, 0) = -|x|^p, \]
+and \(B\) vanishes on the two sides \(|x| = c_p y\) of the cone.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Davis; Holmes–Volberg). Let \(p \ge 2\), let \(J\) be an interval and \(y \ge 0\). For every dyadic step function \(\varphi\) on \(J\),
+\[ \Big\langle c_p^p\big(y^2 + (S_J\varphi)^2\big)^{p/2} - |\varphi|^p \Big\rangle_J \ \le\ B\big(\langle\varphi\rangle_J, y\big), \]
+and for any given \(\langle\varphi\rangle_J\) and \(y\) this bound is sharp. In particular,
+\[ c_p^p\,\big\langle (S_J\varphi)^p \big\rangle_J \ \le\ \big\langle |\varphi|^p \big\rangle_J - \big|\langle\varphi\rangle_J\big|^p. \]
+For every \(\varphi \in L^p(J)\),
+\[ c_p\,\|S_J\varphi\|_{L^p(J)} \ \le\ \|\varphi\|_{L^p(J)}, \]
+and the constant \(c_p\) is best possible.</p>
+</div>
+<p>The inequality is equivalent to the existence of such a \(B\). Precisely, for a constant \(c &gt; 0\), the bound \(c^p\langle (S_J\varphi)^p\rangle_J \le \langle|\varphi|^p\rangle_J - |\langle\varphi\rangle_J|^p\) holds for all dyadic step functions \(\varphi\) if and only if some finite function on \(\Omega\) satisfies the main inequality, is at least \(c^p y^p - |x|^p\), and equals \(-|x|^p\) on the line \(y = 0\) (Holmes–Volberg, Theorems 1.2 and 1.5). For \(c = c_p\) the least such function is \(B\) (Theorems 1.7 and 1.8); for \(c &gt; c_p\) there is none, since \(c_p\) is best possible. The second bound of the theorem is the first one for \(y = 0\), since \(B(x, 0) = -|x|^p\). The norm inequality for all \(\varphi \in L^p(J)\) and the sharpness of \(c_p\) are due to Davis (Holmes–Volberg, (1.3) and Section 1.4).</p>
+<p class="zoo-note">In the Brownian problem, \(y^2\) is the elapsed time. For a standard Brownian motion \(W\) started at 0, \(B(W(t), \sqrt t)\) is a supermartingale, by the infinitesimal form of the main inequality, and so \(c_p\|T^{1/2}\|_p \le \|W(T)\|_p\) for every stopping time \(T\) with \(\mathbb E\,T^{p/2} &lt; \infty\). The stopping times \(T_a = \inf\{t &gt; 0 : |W(t)| = a\sqrt{t + 1}\}\) show that \(c_p\) is best possible: \(\mathbb E\,T_a^{p/2} &lt; \infty\) for \(a &lt; c_p\), \(\mathbb E\,T_{c_p}^{p/2} = \infty\), and \(\mathbb E|W(T_a)|^p/\mathbb E\,T_a^{p/2} \to c_p^p\) as \(a\) increases to \(c_p\) (Shepp; Novikov). Davis carried this example over to the dyadic square function (Holmes–Volberg, Section 1.4).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>I. Holmes and A. Volberg, <a href="https://arxiv.org/abs/1809.06469">Obstacle problems generated by the estimates of square function</a>, in <a href="https://doi.org/10.1007/978-3-030-72058-2_12">Geometric Aspects of Harmonic Analysis</a>, Springer INdAM Ser. 45, Springer, 2021, 425–453. <span class="zoo-what">Numbered as in the arXiv version, where the exponent is \(\alpha\), the variables are \((p, q)\), and \(B\), \(u_p\), \(N_p\), \(\kappa_p\) are called \(U\), \(u_\alpha\), \(N_\alpha\), \(\kappa_\alpha\). Introduction: the inequalities (1.1) and (1.3) and their history. Section 1.1: the main inequality (1.5), the Bellman induction (Theorem 1.2 and Corollary 1.3) and the obstacle problem (Theorems 1.4–1.7). Section 1.2: the supremum (1.16), the functions (1.17)–(1.20), Theorem 1.8 (the supremum equals \(B\)), the obstacle condition (1.21), the main inequality (1.22) and its infinitesimal form (1.24), and the supermartingale \(U(W(t), \sqrt t)\); Lemma 1.9: the properties of \(c_\alpha\) and \(N_\alpha\); Lemmas 1.10 and 1.11: the convexity of \(t \mapsto U(p, \sqrt t)\) and a lemma of Barthe and Maurey, which with (1.24) give (1.22). Section 1.3: \(\kappa_\alpha\) and the obstacle condition. Section 1.4: the stopping times \(T_a\) and the sharpness of \(c_\alpha\). Section 1.5: the proof that the supremum is not smaller than \(B\).</span></li>
+<li>B. Davis, <a href="https://doi.org/10.1215/S0012-7094-76-04354-4">On the \(L^p\) norms of stochastic integrals and other martingales</a>, Duke Math. J. 43 (1976), no. 4, 697–704. <span class="zoo-what">According to Holmes and Volberg: the best constants \(c_p\) for stopped Brownian motion and for the dyadic square function, the confluent hypergeometric function \(N_p\) (on the second page), and the Bellman function of the Brownian problem (called \(v(t, x)\) on page 699), where the function \(B\) first appeared.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
