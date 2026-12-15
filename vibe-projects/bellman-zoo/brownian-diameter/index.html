@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The expected diameter of a stopped Brownian motion — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The expected diameter of a stopped Brownian motion</h1>
+<p class="zoo-tag">Entry 30</p>
+<p>The diameter of a path up to a time \(\tau\) is the length of its range, \(\max_{t \le \tau} B_t - \min_{t \le \tau} B_t\). For a Brownian motion \(B\) started at 0 and a stopping time \(\tau\) with \(E\tau &lt; \infty\), the bound \(E \max_{t \le \tau} B_t \le \sqrt{E\tau}\) of Dubins and Schwarz, from the entry on <a href="../brownian-maximum/index.html">the expected maximum of a stopped Brownian motion</a>, applied to \(B\) and to \(-B\), shows that the expected diameter is at most \(2\sqrt{E\tau}\). Dubins, Gilat and Meilijson found the best constant, \(\sqrt3\); by Monroe’s embedding, it is also the best constant for the expected diameter of an \(L^2\)-bounded martingale relative to the standard deviation of its last term. They derived it from an optimal stopping problem: stop the process so as to maximize the expected diameter at the time of stopping, minus \(c\) times the expected time spent. The value of this problem, the Bellman function below, is an explicit function of the current value of the process and of its running maximum and minimum, quadratic in the first variable. The optimal rule stops as soon as the process is at distance at least \(1/(2c)\) from both ends of its range.</p>
+<p>Notation: \(B = (B_t)_{t \ge 0}\) is a standard Brownian motion with \(B_0 = 0\), and \(\tau\) always denotes a stopping time of \(B\). \(c &gt; 0\) is a constant, the cost of observation per unit of time, \(u \vee v = \max\{u, v\}\) and \(u \wedge v = \min\{u, v\}\). For a starting point \((x, y, z)\) with \(z \le x \le y\), the process
+\[ X_t = x + B_t \]
+is a Brownian motion started at \(x\), and
+\[ Y_t = y \vee \max_{0 \le r \le t} X_r, \qquad Z_t = z \wedge \min_{0 \le r \le t} X_r \]
+are its running maximum and minimum, started at \(y\) and \(z\). For \(x = y = z = 0\), \(Y_t - Z_t\) is the diameter of the path up to time \(t\). While \(Z_t &lt; X_t &lt; Y_t\), neither \(Y_t\) nor \(Z_t\) changes; \(Y_t\) grows only when \(X_t = Y_t\), and \(Z_t\) decreases only when \(X_t = Z_t\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(z \le x \le y\),
+\[ \mathbf B(x, y, z) = \sup_\tau E\big[ Y_\tau - Z_\tau - c\tau \big], \]
+the supremum over all stopping times \(\tau\) with \(E\tau &lt; \infty\). If \(y - z \le 1/c\), then
+\[ \mathbf B(x, y, z) = \frac{3}{4c} + \frac c2\, \big[ (y - x)^2 + (x - z)^2 \big], \]
+which can also be written as
+\[ \mathbf B(x, y, z) = y - z + c\, \Big( x - \frac{y + z}{2} \Big)^2 + \frac c4\, \Big( \frac1c - (y - z) \Big) \Big( \frac3c - (y - z) \Big); \]
+if \(y - z \ge 1/c\) and \(y - 1/(2c) \le x \le y\), then
+\[ \mathbf B(x, y, z) = y - z + c\, \Big( x - y + \frac{1}{2c} \Big)^2; \]
+if \(y - z \ge 1/c\) and \(z \le x \le z + 1/(2c)\), then
+\[ \mathbf B(x, y, z) = y - z + c\, \Big( x - z - \frac{1}{2c} \Big)^2; \]
+and if \(z + 1/(2c) \le x \le y - 1/(2c)\), then \(\mathbf B(x, y, z) = y - z\). The supremum is attained at
+\[ \tau_* = \inf\Big\{ t \ge 0 \,:\, (Y_t - X_t) \wedge (X_t - Z_t) \ge \frac{1}{2c} \Big\}, \]
+the first time at which the process is at distance at least \(1/(2c)\) from both ends of its range. Started at the origin, \(\tau_*\) waits until the diameter reaches \(1/c\), at which moment \(X\) is at its maximum or at its minimum, and then until \(X\) falls \(1/(2c)\) below its running maximum, or rises \(1/(2c)\) above its running minimum, respectively. At the origin, \(\mathbf B(0, 0, 0) = 3/(4c)\), \(E\tau_* = 3/(4c^2)\) and \(E[Y_{\tau_*} - Z_{\tau_*}] = 3/(2c)\).</p>
+<p>\(\mathbf B\) does not change under the translations \((x, y, z) \mapsto (x + h, y + h, z + h)\), so it depends only on the distances \(y - x\) and \(x - z\) from the current value to the two ends of the range, and \(\mathbf B(x, y, z) = \mathbf B(-x, -z, -y)\). Where \(y - z \ge 1/c\), the process does not reach the farther end of its range before \(\tau_*\), and \(\mathbf B\) is given by the function \(\mathbf W\) of the running maximum of a Brownian motion on the line, from the entry on <a href="../brownian-maximum/index.html">the expected maximum of a stopped Brownian motion</a>:
+\[ \mathbf B(x, y, z) = \mathbf W(x, y) - z \]
+if \(y - x \le x - z\), and \(\mathbf B(x, y, z) = \mathbf W(-x, -z) + y\) if \(x - z \le y - x\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(z \le y\), the function \(\mathbf B(\cdot, y, z)\) is continuously differentiable on \([z, y]\), and
+\[ \frac12\, \frac{\partial^2 \mathbf B}{\partial x^2} \ \le\ c, \]
+with equality where \((y - x) \wedge (x - z) &lt; 1/(2c)\), while \(\partial^2 \mathbf B/\partial x^2 = 0\) where \((y - x) \wedge (x - z) &gt; 1/(2c)\). If \(y - z \le 1/c\), then \(\mathbf B(\cdot, y, z)\) is a quadratic polynomial; if \(y - z &gt; 1/c\), it is twice differentiable except at \(x = z + 1/(2c)\) and \(x = y - 1/(2c)\). Here \(\frac12\, \partial^2/\partial x^2\) is the generator of \(X\); it acts on the first variable only, because \(Y\) and \(Z\) do not change while \(Z_t &lt; X_t &lt; Y_t\). By Itô’s formula, the main inequality and the conditions on the faces \(x = y\) and \(x = z\) in Section 4 make \(\mathbf B(X_t, Y_t, Z_t) - ct\) a local supermartingale, and this process stopped at \(\tau_*\) is a local martingale. For the process started at the origin, Dubins, Gilat and Meilijson show that it is a supermartingale, and a martingale when stopped at \(\tau_*\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ (x, y, z) \,:\, z \le x \le y \big\} \]
+<p>is the domain of \(\mathbf B\); the triple \((X_t, Y_t, Z_t)\) never leaves it. The continuation region, where \((y - x) \wedge (x - z) &lt; 1/(2c)\) and \(\mathbf B &gt; y - z\), consists of the part where \(y - z &lt; 1/c\), on which the first formula for \(\mathbf B\) holds, and of two strips where \(y - z \ge 1/c\): the strip where \(y - x &lt; 1/(2c)\), on which the second formula holds, and the strip where \(x - z &lt; 1/(2c)\), on which the third holds. The stopping region, where \(y - x \ge 1/(2c)\) and \(x - z \ge 1/(2c)\), lies in the part where \(y - z \ge 1/c\), and \(\mathbf B = y - z\) there.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(\mathbf B(x, y, z) \ge y - z\) on \(\Omega\): stopping at once, at \(\tau = 0\), gives \(Y_0 - Z_0 = y - z\). Equality holds exactly on the stopping region. Where \(y - z \le 1/c\),
+\[ \mathbf B(x, y, z) - (y - z) = c\, \Big( x - \frac{y + z}{2} \Big)^2 + \frac c4\, \Big( \frac1c - (y - z) \Big) \Big( \frac3c - (y - z) \Big), \]
+which is positive except at the midpoint of the range when \(y - z = 1/c\); in the two strips, \(\mathbf B(x, y, z) - (y - z)\) equals \(c\,\big(x - y + 1/(2c)\big)^2\) and \(c\,\big(x - z - 1/(2c)\big)^2\), respectively. On the free boundary, the parts of the planes \(x = y - 1/(2c)\) and \(x = z + 1/(2c)\) where \(y - z \ge 1/c\), which separate the stopping region from the strips,
+\[ \mathbf B(x, y, z) = y - z, \qquad \frac{\partial \mathbf B}{\partial x}(x, y, z) = 0, \]
+the conditions of instantaneous stopping and of smooth fit. On the faces \(x = y\) and \(x = z\) of \(\Omega\),
+\[ \frac{\partial \mathbf B}{\partial y}(y, y, z) = 0, \qquad \frac{\partial \mathbf B}{\partial z}(z, y, z) = 0, \]
+the conditions of normal reflection where \(Y\) grows and where \(Z\) decreases. The formulas for \(\mathbf B\) agree where \(y - z = 1/c\).</p>
+<p class="zoo-note">Bednarz, Ernst and Osękowski describe how these conditions determine \(\mathbf B\). The comparison with the one-sided problem of the entry on the expected maximum shows that the points where \(y - z &lt; 1/c\) lie in the continuation region, and it gives the formulas where \(y - z \ge 1/c\). Where \(y - z &lt; 1/c\), \(\mathbf B\) solves \(\frac12\, \partial^2 \mathbf B/\partial x^2 = c\) with the two conditions of normal reflection, and they solve this system explicitly. They write the problem as \(\sup_\tau E\big[ Y_\tau - Z_\tau - X_\tau^2 \big]\) with \(c = 1\), which by Wald’s identity \(E X_\tau^2 = x^2 + E\tau\) equals \(\mathbf B(x, y, z) - x^2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dubins–Gilat–Meilijson). Let \(\tau\) be a stopping time with \(E\tau &lt; \infty\). Then
+\[ E\Big[ \max_{0 \le t \le \tau} B_t - \min_{0 \le t \le \tau} B_t \Big] \ \le\ \sqrt{3\,E\tau}, \]
+and the constant \(\sqrt3\) is best possible. For \(d &gt; 0\), equality holds when \(\tau\) is the first time \(t\) at which \(\max_{r \le t} B_r - B_t \ge d\) and \(B_t - \min_{r \le t} B_r \ge d\); then \(E\tau = 3d^2\) and the expected diameter is \(3d\). In linear form, for every \(c &gt; 0\),
+\[ E\Big[ \max_{0 \le t \le \tau} B_t - \min_{0 \le t \le \tau} B_t \Big] - c\,E\tau \ \le\ \frac{3}{4c}, \]
+with equality when \(\tau\) is this stopping time with \(d = 1/(2c)\). Consequently, if \(X = (X_t)\) is an \(L^2\)-bounded martingale in discrete time, or a right-continuous one in continuous time, with last term \(X_\infty\), then
+\[ E\Big[ \sup_t X_t - \inf_t X_t \Big] \ \le\ \sqrt{3\, \mathrm{Var}\, X_\infty}, \]
+and \(\sqrt3\) is best possible.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, let \(V\) be a function on \(\Omega\) that is as smooth as \(\mathbf B\), has a bounded derivative \(\partial V/\partial x\), and satisfies the main inequality, the conditions on the faces \(x = y\) and \(x = z\), and \(V(x, y, z) \ge y - z\). Then, for every starting point \((x, y, z) \in \Omega\) and every stopping time \(\tau\) with \(E\tau &lt; \infty\),
+\[ E\big[ Y_\tau - Z_\tau - c\tau \big] \ \le\ V(x, y, z) \]
+(Dubins–Gilat–Meilijson, Section 2.2; Bednarz–Ernst–Osękowski, Section 2.1, Step 5, and Section 2.3, Step 4). \(\mathbf B\) is such a function, with \(|\partial \mathbf B/\partial x| \le 1\). At the origin, where \(Y_\tau - Z_\tau\) is the diameter of the path up to time \(\tau\), this is the linear inequality, and the choice \(c = \sqrt3/(2\sqrt{E\tau})\) turns it into \(E[Y_\tau - Z_\tau] \le \sqrt{3E\tau}\). Equality holds at \(\tau_*\), where \(\mathbf B(X_{\tau_*}, Y_{\tau_*}, Z_{\tau_*}) = Y_{\tau_*} - Z_{\tau_*}\) and \(\mathbf B(X_t, Y_t, Z_t) - ct\), stopped at \(\tau_*\), is a martingale; for \(c = \sqrt3/(2\sqrt T)\), Section 1 gives \(E\tau_* = T\) and \(E[Y_{\tau_*} - Z_{\tau_*}] = \sqrt{3T}\).</p>
+<p class="zoo-note">Dubins, Gilat and Meilijson state the result for martingales. By Monroe’s extension of the Skorokhod embedding, a right-continuous \(L^2\)-bounded martingale \(X\) with mean 0 has the same law as \(\big(B(T_t)\big)_{t \ge 0}\) for an increasing family of stopping times \(T_t\) whose limit \(T\) satisfies \(E T = E X_\infty^2\), and the diameter of \(B\) up to time \(T\) is at least the diameter of the embedded process. A martingale in discrete time becomes right-continuous when it is extended to be constant between consecutive integers. Together with the theorem for Brownian motion, this gives the inequality for martingales, with equality for \(B\) stopped at any of the stopping times of the theorem.</p>
+<p class="zoo-note">The diameter is the larger of the maximal drawdown \(\sup_{s \le t \le \tau} (B_s - B_t)\) and the maximal rise \(\sup_{s \le t \le \tau} (B_t - B_s)\). Dubins, Gilat and Meilijson also show that the expected maximal drawdown is at most \(\sqrt{2E\tau}\), with equality for suitable stopping times: by Lévy’s theorem, the process \(\max_{r \le t} B_r - B_t\) has the same law as \(|B_t|\), and the bound is the first inequality of the entry on <a href="../brownian-maximum/index.html">the expected maximum of a stopped Brownian motion</a>. Dubins asked the same question for Walsh’s Brownian spider, a Brownian motion on \(n\) half-lines joined at the origin, with the sum of the distances reached along the \(n\) half-lines in place of the diameter; for \(n = 2\) this is the diameter of a Brownian motion, and Dubins, Gilat and Meilijson leave the case \(n \ge 3\) open. Bednarz, Ernst and Osękowski treat the diameter in the British rail metric, the largest sum of two of these distances: for \(n \ge 3\) its best constant is \(2\sqrt{U(0, 0, 0)}\), where \(U\) is an explicit, more involved value function of three variables.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. E. Dubins, D. Gilat and I. Meilijson, <a href="https://arxiv.org/abs/0807.3571">On the expected diameter of an L<sub>2</sub>-bounded martingale</a>, <a href="https://doi.org/10.1214/08-AOP406">Ann. Probab. 37 (2009), no. 1, 393–402</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: (1) and (2), the stopping times \(\tau_d\) and \(\mathcal T_d\), and the two-stage description of \(\mathcal T_d\); the \(c\)-problem with payoff \(R(t) - ct\); Theorem 1: \(\mathcal T_{1/(2c)}\) is optimal for the \(c\)-problem with reward \(D(t)\), \(E[\mathcal T] = 3/(4c^2)\), and the optimal payoff is \(3/(4c)\); Corollary 1: the bound \(\sqrt3\) for \(L_2\)-bounded martingales, attained by Brownian motion stopped at any \(\mathcal T_d\); the reduction to Brownian motion by Monroe’s embedding. Section 2.2: (6), the function \(q\) of the diameter \(\delta\), the gap \(\gamma\) and the time, which is \(\mathbf B(x, y, z) - ct\) for \(\delta = y - z\), \(\gamma = (y - x) \wedge (x - z)\) and \(d = 1/(2c)\), and its identification with the conditional expected payoff of \(\mathcal T_d\), extended to general initial conditions; Proposition 1 and (8): \(Q \ge \Pi\), \(Q(0) = 3/(4c)\), \(Q\) is a supermartingale and \(Q\) stopped at \(\mathcal T_{1/(2c)}\) is a martingale; Lemma 1 (Dubins–Schwarz), Lemma 2 (Pitman, Imhof) and Corollary 3: \(E[\tau_d] = d^2\), \(E[\delta_h] = h^2/2\), \(E[\mathcal T_d] = 3d^2\) and \(E[D(\mathcal T_d)] = 3d\); Lemma 3: Lévy’s theorem; (9): the choice \(c = \sqrt3/(2\sigma)\) in the proof of Corollary 1. Section 2.1, Theorem 2 and Corollary 2: the bound \(\sqrt2\) for the maximal drawdown (in Theorem 2 (ii), \(2/c^2\) should read \(1/(2c^2)\), as (iii) and Corollary 2 require). Section 3: the spider problem.</span></li>
+<li>E. Bednarz, P. A. Ernst and A. Osękowski, <a href="https://arxiv.org/abs/2105.15202">On the diameter of the stopped spider process</a>, <a href="https://doi.org/10.1287/moor.2023.1359">Math. Oper. Res. 49 (2024), no. 1, 346–365</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: Dubins’s question for the spider, answered only for \(n = 1\) and \(n = 2\), and \(C_2 = \sqrt3\); Section 2.1: the one-sided problem (2.1)–(2.3) with gain \(y - x^2\), the conditions (2.6)–(2.8), and its value function, which is \(\mathbf W(x, y) - x^2\) for \(c = 1\), proved by excessiveness and Itô’s formula in Step 5; Section 2.3: the value function (2.11) of \((x, y, z)\) with gain \(y - z - x^2\), the comparison (2.16) and (2.17) with the one-sided problem, the formulas for \(y - z \ge 1\) and for \(y - z &lt; 1\), which give \(\mathbf B(x, y, z) - x^2\) for \(c = 1\), and the system \(U_{xx} = 0\), \(U_y = 0\) on \(x = y\), \(U_z = 0\) on \(x = z\) (in (2.17) and in the formula for \(y - z \ge 1\), \(\mathbb V(x, -z)\) should read \(\mathbb V(-x, -z)\): under \(\mathbb P_{x, y, z}\), the pair \((-X, -Z)\) has the law of \((X, Y)\) under \(\mathbb P_{-x, -z, -y}\)); Theorem 1.1, Corollary 3.6, Lemma 4.2 and Section 4: the spider with \(n \ge 3\) rays and the diameter in the British rail metric, with best constant \(C_n = 2\sqrt{U(0, 0, 0)}\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
