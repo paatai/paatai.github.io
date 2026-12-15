@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The L log L inequality of Hardy and Littlewood — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The L log L inequality of Hardy and Littlewood</h1>
+<p class="zoo-tag">Entry 31</p>
+<p>For an integrable function \(f\) on \([0, 1]\), Hardy and Littlewood bounded the integral of its maximal function by \(C\,\big(1 + \int |f| \log^+ |f|\big)\), and Doob proved the same inequality for martingales, with the constant \(e/(e - 1) \approx 1.582\). For a Brownian motion \(B\) started at 0 and a stopping time \(\tau\) with \(E\tau^r &lt; \infty\) for some \(r &gt; 1/2\), it reads \(E \max_{t \le \tau} |B_t| \le C\,\big(1 + E\,|B_\tau| \log^+ |B_\tau|\big)\). Gilat found the best constant, \(c_0 \approx 1.478\), and showed that Doob’s constant is the best one when \(\log^+\) is replaced by \(\log\). Graversen and Peskir derived both results from an optimal stopping problem: stop the process \(|B|\) so as to maximize the expected value of its running maximum at the time of stopping, minus \(c\) times the expected value of \(X \log^+ X\), where \(X\) is the value of the process at that time. The value of this problem, the Bellman function below, is an explicit function of the current value of the process and of its running maximum, linear in the first variable where it is optimal to continue. The optimal rule waits until the maximum reaches \(1 + e^{-c}/(c - 1)\) and then stops as soon as the process falls to the larger of 1 and \((c - 1)/c\) times its maximum.</p>
+<p>Notation: \(B = (B_t)_{t \ge 0}\) is a standard Brownian motion with \(B_0 = 0\), and \(\tau\) always denotes a stopping time of \(B\) with \(E\tau^r &lt; \infty\) for some \(r &gt; 1/2\). \(c &gt; 1\) is a constant, \(\log^+ y = \max\{\log y, 0\}\) and \(u \vee v = \max\{u, v\}\). Throughout,
+\[ \alpha = \frac{c - 1}{c}, \qquad u_* = 1 + \frac{e^{-c}}{c - 1}, \qquad s_* = \frac{c}{c - 1}, \]
+so that \(1 &lt; u_* &lt; s_*\) and \(\alpha s_* = 1\). For a starting point \((x, s)\) with \(0 \le x \le s\), the process
+\[ X_t = |x + B_t| \]
+is a Brownian motion started at \(x\) and reflected at 0, and
+\[ S_t = s \vee \max_{0 \le r \le t} X_r \]
+is its running maximum, started at \(s\). While \(X_t &lt; S_t\), the maximum \(S_t\) does not change; it grows only when \(X_t = S_t\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(0 \le x \le s\),
+\[ \mathbf B(x, s) = \sup_\tau\, E\big[ S_\tau - c\,X_\tau \log^+ X_\tau \big], \]
+the supremum over all stopping times \(\tau\) with \(E\tau^r &lt; \infty\) for some \(r &gt; 1/2\). If \(0 \le x \le s \le u_*\), then
+\[ \mathbf B(x, s) = u_* = 1 + \frac{e^{-c}}{c - 1}; \]
+if \(u_* \le s \le s_*\) and \(1 \le x \le s\), then
+\[ \mathbf B(x, s) = s + (1 - x) \log(s - 1) - \big(c + \log(c - 1)\big)(x - 1) = s - (x - 1)\big(c + \log\big((c - 1)(s - 1)\big)\big); \]
+if \(s \ge s_*\) and \(\alpha s \le x \le s\), then
+\[ \mathbf B(x, s) = c\,(s - x) - c\,x \log(\alpha s); \]
+and in the rest of the domain, where \(s \ge u_*\) and \(0 \le x \le 1 \vee \alpha s\),
+\[ \mathbf B(x, s) = s - c\,x \log^+ x. \]
+The supremum is attained at
+\[ \tau_* = \inf\big\{ t \ge 0 \,:\, S_t \ge u_*,\ X_t \le 1 \vee \alpha S_t \big\}, \]
+and \(E\tau_*^r &lt; \infty\) for every \(r &lt; c/2\). From the origin, \(\tau_*\) is the first time \(t\) at which \(S_t \ge u_*\) and \(X_t = 1 \vee \alpha S_t\), and \(\mathbf B(0, 0) = u_*\). On the diagonal,
+\[ \mathbf B(s, s) = s + (1 - s) \log(s - 1) - \big(c + \log(c - 1)\big)(s - 1) \]
+for \(u_* \le s \le s_*\), and
+\[ \mathbf B(s, s) = c\,s \log \frac{c}{(c - 1)\,s} \]
+for \(s \ge s_*\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For every \(s\), the function \(\mathbf B(\cdot, s)\) is continuous and concave on \([0, s]\):
+\[ \frac12\, \frac{\partial^2 \mathbf B}{\partial x^2} \ \le\ 0 \]
+wherever \(\mathbf B(\cdot, s)\) is twice differentiable, and at its only corner, \(x = 1\) when \(s &gt; u_*\), the slope drops from 0 to \(-c - \log\big((c - 1)(s - 1)\big)\) if \(s \le s_*\) and to \(-c\) if \(s \ge s_*\). Equality holds where it is optimal to continue, where \(\mathbf B(\cdot, s)\) is linear, and where \(x &lt; 1\) in the stopping region; where \(s &gt; s_*\) and \(1 &lt; x &lt; \alpha s\), \(\partial^2 \mathbf B/\partial x^2 = -c/x\). Here \(\frac12\, \partial^2/\partial x^2\) is the generator of \(X\); it acts on the first variable only, because \(S\) does not change while \(X_t &lt; S_t\). By the Itô–Tanaka formula, the main inequality, the corner at \(x = 1\), which brings in the local time of \(X\) at 1 with a negative sign, and the conditions on the diagonal and at \(x = 0\) in Section 4 make \(\mathbf B(X_t, S_t)\) a local supermartingale, and this process stopped at \(\tau_*\) is a local martingale.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ (x, s) \,:\, 0 \le x \le s \big\} \]
+<p>is the domain of \(\mathbf B\); the pair \((X_t, S_t)\) never leaves it. The stopping region, where \(\mathbf B(x, s) = s - c\,x \log^+ x\), is the set where \(s \ge u_*\) and \(x \le 1 \vee \alpha s\): on each line where \(s\) is constant and \(s \ge u_*\), it is the interval \(0 \le x \le 1 \vee \alpha s\). The right end of this interval, the free boundary, runs along the vertical segment where \(x = 1\) and \(u_* \le s \le s_*\), and along the half-line where \(x = \alpha s\) and \(s \ge s_*\). The continuation region consists of the triangle \(0 \le x \le s &lt; u_*\), where \(\mathbf B\) is constant, the region where \(u_* \le s \le s_*\) and \(1 &lt; x \le s\), where the second formula for \(\mathbf B\) holds, and the wedge where \(s &gt; s_*\) and \(\alpha s &lt; x \le s\), where the third holds.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(\mathbf B(x, s) \ge s - c\,x \log^+ x\) on \(\Omega\): stopping at once, at \(\tau = 0\), gives \(S_0 - c\,X_0 \log^+ X_0 = s - c\,x \log^+ x\). Equality holds exactly on the stopping region. On the vertical part of the free boundary,
+\[ \mathbf B(1, s) = s, \]
+the condition of instantaneous stopping; there is no smooth fit there, since the obstacle itself has a corner at \(x = 1\). On the slanted part, where \(x = \alpha s\) and \(s \ge s_*\),
+\[ \mathbf B(x, s) = s - c\,x \log x, \qquad \frac{\partial \mathbf B}{\partial x}(x, s) = -c\,(1 + \log x), \]
+the conditions of instantaneous stopping and of smooth fit. On the diagonal and on the side \(x = 0\),
+\[ \frac{\partial \mathbf B}{\partial s}(s, s) = 0, \qquad \frac{\partial \mathbf B}{\partial x}(0, s) = 0. \]
+The first is the condition of normal reflection on the diagonal, where \(S\) grows; the second comes from the reflection of \(X\) at 0. The formulas for \(\mathbf B\) agree where the regions meet, on the segments where \(s = u_*\) and where \(s = s_*\).</p>
+<p class="zoo-note">These conditions determine \(\mathbf B\). Where it is optimal to continue, \(\mathbf B(\cdot, s)\) solves \(\partial^2 V/\partial x^2 = 0\) and is linear. On the slanted part, if the free boundary is \(x = g(s)\), instantaneous stopping and smooth fit make \(\mathbf B(\cdot, s)\) the tangent to \(x \mapsto s - c\,x \log x\) at \(g(s)\), and normal reflection on the diagonal gives the differential equation
+\[ g'(s)\, \Big( \frac{s}{g(s)} - 1 \Big) = \frac1c. \]
+Its linear solution \(g(s) = \alpha s\) is the maximal solution that does not hit the diagonal, the stopping boundary chosen by Peskir’s maximality principle; it reaches 1 at \(s = s_*\). On the vertical part, \(\mathbf B(1, s) = s\) and normal reflection give \(\mathbf B(x, s) = s + (1 - x) \log(s - 1) + K(x - 1)\); the value \(\mathbf B(s_*, s_*) = 0\), taken from the wedge, gives \(K = -c - \log(c - 1)\); and \(u_* = 1 + e^K\) is the point at which \(s \mapsto \mathbf B(s, s)\) attains its maximum, \(\mathbf B(u_*, u_*) = u_*\). Below \(u_*\) there is no point of stopping, and \(\mathbf B = u_*\) there.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Gilat; Graversen–Peskir). Let \(c &gt; 1\), and let \(\tau\) be a stopping time with \(E\tau^r &lt; \infty\) for some \(r &gt; 1/2\). Then
+\[ E \max_{0 \le t \le \tau} |B_t| \ \le\ 1 + \frac{e^{-c}}{c - 1} + c\,E\big[ |B_\tau| \log^+ |B_\tau| \big] \]
+and
+\[ E \max_{0 \le t \le \tau} |B_t| \ \le\ \frac{c^2}{e\,(c - 1)} + c\,E\big[ |B_\tau| \log |B_\tau| \big]. \]
+Both inequalities are sharp. Equality holds in the first when \(\tau\) is the first time \(t\) at which \(\max_{r \le t} |B_r| \ge u_*\) and \(|B_t| = 1 \vee \alpha \max_{r \le t} |B_r|\), and in the second when \(\tau\) is the first time \(t\) at which \(\max_{r \le t} |B_r| \ge c/(e(c - 1))\) and \(|B_t| = \alpha \max_{r \le t} |B_r|\). In particular,
+\[ E \max_{0 \le t \le \tau} |B_t| \ \le\ C\,\big( 1 + E\,|B_\tau| \log^+ |B_\tau| \big) \]
+holds for all such \(\tau\) if and only if \(C \ge c_0\), where \(c_0 \approx 1.478\) is the positive root of \(e^{-c} = (c - 1)^2\); with \(\log\) in place of \(\log^+\), it holds for all such \(\tau\) if and only if \(C \ge e/(e - 1) \approx 1.582\). For a Brownian motion started at \(x \ge 0\), the first inequality holds with \(\max_{t \le \tau} |x + B_t|\) and \(|x + B_\tau|\) in place of \(\max_{t \le \tau} |B_t|\) and \(|B_\tau|\) and with \(\mathbf B(x, x)\) in place of \(1 + e^{-c}/(c - 1)\), and it is again sharp.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, by the Itô–Tanaka formula, the main inequality and the conditions on the diagonal and at \(x = 0\) make \(\mathbf B(X_t, S_t)\) a local supermartingale; with the obstacle condition, the optional sampling theorem and the Burkholder–Davis–Gundy inequality, which uses \(E\tau^r &lt; \infty\) for some \(r &gt; 1/2\), this gives
+\[ E\big[ S_\tau - c\,X_\tau \log^+ X_\tau \big] \ \le\ \mathbf B(x, s) \]
+for every starting point \((x, s) \in \Omega\) and every such \(\tau\) (Graversen–Peskir, (2.20)–(2.26) and (2.41)–(2.43)). At \((x, s) = (0, 0)\), where \(S_\tau = \max_{t \le \tau} |B_t|\) and \(X_\tau = |B_\tau|\), this is the first inequality, since \(\mathbf B(0, 0) = u_*\). Equality holds at \(\tau_*\), at which \(\mathbf B\) meets the obstacle and up to which \(\mathbf B(X_t, S_t)\) is a local martingale; \(\tau_*\) is admissible, since \(c/2 &gt; 1/2\). The best constants come from the diagonal case \(c = C\): \(1 + e^{-C}/(C - 1) \le C\) exactly when \(C \ge c_0\), and \(C^2/(e(C - 1)) \le C\) exactly when \(C \ge e/(e - 1)\) (Gilat, Theorems 1–3 and Corollary 2).</p>
+<p class="zoo-note">For the second inequality, Graversen and Peskir solve the same problem with \(x \log x\) in place of \(x \log^+ x\). Its value is \(c^2/(e(c - 1))\) where \(0 \le x \le s \le v_*\), with \(v_* = c/(e(c - 1))\), and \(c\,(s - x) - c\,x \log(\alpha s)\), the formula of \(\mathbf B\) in the wedge, where \(s \ge v_*\) and \(\alpha s \le x \le s\). Its values on the diagonal, \(c^2/(e(c - 1))\) if \(x \le v_*\) and \(c\,x \log\big(c/((c - 1)x)\big)\) if \(x \ge v_*\), give the second inequality for a Brownian motion started at \(x \ge 0\). The cost \(x \log^+ x\) has a corner at 1, which brings the local time of \(X\) at 1 into the problem and produces the vertical part of the stopping boundary; Graversen and Peskir see in this difference between the two optimal rules the probabilistic explanation of the gap between the two cases stressed by Gilat.</p>
+<p class="zoo-note">Through Jacka’s maximal embedding, both inequalities extend to submartingales: if \(Y\) is a nonnegative càdlàg uniformly integrable submartingale started at \(y \ge 0\), with limit \(Y_\infty\), then \(E \sup_t Y_t \le \mathbf B(y, y) + c\,E\,Y_\infty \log^+ Y_\infty\) for every \(c &gt; 1\), and the same holds with \(\log\) in place of \(\log^+\) and the diagonal values of the previous note in place of \(\mathbf B(y, y)\); both inequalities are sharp.</p>
+<p class="zoo-note">Gilat states his results for the maximal function of Hardy and Littlewood. For an integrable function \(f\) on \([0, 1]\), let
+\[ M(f) = \int_0^1 \frac{dx}{x} \int_0^x |f(t)|\,dt, \qquad L(f) = \int_0^1 |f(x)| \log^+ |f(x)|\,dx. \]
+Then \(M(f) \le c\,L(f) + d\) for all \(f\) if and only if \(c &gt; 1\) and \(d \ge 1 + e^{-c}/(c - 1)\); for \(d = 1 + e^{-c}/(c - 1)\), equality holds for \(f_c(x) = \max\{e^{-1} x^{-1/c}, 1\}\). With \(\log\) in place of \(\log^+\), the condition is \(c &gt; 1\) and \(d \ge c^2/(e(c - 1))\), with equality for \(f^c(x) = e^{-1} x^{-1/c}\). With Doob’s constant, \(M(f) \le \frac{e}{e - 1}\big(d + L(f)\big)\) holds for all \(f\) exactly when \(d \ge \frac{e - 1}{e}\big(1 + (e - 1)\,e^{-e/(e - 1)}\big) \approx 0.855\). By the theorems of Blackwell and Dubins and of Dubins and Gilat, which make the maximal inequalities of Doob and of Hardy and Littlewood equivalent, the same bounds hold for martingales, and for each \(c &gt; 1\) some martingales attain them; for every such martingale, the absolute value of its last term has the distribution of \(f_c\) (or \(f^c\)), and the supremum of its absolute values has the distribution of the maximal function of \(f_c\) (or \(f^c\)). Accordingly, \(|B_{\tau_*}| = 1\) with probability \(1 - e^{-c}\), and \(P(|B_{\tau_*}| &gt; y) = e^{-c} y^{-c}\) for \(y \ge 1\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>S. E. Graversen and G. Peskir, <a href="https://doi.org/10.1112/S0024609397003858">Optimal stopping in the L log L-inequality of Hardy and Littlewood</a>, Bull. London Math. Soc. 30 (1998), 171–181; numbered as in the <a href="https://personalpages.manchester.ac.uk/staff/Goran.Peskir/hardy.pdf">authors’ version</a> (Research Report No. 360, Dept. Theoret. Statist., Aarhus, 1996). <span class="zoo-what">(1.1)–(1.3): the inequalities with \(\log^+\) and with \(\log\), and the problem \(\sup_\tau E\big(S_\tau - cF(X_\tau)\big)\); Theorem 2.1, (2.1) and (2.2): the inequality with \(\log\), its sharpness and the optimal rule; (2.3)–(2.25): its proof by truncation, with the free-boundary problem (2.7)–(2.10), the equation (2.15)–(2.16) for the boundary, its maximal solution \(g_*(s) = \alpha s\), (2.17), the verification (2.20)–(2.24) and the formula (2.25) in the wedge; (2.26): the constant value below \(v_*\); Corollary 2.2, (2.27) and (2.28): general starting points; Theorem 2.3, (2.29) and (2.30): the inequality with \(\log^+\), its sharpness and the rule \(\tau_*\); (2.31)–(2.40): the problem for \(\mathbf B\), called \(V_+\) there, and its relation to the problem with \(\log\) where \(s \ge s_*\), the system (2.34)–(2.37) on the vertical boundary, its solution (2.38) with \(K\) from (2.39), the point \(u_*\), (2.40) (there \((\partial V_{+,*}/\partial s)(s, s) = 0\) should read \(\frac{d}{ds} V_{+,*}(s, s) = 0\), since the first holds for every \(s\) by (2.36)), and the constant value \(u_*\) below \(u_*\); (2.41)–(2.43): the verification, with \(E\tau_*^r &lt; \infty\) for \(r &lt; c/2\); Corollary 2.4, (2.44) and (2.45): general starting points and the values of \(\mathbf B\) on the diagonal; Remark 2.5: the laws at the optimal times; Corollary 2.6, (2.46): nonnegative submartingales.</span></li>
+<li>D. Gilat, <a href="https://doi.org/10.1090/S0002-9939-1986-0840624-3">The best bound in the L log L inequality of Hardy and Littlewood and its martingale counterpart</a>, Proc. Amer. Math. Soc. 97 (1986), 429–436. <span class="zoo-what">Section 1: the inequalities of Hardy and Littlewood and of Doob, Doob’s constant \(e/(e - 1)\), and the equivalence of the two through the theorems of Blackwell and Dubins and of Dubins and Gilat; Theorem 1: the best constant \(c_0\), the positive root of \(e^{-c} = (c - 1)^2\), and the extremal function \(f_0\); Theorem 2: the pairs \((c, d)\) with \(c &gt; 1\) and \(d \ge 1 + e^{-c}/(c - 1)\), and the extremal functions \(f_c\); Corollary 1: the constant 0.855 with Doob’s coefficient; Theorem 3 and Corollary 2: the case of \(\log\), with \(d \ge c^2/(e(c - 1))\), the extremal functions \(f^c\), and Doob’s constant as the best one; Section 3, (15) and (16): extremal martingales and the laws of their last terms and suprema.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
