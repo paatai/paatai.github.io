@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The Lᵖ norms of BMO functions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The L<sup>p</sup> norms of BMO functions</h1>
+<p class="zoo-tag">Entry 29</p>
+<p>A function of bounded mean oscillation (BMO) on an interval lies in every \(L^p\), and the norms \(\sup_I \langle|\varphi - \langle\varphi\rangle_I|^p\rangle_I^{1/p}\) for different \(p\) are equivalent, a consequence of the John–Nirenberg inequality. Slavin and Vasyunin found the Bellman functions of \(\langle|\varphi|^p\rangle\) for the quadratic BMO norm on an interval, and with them the sharp comparison of the mean \(p\)-th power oscillation with the quadratic one. For \(p \ge 1\), a single formula, built from the incomplete gamma function, is the upper Bellman function when \(p \ge 2\) and the lower one when \(1 \le p \le 2\). The variables and the domain are those of the <a href="../john-nirenberg/index.html">integral</a> and the <a href="../john-nirenberg-weak/index.html">weak-form</a> John–Nirenberg inequalities.</p>
+<p>Notation: for an interval \(I\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_I = \frac{1}{|I|}\int_I \varphi\) is the average of \(\varphi\) over \(I\). For an interval \(J\) of the real line, the BMO norm is
+\[ \|\varphi\|_{\mathrm{BMO}(J)}^2 = \sup_{I \subset J}\, \big(\langle\varphi^2\rangle_I - \langle\varphi\rangle_I^2\big), \]
+where the supremum runs over all subintervals \(I\) of \(J\), and \(\mathrm{BMO}_\varepsilon(J)\) is the set of functions \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}(J)} \le \varepsilon\). The numbers \(\varepsilon &gt; 0\) and \(p \ge 1\) are fixed, and \(\Gamma(a, s) = \int_s^\infty t^{a-1} e^{-t}\, dt\) is the incomplete gamma function, so that \(\Gamma(a, 0) = \Gamma(a)\) for \(a &gt; 0\). For a point \((x_1, x_2)\) of the domain below, let
+\[ u = |x_1| - \varepsilon + \sqrt{\varepsilon^2 - x_2 + x_1^2}. \]
+Then \(u \le |x_1|\), with equality exactly on the lower boundary \(x_2 = x_1^2\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(p \ge 2\),
+\[ \mathbf B(x_1, x_2) = \sup\big\{ \langle|\varphi|^p\rangle_J \,:\, \varphi \in \mathrm{BMO}_\varepsilon(J),\ \langle\varphi\rangle_J = x_1,\ \langle\varphi^2\rangle_J = x_2 \big\}, \]
+and for \(1 \le p \le 2\), \(\mathbf B(x_1, x_2)\) is the infimum of the same averages over the same functions. It does not depend on the interval \(J\), and it is even in \(x_1\). In both cases,
+\[ \mathbf B(x_1, x_2) = u^p + p\,\varepsilon^{p-1} e^{u/\varepsilon}\, \Gamma\Big(p, \frac{u}{\varepsilon}\Big) \big(|x_1| - u\big) \]
+where \(u \ge 0\), and
+\[ \mathbf B(x_1, x_2) = \frac{\Gamma(p + 1)}{2}\, \varepsilon^{p-2}\, x_2 \]
+where \(u \le 0\), that is, where \(|x_1| \le \varepsilon\) and \(x_2 \ge 2\varepsilon|x_1|\). The two formulas agree where \(u = 0\), on the segments of the lines \(x_2 = \pm 2\varepsilon x_1\) from the origin to the points \((\pm\varepsilon, 2\varepsilon^2)\) of the upper boundary.</p>
+<p>For \(p = 1\), \(\mathbf B(x_1, x_2) = |x_1|\) where \(u \ge 0\), and \(\mathbf B(x_1, x_2) = x_2/(2\varepsilon)\) where \(u \le 0\). For \(p = 2\), \(\mathbf B(x_1, x_2) = x_2\). For \(p = 3\),
+\[ \mathbf B(x_1, x_2) = u^3 + 3\big(u^2 + 2\varepsilon u + 2\varepsilon^2\big)\big(|x_1| - u\big) \]
+where \(u \ge 0\), and \(\mathbf B(x_1, x_2) = 3\varepsilon x_2\) where \(u \le 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(p \ge 2\), \(\mathbf B\) is locally concave in \(\Omega_\varepsilon\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\varepsilon\) and all \(\alpha^\pm \ge 0\) with \(\alpha^- + \alpha^+ = 1\),
+\[ \mathbf B(\alpha^- x^- + \alpha^+ x^+) \ \ge\ \alpha^- \mathbf B(x^-) + \alpha^+ \mathbf B(x^+). \]
+For \(1 \le p \le 2\), \(\mathbf B\) is locally convex: the reverse inequality holds on the same segments. As \(\Omega_\varepsilon\) is not convex, these are weaker than concavity and convexity. Take \(x_1 &gt; 0\) and let \(r = \sqrt{\varepsilon^2 - x_2 + x_1^2}\), so that \(u = x_1 - \varepsilon + r\). Where \(u &gt; 0\), the quadratic form of the Hessian of \(\mathbf B\) is
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 \mathbf B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = -\frac{p(p-1)(p-2)\,\varepsilon^{p-3}}{4r}\, e^{u/\varepsilon}\, \Gamma\Big(p - 2, \frac{u}{\varepsilon}\Big) \big(2(u + \varepsilon)\Delta_1 - \Delta_2\big)^2, \]
+where \(\Gamma(p - 2, s)\) is given by the same integral, which converges for \(s &gt; 0\); where \(u &lt; 0\), \(\mathbf B\) is linear. So the Hessian is negative semidefinite for \(p \ge 2\), positive semidefinite for \(1 \le p \le 2\), and degenerate: \(\mathbf B\) solves the homogeneous Monge–Ampère equation. Where \(u \ge 0\), \(\mathbf B\) is linear on each segment of a tangent line to the upper boundary from a point \((u, u^2)\) of the lower boundary to the point of tangency \((u + \varepsilon, (u + \varepsilon)^2 + \varepsilon^2)\), and the point \((x_1, x_2)\) lies on the segment for its value of \(u\); the picture for \(x_1 &lt; 0\) is symmetric. For \(p &gt; 1\) the gradient of \(\mathbf B\) is continuous: on the segment from \((0, 0)\) to \((\varepsilon, 2\varepsilon^2)\), where \(u = 0\), both formulas give \(\nabla\mathbf B = \big(0, \frac12\Gamma(p + 1)\,\varepsilon^{p-2}\big)\). For \(p = 1\) the gradient jumps there, from \((1, 0)\) where \(u &gt; 0\) to \((0, 1/(2\varepsilon))\) where \(u &lt; 0\), and \(\mathbf B\) is still locally convex.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The parabolic strip
+\[ \Omega_\varepsilon = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \big\}. \]
+These are exactly the points \(\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J\big)\) with \(\varphi \in \mathrm{BMO}_\varepsilon(J)\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>On the lower boundary of \(\Omega_\varepsilon\), where \(\varphi\) must be constant, \(\mathbf B(x_1, x_1^2) = |x_1|^p\); there \(u = |x_1|\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Slavin–Vasyunin). Let \(J\) be an interval and \(\varphi \in \mathrm{BMO}(J)\) a function that is not constant. If \(p \ge 2\), then
+\[ \big\langle|\varphi - \langle\varphi\rangle_J|^p\big\rangle_J \ \le\ \frac{\Gamma(p + 1)}{2}\, \|\varphi\|_{\mathrm{BMO}(J)}^{p-2} \big(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big), \]
+and if \(1 \le p \le 2\), the reverse inequality holds. Both inequalities are sharp: for \(\varepsilon &gt; 0\), the function \(\varphi\) on \(J = [0, 1]\) equal to \(\varepsilon\log(4t)\) on \((0, \frac14)\), to \(0\) on \((\frac14, \frac34)\) and to \(-\varepsilon\log(4 - 4t)\) on \((\frac34, 1)\) has \(\|\varphi\|_{\mathrm{BMO}(J)} = \varepsilon\), \(\langle\varphi\rangle_J = 0\), \(\langle\varphi^2\rangle_J = \varepsilon^2\) and \(\langle|\varphi|^p\rangle_J = \frac12\Gamma(p + 1)\,\varepsilon^p\), so it gives equality for every \(p\). Consequently, for \(p \ge 2\),
+\[ \sup_{I \subset J}\, \big\langle|\varphi - \langle\varphi\rangle_I|^p\big\rangle_I^{1/p} \ \le\ \Big(\frac{\Gamma(p + 1)}{2}\Big)^{1/p} \|\varphi\|_{\mathrm{BMO}(J)}, \]
+with equality for the same function, and for \(1 \le p \le 2\) the reverse inequality holds.</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, for every \(\varphi \in \mathrm{BMO}_\varepsilon(J)\),
+\[ \langle|\varphi|^p\rangle_J \ \le\ \mathbf B\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J\big) \]
+when \(p \ge 2\), and the reverse inequality holds when \(1 \le p \le 2\). Slavin and Vasyunin prove this by Bellman induction from the main inequality and the boundary condition: each interval is split into two parts so that the segment between their points \(\big(\langle\varphi\rangle, \langle\varphi^2\rangle\big)\) lies in a slightly larger domain \(\Omega_\delta\), \(\delta &gt; \varepsilon\); this gives the bound for bounded \(\varphi\) with the function for \(\delta\) in place of \(\varepsilon\), and then \(\delta \to \varepsilon\); an unbounded \(\varphi\) is cut off at two levels, which does not increase its BMO norm (Lemmas 6.2–6.4 and Theorem 6.5). Applied to \(\varphi - \langle\varphi\rangle_J\) with \(\varepsilon = \|\varphi\|_{\mathrm{BMO}(J)}\), whose point \(\big(0, \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big)\) lies on the segment from \((0, 0)\) to \((0, \varepsilon^2)\), where \(\mathbf B(0, x_2) = \frac12\Gamma(p + 1)\,\varepsilon^{p-2} x_2\), it gives the theorem, and on every subinterval it gives the bound for the norms. Conversely, for every point of \(\Omega_\varepsilon\) there is a function in \(\mathrm{BMO}_\varepsilon(J)\) with that point for which the supremum, or the infimum, is attained (Section 7 and Theorem 8.1). On \(J = [0, 1]\), where \(u \ge 0\) and \(x_1 \ge 0\), it equals \(u - \varepsilon\log(t/\mu)\) on \((0, \mu)\) and \(u\) on \((\mu, 1)\), where \(\mu = (x_1 - u)/\varepsilon\). Where \(u \le 0\), it equals \(\varepsilon\log(t/\mu_-)\) on \((0, \mu_-)\), \(0\) on \((\mu_-, 1 - \mu_+)\) and \(-\varepsilon\log\big((1 - t)/\mu_+\big)\) on \((1 - \mu_+, 1)\), where \(\mu_\pm = x_2/(4\varepsilon^2) \pm x_1/(2\varepsilon)\); for the point \((0, \varepsilon^2)\) this is the function in the theorem.</p>
+<p class="zoo-note">The two cases combine into a sharp comparison of two oscillations: for \(1 \le p_1 \le 2 \le p_2\) and every \(\varphi \in \mathrm{BMO}(J)\),
+\[ \big\langle|\varphi - \langle\varphi\rangle_J|^{p_2}\big\rangle_J \ \le\ \frac{\Gamma(p_2 + 1)}{\Gamma(p_1 + 1)}\, \|\varphi\|_{\mathrm{BMO}(J)}^{p_2 - p_1} \big\langle|\varphi - \langle\varphi\rangle_J|^{p_1}\big\rangle_J, \]
+with equality for the function in the theorem (Theorem 2.4).</p>
+<p class="zoo-note">For \(1 \le p &lt; 2\), it is not known whether the lower bound \(\big(\frac12\Gamma(p + 1)\big)^{1/p} \|\varphi\|_{\mathrm{BMO}(J)}\) for \(\sup_{I \subset J} \langle|\varphi - \langle\varphi\rangle_I|^p\rangle_I^{1/p}\) is sharp (Remark 2.3). The function in the theorem does not settle it: for \(p = 1\) its mean oscillation is \(\varepsilon/2\) on \(J\) but \(2\varepsilon/e\) on \((0, \frac14)\) (Remark 8.2). The upper bound \(\|\varphi\|_{\mathrm{BMO}(J)}\) for the same supremum, which follows from Hölder’s inequality, is attained by the function equal to \(-\varepsilon\) on \((0, \frac12)\) and to \(\varepsilon\) on \((\frac12, 1)\).</p>
+<p class="zoo-note">The constant \(\frac12\Gamma(p + 1) = \frac12\int_0^\infty t^p e^{-t}\, dt\) is also the sharp bound for \(\|g\|_p^p\), \(p &gt; 2\), in <a href="../bounded-martingales/index.html">Burkholder’s exponential inequality for transforms of bounded martingales</a>.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1110.1771">Sharp \(L^p\) estimates on BMO</a>, <a href="https://doi.org/10.1512/iumj.2012.61.4651">Indiana Univ. Math. J. 61 (2012), no. 3, 1051–1110</a>. <span class="zoo-what">Numbered as in the arXiv version. The definitions (1.5) and (1.6): the upper and lower Bellman functions; (3.2) and (3.3): the homogeneous Monge–Ampère equation; Section 4.2 with (4.10): the tangents from the lower boundary and the second derivative \(\partial^2\mathbf B/\partial x_2^2\); (5.8), (5.11) and (5.17)–(5.19): the function, called \(N_{\varepsilon,p}\) there, and its form for \(p = 1\); Lemma 6.1 and its proof: local concavity for \(p \ge 2\), local convexity for \(1 \le p \le 2\), and the continuity of \(\partial\mathbf B/\partial x_2\) on the lines \(x_2 = \pm 2\varepsilon x_1\); Lemmas 6.2–6.4 and Theorem 6.5: the Bellman induction; Section 7 with (7.1), (7.19), (7.20), (7.26) and (7.27), Lemmas 7.8 and 7.9 and Theorem 7.12: the functions for which the supremum or the infimum is attained (in the last line of (7.27), \(t - 1 + \mu_+\) should read \(1 - t\), as in (8.2), or the function is not in BMO); Theorem 8.1: \(N_{\varepsilon,p}\) is the upper Bellman function for \(p \ge 2\) and the lower one for \(1 \le p &lt; 2\); Theorems 2.1, 2.2 and 2.4, (8.2) and the proofs in Section 8: the inequalities and their sharpness; Remarks 2.3 and 8.2: the sharpness of the lower bound for the norms when \(p &lt; 2\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
