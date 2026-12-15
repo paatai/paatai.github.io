@@ -52,11 +52,11 @@
 \[ \Delta_I\varphi = \tfrac12\big(\langle\varphi\rangle_{I_+} - \langle\varphi\rangle_{I_-}\big)\big(\mathbf 1_{I_+} - \mathbf 1_{I_-}\big), \]
 and the dyadic square function of \(\varphi\) is
 \[ S_J\varphi = \Big(\sum_I |\Delta_I\varphi|^2\Big)^{1/2}, \]
-the sum over all dyadic subintervals \(I\) of \(J\). Finally,
-\[ N_p(t) = {}_1F_1\Big({-\frac p2};\ \frac12;\ \frac{t^2}{2}\Big) = \sum_{m=0}^\infty \frac{(-2t^2)^m}{(2m)!}\,\frac p2\Big(\frac p2 - 1\Big)\cdots\Big(\frac p2 - m + 1\Big) = 1 - \frac p2\,t^2 + \frac p{12}\Big(\frac p2 - 1\Big)t^4 + \cdots \]
+the sum over all dyadic subintervals \(I\) of \(J\). For \(y \ge 0\), \(S_{J,y}\varphi = \big(y^2 + (S_J\varphi)^2\big)^{1/2}\). Finally,
+\[ N_p(t) = {}_1F_1\Big({-\frac p2};\ \frac12;\ \frac{t^2}{2}\Big) = \sum_{m=0}^\infty \frac{(-2t^2)^m}{(2m)!}\prod_{j=0}^{m-1}\Big(\frac p2 - j\Big) = 1 - \frac p2\,t^2 + \frac p{12}\Big(\frac p2 - 1\Big)t^4 + \cdots \]
 is the confluent hypergeometric function, the even solution of the Hermite equation \(N'' - tN' + pN = 0\) with \(N(0) = 1\). Let \(c_p\) be its smallest positive zero, and
 \[ \kappa_p = -\frac{p\,c_p^{p-1}}{N_p'(c_p)}. \]
-Then \(0 &lt; c_p \le 1\), \(c_p\) decreases as \(p\) increases, \(N_p\) is decreasing and concave on \([0, c_p]\), and \(\kappa_p &gt; 0\). For even \(p\) the series terminates, \(N_p\) is a multiple of the Hermite polynomial \(He_p\), and \(c_p\) is the smallest positive zero of \(He_p\): \(N_2(t) = 1 - t^2\) and \(c_2 = 1\); \(N_4(t) = 1 - 2t^2 + t^4/3\), \(c_4 = (3 - \sqrt6)^{1/2} = 0.7419\ldots\) and \(\kappa_4 = \tfrac32\sqrt6 - 3 = 0.6742\ldots\). For \(p = 3\), \(c_3 = 0.8424\ldots\)</p>
+Then \(0 &lt; c_p \le 1\), \(c_p\) decreases as \(p\) increases, \(N_p\) is decreasing and concave on \([0, c_p]\), and \(\kappa_p &gt; 0\). For even \(p\) the series terminates, \(N_p\) is a multiple of the Hermite polynomial \(\mathrm{He}_p\), and \(c_p\) is the smallest positive zero of \(\mathrm{He}_p\): \(N_2(t) = 1 - t^2\) and \(c_2 = 1\); \(N_4(t) = 1 - 2t^2 + t^4/3\), \(c_4 = (3 - \sqrt6)^{1/2} = 0.7419\ldots\) and \(\kappa_4 = \tfrac32\sqrt6 - 3 = 0.6742\ldots\). For \(p = 3\), \(c_3 = 0.8424\ldots\).</p>
 
 <h2 class="zoo-h">1. Bellman function</h2>
 <p>For \(y &gt; 0\),
@@ -64,13 +64,13 @@ Then \(0 &lt; c_p \le 1\), \(c_p\) decreases as \(p\) increases, \(N_p\) is decr
 when \(|x| \le c_p y\), and
 \[ B(x, y) = c_p^p\, y^p - |x|^p \]
 when \(|x| \ge c_p y\); on the line \(y = 0\), \(B(x, 0) = -|x|^p\). Optimization representation:
-\[ B(x, y) = \sup\, \Big\langle c_p^p\big(y^2 + (S_J\varphi)^2\big)^{p/2} - |\varphi|^p \Big\rangle_J, \]
+\[ B(x, y) = \sup\, \big\langle c_p^p\,(S_{J,y}\varphi)^p - |\varphi|^p \big\rangle_J, \]
 the supremum over all dyadic step functions \(\varphi\) on \(J\) with \(\langle\varphi\rangle_J = x\); it does not depend on \(J\). The function \(B\) is even in \(x\) and homogeneous: \(B(tx, ty) = t^p B(x, y)\) for \(t &gt; 0\). So \(B(x, y) = y^p\,u_p(|x|/y)\) for \(y &gt; 0\), where \(u_p(t) = \kappa_p N_p(t)\) for \(0 \le t \le c_p\) and \(u_p(t) = c_p^p - t^p\) for \(t \ge c_p\). The function \(u_p\) is concave and continuously differentiable: the two pieces vanish at \(t = c_p\), and the choice of \(\kappa_p\) gives them the same slope \(-p\,c_p^{p-1}\) there. For every \(x\), the function \(t \mapsto B(x, \sqrt t)\) is convex on \([0, \infty)\). For \(p = 2\), \(B(x, y) = y^2 - x^2\); for \(p = 4\), \(B(x, y) = \big(\tfrac32\sqrt6 - 3\big)\big(y^4 - 2x^2y^2 + \tfrac13 x^4\big)\) when \(|x| \le c_4 y\).</p>
 
 <h2 class="zoo-h">2. Main inequality</h2>
-<p>For all \(x, a \in \mathbb R\) and \(y \ge 0\),
-\[ 2B(x, y) \ \ge\ B\big(x - a, \sqrt{y^2 + a^2}\big) + B\big(x + a, \sqrt{y^2 + a^2}\big). \]
-Here \(x - a\) and \(x + a\) stand for the averages of \(\varphi\) over the two halves \(J_\mp\) of \(J\). Then \(|\Delta_J\varphi| = |a|\) on \(J\) and \((S_J\varphi)^2 = a^2 + (S_{J_\pm}\varphi)^2\) on \(J_\pm\), so each half carries the parameter \(\sqrt{y^2 + a^2}\) in place of \(y\).</p>
+<p>For all \(x, a \in \mathbb R\) and \(y \ge 0\), with \(y_a = \sqrt{y^2 + a^2}\),
+\[ 2B(x, y) \ \ge\ B(x - a, y_a) + B(x + a, y_a). \]
+Here \(x - a\) and \(x + a\) stand for the averages of \(\varphi\) over the two halves \(J_\mp\) of \(J\). Then \(|\Delta_J\varphi| = |a|\) on \(J\) and \((S_J\varphi)^2 = a^2 + (S_{J_\pm}\varphi)^2\) on \(J_\pm\), so \(S_{J,y}\varphi = S_{J_\pm,\,y_a}\varphi\) on \(J_\pm\).</p>
 <p>The infinitesimal form of the main inequality is
 \[ \frac{\partial^2 B}{\partial x^2} + \frac1y\,\frac{\partial B}{\partial y} \ \le\ 0. \]
 In the cone \(|x| &lt; c_p y\) it holds with equality, by the Hermite equation for \(N_p\). Where \(|x| &gt; c_p y\), the left-hand side is \(p\big(c_p^p\,y^{p-2} - (p - 1)|x|^{p-2}\big)\), which is negative for \(p &gt; 2\) and zero for \(p = 2\).</p>
@@ -89,7 +89,7 @@ and \(B\) vanishes on the two sides \(|x| = c_p y\) of the cone.</p>
 <h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
 <p><strong>Theorem</strong> (Davis; Holmes–Volberg). Let \(p \ge 2\), let \(J\) be an interval and \(y \ge 0\). For every dyadic step function \(\varphi\) on \(J\),
-\[ \Big\langle c_p^p\big(y^2 + (S_J\varphi)^2\big)^{p/2} - |\varphi|^p \Big\rangle_J \ \le\ B\big(\langle\varphi\rangle_J, y\big), \]
+\[ \big\langle c_p^p\,(S_{J,y}\varphi)^p - |\varphi|^p \big\rangle_J \ \le\ B\big(\langle\varphi\rangle_J, y\big), \]
 and for any given \(\langle\varphi\rangle_J\) and \(y\) this bound is sharp. In particular,
 \[ c_p^p\,\big\langle (S_J\varphi)^p \big\rangle_J \ \le\ \big\langle |\varphi|^p \big\rangle_J - \big|\langle\varphi\rangle_J\big|^p. \]
 For every \(\varphi \in L^p(J)\),
