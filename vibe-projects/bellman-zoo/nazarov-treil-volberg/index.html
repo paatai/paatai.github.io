@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The Bellman function of Nazarov, Treil and Volberg — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The Bellman function of Nazarov, Treil and Volberg</h1>
+<p class="zoo-tag">Entry 32</p>
+<p>Burkholder’s theorem that the unconditional constant of the Haar system in \(L^p\) is \(p^* - 1\) has a bilinear form: for \(\varphi \in L^p\) and \(\psi \in L^q\), the products of the absolute values of their Haar coefficients add up to at most \((p^* - 1)\|\varphi\|_p \|\psi\|_q\). Nazarov, Treil and Volberg proposed to prove such estimates with a Bellman function of four variables, the averages of \(\varphi\), \(\psi\), \(|\varphi|^p\) and \(|\psi|^q\). For \(p = 2\) it is the square root of the product of the two variances. Bañuelos and Osękowski found it for every \(p\): in one region it is an explicit product of powers, and in the other it is given by a system of two equations in two unknowns.</p>
+<p>Notation: \(1 &lt; p &lt; \infty\), \(q = p/(p-1)\) and \(p^* = \max\{p, q\}\), so that \(p^* - 1 = \max\{p - 1,\, 1/(p-1)\}\). \(I\) is an interval, \(\mathcal D(I)\) is the set of its dyadic subintervals, \(I\) included, and \(J_-\), \(J_+\) are the left and right halves of \(J\). For \(J \in \mathcal D(I)\), \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over \(J\). Points of \(\mathbb R^4\) are written \((\zeta, \eta, Z, H)\): \(\zeta\) and \(\eta\) stand for the averages of \(\varphi\) and \(\psi\), and \(Z\) and \(H\) for the averages of \(|\varphi|^p\) and \(|\psi|^q\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(\zeta, \eta, Z, H) = \sup\, \frac{1}{4|I|} \sum_{J \in \mathcal D(I)} |J|\, \big|\langle\varphi\rangle_{J_+} - \langle\varphi\rangle_{J_-}\big|\, \big|\langle\psi\rangle_{J_+} - \langle\psi\rangle_{J_-}\big|, \]
+<p>the supremum over all real \(\varphi \in L^p(I)\) and \(\psi \in L^q(I)\) with \(\langle\varphi\rangle_I = \zeta\), \(\langle\psi\rangle_I = \eta\), \(\langle|\varphi|^p\rangle_I \le Z\) and \(\langle|\psi|^q\rangle_I \le H\). It does not depend on \(I\). Let \(1 &lt; p \le 2\) first. If \(Z = |\zeta|^p\) or \(H = |\eta|^q\), then \(\mathbf B = 0\). Otherwise, if \(|\eta|^q Z \ge |\zeta|^p H\),
+\[ \mathbf B(\zeta, \eta, Z, H) = \frac{(Z - |\zeta|^p)^{1/p}\, (H - |\eta|^q)^{1/q}}{p - 1}, \]
+and if \(|\eta|^q Z &lt; |\zeta|^p H\),
+\[ \mathbf B(\zeta, \eta, Z, H) = \gamma\, Z^{1/p} H^{1/q} - |\zeta|\, |\eta|\, Y, \]
+where \((\gamma, Y)\) is the unique solution with \(0 \le Y &lt; \gamma &lt; 1/(p-1)\) of the system
+\[ \frac{\big(1 - (p-1)Y\big)(1 + Y)^{p-1}}{\big(1 - (p-1)\gamma\big)(1 + \gamma)^{p-1}} = \frac{Z}{|\zeta|^p}, \qquad \frac{Y\, (1 + Y)^{p-2}}{\gamma\, (1 + \gamma)^{p-2}} = \Big( \frac{|\eta|^q Z}{|\zeta|^p H} \Big)^{1/q}. \]
+For \(p &gt; 2\) the roles of \((\zeta, Z, p)\) and \((\eta, H, q)\) are exchanged: \(\mathbf B(\zeta, \eta, Z, H)\) is the function above for the exponent \(q\), evaluated at \((\eta, \zeta, H, Z)\). For \(p = 2\) both formulas give
+\[ \mathbf B(\zeta, \eta, Z, H) = \sqrt{(Z - \zeta^2)(H - \eta^2)}. \]
+The function \(\mathbf B\) is even in \(\zeta\) and in \(\eta\), and \(\mathbf B(\lambda\zeta, \mu\eta, \lambda^p Z, \mu^q H) = \lambda\mu\, \mathbf B(\zeta, \eta, Z, H)\) for \(\lambda, \mu &gt; 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(a^- = (\zeta^-, \eta^-, Z^-, H^-)\) and \(a^+ = (\zeta^+, \eta^+, Z^+, H^+)\) in \(\Omega\), with \(a = \frac12(a^- + a^+)\),
+\[ \mathbf B(a) - \frac{\mathbf B(a^-) + \mathbf B(a^+)}{2} \ \ge\ \frac{|\zeta^+ - \zeta^-|}{2}\, \frac{|\eta^+ - \eta^-|}{2}. \]
+Here \(a^-\) and \(a^+\) stand for the quadruples \(\big(\langle\varphi\rangle_J, \langle\psi\rangle_J, \langle|\varphi|^p\rangle_J, \langle|\psi|^q\rangle_J\big)\) of the two halves \(J\) of \(I\), and \(a\) for that of \(I\). For smooth functions, by Taylor’s formula, the main inequality is equivalent to its infinitesimal form
+\[ d^2 \mathbf B \ \le\ -2\, |d\zeta|\, |d\eta|, \]
+that is, the second differential along every direction \((d\zeta, d\eta, dZ, dH)\) is at most \(-2|d\zeta|\,|d\eta|\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ (\zeta, \eta, Z, H) \in \mathbb R^4 \,:\, |\zeta|^p \le Z,\ |\eta|^q \le H \big\}. \]
+<p>The two bounds are Jensen’s inequalities \(|\langle\varphi\rangle_I|^p \le \langle|\varphi|^p\rangle_I\) and \(|\langle\psi\rangle_I|^q \le \langle|\psi|^q\rangle_I\). The domain is convex, so the midpoint of two points of \(\Omega\) lies in \(\Omega\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B = 0\) on the boundary of \(\Omega\), where \(Z = |\zeta|^p\) or \(H = |\eta|^q\): there \(\varphi\) or \(\psi\) is constant on \(I\), and every term of the sum vanishes. In all of \(\Omega\), \(\mathbf B\) obeys the size bound
+\[ 0 \ \le\ \mathbf B(\zeta, \eta, Z, H) \ \le\ (p^* - 1)\, Z^{1/p} H^{1/q}, \]
+with equality on the right when \(\zeta = \eta = 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Burkholder; Bañuelos–Osękowski). Let \(1 &lt; p &lt; \infty\) and \(q = p/(p-1)\). For all real \(\varphi \in L^p(I)\) and \(\psi \in L^q(I)\),
+\[ \frac{1}{4|I|} \sum_{J \in \mathcal D(I)} |J|\, \big|\langle\varphi\rangle_{J_+} - \langle\varphi\rangle_{J_-}\big|\, \big|\langle\psi\rangle_{J_+} - \langle\psi\rangle_{J_-}\big| \ \le\ \mathbf B\big(\langle\varphi\rangle_I, \langle\psi\rangle_I, \langle|\varphi|^p\rangle_I, \langle|\psi|^q\rangle_I\big), \]
+and the bound is sharp. Since \(\mathbf B \le (p^* - 1)Z^{1/p}H^{1/q}\), with equality when \(\zeta = \eta = 0\), it implies
+\[ \sum_{J \in \mathcal D(I)} |J|\, \big|\langle\varphi\rangle_{J_+} - \langle\varphi\rangle_{J_-}\big|\, \big|\langle\psi\rangle_{J_+} - \langle\psi\rangle_{J_-}\big| \ \le\ 4(p^* - 1)\, \|\varphi\|_{L^p(I)}\, \|\psi\|_{L^q(I)}, \]
+and the constant \(p^* - 1\) is best possible, already for \(\varphi\) and \(\psi\) of mean zero.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, every function \(B \ge 0\) on \(\Omega\) that satisfies the main inequality bounds the sum by its value at \(\big(\langle\varphi\rangle_I, \langle\psi\rangle_I, \langle|\varphi|^p\rangle_I, \langle|\psi|^q\rangle_I\big)\): apply the main inequality to every \(J \in \mathcal D(I)\) of length at least \(2^{-n}|I|\) and its two halves, add, and let \(n \to \infty\). A bound \(B \le C Z^{1/p}H^{1/q}\) then gives the inequality with the constant \(C\). The function \(\mathbf B\) has both properties with \(C = p^* - 1\) (Bañuelos–Osękowski, Theorem 1.1), and it is the supremum in Section 1 (their Sections 4 and 5), which makes the first bound sharp.</p>
+<p class="zoo-note">With \(h_J = \mathbf 1_{J_-} - \mathbf 1_{J_+}\) and \((\varphi, h_J) = \int_I \varphi\, h_J\), the term of \(J\) in the sum is \(|(\varphi, h_J)|\, |(\psi, h_J)|/|J|\). Choosing a sign \(\varepsilon_J = \pm 1\) for each product and taking the supremum over \(\psi\) in the unit ball of \(L^q(I)\) turns the theorem into the bound
+\[ \Big\| \sum_{J \in \mathcal D(I)} \varepsilon_J\, \frac{(\varphi, h_J)}{|J|}\, h_J \Big\|_{L^p(I)} \ \le\ (p^* - 1)\, \|\varphi\|_{L^p(I)} \]
+for all choices of signs, which is Burkholder’s theorem on the unconditional constant of the Haar system; see the entry on <a href="../burkholder/index.html">Burkholder’s inequality for martingale transforms</a>.</p>
+<p class="zoo-note">For \(p = 2\), changing the signs of Haar coefficients of \(\varphi\) does not change \(\zeta\) or \(Z\), so the absolute values in the supremum can be dropped; the sum then equals \(\langle(\varphi - \zeta)(\psi - \eta)\rangle_I\), and the Cauchy–Schwarz inequality gives \(\sqrt{(Z - \zeta^2)(H - \eta^2)}\). This is how Nazarov and Treil found it. For \(p \ne 2\) they showed that natural guesses such as \((Z - |\zeta|^p)^{1/p}(H - |\eta|^q)^{1/q}\) fail the main inequality, and they built instead a simpler function of Bellman type from Young’s inequality, which gives the theorem with a larger constant. Where the first formula of Section 1 applies (with the roles exchanged for \(p &gt; 2\)), \(\mathbf B\) is exactly \(p^* - 1\) times that first guess.</p>
+<p class="zoo-note">Bañuelos and Osękowski work with functions with values in a Hilbert space, with the same formula for the norms \(|\zeta|\) and \(|\eta|\); for real \(\zeta\) and \(\eta\) their extremal examples are real valued, so the formula is also the Bellman function of the real problem above. They find it from the martingale form of the supremum, \(\mathbf B(\zeta, \eta, Z, H) = \sup\, \big(\mathbb E\, g_\infty h_\infty - \mathbb E g_\infty\, \mathbb E h_\infty\big)\), over dyadic martingales \(f\), \(g\), \(h\) with \(f_0 = \zeta\), \(h_0 = \eta\), \(\mathbb E|f_\infty|^p \le Z\), \(\mathbb E|h_\infty|^q \le H\) and \(|dg_n| \le |df_n|\) for all \(n\), together with a family of auxiliary \(L^p\) estimates for \(g\) in terms of \(f\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>R. Bañuelos and A. Osękowski, <a href="https://arxiv.org/abs/1401.7197">On the Bellman function of Nazarov, Treil and Volberg</a>, <a href="https://doi.org/10.1007/s00209-014-1320-8">Math. Z. 278 (2014), 385–399</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: the domain \(D\), the conditions (I) and (II), the function (1.4) for \(p = 2\), the formula for \(B_p\) with the system (1.5), and Theorem 1.1, with the exchange of roles for \(p &gt; 2\); (2.1): the supremum, due to Nazarov and Treil; (2.2): its martingale form, and \(\mathbf B = 0\) when \(Z = |\zeta|^p\) or \(H = |\eta|^q\); Lemma 4.1: existence and uniqueness of \((\gamma, Y)\); Sections 4 and 5: the upper and lower bounds that identify the formula with the supremum, the lower bound by real-valued examples.</span></li>
+<li>F. Nazarov and S. Treil, <a href="https://www.mathnet.ru/eng/aa736">The hunt for a Bellman function: applications to estimates for singular integral operators and to other classical problems of harmonic analysis</a>, Algebra i Analiz 8 (1996), no. 5, 32–162 (in Russian); St. Petersburg Math. J. 8 (1997), 721–824. <span class="zoo-what">Section 8: the Bellman function of this bilinear problem (called \(B(F, G, f, g)\) there, with \(F = Z\), \(G = H\), \(f = \zeta\) and \(g = \eta\)), its domain, range and main property, and the infinitesimal form \(d^2 B \le -2|df|\,|dg|\); the formula \(\sqrt{(F - f^2)(G - g^2)}\) for \(p = 2\) and the failure of natural guesses for \(p \ne 2\); Sections 8.1–8.3: a simpler function of Bellman type obtained from Young’s inequality.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176993220">Boundary value problems and sharp inequalities for martingale transforms</a>, Ann. Probab. 12 (1984), 647–702. <span class="zoo-what">The constant \(p^* - 1\) for martingale transforms and for the unconditional constant of the Haar system in \(L^p\), as cited by Bañuelos and Osękowski, (1.2) and (1.3); see the entry on Burkholder’s inequality for martingale transforms.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
