@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Astala’s theorem for martingales and Fourier multipliers — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Astala’s theorem for martingales and Fourier multipliers</h1>
+<p class="zoo-tag">Entry 34</p>
+<p>Astala proved the conjecture of Gehring and Reich on the distortion of area by quasiconformal maps, and in the same paper the estimate \(\int_{\mathbb D} |B\chi_E| \le |E| \ln(\alpha/|E|)\) for the Beurling–Ahlfors transform \(B\), with some constant \(\alpha\), for all measurable sets \(E\) in the unit disc \(\mathbb D\). Eremenko and Hamilton proved the sharp form
+\[ \int_{\mathbb D \setminus E} |B\chi_E| \ \le\ |E| \ln\frac{\pi}{|E|} \]
+for all Borel sets \(E \subseteq \mathbb D\), where \(\pi\) is best possible. Bañuelos and Osękowski proved a sharp martingale inequality of this type for a martingale \(X\) with values in \([0, 1]\), which plays the role of \(\chi_E\), and a martingale \(Y\) that starts at 0 and is differentially subordinate to \(X\), with the explicit function below of the current values of \(X\) and \(Y\). Through the representation of Lévy multipliers by martingale transforms, it gives the bound \(|E| \ln\big(e|D|/(2|E|)\big)\) for the integral of \(|T_m\chi_E|\) over \(D \setminus E\), for all measurable sets \(E \subseteq D\) in \(\mathbb R^d\) with \(|D| &lt; \infty\) and a large class of Fourier multipliers \(T_m\), which contains the real and imaginary parts of \(B\).</p>
+<p>Notation: \(\mathbb H\) is a separable Hilbert space with norm \(|\cdot|\), such as \(\ell^2\). The processes \(X\) and \(Y\) are càdlàg martingales adapted to the same filtration, with values in \([0, 1]\) and in \(\mathbb H\). The martingale \(Y\) is differentially subordinate to \(X\) if \([X, X]_t - [Y, Y]_t\) is nonnegative and nondecreasing in \(t\), where \([X, X]\) is the square bracket of \(X\) and \([Y, Y] = \sum_k [Y^k, Y^k]\) over the coordinates \(Y^k\) of \(Y\). For discrete-time martingales \(f = (f_n)_{n \ge 0}\) and \(g = (g_n)_{n \ge 0}\), viewed as \(X_t = f_{\lfloor t \rfloor}\) and \(Y_t = g_{\lfloor t \rfloor}\), this means that \(|dg_n| \le |df_n|\) for all \(n\), where \(df_0 = f_0\), \(df_n = f_n - f_{n-1}\) for \(n \ge 1\), and similarly for \(dg\). Since \(X\) takes values in \([0, 1]\), \(\|X\|_1 = \sup_t E X_t = E X_0\). For \(\lambda &gt; 0\), let
+\[ C(\lambda) = \lambda - \ln(2\lambda) \]
+if \(\lambda \le 1/2\), and
+\[ C(\lambda) = \tfrac12\, e^{1 - 2\lambda} \]
+if \(\lambda \ge 1/2\); both give \(C(1/2) = 1/2\). The function \(C\) is decreasing, and \(C(\lambda) \to \infty\) as \(\lambda \to 0\).</p>
+<p>The Lévy multipliers of Bañuelos and Bogdan are the symbols \(m = M_{\psi, \varphi}/M_{1, 1}\) on \(\mathbb R^d\), with \(m = 0\) where \(M_{1, 1} = 0\), where
+\[ M_{\psi, \varphi}(\xi) = \frac12 \int_S \langle \xi, \theta \rangle^2\, \psi(\theta)\, \mu(d\theta) + \int_{\mathbb R^d} \big( 1 - \cos\langle \xi, x \rangle \big)\, \varphi(x)\, \nu(dx). \]
+Here \(\nu\) is a Lévy measure on \(\mathbb R^d\), that is, a nonnegative Borel measure with \(\nu(\{0\}) = 0\) and \(\int \min\{|x|^2, 1\}\, \nu(dx) &lt; \infty\); \(\mu\) is a finite nonnegative Borel measure on the unit sphere \(S\); and \(\varphi\) on \(\mathbb R^d\) and \(\psi\) on \(S\) are Borel functions with values in the unit ball of \(\mathbb C\), so that \(|m| \le 1\). The operator \(T_m\) is the Fourier multiplier with symbol \(m\): \(\widehat{T_m f} = m \hat f\). For \(d = 2\) and \(\xi = \xi_1 + i\xi_2\), the Beurling–Ahlfors transform \(B\) is the Fourier multiplier with symbol \(\bar\xi/\xi\). Its real and imaginary parts \(\Re B\) and \(\Im B\), with symbols \((\xi_1^2 - \xi_2^2)/|\xi|^2\) and \(-2\xi_1\xi_2/|\xi|^2\), are combinations of second-order Riesz transforms and are Lévy multipliers. Finally, \(|E|\) is the Lebesgue measure of a set \(E\), and \(\chi_E\) is its indicator function.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Bañuelos and Osękowski’s function \(U^\lambda\) on the strip \([0, 1] \times \mathbb H\) depends on \(y\) only through \(|y|\), and it is given by different formulas for \(\lambda &lt; 1/2\) and for \(\lambda \ge 1/2\). If \(0 &lt; \lambda &lt; 1/2\), then \(U^\lambda(x, y)\) equals
+\[ \frac{|y|^2 - x^2}{4\lambda} + \big( \lambda - \ln(2\lambda) \big)\, x \]
+where \(x + |y| \le 2\lambda\),
+\[ |y| - \lambda + \lambda x - x \ln(x + |y|) \]
+where \(2\lambda \le x + |y| \le 1\), and
+\[ (1 - x)(x + |y| - \lambda) \]
+where \(x + |y| \ge 1\). If \(\lambda \ge 1/2\), then \(U^\lambda(x, y)\) equals
+\[ \tfrac12\, e^{1 - 2\lambda} \big( |y|^2 - x^2 + x \big) \]
+where \(|y| \le \min\{x, 1 - x\}\),
+\[ \tfrac12\, x\, e^{2|y| - 2x - 2\lambda + 1} \]
+where \(x \le 1/2\) and \(x \le |y| \le x + \lambda - 1/2\),
+\[ \tfrac12\, (1 - x)\, e^{2|y| + 2x - 2\lambda - 1} \]
+where \(x \ge 1/2\) and \(1 - x \le |y| \le \lambda + 1/2 - x\), and
+\[ \tfrac12 \Big( \big( |y| - \lambda + \tfrac12 \big)^2 - x^2 + x \Big) \]
+at the remaining points, where \(x \le 1/2\) and \(|y| \ge x + \lambda - 1/2\), or \(x \ge 1/2\) and \(|y| \ge \lambda + 1/2 - x\). The variables \(x\) and \(y\) stand for the current values \(X_t\) and \(Y_t\). Where two formulas apply, they agree together with their first derivatives, so \(U^\lambda\) is continuous on the strip and continuously differentiable inside it. For \(\lambda \ge 1/2\), \(U^\lambda(x, y) = U^\lambda(1 - x, y)\), and for \(\lambda = 1/2\), \(U^{1/2}(x, y) = \frac12 \big( |y|^2 - x^2 + x \big)\) on the whole strip. At the origin, \(U^\lambda(0, 0) = 0\), and the derivative of \(U^\lambda(x, 0)\) in \(x\) at \(x = 0\) is \(C(\lambda)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(c^\lambda\) be the function equal to \(1/(2\lambda)\), \(1/(x + |y|)\) and \(1\) on the three regions for \(\lambda &lt; 1/2\), in the order of Section 1, and to \(e^{1 - 2\lambda}\), \(e^{2|y| - 2x - 2\lambda + 1}\), \(e^{2|y| + 2x - 2\lambda - 1}\) and \(1\) on the four regions for \(\lambda \ge 1/2\). In the interior of each region, for all \(h \in \mathbb R\) and \(k \in \mathbb H\),
+\[ U^\lambda_{xx}\, h^2 + 2 \langle U^\lambda_{xy}, k \rangle\, h + \langle U^\lambda_{yy}\, k, k \rangle \ \le\ -c^\lambda(x, y)\, \big( h^2 - |k|^2 \big), \]
+where \(U^\lambda_{xy}\) is the gradient of \(U^\lambda_x\) in \(y\) and \(U^\lambda_{yy}\) is the Hessian of \(U^\lambda\) in \(y\). The left-hand side is the second derivative of \(t \mapsto U^\lambda(x + th, y + tk)\) at \(t = 0\). There is equality where \(x + |y| &lt; 2\lambda\) for \(\lambda &lt; 1/2\), and where \(|y| &lt; \min\{x, 1 - x\}\) for \(\lambda \ge 1/2\). Where \(2\lambda &lt; x + |y| &lt; 1\), the left-hand side equals
+\[ -\frac{h^2 - |k|^2}{x + |y|} - \frac{|y|\, \big( h + \langle y', k \rangle \big)^2}{(x + |y|)^2}, \]
+where \(y' = y/|y|\). In the other regions it equals \(-c^\lambda(x, y)\, (h^2 - |k|^2)\) plus terms that are nonpositive there.</p>
+<p>Since \(U^\lambda\) is continuously differentiable inside the strip and \(c^\lambda \ge 0\), the function \(t \mapsto U^\lambda(x + th, y + tk)\) is concave whenever \(|k| \le |h|\), on the interval where \(0 \le x + th \le 1\). In particular, \(x \mapsto U^\lambda(x, y)\) is concave for every \(y\), and for every point \((x, y)\) of the strip and all random variables \(d\) and \(e\), with values in \(\mathbb R\) and \(\mathbb H\), such that \(E\, d = 0\), \(E\, e = 0\), \(|e| \le |d|\) and \(0 \le x + d \le 1\),
+\[ E\, U^\lambda(x + d,\ y + e) \ \le\ U^\lambda(x, y). \]
+Here \(x + d\) and \(y + e\) are the next values of \(f\) and \(g\), and \(|e| \le |d|\) is the differential subordination. In continuous time, Lemma 2.1 of Bañuelos and Osękowski, a modification of a result of Wang, draws the same conclusion from the main inequality for the stopped processes, moved slightly into the interior of the strip.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ S = [0, 1] \times \mathbb H. \]
+<p>The point \((X_t, Y_t)\) stays in \(S\), and it starts on the segment \([0, 1] \times \{0\}\), since \(Y_0 = 0\). For \(\lambda &lt; 1/2\), the formulas of Section 1 divide \(S\) into three regions, separated by the sets where \(x + |y| = 2\lambda\) and where \(x + |y| = 1\); for \(\lambda &gt; 1/2\), into four regions, and the last formula holds wherever \(|y| \ge \lambda\). Bañuelos and Osękowski call the regions \(D_1\), \(D_2\), \(D_3\) for \(\lambda &lt; 1/2\) and \(D_0\), \(D_1\), \(D_2\), \(D_3\) for \(\lambda \ge 1/2\). The variable \(y\) is not bounded.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For every \((x, y) \in S\),
+\[ U^\lambda(x, y) \ \ge\ (|y| - \lambda)^+ (1 - x). \]
+This is the obstacle condition: at the point \((X_t, Y_t)\), the right-hand side is the quantity estimated in the theorem. Since \(x \mapsto U^\lambda(x, y)\) is concave and the right-hand side is linear in \(x\), it suffices to check it on the edges \(x = 0\) and \(x = 1\) of the strip. For \(\lambda &lt; 1/2\), \(U^\lambda(1, y) = 0\), and \(U^\lambda(0, y)\) is \(|y|^2/(4\lambda)\) for \(|y| \le 2\lambda\) and \(|y| - \lambda\) for \(|y| \ge 2\lambda\); for \(\lambda \le |y| \le 2\lambda\), the difference of the two sides at \(x = 0\) is \((|y| - 2\lambda)^2/(4\lambda)\). For \(\lambda \ge 1/2\), \(U^\lambda(0, y) = U^\lambda(1, y)\) is \(0\) for \(|y| \le \lambda - 1/2\) and \(\frac12 \big( |y| - \lambda + \frac12 \big)^2\) for \(|y| \ge \lambda - 1/2\); for \(|y| \ge \lambda\), the difference of the two sides at \(x = 0\) is \(\frac12 \big( |y| - \lambda - \frac12 \big)^2\).</p>
+<p>At the starting points, for \(0 \le x \le 1\),
+\[ U^\lambda(x, 0) \ \le\ C(\lambda)\, x, \]
+which follows from the concavity of \(x \mapsto U^\lambda(x, 0)\), since \(U^\lambda(0, 0) = 0\) and the slope at \(x = 0\) is \(C(\lambda)\). Explicitly, for \(\lambda &lt; 1/2\), \(U^\lambda(x, 0) = C(\lambda)\, x - x^2/(4\lambda)\) for \(x \le 2\lambda\) and \(U^\lambda(x, 0) = x \ln(1/x) - \lambda (1 - x)\) for \(x \ge 2\lambda\); for \(\lambda \ge 1/2\), \(U^\lambda(x, 0) = C(\lambda)\, (x - x^2)\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Bañuelos–Osękowski). Let \(X\) and \(Y\) be martingales with values in \([0, 1]\) and in \(\mathbb H\), such that \(Y\) is differentially subordinate to \(X\) and \(Y_0 = 0\). Then for every \(\lambda &gt; 0\),
+\[ \sup_{t \ge 0}\, E\big[ (|Y_t| - \lambda)^+ (1 - X_t) \big] \ \le\ C(\lambda)\, \|X\|_1, \]
+and the constant \(C(\lambda)\) is best possible, even for discrete-time martingales \(f\) and \(g\) with \(g\) real-valued and \(g_0 = 0\). Consequently, if \(m\) is a Lévy multiplier and \(E \subseteq D\) are measurable subsets of \(\mathbb R^d\) with \(|D| &lt; \infty\), then
+\[ \int_{D \setminus E} |T_m \chi_E| \ \le\ |E| + |E| \ln\frac{|D|}{2|E|} \]
+if \(|E| &lt; |D|/2\), and
+\[ \int_{D \setminus E} |T_m \chi_E| \ \le\ |D \setminus E| + \frac{|D \setminus E|}{2} \ln\frac{|E|}{|D \setminus E|} \]
+if \(|E| \ge |D|/2\). In both cases
+\[ \int_{D \setminus E} |T_m \chi_E| \ \le\ |E| \ln\frac{e|D|}{2|E|}. \]
+In particular, for every measurable set \(E\) in the unit disc \(\mathbb D\),
+\[ \int_{\mathbb D \setminus E} |(\Re B) \chi_E| \ \le\ |E| \ln\frac{e\pi}{2|E|}, \]
+and the same holds with \(\Im B\) in place of \(\Re B\).</p>
+</div>
+<p>The existence of \(U^\lambda\) implies the inequality. More precisely, Bañuelos and Osękowski apply Lemma 2.1 to \(U^\lambda\), use the obstacle condition and \(Y_0 = 0\), and remove the localization and the shift into the interior of the strip with Fatou’s lemma, to obtain
+\[ E\big[ (|Y_t| - \lambda)^+ (1 - X_t) \big] \ \le\ E\, U^\lambda(X_0, 0). \]
+The condition at the starting points gives \(E\, U^\lambda(X_0, 0) \le C(\lambda)\, E X_0 = C(\lambda)\, \|X\|_1\). For discrete-time martingales, the integrated form of the main inequality at \((f_{n-1}, g_{n-1})\), with \(d = df_n\) and \(e = dg_n\) and conditionally on the past, shows directly that \(E\, U^\lambda(f_n, g_n)\) does not increase with \(n\).</p>
+<p>For the sharpness, they construct Markov martingales \((f, g)\) with \((f_0, g_0) = (\kappa, 0)\) and \(|dg_n| = |df_n|\), whose transition probabilities are determined by the martingale property. For \(\lambda &lt; 1/2\), the pair first moves to \((\kappa/2, -\kappa/2)\) or to \((\lambda + \kappa/2, \lambda - \kappa/2)\); after at most three steps it is absorbed at \((0, 0)\) or \((0, \pm 2\lambda)\), or it reaches \((2\lambda, 0)\). With \(\delta = (1 - 2\lambda)/(2N)\), a state \((s, 0)\) with \(s &lt; 1\) leads to \((0, s)\) or to \((s + \delta, -\delta)\), the state \((s + \delta, -\delta)\) leads to \((0, -s - 2\delta)\) or to \((s + 2\delta, 0)\), and \((1, 0)\) is absorbing. Then \(f\) visits \(2\lambda + 2j\delta\) with probability \(\kappa/(2\lambda + 2j\delta)\), and the ratio of \(E\big[ (|g_\infty| - \lambda)^+ (1 - f_\infty) \big]\) to \(E f_0 = \kappa\) tends to \(C(\lambda)\) as \(N \to \infty\) and then \(\kappa \to 0\). For \(\lambda &gt; 1/2\), the pair is absorbed at \((0, 0)\) or \((1, 0)\), or it reaches \((1/2, \pm 1/2)\) and then climbs to \((1/2, \pm\lambda)\) by zigzag steps of size \(\delta = (\lambda - 1/2)/(2N)\) next to the segment \(x = 1/2\), and at each step it may leave for the edge \(x = 0\) or \(x = 1\) of the strip; for \(\lambda = 1/2\) there is no climb.</p>
+<p>For the multipliers, they use the representation, due to Bañuelos and Bogdan and to Bañuelos, Bielaszewski and Bogdan, of \(T_m f\) as a limit of projections of martingale transforms \(G\) of martingales \(F\) built from \(f\) along the paths of Lévy processes; \(F\) takes values in \([0, 1]\) when \(f\) does, and \(G\) starts at 0 and is differentially subordinate to \(F\). The theorem in the form
+\[ E\big[ |Y_t|\, (1 - X_t)\, \mathbf 1_A \big] \ \le\ C(\lambda)\, E X_0 + \lambda\, E\big[ (1 - X_t)\, \mathbf 1_A \big], \]
+for every event \(A\), applied to these martingales, integrated over the starting points and extended to \(f = \chi_E\) by approximation, gives
+\[ \int_{D \setminus E} |T_m \chi_E| \ \le\ C(\lambda)\, |E| + \lambda\, |D \setminus E| \]
+for every \(\lambda &gt; 0\). The choices \(\lambda = |E|/|D|\) for \(|E| &lt; |D|/2\) and \(\lambda = \frac12 + \frac12 \ln\big( |E|/|D \setminus E| \big)\) for \(|E| \ge |D|/2\) minimize the right-hand side and give the first two bounds of the theorem. The third follows from the elementary inequality
+\[ (1 - a) + \frac{1 - a}{2} \ln\frac{a}{1 - a} \ \le\ a \ln\frac{e}{2a} \]
+for \(1/2 \le a \le 1\), with \(a = |E|/|D|\), and the bound for \(\Re B\) is the case \(D = \mathbb D\), where \(|D| = \pi\).</p>
+<p class="zoo-note">Bañuelos and Osękowski also show that the bound for \(\Re B\) is sharp in the following sense (their Theorem 1.3): for every \(\eta &lt; 1\) there are measurable sets \(E \subseteq D \subseteq \mathbb D\) with
+\[ \int_{D \setminus E} |(\Re B) \chi_E| \ \ge\ \eta\, |E| \ln\frac{e|D|}{2|E|}, \]
+and similarly for \(\Im B\). The proof uses laminates, and the sets can be taken with \(|E|\) arbitrarily small.</p>
+<p class="zoo-note">The same representation, combined with <a href="../burkholder/index.html">Burkholder’s inequality</a> for differentially subordinate martingales, gives \(\|T_m f\|_p \le (p^* - 1)\, \|f\|_p\) for every Lévy multiplier \(m\) and \(1 &lt; p &lt; \infty\), where \(p^* = \max\{p,\, p/(p - 1)\}\). This bound is due to Bañuelos and Bogdan and to Bañuelos, Bielaszewski and Bogdan, and the constant \(p^* - 1\) cannot be improved.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>R. Bañuelos and A. Osękowski, <a href="https://arxiv.org/abs/1306.3659">On Astala’s theorem for martingales and Fourier multipliers</a>, <a href="https://doi.org/10.1016/j.aim.2015.07.006">Adv. Math. 283 (2015), 275–302</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: the estimates (1.3) and (1.4) of Astala and of Eremenko and Hamilton; the Lévy multipliers (1.5); Theorem 1.1, the bound (1.7) with \(p^* - 1\); Theorem 1.2 with (1.8); the elementary inequality before Corollary 1.1, and (1.9); the bounds for \(\Re B\) and \(\Im B\), with (1.10) and (1.11); Theorem 1.3 with (1.14). Section 2: differential subordination; (2.1), the constant \(C(\lambda)\); Theorem 2.1 with (2.2) and its sharpness (2.3); Lemma 2.1, the modification of Wang’s result, with (2.4)–(2.6); the regions, the functions \(U^\lambda\) and \(c^\lambda\) for \(\lambda &lt; 1/2\) and for \(\lambda \ge 1/2\); Lemma 2.2, with the cases of equality and the identity in \(D_2\) for \(\lambda &lt; 1/2\); Lemma 2.3 with (2.7) and (2.8), and the concavity of \(x \mapsto U^\lambda(x, y)\); the proof of (2.2); the extremal Markov martingales for \(\lambda &lt; 1/2\), for \(\lambda = 1/2\) and for \(\lambda &gt; 1/2\), and the probabilities \(\kappa/(2\lambda + 2k\delta)\); Corollary 2.4 with (2.9). Section 3: Lemmas 3.1 and 3.2, the representation of the multipliers; the proof of (1.8), with (3.5), (3.6) and the choices of \(\lambda\). Section 4: the proof of Theorem 1.3 with laminates, with sets \(E\) of arbitrarily small measure.</span></li>
+<li>K. Astala, <a href="https://doi.org/10.1007/BF02392568">Area distortion of quasiconformal mappings</a>, Acta Math. 173 (1994), 37–60. <span class="zoo-what">According to Bañuelos and Osękowski: the proof of the conjecture of Gehring and Reich, and Corollary 1.7, the estimate (1.3) with \(c = 1\) and some \(\alpha\).</span></li>
+<li>A. Eremenko and D. Hamilton, <a href="https://doi.org/10.1090/S0002-9939-1995-1283548-8">On the area distortion by quasiconformal mappings</a>, Proc. Amer. Math. Soc. 123 (1995), no. 9, 2793–2797. <span class="zoo-what">According to Bañuelos and Osękowski: the inequality (1.4), with the best constant \(\pi\).</span></li>
+<li>R. Bañuelos and K. Bogdan, <a href="https://doi.org/10.1016/j.jfa.2007.05.013">Lévy processes and Fourier multipliers</a>, J. Funct. Anal. 250 (2007), 197–213. <span class="zoo-what">According to Bañuelos and Osękowski: the class of multipliers (1.5), their representation by martingale transforms (Lemmas 3.1 and 3.2), and the bound (1.7).</span></li>
+<li>R. Bañuelos, A. Bielaszewski and K. Bogdan, <a href="https://doi.org/10.4064/bc95-0-1">Fourier multipliers for non-symmetric Lévy processes</a>, in Marcinkiewicz centenary volume, Banach Center Publ. 95 (2011), 9–25. <span class="zoo-what">According to Bañuelos and Osękowski: the representation of the multipliers (Lemmas 3.1 and 3.2) and the bound (1.7).</span></li>
+<li>G. Wang, <a href="https://doi.org/10.1214/aop/1176988278">Differential subordination and strong differential subordination for continuous-time martingales and related sharp inequalities</a>, Ann. Probab. 23 (1995), 522–551. <span class="zoo-what">According to Bañuelos and Osękowski: differential subordination in continuous time, and Proposition 2, of which Lemma 2.1 is a modification.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
