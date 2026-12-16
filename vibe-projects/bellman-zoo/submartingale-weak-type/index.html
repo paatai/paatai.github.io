@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>A one-sided weak-type inequality for nonnegative submartingales — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">A one-sided weak-type inequality for nonnegative submartingales</h1>
+<p class="zoo-tag">Entry 36</p>
+<p>If \(f\) and \(g\) are martingales with \(|dg_n| \le |df_n|\) for all \(n\), then \(\lambda\, P(\sup_n |g_n| \ge \lambda) \le 2\, \|f\|_1\), and Burkholder showed that the constant 2 is best possible; see the entry on <a href="../martingale-weak-type/index.html">the weak-type inequality for martingale transforms</a>. If \(f\) is a nonnegative submartingale and \(g\) is strongly differentially subordinate to \(f\), which also bounds the drift of \(g\) by the drift of \(f\), the best constant becomes 3. Osękowski found the explicit function below of the starting values of \(f\) and \(g\), which gives the sharp bound for the probability that \(g\) ever reaches 0 in terms of \(\|f\|_1\), and deduced that for the one-sided maximal function \(\sup_n g_n\) the best constant is \(8/3\). He observes that Burkholder’s extremal pair for the constant 3 is symmetric: \(P(\sup_n g_n \ge \lambda)\) and \(P(\sup_n (-g_n) \ge \lambda)\) both equal \(1/2\), so half of the tail of \(\sup_n |g_n|\) comes from \(g\) dropping to \(-\lambda\).</p>
+<p>Notation: \(f = (f_n)_{n \ge 0}\) and \(g = (g_n)_{n \ge 0}\) are real-valued adapted integrable sequences on a non-atomic probability space with a filtration \((\mathcal F_n)_{n \ge 0}\), with differences \(df_0 = f_0\) and \(df_n = f_n - f_{n-1}\), and \(dg_n\) defined in the same way. The sequence \(g\) is strongly differentially subordinate to \(f\) if \(|g_0| \le |f_0|\) and, for every \(n \ge 1\), almost surely
+\[ |dg_n| \le |df_n| \]
+and
+\[ \big| E(dg_n \mid \mathcal F_{n-1}) \big| \le \big| E(df_n \mid \mathcal F_{n-1}) \big|. \]
+This is the case, for example, when \(dg_n = v_n\, df_n\) for every \(n \ge 0\), where \(v_n\) takes values in \([-1, 1]\) and is \(\mathcal F_{n-1}\)-measurable (\(\mathcal F_0\)-measurable for \(n = 0\)). If \(f\) is a martingale, the second condition says that \(g\) is a martingale; if \(f\) is a submartingale, it says that the drift \(E(dg_n \mid \mathcal F_{n-1})\) of \(g\) is at most \(E(df_n \mid \mathcal F_{n-1}) \ge 0\) in absolute value. Further, \(\|f\|_1 = \sup_n E|f_n|\), \(g^* = \sup_n g_n\) is the one-sided maximal function of \(g\), and \(\mathbf 1_{\{y \ge 0\}}\) is 1 if \(y \ge 0\) and 0 otherwise.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>The lines \(y = -x\), \(y = (x - 8)/3\) and \(y = x - 4\) meet at the point \((2, -2)\), and they divide the half-plane \([0, \infty) \times \mathbb R\) into the regions
+\[ D_0 = \{ (x, y) : x + y \ge 0 \}, \qquad D_1 = \{ (x, y) : (x - 8)/3 \le y &lt; -x \}, \]
+\[ D_2 = \{ (x, y) : x - 4 &lt; y &lt; (x - 8)/3 \} \]
+and \(D_3\), the rest of the half-plane. So \(D_1\) and \(D_2\) lie in the strip \(0 \le x &lt; 2\), the first between the lines \(y = -x\) and \(y = (x - 8)/3\), the second between the lines \(y = (x - 8)/3\) and \(y = x - 4\), and \(D_3\) consists of the points with \(y \le x - 4\) for \(x &lt; 2\) and with \(y &lt; -x\) for \(x \ge 2\). Osękowski’s function is
+\[ U(x, y) = 1 - x \]
+on \(D_0\),
+\[ U(x, y) = \frac{1}{16}\, (3x + 3y + 8)^{1/3}\, (-5x + 3y + 8) \]
+on \(D_1\),
+\[ U(x, y) = -\frac14\, x\, (6x - 6y - 16)^{1/3} \]
+on \(D_2\), and
+\[ U(x, y) = \frac{2x}{x - y} - x \]
+on \(D_3\). The bases of the cube roots are nonnegative on \(D_1\) and \(D_2\). The variables \(x\) and \(y\) stand for the starting values \(f_0\) and \(g_0\). Osękowski proved that
+\[ U(x, y) = \sup\, \big\{ P(g^* \ge 0) - \|f\|_1 \big\}, \]
+the supremum over all nonnegative submartingales \(f\) with \(f_0 = x\) and all adapted sequences \(g\) with \(g_0 = y\) that satisfy the two conditions of strong differential subordination for every \(n \ge 1\).</p>
+<p>The four formulas agree on the common boundaries of the regions, and at \((2, -2)\) all of them equal \(-1\). So \(U\) is continuous; it is continuously differentiable on the set where \(x &gt; 0\) and \(x + y \ne 0\), and its gradient jumps across the line \(x + y = 0\). The function \(U\) is nondecreasing in \(y\), and \(U(x, y) \to -x\) as \(y \to -\infty\). On the edge \(x = 0\), \(U(0, y) = 1\) for \(y \ge 0\), \(U(0, y) = 0\) for \(y \le -8/3\), and
+\[ U(0, y) = \frac{(3y + 8)^{4/3}}{16} \]
+for \(-8/3 \le y \le 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(\varphi = U_x\) and \(\psi = U_y\) off the line \(x + y = 0\), with the derivative in \(x\) taken from the right at \(x = 0\), and let \(\varphi = -1\) and \(\psi = 0\) on the line \(x + y = 0\), which are the derivatives from \(D_0\). For all \(x \ge 0\) and \(y \in \mathbb R\), and all \(h\) and \(k\) with \(|k| \le |h|\) and \(x + h \ge 0\),
+\[ U(x + h,\ y + k) \ \le\ U(x, y) + \varphi(x, y)\, h + \psi(x, y)\, k, \]
+and
+\[ \varphi(x, y) \ \le\ -|\psi(x, y)|. \]
+The first inequality says that \(U\) is concave along every line of slope between \(-1\) and \(1\), and the second that \(t \mapsto U(x + t, y + t)\) and \(t \mapsto U(x + t, y - t)\) are nonincreasing. Explicitly, \(\psi \ge 0\), and \(\varphi + \psi\) equals
+\[ -1, \qquad -\frac{x}{(3x + 3y + 8)^{2/3}}, \qquad -\frac14\, (6x - 6y - 16)^{1/3}, \qquad \frac{2}{x - y} - 1 \]
+on \(D_0\), \(D_1\), \(D_2\) and \(D_3\) respectively, except at the corner \((0, -8/3)\) of \(D_1\), where \(\varphi = \psi = 0\). Here \(x + h\) and \(y + k\) stand for the next values of \(f\) and \(g\), and \(|k| \le |h|\) is the condition \(|dg_n| \le |df_n|\). Hence, for all integrable random variables \(d\) and \(e\) with \(|e| \le |d|\), \(x + d \ge 0\) and \(|E\, e| \le E\, d\),
+\[ E\, U(x + d,\ y + e) \ \le\ U(x, y). \]</p>
+<p class="zoo-note">Osękowski explains that \(U\) is the least function on \([0, \infty) \times \mathbb R\) that majorizes \(\mathbf 1_{\{y \ge 0\}} - x\) and for which, for every \(y\), the functions \(t \mapsto U(t, y + t)\) and \(t \mapsto U(t, y - t)\) are concave and nonincreasing on \([0, \infty)\), and that the formulas come from these two conditions.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = [0, \infty) \times \mathbb R. \]
+<p>The point \((f_n, g_n)\) lies in \(\Omega\) for every \(n\), since \(f\) is nonnegative, and \(g\) can take any real value. In the weak-type inequality the starting point also satisfies \(|g_0| \le f_0\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all \(x \ge 0\) and \(y \in \mathbb R\),
+\[ \mathbf 1_{\{y \ge 0\}} - x \ \le\ U(x, y) \ \le\ 1 - x. \]
+The left inequality is the obstacle condition: at the point \((f_n, g_n)\), its left-hand side has expectation \(P(g_n \ge 0) - E f_n\). The function \(U\) meets the obstacle exactly where \(y \ge 0\) and on the half-line where \(x = 0\) and \(y \le -8/3\), and it equals the upper bound \(1 - x\) exactly on \(D_0\).</p>
+<p>At the starting points of the weak-type inequality, moved down by \(8/3\),
+\[ U\Big( x,\ y - \frac83 \Big) \ \le\ 0 \]
+whenever \(|y| \le x\), with equality only at \(x = y = 0\). Since \(U\) is nondecreasing in \(y\), the largest value for a given \(x\) is at \(y = x\), and
+\[ U\Big( x,\ x - \frac83 \Big) = -\frac{x\, (6x)^{1/3}}{8} \]
+for \(0 \le x \le 4/3\), while \(U(x, x - 8/3) = 1 - x\) for \(x \ge 4/3\). For \(0 &lt; c &lt; 8/3\), on the other hand, \(U(0, -c) = (8 - 3c)^{4/3}/16 &gt; 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(f\) be a nonnegative submartingale and let \(g\) be strongly differentially subordinate to \(f\). Then
+\[ \lambda\, P\Big( \sup_n g_n \ge \lambda \Big) \ \le\ \frac83\, \|f\|_1 \]
+for every \(\lambda &gt; 0\), and the constant \(8/3\) is best possible. Moreover, if \(f\) is a nonnegative submartingale with \(f_0 = x\), \(g\) is an adapted sequence with \(g_0 = y\), and the two conditions of strong differential subordination hold for every \(n \ge 1\), then
+\[ P\Big( \sup_n g_n \ge 0 \Big) \ \le\ \|f\|_1 + U(x, y), \]
+and for every \((x, y)\) this bound is sharp.</p>
+</div>
+<p>The existence of \(U\) implies the inequality. More precisely, the main inequality at \((f_n, g_n)\), with \(h = df_{n+1}\) and \(k = dg_{n+1}\), conditionally on \(\mathcal F_n\), shows that \(U(f_n, g_n)\) is a supermartingale, so by the obstacle condition
+\[ P(g_n \ge 0) - E f_n \ \le\ E\, U(f_n, g_n) \ \le\ U(x, y). \]
+Applied to \(g\) stopped at the first time it is at least \(-\varepsilon\), and moved up by \(\varepsilon\), this gives the second inequality of the theorem as \(\varepsilon \to 0\). For the first, apply the second, conditionally on \(\mathcal F_0\), to \(8f/(3\lambda)\) and \(8g/(3\lambda) - 8/3\): then
+\[ P\Big( \sup_n g_n \ge \lambda \Big) \ \le\ \frac{8}{3\lambda}\, \|f\|_1 + E\, U\Big( \frac{8 f_0}{3\lambda},\ \frac{8 g_0}{3\lambda} - \frac83 \Big), \]
+and the last term is at most 0 by the condition at the starting points, since \(|g_0| \le f_0\).</p>
+<p>For the sharpness, Osękowski constructs, for small \(\delta &gt; 0\), a Markov pair \((f, g)\) with values in \(\Omega\). The states with \(y \ge 0\) and the states \((0, y)\) with \(y \le -8/3\) are absorbing. A state with \(-x \le y &lt; 0\) moves to \((x + y, 0)\) or to \((x - y, 2y)\), with probability \(1/2\) each. A state in \(D_3\) with \(x &gt; 0\) moves to \((0, y - x)\) or to \(\big( (x - y)/2, (y - x)/2 \big)\), on the line \(x + y = 0\). A state in \(D_1\) with \(x &gt; 0\) moves along the line of slope \(-1\) through it, to the edge \(x = 0\) or to a point just below the line \(y = (x - 8)/3\), and a state in \(D_2\) with \(x &gt; 0\) moves along the line of slope 1 through it, to the edge \(x = 0\) or to the line \(y = (x - 8)/3\). All these moves are martingale moves with \(dg_n = \pm df_n\), and along each of them \(U\) is linear or nearly linear. Finally, a state \((0, y)\) with \(-8/3 &lt; y &lt; 0\) moves to \((2\delta, y + 2\delta)\), the only move at which \(f\) is not a martingale. As \(\delta \to 0\), \(P(g^* \ge 0) - \|f\|_1\) tends to \(U(x, y)\) for the pair started at \((x, y)\). From \((0, y)\) with \(-8/3 &lt; y &lt; 0\), and with \(s = (3y + 8)/8\), the probability \(P(g^* \ge 0)\) tends to \(\frac43 s^{1/3} - \frac13 s^{4/3}\) and \(\|f\|_1\) tends to \(\frac43 s^{1/3} - \frac43 s^{4/3}\). Their difference is \(s^{4/3} = U(0, y)\), and their ratio tends to 1 as \(y\) decreases to \(-8/3\). With \(g - y\) in place of \(g\), which starts at \(0 = f_0\), and with \(\lambda = -y\), these pairs show that the constant \(8/3\) is best possible.</p>
+<p class="zoo-note">Burkholder proved that if \(f\) is a nonnegative submartingale and \(g\) is strongly differentially subordinate to \(f\), then \(\lambda\, P(\sup_n |g_n| \ge \lambda) \le 3\, \|f\|_1\), with 3 best possible already when \(g\) is a transform of \(f\) by signs \(\pm 1\). Osękowski’s bound also holds in continuous time: if \(X\) is a nonnegative càdlàg submartingale and \(Y = X_0 H_0 + \int_{0+}^t H_s\, dX_s\) for a predictable process \(H\) with values in \([-1, 1]\), then \(\lambda\, P(\sup_t Y_t \ge \lambda) \le \frac83\, \|X\|_1\), and \(8/3\) is best possible. Rescaling the second inequality of the theorem and optimizing over the scale, Osękowski also finds the smallest possible \(\|f\|_1\), for given starting values of \(f\) and \(g\), under the condition \(P(\sup_n g_n \ge \beta) \ge t\), for every \(t \in [0, 1]\) and \(\beta \in \mathbb R\); for a martingale \(f\) this problem was solved by Burkholder for \(t = 1\) and by Choi for every \(t\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1214/ECP.v15-1582">Sharp tail inequalities for nonnegative submartingales and their strong differential subordinates</a>, Electron. Commun. Probab. 15 (2010), 508–521. <span class="zoo-what">Section 1: strong differential subordination (1.1), Burkholder’s constants 2 and 3 (Theorems 1.1 and 1.2), the results of Burkholder and Choi on the smallest \(\|f\|_1\) for martingales (Theorems 1.3 and 1.4); Theorem 2.1: the inequality (2.1) and its sharpness; Theorem 2.2: the smallest \(\|f\|_1\) for submartingales; Theorem 2.3: the bound (2.5) with the best constant \(8/3\), and the remark after it on the symmetry of Burkholder’s extremal pair; Theorem 2.4: stochastic integrals. Section 3: the regions \(D_0\)–\(D_3\), the function \(U\) (3.1), the functions \(\varphi\) and \(\psi\); Lemma 3.1: continuity, continuous differentiability where \(x &gt; 0\) and \(x + y \ne 0\), the majorization (3.2), \(\psi \ge 0\) and the condition (3.3), with the formulas for \(\varphi + \psi\); Lemma 3.2: the main inequality (3.4); Remark 3.3; the proof of (2.1) through the supermartingale \(U(f_n, g_n)\) and the stopping time \(\tau\); the representation (3.8) and the boundary value problem that leads to \(U\). Section 4: the Markov pairs, the approximation (4.2) of \(U\) by \(P - M\), and the limits (4.3) and (4.11). Section 5: (5.5) and the proof of (2.5), with the condition (5.8).</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176988738">Strong differential subordination and stochastic integration</a>, Ann. Probab. 22 (1994), 995–1025. <span class="zoo-what">Section 1: the conditions (1.DS) and (1.CDS), which together define strong differential subordination; Theorem 4.1: the inequality (4.1), \(\lambda P(\sup_n |g_n| \ge \lambda) \le 3\|f\|_1\) for a nonnegative submartingale \(f\) and a strong subordinate \(g\), with 3 best possible already for transforms by signs \(\pm 1\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
