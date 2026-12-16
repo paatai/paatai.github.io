@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The weak-type (p, p) inequality for conjugate functions and Riesz transforms — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The weak-type (p, p) inequality for conjugate functions and Riesz transforms</h1>
+<p class="zoo-tag">Entry 35</p>
+<p>Kolmogorov proved that the conjugate function satisfies a weak-type \((1, 1)\) inequality, and Davis found its best constant, \(\pi^2/(8G) \approx 1.347\), where \(G\) is Catalan’s constant, with a probabilistic proof in which a planar Brownian motion leaves the strip \(|y| &lt; 1\). Janakiraman found the best constants \(K_p\) in the weak-type \((p, p)\) inequalities for \(1 \le p \le 2\), for orthogonal harmonic functions and martingales under differential subordination, and with them for conjugate functions. His Bellman function below is built from the harmonic extension of \(|x|^p\) from the lines \(y = \pm 1\) into the strip, and \(1/K_p\) is the value of this extension at the origin: the \(p\)-th moment of the horizontal position at which a Brownian motion started at the origin leaves the strip. Osękowski gave another, probabilistic proof of the martingale inequality with the same function, and Bañuelos, Hormozi and Volberg proved that \(K_p\) is also the best constant for each Riesz transform on \(\mathbb R^n\) and on \(\mathbb T^n\), in every dimension.</p>
+<p>Notation: \(1 \le p \le 2\) throughout. On the circle \(\mathbb T\), \(m\) is the normalized arc length and \(\|f\|_p = \big( \int_{\mathbb T} |f|^p\, dm \big)^{1/p}\). For a real-valued \(f \in L^p(\mathbb T)\), the conjugate function \(\tilde f\) is the almost-everywhere boundary value of the harmonic conjugate \(h\), with \(h(0) = 0\), of the Poisson integral \(g\) of \(f\), so that \(g + ih\) is analytic in the unit disc. The Riesz transforms on \(\mathbb R^n\) and on the torus \(\mathbb T^n = (\mathbb R/2\pi\mathbb Z)^n\) are \(R_j = -\partial_j (-\Delta)^{-1/2}\), \(j = 1, \dots, n\), the Fourier multipliers with symbols \(-i\xi_j/|\xi|\) on \(\mathbb R^n\) and \(-ik_j/|k|\) on \(\mathbb T^n\), with value 0 at the origin; \(\mu\) is Lebesgue measure on \(\mathbb R^n\) and normalized Haar measure on \(\mathbb T^n\), and \(\|f\|_p\) is the norm in \(L^p(\mu)\). For \(n = 1\), \(R_1\) is the Hilbert transform on the line, and on the circle \(R_1 f = \tilde f\). The processes \(M\) and \(N\) are real-valued càdlàg martingales adapted to the same filtration. The martingale \(N\) is differentially subordinate to \(M\) if \([M, M]_t - [N, N]_t\) is nonnegative and nondecreasing in \(t\), where \([M, M]\) is the square bracket of \(M\), and \(M\) and \(N\) are orthogonal if their covariation \([M, N]\) is constant. Further, \(\|M\|_p = \sup_t \|M_t\|_p\) and \(N^* = \sup_t |N_t|\). The strip is \(\Pi = \{(x, y) \in \mathbb R^2 : |y| &lt; 1\}\); \((X_t, Y_t)\) is a planar Brownian motion, \(E_{(x, y)}\) is the expectation for the motion started at \((x, y)\), and \(\tau = \inf\{t \ge 0 : |Y_t| \ge 1\}\) is its exit time from \(\Pi\). Finally, \(\beta(s) = 1 - 3^{-s} + 5^{-s} - 7^{-s} + \cdots\) is the Dirichlet beta function, and \(G = \beta(2) \approx 0.91597\) is Catalan’s constant.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(u_p\) be the harmonic extension of \(|x|^p\) from the lines \(y = \pm 1\) into the strip: for \(|y| &lt; 1\),
+\[ u_p(x, y) = \int_{\mathbb R} |x + s|^p\, P_y(s)\, ds, \]
+where
+\[ P_y(s) = \frac{\cos(\pi y/2) \cosh(\pi s/2)}{2 \big( \sinh^2(\pi s/2) + \cos^2(\pi y/2) \big)}, \]
+and \(u_p(x, y) = |x|^p\) for \(|y| \ge 1\). Here \(P_y\) is the density of the horizontal displacement of the Brownian motion started at height \(y\) when it leaves \(\Pi\), so that
+\[ u_p(x, y) = E_{(x, y)} |X_\tau|^p \]
+for all \((x, y) \in \mathbb R^2\). The value at the origin is
+\[ a_p = u_p(0, 0) = \frac12 \int_{\mathbb R} |s|^p \operatorname{sech}\frac{\pi s}{2}\, ds = \frac1\pi \int_{\mathbb R} \Big| \frac2\pi \log|t| \Big|^p\, \frac{dt}{1 + t^2} = \frac{2^{p+2}\, \Gamma(p + 1)\, \beta(p + 1)}{\pi^{p+1}}, \]
+and \(K_p = 1/a_p\). The Bellman function is
+\[ U(x, y) = 1 - K_p\, u_p(x, y), \qquad (x, y) \in \mathbb R^2. \]
+The variables \(x\) and \(y\) stand for the current values of \(M\) and \(N\), or of \(g\) and \(h\). Since \(|Y_\tau| \ge 1\), \(U(x, y) = E_{(x, y)} \big[ \mathbf 1_{\{|Y_\tau| \ge 1\}} - K_p |X_\tau|^p \big]\). For \(p = 1\), Bañuelos, Hormozi and Volberg obtain \(U\) from an obstacle problem: find the smallest \(C\) for which some superharmonic function \(V\) on the plane satisfies \(V(x, y) \ge \mathbf 1_{\{|y| \ge 1\}} - C|x|\) and \(V(x, 0) \le 0\). The value is \(C = K_1\), and the solution has the stopping-time representation
+\[ U(x, y) = \sup_\sigma\, E_{(x, y)} \big[ \mathbf 1_{\{|Y_\sigma| \ge 1\}} - K_1 |X_\sigma| \big], \]
+the supremum over bounded stopping times \(\sigma\) of the planar Brownian motion.</p>
+<p>Osękowski writes \(u_p\) through the conformal map \(\varphi(z) = i e^{\pi z/2}\) of \(\Pi\) onto the upper half-plane: for \(z = x + iy\) with \(|y| &lt; 1\),
+\[ u_p(x, y) = \frac1\pi \int_{\mathbb R} \Big| \frac2\pi \log|t| \Big|^p\, \frac{\operatorname{Im} \varphi(z)}{|\varphi(z) - t|^2}\, dt. \]
+For \(p = 2\), \(u_2(x, y) = x^2 + 1 - y^2\) in \(\Pi\), \(a_2 = 1\), and
+\[ U(x, y) = \min\{y^2, 1\} - x^2. \]
+For \(p = 1\), \(a_1 = 8G/\pi^2\), and the gradient of \(u_1\) is given in \(\Pi\) by the analytic function
+\[ u_{1,x} - i\, u_{1,y} = F(z) = \frac4\pi \arctan\Big( \tanh\frac{\pi z}{4} \Big), \qquad F'(z) = \operatorname{sech}\frac{\pi z}{2}, \]
+with \(F(0) = 0\), so that \(u_1(x, y) = a_1 + \operatorname{Re} \int_0^z F(w)\, dw\). Bañuelos, Hormozi and Volberg write \(U\) as a compensated average of translates of the case \(p = 1\): with \(U_1 = a_1 - u_1\), \(U_p = a_p - u_p = a_p U\) and \(c_p = p(p - 1)/2\), for \(1 &lt; p \le 2\) and all \((x, y)\),
+\[ U_p(x, y) = c_p \int_0^\infty \big( U_1(x + r, y) + U_1(x - r, y) - 2U_1(r, 0) \big)\, r^{p-2}\, dr, \]
+where the integral converges absolutely. It comes from the identity
+\[ |x|^p = c_p \int_0^\infty \big( |x + r| + |x - r| - 2r \big)\, r^{p-2}\, dr. \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>The function \(U\) is superharmonic on the whole plane: \(\Delta U \le 0\) in the sense of distributions. In the strip it is harmonic and concave in \(x\), so that for all \((x, y) \in \Pi\) and all real \(h\) and \(k\) with \(|k| \le |h|\),
+\[ U_{xx}(x, y)\, h^2 + U_{yy}(x, y)\, k^2 \ =\ U_{xx}(x, y)\, \big( h^2 - k^2 \big) \ \le\ 0. \]
+Outside the strip, \(U = 1 - K_p |x|^p\) is concave in \(x\) and does not depend on \(y\). On the lines \(y = \pm 1\), \(U\) is continuous, and its derivative in \(y\) jumps in the direction allowed for a superharmonic function: \(u_p(x, \cdot)\) is even and concave on \((-1, 1)\), so that \(\partial_y u_p(x, 1-) \le 0 = \partial_y u_p(x, 1+)\), and symmetrically at \(y = -1\). In Itô’s formula for \(U(M_t, N_t)\), orthogonality removes the term with \(U_{xy}\), and differential subordination plays the role of \(|k| \le |h|\).</p>
+<p>For conjugate functions the main inequality is used in integrated form. If \(F = g + ih\) is analytic in a neighborhood of the closed unit disc, then \(U(g, h)\) is superharmonic in the disc, so that
+\[ \int_{\mathbb T} U\big( g(\zeta), h(\zeta) \big)\, dm(\zeta) \ \le\ U\big( g(0), h(0) \big). \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The whole plane \(\mathbb R^2\), divided into the strip \(\Pi\), where \(U\) is harmonic, and its complement, where \(U(x, y) = 1 - K_p |x|^p\). For martingales, \(N\) has continuous paths, and Osękowski stops the pair when \(|N|\) first reaches 1, so that the point \((M_t, N_t)\) stays in the closed strip \(|y| \le 1\); it starts in the double cone \(|y| \le |x|\), since \(|N_0| \le |M_0|\) by differential subordination. For conjugate functions, the point \((g, h)\) can be anywhere in the plane, and it starts on the line \(y = 0\), since \(h(0) = 0\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On the lines \(y = \pm 1\), \(u_p(x, \pm 1) = |x|^p\), so that
+\[ U(x, \pm 1) = 1 - K_p |x|^p, \]
+and \(u_p(x, y) \to |x|^p\) as \(|y| \to 1\) inside the strip; the function \(U\) is continuous on the plane. For all \((x, y) \in \mathbb R^2\),
+\[ \mathbf 1_{\{|y| \ge 1\}} - K_p |x|^p \ \le\ U(x, y) \ \le\ 1 - K_p |x|^p. \]
+The left inequality is the obstacle condition: at the point \((M_t, N_t)\), the expectation of its left-hand side is \(P(|N_t| \ge 1) - K_p \|M_t\|_p^p\). In the strip it says that \(u_p(x, y) \le |x|^p + a_p\), which follows from the inequality \(|x + s|^p + |x - s|^p \le 2|x|^p + 2|s|^p\), valid for \(1 \le p \le 2\). The right inequality, \(u_p \ge |x|^p\), is Jensen’s inequality. At the starting points,
+\[ U(x, y) \ \le\ U(0, 0) = 0 \]
+whenever \(|y| \le |x|\); in particular, \(U(x, 0) \le 0\) for all \(x\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Davis; Bañuelos–Wang; Janakiraman; Osękowski; Bañuelos–Hormozi–Volberg). Let \(1 \le p \le 2\) and \(\lambda &gt; 0\). If \(M\) and \(N\) are orthogonal martingales and \(N\) is differentially subordinate to \(M\), then
+\[ \lambda^p\, P(N^* \ge \lambda) \ \le\ K_p\, \|M\|_p^p. \]
+If \(n \ge 1\), \(1 \le j \le n\), and \(f\) is a real-valued function in \(L^p(\mathbb R^n)\) or in \(L^p(\mathbb T^n)\), then
+\[ \lambda^p\, \mu\{|R_j f| \ge \lambda\} \ \le\ K_p\, \|f\|_p^p. \]
+In particular, \(\lambda^p\, m\{|\tilde f| \ge \lambda\} \le K_p \|f\|_p^p\) for every real-valued \(f \in L^p(\mathbb T)\). In both inequalities the constant \(K_p\) is best possible, for every \(n\) and \(j\). For \(p = 1\), \(K_1 = \pi^2/(8G) \approx 1.3469\) is Davis’s constant, and \(K_2 = 1\).</p>
+</div>
+<p>For \(p = 1\), the inequality for conjugate functions and for the Hilbert transform on the line is Davis’s theorem, and the martingale inequality is due to Bañuelos and Wang. For \(1 \le p \le 2\), the inequality for orthogonal harmonic functions and martingales is Janakiraman’s, with another proof of the martingale case by Osękowski, and Janakiraman’s function gives the inequality for conjugate functions. The inequality for the Riesz transforms is due to Bañuelos, Hormozi and Volberg, first for \(p = 1\) and then for \(1 &lt; p \le 2\); at \(p = 2\) it also follows from \(\|R_j f\|_2 \le \|f\|_2\).</p>
+<p>The existence of \(U\) implies the inequality for martingales and for conjugate functions. More precisely, Osękowski stops \(N\) at \(\sigma = \inf\{t : |N_t| \ge 1\}\), and Itô’s formula with the main inequality gives
+\[ E\, U(M_{\sigma \wedge t}, N_{\sigma \wedge t}) \ \le\ E\, U(M_0, N_0) \ \le\ 0, \]
+where the last step is the condition at the starting points. By the obstacle condition, \(P(|N_{\sigma \wedge t}| \ge 1) \le K_p \|M\|_p^p\), and a scaling argument gives the inequality for \(N^*\). For a real trigonometric polynomial \(f\), let \(F = g + ih\) be the analytic polynomial with boundary values \(f + i\tilde f\) and \(h(0) = 0\). The obstacle condition, the integrated form of the main inequality and the condition at the starting points give
+\[ m\{|\tilde f| \ge 1\} - K_p \|f\|_p^p \ \le\ \int_{\mathbb T} U(f, \tilde f)\, dm \ \le\ U\big( g(0), 0 \big) \ \le\ 0, \]
+as in the proof of Davis’s theorem by Bañuelos, Hormozi and Volberg; applied to \(f/\lambda\) and extended to \(L^p\) by approximation, this is the inequality for conjugate functions.</p>
+<p>For the Riesz transforms with \(n \ge 2\), \(R_j f\) is not a harmonic conjugate of \(f\). For \(1 &lt; p \le 2\), Bañuelos, Hormozi and Volberg replace the superharmonicity of \(U(g, h)\) by the integral inequality
+\[ \int_{\mathbb T^n} U(f, R_j f)\, d\mu \ \le\ U\Big( \int_{\mathbb T^n} f\, d\mu,\ 0 \Big) \ \le\ 0. \]
+They prove it first on products of the circle with finite spaces that carry a conservative Markov semigroup, by applying to \(f + r\) and \(f - r\) their version of Davis’s inequality with a prescribed mean, \(\int U_1(f, Rf)\, d\mu \le U_1\big( \int f\, d\mu, 0 \big)\), and integrating in \(r\) with the weight \(c_p r^{p-2}\) as in the representation of Section 1; then they pass to \(\mathbb T^n\) and to \(\mathbb R^n\) by approximation, and on \(\mathbb R^n\) the mean term is dropped. The obstacle condition then gives the weak-type inequality as before. The case \(p = 1\) is the main theorem of their first paper, where they prove \(\int U(f, R_j f)\, d\mu \le 0\) on \(\mathbb R^n\) and on \(\mathbb T^n\) by combining analytic positivity, regularization and a variational confinement argument.</p>
+<p>For the sharpness, Osękowski takes \(M_t = X_{\tau \wedge t}\) and \(N_t = Y_{\tau \wedge t}\) for the Brownian motion started at the origin. Then \(N\) is orthogonal and differentially subordinate to \(M\), \(N^* = 1\) and \(\|M\|_p^p = E_{(0, 0)} |X_\tau|^p = a_p\), so that \(P(N^* \ge 1) = K_p \|M\|_p^p\). For conjugate functions, the extremal pair, in the form used by Bañuelos, Hormozi and Volberg, is
+\[ g^*(\theta) = \frac2\pi \log\Big| \cot\frac\theta2 \Big| = \frac4\pi \sum_{k = 0}^\infty \frac{\cos((2k + 1)\theta)}{2k + 1}, \qquad \tilde g^*(\theta) = \operatorname{sgn}(\sin\theta), \]
+for which \(|\tilde g^*| = 1\) almost everywhere and \(\|g^*\|_p^p = a_p\), so that \(m\{|\tilde g^*| \ge 1\} = 1 = K_p \|g^*\|_p^p\). On \(\mathbb T^n\), \(f(x) = g^*(x_j)\) has \(R_j f(x) = \tilde g^*(x_j)\). Bañuelos, Hormozi and Volberg transfer the lower bound from the circle to the line by truncating periodic functions to long intervals, and to \(\mathbb R^n\) by transverse dilations, under which the multiplier of \(R_j\) tends to that of the Hilbert transform in \(x_j\). With the level sets \(\{|R_j f| &gt; \lambda\}\) in place of \(\{|R_j f| \ge \lambda\}\), the thresholds \(\lambda\) increase to 1.</p>
+<p class="zoo-note">Bañuelos, Hormozi and Volberg also prove an integral refinement that depends only on \(R_j f\). With \(\Phi_p(y) = a_p - u_p(0, y)\), which increases in \(|y|\) from \(\Phi_p(0) = 0\) to \(\Phi_p(y) = a_p\) for \(|y| \ge 1\),
+\[ \lambda^p \int \Phi_p\Big( \frac{R_j f}{\lambda} \Big)\, d\mu \ \le\ \|f\|_p^p, \]
+which contains the weak-type inequality. For \(p = 2\), \(\Phi_2(y) = \min\{y^2, 1\}\). For \(p = 1\), \(\Phi_1(t) = \int_0^{\min\{t, 1\}} \frac4\pi \operatorname{artanh}\big( \tan\frac{\pi s}{4} \big)\, ds\) for \(t \ge 0\), and \(\Phi_1(t) \ge t^2/2\) for \(0 \le t \le 1\), so that the refinement also bounds the truncated second moment of \(R_j f\).</p>
+<p class="zoo-note">Osękowski also proves the theorem for harmonic functions \(u\) and \(v\) on a domain in \(\mathbb R^n\) with \(\nabla u \cdot \nabla v = 0\), \(|\nabla v| \le |\nabla u|\) and \(|v(\xi)| \le |u(\xi)|\) at a fixed point \(\xi\), with the norms taken with respect to harmonic measure at \(\xi\) on the boundaries of subdomains, which is the setting of Janakiraman’s abstract. He applies the martingale inequality to the martingales obtained by evaluating \(u\) and \(v\) along a Brownian motion that starts at \(\xi\) and is stopped when it leaves the subdomain.</p>
+<p class="zoo-note">Without orthogonality the best constant is larger for \(p &lt; 2\): if \(N\) is only differentially subordinate to \(M\), Burkholder’s best constant in the weak-type \((p, p)\) inequality is \(2/\Gamma(p + 1)\) for \(1 \le p \le 2\), which is 2 for \(p = 1\) (see <a href="../bounded-martingales/index.html">Burkholder’s exponential inequality</a> and the <a href="../martingale-weak-type/index.html">weak-type inequality for martingale transforms</a>). For the strong-type inequality for conjugate functions, see <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a>. For \(2 &lt; p &lt; \infty\), the best constant in the weak-type inequality for the conjugate function is unknown, according to Bañuelos, Hormozi and Volberg.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Janakiraman, <a href="https://doi.org/10.1215/ijm/1258131059">Best weak-type (p, p) constants, 1 ≤ p ≤ 2, for orthogonal harmonic functions and martingales</a>, Illinois J. Math. 48 (2004), no. 3, 909–921. <span class="zoo-what">The abstract: the best weak-type \((p, p)\) constant \(K_p\), \(1 \le p \le 2\), for orthogonal harmonic functions \(u\) and \(v\) with \(v\) differentially subordinate to \(u\), given by the second integral for \(a_p = 1/K_p\) in Section 1. According to Bañuelos, Hormozi and Volberg: Theorems 1.1–1.2, the sharp constants for orthogonal harmonic functions and martingales, with the normalization (1.6); the function \(u_p\), his \(W\) on pp. 912–913, (2.1)–(2.2), and the superharmonic majorant \(U\) on p. 913; the obstacle property, Lemma 2.1(a) on p. 912, with its proof on p. 916; the evaluation of the constant in Section 4, p. 918; the extremal function on p. 910.</span></li>
+<li>A. Osękowski, <a href="https://arxiv.org/abs/0909.0898">Sharp weak-type inequalities for differentially subordinated martingales</a>, <a href="https://doi.org/10.3150/08-BEJ166">Bernoulli 15 (2009), no. 3, 871–897</a>. <span class="zoo-what">Section 1: the weak and strong \(p\)-norms of martingales; Burkholder’s weak-type inequality (1.2) with the constant \(2/\Gamma(p + 1)\); orthogonality; Theorem 1.6, the inequality (1.9) with the constant (1.10), whose \(K_p^p\) is the \(K_p\) of this entry, and the case \(p = 1\) due to Bañuelos and Wang. Section 7: Lemma 7.1, the inequality (7.1); the obstacle \(V\), the stopping time \(\tau\) and the function \(u_p\), his \(U\), with (7.2); the Poisson integral \(W\), (7.3), the conformal map \(\varphi\), and Lemma 7.2 with (7.4) and the value at the origin; Lemma 7.3, the concavity in \(y\); Lemma 7.5, the conditions at the starting points and the obstacle; the proof of Theorem 1.6, with the continuity of \(N\), the stopping time \(\sigma\) and Itô’s formula; the sharpness with the stopped Brownian motion. Section 8: (8.1)–(8.3) and Theorem 8.2, with its proof and sharpness.</span></li>
+<li>R. Bañuelos, M. Hormozi and A. Volberg, <a href="https://arxiv.org/abs/2611.19539">Sharp weak-type (p, p) inequalities for Riesz transforms, 1 ≤ p ≤ 2</a>, arXiv:2611.19539 (2026). <span class="zoo-what">Section 1: the constant \(K_p\), (1.1) and (1.2), with \(K_1\) and \(K_2\); the Riesz transforms; Theorem 1.1, the inequality (1.3) and its sharpness; Section 1.1, (1.4). Section 2.1: the density (2.1), the function \(u_1\) and \(U_1\) (2.2), (2.3) and (2.4). Section 3: Proposition 3.3, Davis’s inequality with a prescribed mean. Section 4: \(u_p\), \(U_p\), \(B_p\) and \(\Phi_p\), (4.1)–(4.3), with the identification of Janakiraman’s \(W\) and \(U\); Lemma 4.1 with (4.4)–(4.6); Lemma 4.2, the representation (4.7) and the identity (4.8); Proposition 4.3, (4.10) and (4.11); Remark 4.4, the case \(p = 2\), (4.12). Section 5: Proposition 5.1, (5.1) and the torus mean correction (5.2); Corollary 5.2, (5.4) and (5.5). Section 6: Lemma 6.1, the extremal pair (6.1) and (6.2), the passage to the line and to \(\mathbb R^n\), (6.3) and (6.4); Remark 6.2; Remark 6.3, the case \(p &gt; 2\).</span></li>
+<li>R. Bañuelos, M. Hormozi and A. Volberg, <a href="https://arxiv.org/abs/2611.11788">On the sharp weak-type inequality for Riesz transforms</a>, arXiv:2611.11788 (2026). <span class="zoo-what">Section 1: Davis’s theorem on the line and the circle, with the constant \(K_D = \pi^2/(8\beta(2))\); Theorem 1.1, the case \(p = 1\) for the Riesz transforms, and Theorem 1.2. Section 1.1: Kolmogorov’s inequality, and Janakiraman’s constants for orthogonal harmonic functions and martingales. Section 2.1: Davis’s strip function, (2.1)–(2.3); the obstacle problem and its stopping-time representation; the function \(1 - u/a\), the inequality (2.4), the superharmonicity with the jump of \(u_y\) at \(y = \pm 1\), (2.5) and (2.6); the proof of (2.7) for conjugate functions. Section 2.2: the kernel \(P_y\), the analytic function \(F\) (2.8), (2.9), the formula for \(u\) through \(F\), and \(\Phi\), (2.10) and (2.11). Section 2.3: Theorem 2.1, the integral estimate (2.13), proved with the superharmonic function \(a - u\) composed with \((g + ih)/\lambda\), and \(\Phi(t) \ge t^2/2\). Section 2.4: Theorem 2.2, (2.14) and (2.15).</span></li>
+<li>B. Davis, <a href="https://doi.org/10.1090/S0002-9939-1974-0348381-6">On the weak type (1, 1) inequality for conjugate functions</a>, Proc. Amer. Math. Soc. 44 (1974), 307–311. <span class="zoo-what">According to Bañuelos, Hormozi and Volberg: the best constant \(\pi^2/(8G)\) in Kolmogorov’s inequality, on the line and on the circle, by a probabilistic proof based on the inequalities (2.1) and (2.2) of their first paper.</span></li>
+<li>R. Bañuelos and G. Wang, <a href="https://doi.org/10.1307/mmj/1030374671">Davis’s inequality for orthogonal martingales under differential subordination</a>, Michigan Math. J. 47 (2000), 109–124. <span class="zoo-what">According to Osękowski: Theorem 1.6 for \(p = 1\), proved with ideas of Choi, and Lemma 2.1, the continuity of the paths of \(N\).</span></li>
+<li>A. Kolmogoroff, <a href="https://doi.org/10.4064/fm-7-1-24-29">Sur les fonctions harmoniques conjuguées et les séries de Fourier</a>, Fund. Math. 7 (1925), 24–29. <span class="zoo-what">According to Bañuelos, Hormozi and Volberg: the weak-type inequality for conjugate functions at \(p = 1\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
