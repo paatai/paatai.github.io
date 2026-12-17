@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>A sharp lower bound for the dyadic maximal operator — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">A sharp lower bound for the dyadic maximal operator</h1>
+<p class="zoo-tag">Entry 40</p>
+<p>The dyadic maximal function of \(\varphi\) is at least \(|\varphi|\) almost everywhere, so \(\|M\varphi\|_p \ge \|\varphi\|_p\). Melas, Nikolidakis and Stavropoulos found how much larger it must be. They computed the lower Bellman function of the dyadic maximal operator: the smallest possible value of \(\langle (M\varphi)^p\rangle_Q\) in terms of the averages of \(\varphi\) and \(\varphi^p\) over \(Q\) and the supremum of the averages of \(\varphi\) over the dyadic cubes that contain \(Q\). It is an explicit function, piecewise linear in the two averages, and on \(\mathbb R^n\) it gives \(\|M\varphi\|_p^p \ge \frac{2^{np}-1}{2^{np}-2^n}\, \|\varphi\|_p^p\). They work with the maximal operator of a tree of sets in which every set splits into \(N\) sets of equal measure; for dyadic cubes in \(\mathbb R^n\), \(N = 2^n\). Unlike the upper Bellman function of Melas in the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>, which is the same for every such tree, the lower one depends on \(N\), and as \(N \to \infty\) the improvement disappears. Ivanisvili, Jaye and Nazarov wrote the Bellman induction for this function and extended it to other families of sets, such as parallelepipeds.</p>
+<p>Notation: \(1 &lt; p &lt; \infty\), \(N \ge 2\) is an integer, and \((X, \mu)\) is a nonatomic probability space. An \(N\)-homogeneous tree on \(X\) is a family \(\mathcal T\) of measurable subsets of \(X\) such that \(X \in \mathcal T\); every \(I \in \mathcal T\) is the union of \(N\) pairwise disjoint sets of \(\mathcal T\) of measure \(\mu(I)/N\), its children; every set of \(\mathcal T\) is reached from \(X\) by passing to children finitely many times; and \(\mathcal T\) differentiates \(L^1(X, \mu)\). The sets reached in \(m\) steps form the family \(\mathcal T(m)\), so \(\mathcal T(0) = \{X\}\). The maximal operator of \(\mathcal T\) is
+\[ M_{\mathcal T}\varphi(x) = \sup_{x \in I \in \mathcal T}\, \frac{1}{\mu(I)} \int_I |\varphi|\, d\mu. \]
+For a cube \(Q\) in \(\mathbb R^n\), \(\langle\varphi\rangle_Q = \frac{1}{|Q|}\int_Q \varphi\) is the average of \(\varphi\) over \(Q\), and the dyadic maximal operator is \(M\varphi(x) = \sup_{Q \ni x} \langle|\varphi|\rangle_Q\), the supremum over the dyadic cubes \(Q\) that contain \(x\). The dyadic subcubes of a cube \(Q\), with Lebesgue measure divided by \(|Q|\), form a \(2^n\)-homogeneous tree once the boundaries of the cubes, a set of measure zero, are removed, and then \(M_{\mathcal T}\) is the dyadic maximal operator localized to \(Q\). The subcubes obtained by dividing every side into \(k\) equal parts, again and again, form a \(k^n\)-homogeneous tree. The constant
+\[ \frac{N^p - 1}{N^p - N} \]
+is larger than 1. As a function of \(N &gt; 1\) it decreases, from the limit \(p/(p-1)\) at \(N = 1\) to the limit 1 at infinity, and for \(p = 2\) it equals \(1 + 1/N\). Finally, \(x_+ = \max\{x, 0\}\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf B(f, F, L) = \inf\, \int_X \max\big(M_{\mathcal T}\varphi,\, L\big)^p\, d\mu, \]
+<p>the infimum over all nonnegative measurable \(\varphi\) on \(X\) with \(\int_X \varphi\, d\mu = f\) and \(\int_X \varphi^p\, d\mu = F\), where \(L \ge f\). Melas, Nikolidakis and Stavropoulos proved that, for every \(N\)-homogeneous tree,
+\[ \mathbf B(f, F, L) = L^p + \frac{N^p - 1}{N^p - N}\, \big(F - L^{p-1} f\big)_+ , \]
+and that the infimum is attained. For \(L = f\) it is the smallest possible value of \(\int_X (M_{\mathcal T}\varphi)^p\, d\mu\):
+\[ \mathbf B(f, F, f) = f^p + \frac{N^p - 1}{N^p - N}\, \big(F - f^p\big). \]
+For \(p = 2\) this reads \(\mathbf B(f, F, f) = f^2 + (1 + 1/N)(F - f^2)\), where \(F - f^2\) is the variance of \(\varphi\). For the dyadic subcubes of a cube \(Q\), let \(L\) be the supremum of the averages \(\langle\varphi\rangle_R\) over the dyadic cubes \(R \supseteq Q\), \(Q\) included. On \(Q\) the dyadic maximal function of \(\varphi\) is \(\max(M_{\mathcal T}\varphi, L)\), and \(\mathbf B\) with \(N = 2^n\) is the infimum of \(\langle (M\varphi)^p\rangle_Q\) over the nonnegative \(\varphi\) with \(\langle\varphi\rangle_Q = f\), \(\langle\varphi^p\rangle_Q = F\) and this supremum equal to \(L\); by scaling it does not depend on \(Q\). For dyadic intervals and \(p = 2\),
+\[ \mathbf B(f, F, L) = L^2 + \tfrac32\, (F - fL)_+ . \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((f, F, L) \in \Omega\), and let \((f_1, F_1), \dots, (f_N, F_N)\) be points with averages \(f\) and \(F\), that is, \(f_1 + \dots + f_N = Nf\) and \(F_1 + \dots + F_N = NF\), such that for each \(i\) either \(f_i &gt; 0\) and \(F_i \ge f_i^p\), or \(f_i = F_i = 0\). Then
+\[ \mathbf B(f, F, L) \ \le\ \frac1N \sum_{i=1}^N \mathbf B\big(f_i, F_i, \max\{f_i, L\}\big), \]
+where \(\mathbf B(0, 0, L) = L^p\). Here \((f_i, F_i)\) stand for the averages of \(\varphi\) and \(\varphi^p\) over the \(N\) children of a set of \(\mathcal T\), and \(\max\{f_i, L\}\) is the new value of \(L\) on each child. For a fixed \(L\), \(\mathbf B\) is convex in \((f, F)\), as the larger of two affine functions, and when every \(f_i \le L\) the main inequality is this convexity. The number \(N\) enters through the children with \(f_i &gt; L\), on which \(L\) increases. Since \(f_i \le Nf \le NL\), the ratio \(s = f_i/L\) lies in \((1, N]\), and there
+\[ \frac{N^p - 1}{N^p - N}\, \big(s^p - s\big) \ \le\ s^p - 1, \]
+with equality at \(s = 1\) and \(s = N\), because the graph of \(s^p\) lies below its chord between these two points. \(\mathbf B\) is nondecreasing in \(L\).</p>
+<p class="zoo-note">Ivanisvili, Jaye and Nazarov prove the main inequality with any \(\lambda &gt; 1\) in place of \(N\) and with unequal weights: if \(\alpha_1, \dots, \alpha_k &gt; 0\), \(\alpha_1 + \dots + \alpha_k = 1\), the weighted averages \(\sum_i \alpha_i f_i\) and \(\sum_i \alpha_i F_i\) are \(f\) and \(F\), and \(f_i \le \lambda f\) for every \(i\), then \(\mathbf B_\lambda(f, F, L) \le \sum_i \alpha_i\, \mathbf B_\lambda\big(f_i, F_i, \max\{f_i, L\}\big)\), where \(\mathbf B_\lambda\) is \(\mathbf B\) with \(\lambda\) in place of \(N\). The children of a set of an \(N\)-homogeneous tree have \(\alpha_i = 1/N\) and \(f_i \le Nf\), so \(\lambda = N\) gives the inequality above.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \big\{ (f, F, L) \,:\, 0 &lt; f \le L,\ f^p \le F \big\}. \]
+<p>The condition \(f^p \le F\) is Hölder’s inequality, and in the dyadic setting \(f \le L\) holds because \(Q\) is one of the cubes \(R \supseteq Q\). Ivanisvili, Jaye and Nazarov define \(\mathbf B\) by the same formula for \(0 \le f \le L\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf B(f, f^p, L) = L^p\) on the lower boundary \(F = f^p\), where \(\varphi\) must be the constant \(f\), so that \(M_{\mathcal T}\varphi = f \le L\). In the Bellman induction the averages of \(\varphi\) and \(\varphi^p\) over the small sets of \(\mathcal T\) around a point \(x\) approach \(\varphi(x)\) and \(\varphi(x)^p\), and the values of \(L\) on these sets approach \(\max(M_{\mathcal T}\varphi(x), L)\), so by the boundary condition \(\mathbf B\) approaches \(\max(M_{\mathcal T}\varphi(x), L)^p\). On all of \(\Omega\), \(\mathbf B \ge \max\{F, L^p\}\), because \(\max(M_{\mathcal T}\varphi, L) \ge L\) and \(M_{\mathcal T}\varphi \ge \varphi\) almost everywhere. This is the trivial lower bound, and \(\mathbf B\) is larger than it exactly when \(F &gt; L^{p-1} f\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Melas, Nikolidakis and Stavropoulos). Let \(\mathcal T\) be an \(N\)-homogeneous tree on a nonatomic probability space \((X, \mu)\), and let \(\varphi \ge 0\) be measurable, with \(f = \int_X \varphi\, d\mu &gt; 0\) and \(F = \int_X \varphi^p\, d\mu &lt; \infty\). Then, for every \(L \ge f\),
+\[ \int_X \max\big(M_{\mathcal T}\varphi,\, L\big)^p\, d\mu \ \ge\ L^p + \frac{N^p - 1}{N^p - N}\, \big(F - L^{p-1} f\big)_+ , \]
+and for all such \(f\), \(F\) and \(L\) some \(\varphi\) gives equality. In particular,
+\[ \int_X (M_{\mathcal T}\varphi)^p\, d\mu \ \ge\ f^p + \frac{N^p - 1}{N^p - N}\, \big(F - f^p\big). \]
+For the dyadic maximal operator on \(\mathbb R^n\), where \(N = 2^n\), it follows that
+\[ \|M\varphi\|_{L^p(\mathbb R^n)}^p \ \ge\ \frac{2^{np} - 1}{2^{np} - 2^n}\, \|\varphi\|_{L^p(\mathbb R^n)}^p \]
+for every \(\varphi \in L^p(\mathbb R^n)\). For \(p = 2\) and \(n = 1\) the constant is \(3/2\).</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, let \(f_P\) and \(F_P\) be the averages of \(\varphi\) and \(\varphi^p\) over \(P \in \mathcal T\), and let \(L_P\) be the largest of \(L\) and the averages of \(\varphi\) over the sets of \(\mathcal T\) that contain \(P\). By the main inequality, the sum of \(\mu(P)\, \mathbf B(f_P, F_P, L_P)\) over \(P \in \mathcal T(m)\) does not decrease with \(m\). At \(m = 0\) it is \(\mathbf B(f, F, L)\), and as \(m \to \infty\) the boundary condition turns it into \(\int_X \max(M_{\mathcal T}\varphi, L)^p\, d\mu\). Ivanisvili, Jaye and Nazarov run this induction for continuous \(\varphi \ge 0\) with compact support on \(\mathbb R^n\). Melas, Nikolidakis and Stavropoulos prove the bound without the main inequality. For a step function they write \(M_{\mathcal T}\varphi\) through the averages of \(\varphi\) over a subtree of \(\mathcal T\) in which every average exceeds the one over the next larger set of the subtree by a factor in \((1, N]\). For \(L &gt; f\) they apply the case \(L = f\) on the maximal sets of \(\mathcal T\) over which the average of \(\varphi\) is at least \(L\).</p>
+<p>For the equality, they take a chain \(X = I_0 \supset I_1 \supset I_2 \supset \cdots\) with \(I_s \in \mathcal T(s)\). For \(L = f\) and \(F &gt; f^p\),
+\[ \varphi = f \sum_{k=0}^\infty N^{m_k - k}\, \mathbf 1_{I_{m_k} \setminus I_{m_k + 1}}, \]
+where the integers \(0 \le m_0 &lt; m_1 &lt; \cdots\) are chosen by a greedy expansion of \(F/f^p\) so that \(\int_X \varphi^p\, d\mu = F\). Then \(M_{\mathcal T}\varphi = f N^{s-k}\) on \(I_s \setminus I_{s+1}\) when \(m_{k-1} &lt; s \le m_k\), with \(m_{-1} = -1\), and equality holds. When \(F = N^{m(p-1)} f^p\) for an integer \(m \ge 0\), the simplest extremal is \(\varphi = f N^m\, \mathbf 1_{I_m}\), for which \(M_{\mathcal T}\varphi = f N^s\) on \(I_s \setminus I_{s+1}\) for \(s &lt; m\) and \(M_{\mathcal T}\varphi = f N^m\) on \(I_m\). For \(L &gt; f\) and \(F \ge L^{p-1} f\), extremals with average \(L\) on disjoint sets of \(\mathcal T\) of total measure \(f/L\), and zero elsewhere, give equality. For \(F &lt; L^{p-1} f\), so does \(\varphi = \kappa\, \mathbf 1_K\) with \(\kappa^{p-1} f = F\) and \(\mu(K) = f/\kappa\), for which \(M_{\mathcal T}\varphi \le \kappa &lt; L\).</p>
+<p class="zoo-note">Ivanisvili, Jaye and Nazarov call a family of sets in \(\mathbb R^n\) \(\lambda\)-dense if, for every \(\varphi \ge 0\), every set of the family can be cut again and again into sets of the family, with diameters tending to 0, so that the average of \(\varphi\) over each piece is at most \(\lambda\) times the average over the set it was cut from. With \(\mathbf B_\lambda\) they prove \(\|M\varphi\|_p \ge \big(\frac{\lambda^p - 1}{\lambda^p - \lambda}\big)^{1/p} \|\varphi\|_p\) for nonnegative \(\varphi \in L^p(\mathbb R^n)\) and the maximal operator \(M\) of any \(\lambda\)-dense family in which every compact set lies in some set of the family. Dyadic cubes are \(2^n\)-dense, and \(2^n\) is the smallest such \(\lambda\). Parallelepipeds with sides parallel to \(n\) fixed linearly independent vectors are \(\lambda\)-dense for every \(\lambda &gt; 1\), and letting \(\lambda \to 1\) gives \(\|M\varphi\|_p \ge (p/(p-1))^{1/p} \|\varphi\|_p\) for their maximal operator. For \(n = 1\) this is due to Lerner. They ask whether the constant is best possible.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. D. Melas, E. Nikolidakis and T. Stavropoulos, <a href="https://doi.org/10.1090/S0002-9939-2013-11789-2">Sharp local lower \(L^p\)-bounds for dyadic-like maximal operators</a>, Proc. Amer. Math. Soc. 141 (2013), no. 9, 3171–3181. <span class="zoo-what">(1.2): the trivial lower bound; (1.3) and (1.4): the Bellman functions for dyadic cubes and for \(N\)-homogeneous trees, written \(B_{d,p}(F, f, L)\) and \(B_{\mathcal T}(F, f, L)\) there, with \(F\) first; Theorem 1, (1.5): the formula for \(\mathbf B\), with the remarks that letting \(N \to \infty\) leaves only the trivial bound for all trees at once and that the upper Bellman function does not depend on the tree; Proposition 1, (1.7): the case \(L = f\), and the variance for \(p = 2\); Corollary 1, (1.8): the bound on \(\mathbb R^n\), from (1.7) on the dyadic subcubes of the \(2^n\) cubes \(\prod_{i=1}^n [0, \pm 2^m]\) as \(m \to \infty\), stated there under a growth condition on \(\varphi\) that holds in particular for \(\varphi \in L^q(\mathbb R^n)\), \(1 \le q &lt; p\); Definition 1 and Examples: \(N\)-homogeneous trees, among them the dyadic and \(k\)-adic subcubes of a cube; (2.4) and Lemma 2: \(M_{\mathcal T}\varphi\) through the subtree of averages, with the factor in \((1, N]\) in (2.5); Section 3: the proof of (1.7), the extremal functions (3.11), their maximal function (3.15) and the greedy expansion of Lemma 3; Section 4: the proof of Theorem 1 and the extremal functions for \(L &gt; f\).</span></li>
+<li>P. Ivanisvili, B. Jaye and F. Nazarov, <a href="https://arxiv.org/abs/1602.05895">Lower bounds for uncentered maximal functions in any dimension</a>, <a href="https://doi.org/10.1093/imrn/rnw106">Int. Math. Res. Not. IMRN 2017, no. 8, 2464–2479</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1.2: \(\lambda\)-dense families (Definition 1) and exhaustive families, Theorem 2, Corollary 1 for parallelepipeds, with the question whether \((p/(p-1))^{1/p}\) is best possible and the reference to Lerner for \(n = 1\), and Corollary 2 for dyadic cubes, which are \(2^n\)-dense; Section 4.1: Lemma 2, the function \(B(x, y, z; \lambda) = z^p + \frac{\lambda^p - 1}{\lambda^p - \lambda}\,(y - x z^{p-1})_+\) for \(0 \le x \le z\), where \(x\), \(y\) and \(z\) are the averages of \(f\) and \(f^p\) over a set and the supremum of the averages of \(f\) over the sets of the family that contain it, the main inequality (4.2), reduced to (4.3) and the chord inequality (4.4), and the Bellman induction, which ends with \(B(f, f^p, M f) = (Mf)^p\); Remark 1: Lerner’s argument in dimension 1; Remark 2: the function first appeared in the paper of Melas, Nikolidakis and Stavropoulos and comes from the geometry of a solution of a homogeneous Monge–Ampère equation; Lemma 5: parallelepipeds are \(\lambda\)-dense for every \(\lambda &gt; 1\).</span></li>
+<li>A. D. Melas and E. Nikolidakis, <a href="https://arxiv.org/abs/1511.06632">Local lower norm estimates for dyadic maximal operators and related Bellman functions</a>, <a href="https://doi.org/10.1007/s12220-016-9746-3">J. Geom. Anal. 27 (2017), no. 3, 1940–1950</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.2): the formula for \(\mathbf B(f, F, f)\), quoted from the paper above; Theorem 1: the lower Bellman function of \(\sup_{\mu(E) = \kappa} \int_E (M_{\mathcal T}\varphi)^p\, d\mu\); Theorem 2 and Lemma 1: lower bounds for \(\int_X (M_{\mathcal T}\varphi)^q\, d\mu\) with \(q &gt; p\), by a Bellman induction of the same kind; (3.5)–(3.7): the function \(N^m \mathbf 1_{I_m}\), its maximal function and the integral of its \(q\)-th power, which for \(q = p\) gives equality in the case \(L = f\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
