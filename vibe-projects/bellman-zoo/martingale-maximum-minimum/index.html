@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The maximum and the minimum of a martingale — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The maximum and the minimum of a martingale</h1>
+<p class="zoo-tag">Entry 42</p>
+<p>Let \(X\) be a martingale with continuous paths and \(X_0 = 0\). For \(0 &lt; p &lt; 1\), Burkholder proved that the \(L^p\) norm of \(\sup_t |X_t|\) is at most a constant times the \(L^p\) norm of \(\inf_t X_t\): how far \(X\) goes down controls how far it goes in either direction. This fails for \(p \ge 1\). A Brownian motion stopped when it first hits \(-1\) has minimum \(-1\), while its maximum \(S\) satisfies \(P(S \ge y) = 1/(1 + y)\) for \(y \ge 0\), so that \(E S = \infty\). Scheutzow gave a short proof of the one-sided form \(E(\sup_t X_t)^p \le C\, E(-\inf_t X_t)^p\), with an explicit constant, and used it to prove a stochastic Gronwall lemma. Bañuelos and Osękowski found the best constants, for supermartingales that start at 0 and have no negative jumps, and showed that they are already best possible for a stopped Brownian motion. For the one-sided form they use the explicit function below, of the current value and of the running maximum and minimum. It is linear in the current value and homogeneous of degree \(p\), and it does not depend on the running maximum as long as the maximum is at most \(1/p - 1\) times the depth of the minimum.</p>
+<p>Notation: \(0 &lt; p &lt; 1\) is fixed. \(X = (X_t)_{t \ge 0}\) is an adapted process on a filtered probability space, with right-continuous paths that have left limits, and \(X_0 = 0\). Its running maximum and minimum are
+\[ M^+_t = \sup_{0 \le s \le t} X_s \vee 0, \qquad M^-_t = \inf_{0 \le s \le t} X_s \wedge 0, \]
+where \(u \vee v = \max\{u, v\}\) and \(u \wedge v = \min\{u, v\}\), so that \(M^-_t \le X_t \le M^+_t\). For a process \(Y\), \(\|Y\|_p = \sup_t \big( E|Y_t|^p \big)^{1/p}\); thus \(\|M^+\|_p^p = E(\sup_t X_t)^p\) and \(\|M^-\|_p^p = E(-\inf_t X_t)^p\). The constant is
+\[ c_p = \Big( (1/p - 1)^p + \int_{1/p - 1}^\infty \frac{s^{p-1}}{s + 1}\, ds \Big)^{1/p}; \]
+the integral converges because \(0 &lt; p &lt; 1\). For example, \(c_{1/2} = (1 + \pi/2)^2 = 6.6089\ldots\), and \(c_p \to \infty\) as \(p \to 1\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(z \le x \le y\) with \(z &lt; 0 \le y\), let
+\[ U(x, y, z) = y^p - c_p^p (-z)^p + p\, (x - z) (-z)^{p-1} \int_{-y/z}^\infty \frac{r^{p-1}}{r + 1}\, dr \]
+if \(y &gt; (1/p - 1)(-z)\), and
+\[ U(x, y, z) = \Big( \Big( \frac1p - 1 \Big)^p - c_p^p \Big) (-z)^p + p\, (x - z) (-z)^{p-1} \int_{1/p - 1}^\infty \frac{r^{p-1}}{r + 1}\, dr \]
+if \(y \le (1/p - 1)(-z)\). The two formulas agree where \(y = (1/p - 1)(-z)\), and with \(s = \max\{-y/z,\ 1/p - 1\}\) they read
+\[ U(x, y, z) = \big( s^p - c_p^p \big) (-z)^p + p\, (x - z) (-z)^{p-1} \int_s^\infty \frac{r^{p-1}}{r + 1}\, dr. \]
+For \(p = 1/2\), the integral from \(s\) to \(\infty\) equals \(\pi - 2\arctan\sqrt s\). \(U\) is homogeneous of degree \(p\): \(U(\lambda x, \lambda y, \lambda z) = \lambda^p\, U(x, y, z)\) for \(\lambda &gt; 0\); in particular, \(U(0, \varepsilon, -\varepsilon) = \varepsilon^p\, U(0, 1, -1) \to 0\) as \(\varepsilon \to 0\). Where \(y \le (1/p - 1)(-z)\), \(U\) does not depend on \(y\), and by the definition of \(c_p\) it equals
+\[ U(x, y, z) = (-z)^{p-1} \big( px - (p - 1) z \big) \int_{1/p - 1}^\infty \frac{r^{p-1}}{r + 1}\, dr. \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For fixed \(y\) and \(z\), \(U\) is linear in \(x\), so \(\partial^2 U/\partial x^2 = 0\), and
+\[ \frac{\partial U}{\partial x}(x, y, z) = p\, (-z)^{p-1} \int_s^\infty \frac{r^{p-1}}{r + 1}\, dr \ \ge\ 0, \]
+with \(s = \max\{-y/z,\ 1/p - 1\}\) as above. For \(z \le x \le y\) and \(d \ge 0\),
+\[ U\big( x + d,\ (x + d) \vee y,\ z \big) \ \le\ U(x, y, z) + \frac{\partial U}{\partial x}(x, y, z)\, d, \]
+with equality when \(x + d \le \max\{y,\ (1/p - 1)(-z)\}\). In Itô’s formula for \(U(X_t, M^+_t, M^-_t)\), the second derivative multiplies the quadratic variation of the continuous martingale part of \(X\); the first derivative multiplies the drift of \(X\), which is nonincreasing for a supermartingale; and the last inequality controls the jumps of \(X\), which are nonnegative and may raise the running maximum. Because \(X\) has no negative jumps, its running minimum has continuous paths.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{ (x, y, z) \nobreak: z \le x \le y,\ z &lt; 0 \le y \} \]
+<p>is the domain of \(U\). For \(\varepsilon &gt; 0\), the triple \(\big( X_t,\ M^+_t \vee \varepsilon,\ M^-_t \wedge (-\varepsilon) \big)\) stays in \(\Omega\); the shift by \(\varepsilon\) keeps it off the plane \(z = 0\), where \((-z)^{p-1}\) is not defined. The plane \(y = (1/p - 1)(-z)\) separates the part of \(\Omega\) where \(U\) depends on \(y\) from the part where it does not.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ U(x, y, z) \ \ge\ \big( \max\{ y,\ (1/p - 1)(-z) \} \big)^p - c_p^p (-z)^p \ \ge\ y^p - c_p^p (-z)^p, \]
+with equality in the first inequality on the face \(x = z\), where the term with the integral vanishes. So \(U(z, y, z) = y^p - c_p^p (-z)^p\) where \(y \ge (1/p - 1)(-z)\). On the faces \(x = y\) and \(x = z\) of \(\Omega\),
+\[ \frac{\partial U}{\partial y}(y, y, z) = 0, \qquad \frac{\partial U}{\partial z}(z, y, z) \ \ge\ 0. \]
+The running maximum grows only when \(X_t = M^+_t\), and the running minimum decreases only when \(X_t = M^-_t\); so the first condition means that the growth of the maximum does not change \(U\), and the second that the decrease of the minimum can only lower it. The derivative in \(z\) is 0 where \(y \le (1/p - 1)(-z)\), which is how \(c_p\) is chosen, and positive where \(y &gt; (1/p - 1)(-z)\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Bañuelos–Osękowski). Let \(0 &lt; p &lt; 1\), and let \(X\) be an adapted supermartingale with \(X_0 = 0\) and only nonnegative jumps, for example a martingale with continuous paths and \(X_0 = 0\). Then
+\[ E\Big( \sup_{t \ge 0} X_t \Big)^p \ \le\ c_p^p\; E\Big( -\inf_{t \ge 0} X_t \Big)^p, \]
+that is, \(\|M^+\|_p \le c_p \|M^-\|_p\), and the constant \(c_p\) is best possible. It is best possible already for a stopped Brownian motion: if \(B\) is a standard Brownian motion with \(B_0 = 0\), then
+\[ E\Big( \max_{0 \le t \le \tau} B_t \Big)^p \ \le\ c_p^p\; E\Big( -\min_{0 \le t \le \tau} B_t \Big)^p \]
+for every stopping time \(\tau\) that is finite almost surely, and \(c_p^p\) cannot be replaced by a smaller number.</p>
+</div>
+<p>The existence of \(U\) implies the inequality. More precisely, for \(\varepsilon &gt; 0\), Itô’s formula for \(U\big( X_t,\ M^+_t \vee \varepsilon,\ M^-_t \wedge (-\varepsilon) \big)\), together with the main inequality and the conditions on the faces, gives
+\[ E\, U\big( X_t,\ M^+_t \vee \varepsilon,\ M^-_t \wedge (-\varepsilon) \big) \ \le\ U(0, \varepsilon, -\varepsilon), \]
+and the obstacle condition turns this into
+\[ E\big( M^+_t \vee \varepsilon \big)^p \ \le\ c_p^p\, E\big( (-M^-_t) \vee \varepsilon \big)^p + U(0, \varepsilon, -\varepsilon); \]
+letting \(\varepsilon \to 0\) and then \(t \to \infty\) gives the inequality (Section 2.2).</p>
+<p>The constant is approached by a Brownian motion stopped in stages (Section 3.3). Fix \(0 &lt; \beta &lt; 1/p - 1\) and \(\delta &gt; 0\), and run \(B\) until it hits \(-1\) or \(\beta\). As long as a stage ends at the bottom, start the next one: the \(n\)&#8288;-th stage runs until \(B\) hits \(-(1 + \delta)^n\) or \(\beta (1 + \delta)^n\). When a stage ends at the top, at \(\beta (1 + \delta)^n\), run \(B\) until it first hits \(-(1 + \delta)^n\), and stop. For this stopping time, Bañuelos and Osękowski compute the right side of the inequality and bound the left side from below; as \(\delta \to 0\) and then \(\beta \to 1/p - 1\), the lower bound for the ratio of the left side to the right side tends to \(c_p^p\). In the limit, the Brownian motion runs until its maximum reaches \(1/p - 1\) times the depth of its minimum, and then until it falls back to its minimum, where it stops. This agrees with \(U\), which does not depend on \(y\) where \(y \le (1/p - 1)(-z)\) and equals \(y^p - c_p^p (-z)^p\) on the part of the face \(x = z\) where \(y \ge (1/p - 1)(-z)\).</p>
+<p class="zoo-note">The two-sided maximal function. Bañuelos and Osękowski also find the best constant \(\mathfrak c_p\) in Burkholder’s inequality \(E\big( \sup_t |X_t| \big)^p \le \mathfrak c_p^p\, E(-\inf_t X_t)^p\), under the same assumptions on \(X\). For \(0 &lt; p \le 1/2\), \(\mathfrak c_p = c_p\): since \(1/p - 1 \ge 1\), the first inequality of the obstacle condition bounds \(U\) from below by \(\big( \max\{y, -z\} \big)^p - c_p^p (-z)^p\), and the same proof applies. For \(1/2 &lt; p &lt; 1\),
+\[ \mathfrak c_p = \Big( 1 + \int_1^\infty \frac{s^{p-1}}{s + 1}\, ds \Big)^{1/p} \ &gt;\ c_p, \]
+and the special function is \(U\) with \(1/p - 1\) replaced by 1 and \(c_p\) by \(\mathfrak c_p\) (Theorem 1.5 and Lemma 2.3). The same stopped Brownian motions show that these constants are best possible (Section 3.4). Since a superharmonic function of a Brownian motion is a supermartingale, the bound with \(\mathfrak c_p\) also holds for \(u(B_{t \wedge \tau_D})\), where \(u\) is superharmonic on a domain \(D \subset \mathbb R^n\), \(B\) is a Brownian motion started at a point \(x_0\) of \(D\) with \(u(x_0) = 0\), and \(\tau_D\) is its exit time from \(D\) (Theorem 4.2).</p>
+<p class="zoo-note">The terminal value. Bañuelos and Osękowski also prove \(\|X\|_p \le C_p \|M^-\|_p\) with the best constant \(C_p\), from the function of two variables
+\[ U(x, z) = \alpha_p^{-1} (-z)^{p-1} \big( px - (p - 1) z \big), \]
+which up to a constant factor is \(U(x, y, z)\) where \(y \le (1/p - 1)(-z)\), and which satisfies \(U(x, z) \ge |x|^p - C_p^p (-z)^p\) for \(x \ge z\) (Theorem 1.3 and Lemma 2.1). Let \(p_0 = 0.1945\ldots\) be the unique \(p \in (0, 1)\) with \(1/p - 1 = (1/p - 1)^{1-p} + 1\). For \(p \le p_0\), \(\alpha_p = ((1 - p)/p)^{1-p}\) and \(C_p = (1 - p)/p\); for \(p_0 &lt; p &lt; 1\), \(\alpha_p\) is the unique solution of \((1 - p)(\alpha_p^{1/(1-p)} + 1) = \alpha_p + 1\) and \(C_p = (1 + \alpha_p^{-1})^{1/p}\). For example, \(C_{1/2} = 2\).</p>
+<p class="zoo-note">For continuous local martingales with \(X_0 = 0\), Scheutzow’s proof gives the inequality of the theorem with \((4 \wedge 1/p)\, \pi p/\sin \pi p\) in place of \(c_p^p\), and the Brownian motion stopped at \(-1\) gives the ratio \(\pi p/\sin \pi p\); so \(c_p^p\) lies between these two numbers. He used the inequality to prove a stochastic Gronwall lemma. Let \(Z\) and \(H\) be nonnegative adapted processes with continuous paths, \(\psi \ge 0\) a deterministic function and \(N\) a continuous local martingale with \(N_0 = 0\), and assume that
+\[ Z_t \ \le\ \int_0^t \psi(s) Z_s\, ds + N_t + H_t \]
+for all \(t \ge 0\). Then
+\[ E \sup_{0 \le s \le t} Z_s^p \ \le\ (C + 1)\, e^{p \int_0^t \psi(s)\, ds}\; E\Big( \sup_{0 \le s \le t} H_s \Big)^p, \]
+where \(C = (4 \wedge 1/p)\, \pi p/\sin \pi p\) is his constant in the martingale inequality (Theorem 4). The bound does not depend on \(N\), and such lemmas are used for stochastic differential equations whose coefficients satisfy only a one-sided Lipschitz condition.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>R. Bañuelos and A. Osękowski, <a href="https://arxiv.org/abs/1312.5038">Sharp maximal L<sup>p</sup>-estimates for martingales</a>, <a href="https://doi.org/10.1215/ijm/1427897172">Illinois J. Math. 58 (2014), no. 1, 149–165</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: Theorem 1.2 (Burkholder), with (1.1) and (1.2) for martingales with continuous paths, and the failure of (1.2) for \(p \ge 1\); the constants \(p_0\) in (1.3), \(\alpha_p\) and \(C_p\) in (1.4) and (1.5), \(c_p\), and \(\mathfrak c_p\), with \(\mathfrak c_p = c_p\) for \(p \le 1/2\); Theorems 1.3, 1.4 and 1.5: the inequalities (1.6), (1.7) and (1.8) with the best constants, already best possible for a stopped Brownian motion. Section 2.1: the function \(U(x, z)\) and Lemma 2.1. Section 2.2: the function \(U(x, y, z)\); Lemma 2.2: (i) regularity, (ii) the conditions (2.9), (iii) the jump inequality (2.10), with the cases of equality in its proof, and (iv) the majorization (2.11), with (2.12) in its proof; the proof of (1.7) by Itô’s formula (2.13) for \((X, M^+ \vee \varepsilon, M^- \wedge (-\varepsilon))\) (in its last display, \((-M_t^-) \vee (-\varepsilon)\) should read \((-M_t^-) \vee \varepsilon\), as the majorization (2.11) gives). Section 2.3: the function for \(1/2 &lt; p &lt; 1\) and Lemma 2.3. Section 3.3: the stopping times \(\tau_n\) and \(\eta\), (3.1)–(3.4), and the lower bound for the ratio, which tends to \(c_p^p\) by an integration by parts; Sections 3.1, 3.2 and 3.4: the sharpness of \(C_p\) and \(\mathfrak c_p\). Section 4: Theorem 4.2, the bound for superharmonic functions.</span></li>
+<li>M. Scheutzow, <a href="https://arxiv.org/abs/1304.5424">A stochastic Gronwall lemma</a>, <a href="https://doi.org/10.1142/S0219025713500197">Infin. Dimens. Anal. Quantum Probab. Relat. Top. 16 (2013), no. 2, 1350019</a>. <span class="zoo-what">Numbered as in the arXiv version. Proposition 1: the inequality (1) for continuous local martingales starting at 0, with the constant \((4 \wedge 1/p)\, \pi p/\sin \pi p\), and its proof; Remark 2: the inequality is due to Burkholder; Remark 3: the failure for \(p \ge 1\), shown by the Brownian motion stopped at \(-1\), which also shows that the constant is at most \(4 \wedge 1/p\) times the best one, and an example with a jump; Theorem 4: the stochastic Gronwall lemma, with (2) and (4); the introduction: its use for stochastic differential equations with a one-sided Lipschitz condition.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1016/0022-1236(75)90013-0">One-sided maximal functions and H<sup>p</sup></a>, J. Funct. Anal. 18 (1975), no. 4, 429–454. <span class="zoo-what">According to Bañuelos and Osękowski and to Scheutzow: the inequality (1.1) of Bañuelos and Osękowski for martingales with continuous paths and functions \(\Phi\) of moderate growth, in particular (1.2) for \(0 &lt; p &lt; 1\) (Theorem 1.4 there, according to Scheutzow), Example 6.3, the failure for \(p \ge 1\), and the version for harmonic functions on the upper half-space.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
