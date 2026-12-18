@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The symmetric integral John–Nirenberg inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The symmetric integral John–Nirenberg inequality</h1>
+<p class="zoo-tag">Entry 43</p>
+<p>The John–Nirenberg inequality says that a function of bounded mean oscillation (BMO) is exponentially integrable. It has an integral form and a weak form, and each has a one-sided and a symmetric version: for a function \(\varphi\) on an interval \(I\), they bound \(\langle e^{\varphi - \langle\varphi\rangle_I}\rangle_I\) and \(\langle e^{|\varphi - \langle\varphi\rangle_I|}\rangle_I\), and the measure of the set where \(\varphi - \langle\varphi\rangle_I\), or \(|\varphi - \langle\varphi\rangle_I|\), is at least \(\lambda\). The four statements are equivalent qualitatively, but their sharp constants are separate problems. The entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a> treats the one-sided integral form, and the entry on <a href="../john-nirenberg-weak/index.html">the weak-form John–Nirenberg inequality</a> treats both weak forms. Dobronravov found the sharp constant in the symmetric integral form, for the quadratic BMO norm on an interval, from the explicit Bellman function below. Its boundary values \(e^{|x_1|}\) are not differentiable at \(x_1 = 0\), so it is not covered by the general theory of such Bellman functions, which assumes smoother boundary values, and its shape changes at \(\varepsilon = 1/2\).</p>
+<p>Notation: for an interval \(J\) and a function \(\varphi\) on it, \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over \(J\). The BMO norm is
+\[ \|\varphi\|_{\mathrm{BMO}(I)}^2 = \sup_{J \subset I}\, \big(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big), \]
+where the supremum runs over all subintervals \(J\) of the interval \(I\), and \(\mathrm{BMO}_\varepsilon(I)\) is the set of functions \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}(I)} \le \varepsilon\). For a point \((x_1, x_2)\) of the domain below, let
+\[ \beta = \sqrt{\varepsilon^2 + x_1^2 - x_2}, \]
+so that \(0 \le \beta \le \varepsilon\). For \(0 &lt; \varepsilon &lt; 1/2\), let
+\[ \alpha = \varepsilon + \frac{\varepsilon}{1 + \varepsilon}\, \log\frac{1 - \varepsilon}{2\varepsilon^2}, \]
+the number with \(e^{(\alpha - \varepsilon)(1 + \varepsilon)/\varepsilon} = (1 - \varepsilon)/(2\varepsilon^2)\). Then \(\alpha &gt; \varepsilon\), and \(\alpha \to 1/2\) as \(\varepsilon \to 1/2\); for example, \(\alpha = 0.4460\ldots\) for \(\varepsilon = 0.1\). Let also \(c = e^\alpha (1 - \varepsilon - \alpha)/(1 - \varepsilon)\) and \(b = e^\alpha/(2 - 2\varepsilon)\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B_\varepsilon(x_1, x_2) = \sup\, \langle e^{|\varphi|}\rangle_I, \]
+<p>where the supremum runs over all \(\varphi \in \mathrm{BMO}_\varepsilon(I)\) with \(\langle\varphi\rangle_I = x_1\) and \(\langle\varphi^2\rangle_I = x_2\). It does not depend on the interval \(I\), and it is even in \(x_1\). For \(0 &lt; \varepsilon &lt; 1/2\), \(B_\varepsilon(x_1, x_2) = e^{\sqrt{x_2}}\) where \(|x_1| \le \beta\), that is, where \(x_2 \le \varepsilon^2\);
+\[ B_\varepsilon(x_1, x_2) \nobreak= {\frac{1 + \beta}{1 + \varepsilon}\, e^{|x_1| - \beta + \varepsilon}} + {\frac{\varepsilon - \beta}{1 + \varepsilon}\, e^{\varepsilon - (|x_1| - \beta)/\varepsilon}} \]
+where \(0 \le |x_1| - \beta \le \alpha - \varepsilon\);
+\[ B_\varepsilon \nobreak= {e^\alpha} + {c\, (|x_1| - \alpha)} + {b\, (x_2 - \alpha^2)} \]
+where \(|x_1| - \beta \ge \alpha - \varepsilon\) and \(|x_1| + \beta \le \alpha + \varepsilon\); and
+\[ B_\varepsilon(x_1, x_2) = \frac{1 - \beta}{1 - \varepsilon}\, e^{|x_1| + \beta - \varepsilon} \]
+where \(|x_1| + \beta \ge \alpha + \varepsilon\).</p>
+<p>For \(1/2 \le \varepsilon &lt; 1\), \(B_\varepsilon(x_1, x_2) = e^{\sqrt{x_2}}\) where \(x_2 \le (1 - \varepsilon)^2\);
+\[ B_\varepsilon(x_1, x_2) = \frac{1 - \varepsilon^2 + x_2}{2 - 2\varepsilon}\, e^{1 - \varepsilon} \]
+where \(x_2 \ge (1 - \varepsilon)^2\) and \(|x_1| + \beta \le 1\); and
+\[ B_\varepsilon(x_1, x_2) = \frac{1 - \beta}{1 - \varepsilon}\, e^{|x_1| + \beta - \varepsilon} \]
+where \(|x_1| + \beta \ge 1\). With \(\varepsilon = 1/2\), and so \(\alpha = 1/2\), the formulas for \(\varepsilon &lt; 1/2\) give the same function. For \(\varepsilon \ge 1\), \(B_\varepsilon = +\infty\) at every point of the domain with \(x_2 &gt; x_1^2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 &lt; \varepsilon &lt; 1\), \(B_\varepsilon\) is locally concave in \(\Omega_\varepsilon\): for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_\varepsilon\) and every \(0 \le \lambda \le 1\),
+\[ B_\varepsilon\big((1-\lambda)\,x^- + \lambda\,x^+\big) \ \ge\ (1-\lambda)\,B_\varepsilon(x^-) + \lambda\,B_\varepsilon(x^+). \]
+As \(\Omega_\varepsilon\) is not convex, this is weaker than concavity. \(B_\varepsilon\) is continuous on \(\Omega_\varepsilon\), and its gradient is continuous except at the origin. Take \(x_1 &gt; 0\), and let \(Q(\Delta) = \sum_{i,j=1}^{2} \frac{\partial^2 B_\varepsilon}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j\) be the quadratic form of the Hessian, and let \(\ell_\pm(\Delta) = 2(x_1 \pm \beta)\Delta_1 - \Delta_2\). Where \(B_\varepsilon = e^{\sqrt{x_2}}\),
+\[ Q(\Delta) = -\frac{(1 - \sqrt{x_2})\, e^{\sqrt{x_2}}}{4\, x_2^{3/2}}\, \Delta_2^2. \]
+Where \(B_\varepsilon = (1 - \beta)\, e^{x_1 + \beta - \varepsilon}/(1 - \varepsilon)\), for either range of \(\varepsilon\),
+\[ Q(\Delta) = -\frac{e^{x_1 + \beta - \varepsilon}}{4(1 - \varepsilon)\, \beta}\, \ell_+(\Delta)^2. \]
+Where the formula with two exponentials holds, for \(\varepsilon &lt; 1/2\),
+\[ Q(\Delta) = -\kappa\, \ell_-(\Delta)^2, \]
+where
+\[ \kappa = \frac{e^{\varepsilon - (x_1 - \beta)/\varepsilon} - \varepsilon^2 e^{x_1 - \beta + \varepsilon}}{4\varepsilon^2 (1 + \varepsilon)\, \beta} \]
+is positive, as \(x_1 - \beta \le \alpha - \varepsilon\) there. On the rest of \(\Omega_\varepsilon\), \(B_\varepsilon\) is affine. So the Hessian is negative semidefinite and degenerate: \(B_\varepsilon\) solves the homogeneous Monge–Ampère equation, and \(Q\) vanishes in the direction of the segments described next.</p>
+<p>The domain splits into segments on which \(B_\varepsilon\) is linear and regions on which it is affine. For \(x_1 \ge 0\), and by reflection for \(x_1 \le 0\), these are the following. Where \(B_\varepsilon = e^{\sqrt{x_2}}\), the horizontal chords from \((-\sqrt{x_2}, x_2)\) to \((\sqrt{x_2}, x_2)\), on which \(B_\varepsilon\) is constant. Where the formula with two exponentials holds, the segments from \((u - \varepsilon, (u - \varepsilon)^2 + \varepsilon^2)\) on the upper boundary to \((u, u^2)\) on the lower boundary, \(\varepsilon \le u \le \alpha\), which touch the upper boundary at their first endpoint; the point \((x_1, x_2)\) lies on the one with \(u = x_1 - \beta + \varepsilon\). Where \(B_\varepsilon = (1 - \beta)\, e^{x_1 + \beta - \varepsilon}/(1 - \varepsilon)\), the segments from \((u, u^2)\) to \((u + \varepsilon, (u + \varepsilon)^2 + \varepsilon^2)\), which touch the upper boundary at their second endpoint, with \(u \ge \alpha\) for \(\varepsilon &lt; 1/2\) and \(u \ge 1 - \varepsilon\) for \(\varepsilon \ge 1/2\); here \(u = x_1 + \beta - \varepsilon\). For \(\varepsilon &lt; 1/2\), \(B_\varepsilon\) is affine on the angle with vertex \((\alpha, \alpha^2)\) between the two segments with \(u = \alpha\). The number \(\alpha\) is the one for which the two formulas on either side of the angle have the same gradient at its vertex, and this is the gradient of the affine function. For \(1/2 \le \varepsilon &lt; 1\), \(B_\varepsilon\) is affine on the region bounded by the chord at height \((1 - \varepsilon)^2\), the two segments that start at \((\pm(1 - \varepsilon), (1 - \varepsilon)^2)\) and the upper boundary, and there it depends on \(x_2\) only.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The parabolic strip
+\[ \Omega_\varepsilon = \big\{ (x_1, x_2) \in \mathbb R^2 \,:\, x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \big\}. \]
+These are exactly the points \(\big(\langle\varphi\rangle_I, \langle\varphi^2\rangle_I\big)\) with \(\varphi \in \mathrm{BMO}_\varepsilon(I)\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B_\varepsilon(x_1, x_1^2) = e^{|x_1|}\) on the lower boundary of \(\Omega_\varepsilon\), where \(\varphi\) must be constant.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dobronravov). For every interval \(I\) and every \(\varphi \in \mathrm{BMO}_\varepsilon(I)\),
+\[ \langle e^{|\varphi - \langle\varphi\rangle_I|}\rangle_I \ \le\ e^\varepsilon \]
+if \(0 \le \varepsilon \le 1/2\), and
+\[ \langle e^{|\varphi - \langle\varphi\rangle_I|}\rangle_I \ \le\ \frac{e^{1 - \varepsilon}}{2 - 2\varepsilon} \]
+if \(1/2 \le \varepsilon &lt; 1\). Both bounds are sharp, and for \(\varepsilon \ge 1\) no finite bound holds. On \(I = [0, 1]\), equality holds when \(\varepsilon \le 1/2\) for \(\varphi = -\varepsilon\) on \((0, 1/2)\) and \(\varphi = \varepsilon\) on \((1/2, 1)\), and when \(1/2 &lt; \varepsilon &lt; 1\) for the function with \(\varphi(1 - t) = -\varphi(t)\) that equals \(\varepsilon - 1 + \varepsilon\log(t/a)\) on \((0, a)\) and \(\varepsilon - 1\) on \((a, 1/2)\), where \(a = (2\varepsilon - 1)/(4\varepsilon)\). The same bounds hold, and are sharp, for functions on the real line whose BMO norm, the supremum over all intervals, is at most \(\varepsilon\).</p>
+</div>
+<p>The existence of \(B_\varepsilon\) implies the inequality. More precisely, by the main theorem of Stolyarov and Zatitskiy, the Bellman function is the smallest locally concave function \(B\) on \(\Omega_\varepsilon\) with \(B(x_1, x_1^2) \ge e^{|x_1|}\); so the main inequality and the boundary condition give
+\[ \langle e^{|\varphi|}\rangle_I \ \le\ B_\varepsilon\big(\langle\varphi\rangle_I, \langle\varphi^2\rangle_I\big) \]
+for every \(\varphi \in \mathrm{BMO}_\varepsilon(I)\). Applied to \(\varphi - \langle\varphi\rangle_I\), whose point \(\big(0, \langle\varphi^2\rangle_I - \langle\varphi\rangle_I^2\big)\) lies on the segment from \((0, 0)\) to \((0, \varepsilon^2)\), this gives the theorem, as \(B_\varepsilon(0, x_2)\) increases with \(x_2\) and \(B_\varepsilon(0, \varepsilon^2)\) is the bound in the theorem. Conversely, for every point of \(\Omega_\varepsilon\) there is a function in \(\mathrm{BMO}_\varepsilon(I)\) with that point for which the supremum is attained; so the formulas above give the Bellman function, and the bounds in the theorem are attained.</p>
+<p class="zoo-note">The extremal functions (Section 6). Take \(I = [0, 1]\) and \(x_1 \ge 0\); for \(x_1 &lt; 0\), replace \(\varphi\) by \(-\varphi\). Where \(B_\varepsilon = e^{\sqrt{x_2}}\), the supremum is attained by \(\varphi = \sqrt{x_2}\) on \((0, \tau)\) and \(\varphi = -\sqrt{x_2}\) on \((\tau, 1)\), where \(\tau = (x_1 + \sqrt{x_2})/(2\sqrt{x_2})\). Where \(B_\varepsilon = (1 - \beta)\, e^{x_1 + \beta - \varepsilon}/(1 - \varepsilon)\), it is attained by \(\varphi(t) = s + \varepsilon\log(h/t)\) on \((0, h)\) and \(\varphi = s\) on \((h, 1)\), where \(h = 1 - \beta/\varepsilon\) and \(s = x_1 - \varepsilon h\); these are the extremal functions of Slavin and Vasyunin for \(\langle e^{\varphi}\rangle_I\). Where the formula with two exponentials holds, let \(u = x_1 - \beta + \varepsilon\), \(\mu = 1 - \beta/\varepsilon\) and \(\nu = e^{1 - u/\varepsilon}\); the supremum is attained by \(\varphi = -\varepsilon\) on \((0, \mu\nu/2)\), \(\varphi = \varepsilon\) on \((\mu\nu/2, \mu\nu)\), \(\varphi(t) = u + \varepsilon\log(t/\mu)\) on \((\mu\nu, \mu)\) and \(\varphi = u\) on \((\mu, 1)\). In a region where \(B_\varepsilon\) is affine, the point divides a segment that lies in \(\Omega_\varepsilon\) and ends on the boundary of the region, where the extremal functions are known. The extremal function at the point is the monotone rearrangement of the extremal functions at the two endpoints, placed side by side on intervals whose lengths are the weights of the endpoints in the point.</p>
+<p class="zoo-note">Since \(e^{|t|} \ge e^t\), \(B_\varepsilon\) is at least the Bellman function \((1 - \beta)\, e^{x_1 + \beta - \varepsilon}/(1 - \varepsilon)\) of Slavin and Vasyunin for \(\langle e^{\varphi}\rangle_I\). The two are equal where \(x_1 &gt; 0\) and \(B_\varepsilon\) is given by this formula, as the extremal functions there are positive. For \(1/2 \le \varepsilon &lt; 1\), the constant \(e^{1 - \varepsilon}/(2 - 2\varepsilon)\) is \(e/2\) times the sharp constant \(e^{-\varepsilon}/(1 - \varepsilon)\) of the one-sided inequality; the bound \(e^{|t|} \le e^{t} + e^{-t}\) gives twice that constant.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>E. Dobronravov, <a href="https://arxiv.org/abs/2302.12755">A sharp symmetric integral form of the John–Nirenberg inequality</a>, <a href="https://doi.org/10.1090/proc/16689">Proc. Amer. Math. Soc. 152 (2024), no. 5, 2087–2101</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: the four forms (1.1)–(1.5) of the John–Nirenberg inequality, equivalent qualitatively, and the sharp constants known before. Section 2: Theorem 2.1, the inequality (2.1), sharp and attained for \(0 \le \varepsilon &lt; 1\); Corollary 2.1, the inequality on the line; the Bellman function (2.2); the class \(\Lambda_\varepsilon\) of locally concave functions and its smallest element, equal to (2.2) by the main theorem of Stolyarov and Zatitskiy; \(\beta\), \(\alpha\), \(c\) and \(b\) in (2.4)–(2.7); the regions \(\Omega^1_\varepsilon\)–\(\Omega^4_\varepsilon\), the formula (2.8) and Figure 1 for \(0 \le \varepsilon &lt; 1/2\); the regions \(\Omega^1_\varepsilon\)–\(\Omega^3_\varepsilon\), the formula (2.9) and Figure 2 for \(1/2 \le \varepsilon &lt; 1\); (2.10) for \(\varepsilon \ge 1\); Theorem 2.2, the Bellman function and the existence of extremal functions; the proof of Theorem 2.1 from Theorem 2.2; the one-sided Bellman function (2.11)–(2.13). Above, the regions are written with \(|x_1| \pm \beta\), and \(c\) and \(b\), defined in (2.6) and (2.7), as \(e^\alpha (1 - \varepsilon - \alpha)/(1 - \varepsilon)\) and \(e^\alpha/(2 - 2\varepsilon)\), which are equal to them by (2.5). In the last line of (2.9), \(x_1\) should read \(|x_1|\). Sections 3 and 4: continuity, and continuity of the gradient except at the origin; in Section 4.1, in the identity equivalent to (2.5), \(\varepsilon/(1 - \varepsilon)\) should read \(\varepsilon/(1 - \varepsilon^2)\). Section 5: the local concavity, from the second derivatives in \(x_2\). Section 6: the extremal functions (6.1)–(6.8), and the one for the point \((0, \varepsilon^2)\) when \(1/2 \le \varepsilon &lt; 1\). In (6.3), the intervals \([\mu\nu, \nu)\) and \([\nu, 1)\) should read \([\mu\nu, \mu)\) and \([\mu, 1)\), as the average of \(\varphi\) is then \(x_1\); in (6.7), the letters \(s\) and \(h\) are interchanged with respect to the function, which is that of (6.2).</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/0709.4332">Sharp results in the integral-form John–Nirenberg inequality</a>, <a href="https://doi.org/10.1090/S0002-9947-2011-05112-3">Trans. Amer. Math. Soc. 363 (2011), no. 8, 4135–4169</a>. <span class="zoo-what">According to Dobronravov: the one-sided Bellman function (2.12), whose local concavity gives that of \(B_\varepsilon\) where the two functions are equal, and the extremal functions (6.2), (6.7) and (6.8); see the entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a>.</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1110.1771">Sharp L<sup>p</sup> estimates on BMO</a>, <a href="https://doi.org/10.1512/iumj.2012.61.4651">Indiana Univ. Math. J. 61 (2012), no. 3, 1051–1110</a>. <span class="zoo-what">According to Dobronravov: the construction of extremal functions in Section 7.3 there and Lemma 7.5, which give the functions (6.3) where the formula with two exponentials holds, and the averages (6.5).</span></li>
+<li>D. M. Stolyarov and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1412.5350">Theory of locally concave functions and its applications to sharp estimates of integral functionals</a>, <a href="https://doi.org/10.1016/j.aim.2015.11.048">Adv. Math. 291 (2016), 228–273</a>. <span class="zoo-what">According to Dobronravov: the main theorem, by which the Bellman function (2.2) is the smallest locally concave function on \(\Omega_\varepsilon\) with \(B(x_1, x_1^2) \ge e^{|x_1|}\), and Corollaries 3.12 and 3.13, by which the monotone functions put together in Section 6 lie in \(\mathrm{BMO}_\varepsilon\).</span></li>
+<li>D. Stolyarov and P. Zatitskiy, <a href="https://arxiv.org/abs/1908.09497">Sharp transference principle for BMO and A<sub>p</sub></a>, <a href="https://doi.org/10.1016/j.jfa.2021.109085">J. Funct. Anal. 281 (2021), no. 6, 109085</a>. <span class="zoo-what">According to Dobronravov: the method that carries Theorem 2.1 over to the line (Corollary 2.1).</span></li>
+<li>P. Ivanisvili, D. M. Stolyarov, V. I. Vasyunin and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1510.01010">Bellman function for extremal problems in BMO II: evolution</a>, <a href="https://doi.org/10.1090/memo/1220">Mem. Amer. Math. Soc. 255 (2018), no. 1220</a>. <span class="zoo-what">According to Dobronravov: with the first paper of the series, cited in the entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a>, the Bellman functions (2.3) for boundary values with some regularity, a little less than three continuous derivatives but more than two, which excludes \(e^{|t|}\), given by an algorithm rather than a simple formula; and Proposition 3.1.2, by which it suffices in Section 5 to check the local concavity on each region.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
