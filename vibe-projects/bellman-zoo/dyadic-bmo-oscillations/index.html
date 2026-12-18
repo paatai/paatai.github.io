@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The L¹ and L² oscillations of dyadic BMO functions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The L<sup>1</sup> and L<sup>2</sup> oscillations of dyadic BMO functions</h1>
+<p class="zoo-tag">Entry 41</p>
+<p>By the Cauchy–Schwarz inequality, the mean oscillation \(\langle|\varphi - \langle\varphi\rangle_J|\rangle_J\) of a function over a cube \(J\) is at most the square root of its variance \(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\). Slavin and Vasyunin found the sharp inequality in the other direction for dyadic BMO on \(\mathbb R^n\): over every dyadic cube, the mean oscillation is at least \(2^{n/2}/(2^n + 1)\) times the variance divided by the dyadic BMO norm. In particular, the BMO norms defined by the two oscillations are equivalent. For dyadic intervals the constant is \(\sqrt2/3\), smaller than the constant \(1/2\) for the continuous BMO on an interval, which comes from the entry on <a href="../bmo-lp-norms/index.html">the L<sup>p</sup> norms of BMO functions</a>. The Bellman function is the smallest possible value of \(\langle|\varphi|\rangle_Q\) in terms of \(\langle\varphi\rangle_Q\) and \(\langle\varphi^2\rangle_Q\), and it is explicit and piecewise linear. It lives on the same parabolic strip as in the continuous problem, but a dyadic cube cannot be cut at an arbitrary point. It splits into \(2^n\) children of equal measure, and the segments between the points of the children may leave the strip. Slavin and Vasyunin therefore replace local convexity by \(\alpha\)&#8288;-convexity, with \(\alpha = 2^{-n}\), which also controls such segments. They work on \(\alpha\)&#8288;-trees, which generalize dyadic lattices, and with the same tools they find the sharp integral John–Nirenberg inequality for dyadic BMO on \(\mathbb R^n\).</p>
+<p>Notation: \(n \ge 1\) is the dimension and \(\alpha = 2^{-n}\). For a cube \(J\) in \(\mathbb R^n\), \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over \(J\). The dyadic subcubes of a cube \(Q\) are \(Q\) and the cubes obtained from it by dividing into \(2^n\) equal cubes, again and again; they form the family \(\mathcal D(Q)\). For \(\varepsilon &gt; 0\), \(\mathrm{BMO}^d_\varepsilon(Q)\) is the set of \(\varphi \in L^2(Q)\) with
+\[ \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2 \ \le\ \varepsilon^2 \]
+for every \(J \in \mathcal D(Q)\), and the dyadic BMO norm \(\|\varphi\|_{\mathrm{BMO}^d(Q)}\) is the smallest such \(\varepsilon\). The dyadic cubes of \(\mathbb R^n\) are the cubes \(2^{-k}\big(m + (0, 1)^n\big)\) with \(k \in \mathbb Z\) and \(m \in \mathbb Z^n\); they form the family \(\mathcal D\). The norm \(\|\varphi\|_{\mathrm{BMO}^d}\) is defined in the same way with \(\mathcal D\) in place of \(\mathcal D(Q)\), and \(\mathrm{BMO}^d(\mathbb R^n)\) is the space of the functions for which it is finite.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \mathbf b(x_1, x_2) = \inf\, \langle|\varphi|\rangle_Q, \]
+<p>the infimum over all \(\varphi \in \mathrm{BMO}^d_\varepsilon(Q)\) with \(\langle\varphi\rangle_Q = x_1\) and \(\langle\varphi^2\rangle_Q = x_2\), where \((x_1, x_2) \in \Omega_\varepsilon\). By scaling it does not depend on the cube \(Q\). Let \(T\) be the curvilinear triangle with vertices \((0, 0)\) and \((\pm\sqrt\alpha\,\varepsilon, (1 + \alpha)\,\varepsilon^2)\), bounded by the two segments from the origin and by the arc of the upper boundary of \(\Omega_\varepsilon\) between the other two vertices. It is the set of the points of \(\Omega_\varepsilon\) with \(|x_1| \le \sqrt\alpha\,\varepsilon\) and \((1 + \alpha)\,\varepsilon\,|x_1| \le \sqrt\alpha\, x_2\). Slavin and Vasyunin proved that
+\[ \mathbf b(x_1, x_2) = \frac{\sqrt\alpha}{(1 + \alpha)\,\varepsilon}\, x_2 \]
+on \(T\), and \(\mathbf b(x_1, x_2) = |x_1|\) on the rest of \(\Omega_\varepsilon\). The two formulas agree on the two segments. Where \(|x_1| \le \varepsilon/\sqrt\alpha\), \(\mathbf b\) is the larger of \(|x_1|\) and the linear function \(\sqrt\alpha\, x_2/((1 + \alpha)\,\varepsilon)\). Where \(|x_1| &gt; \varepsilon/\sqrt\alpha\), the linear function is larger near the upper boundary, but \(\mathbf b = |x_1|\) there. In particular,
+\[ \mathbf b(0, x_2) = \frac{2^{n/2}}{2^n + 1}\, \frac{x_2}{\varepsilon} \]
+for \(0 \le x_2 \le \varepsilon^2\). For dyadic intervals, \(n = 1\), the vertices of \(T\) are \((\pm\varepsilon/\sqrt2, 3\varepsilon^2/2)\), and \(\mathbf b = \sqrt2\, x_2/(3\varepsilon)\) on \(T\).</p>
+<p class="zoo-note">With \(\alpha = 1\) the same formula, \(x_2/(2\varepsilon)\) on the triangle with vertices \((0, 0)\) and \((\pm\varepsilon, 2\varepsilon^2)\) and \(|x_1|\) on the rest, is the lower Bellman function for \(p = 1\) in the entry on <a href="../bmo-lp-norms/index.html">the L<sup>p</sup> norms of BMO functions</a>, for the continuous BMO on an interval. Slavin and Vasyunin construct \(\mathbf b\) as the largest \(\alpha\)&#8288;-convex analog of that function.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(\mathbf b\) is \(\alpha\)&#8288;-convex: for every \(\beta\) with \(\alpha \le \beta \le 1/2\) and all points \(x^-\) and \(x^+\) of \(\Omega_\varepsilon\) such that \(\beta x^- + (1 - \beta)\,x^+\) also lies in \(\Omega_\varepsilon\),
+\[ \mathbf b\big(\beta x^- + (1 - \beta)\,x^+\big) \ \le\ \beta\, \mathbf b(x^-) + (1 - \beta)\, \mathbf b(x^+). \]
+The segment between \(x^-\) and \(x^+\) need not lie in \(\Omega_\varepsilon\), so this is stronger than local convexity, which is convexity on every convex subset of \(\Omega_\varepsilon\). Slavin and Vasyunin check it directly from the formula. It gives the inequality for the \(2^n\) children of a dyadic cube: if \(x^{(1)}, \dots, x^{(2^n)}\) are points of \(\Omega_\varepsilon\) whose average \(x\) also lies in \(\Omega_\varepsilon\), then
+\[ \mathbf b(x) \ \le\ \frac{1}{2^n} \sum_{k=1}^{2^n} \mathbf b\big(x^{(k)}\big). \]
+Indeed, one of the points can be split off so that the average of the others is still in \(\Omega_\varepsilon\). This writes the average as a combination of two points of \(\Omega_\varepsilon\) with weights \(2^{-n}\) and \(1 - 2^{-n}\), and the same can be done again with the remaining points. For the children of a dyadic cube, the points are \(\big(\langle\varphi\rangle, \langle\varphi^2\rangle\big)\) over the children, and their average is the point of the parent.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega_\varepsilon = \{ x \nobreak: x_1^2 \le x_2 \le x_1^2 + \varepsilon^2 \}, \]
+<p>where \(x = (x_1, x_2) \in \mathbb R^2\). If \(\varphi \in \mathrm{BMO}^d_\varepsilon(Q)\), then \(\big(\langle\varphi\rangle_J, \langle\varphi^2\rangle_J\big) \in \Omega_\varepsilon\) for every \(J \in \mathcal D(Q)\): the lower bound is the Cauchy–Schwarz inequality and the upper bound is the definition of the norm. The points of the constant functions form the lower boundary \(x_2 = x_1^2\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\mathbf b(x_1, x_1^2) = |x_1|\) on the lower boundary, where \(\varphi\) must be the constant \(x_1\). In the Bellman induction, for a function that is constant on the cubes of some generation, this turns the average of \(\mathbf b\) over the points of these cubes into the average of \(|\varphi|\). On the upper boundary, \(\mathbf b(x_1, x_1^2 + \varepsilon^2) = |x_1|\) for \(|x_1| \ge \sqrt\alpha\,\varepsilon\), and at \((0, \varepsilon^2)\) the value is \(\sqrt\alpha\,\varepsilon/(1 + \alpha)\), that is, \(2^{n/2}\varepsilon/(2^n + 1)\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Slavin–Vasyunin). Let \(\varepsilon &gt; 0\) and let \(Q\) be a cube in \(\mathbb R^n\). The Bellman function \(\mathbf b\) is given by the formula above. Thus, for every \(\varphi \in \mathrm{BMO}^d_\varepsilon(Q)\),
+\[ \langle|\varphi|\rangle_Q \ \ge\ \mathbf b\big(\langle\varphi\rangle_Q, \langle\varphi^2\rangle_Q\big), \]
+and at no point of \(\Omega_\varepsilon\) can this bound be improved. Consequently, for every \(\varphi \in \mathrm{BMO}^d(\mathbb R^n)\) and every \(J \in \mathcal D\),
+\[ \frac{2^{n/2}}{2^n + 1}\, \big(\langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big) \ \le\ \|\varphi\|_{\mathrm{BMO}^d}\, \big\langle|\varphi - \langle\varphi\rangle_J|\big\rangle_J, \]
+and this inequality is sharp for every value of \(\|\varphi\|_{\mathrm{BMO}^d}\). Let \(\|\varphi\|_{\mathrm{BMO}^{d,1}}\) be the supremum of \(\langle|\varphi - \langle\varphi\rangle_J|\rangle_J\) over \(J \in \mathcal D\). Taking the supremum over \(J\) on both sides gives
+\[ \frac{2^{n/2}}{2^n + 1}\, \|\varphi\|_{\mathrm{BMO}^d} \ \le\ \|\varphi\|_{\mathrm{BMO}^{d,1}}. \]
+For dyadic intervals the constant is \(\sqrt2/3\).</p>
+</div>
+<p>The existence of \(\mathbf b\) implies the inequality. More precisely, let \(\varphi \in \mathrm{BMO}^d_\varepsilon(Q)\), and let \(\varphi_N\) be equal to \(\langle\varphi\rangle_J\) on every cube \(J\) of the \(N\)&#8288;-th generation of \(\mathcal D(Q)\). The points \(\big(\langle\varphi_N\rangle_J, \langle\varphi_N^2\rangle_J\big)\), \(J \in \mathcal D(Q)\), lie in \(\Omega_\varepsilon\), and for the cubes of the \(N\)&#8288;-th generation they lie on the lower boundary. The inequality for the \(2^n\) children, applied from \(Q\) down to the \(N\)&#8288;-th generation, and the boundary condition give
+\[ \mathbf b\big(\langle\varphi_N\rangle_Q, \langle\varphi_N^2\rangle_Q\big) \ \le\ \langle|\varphi_N|\rangle_Q, \]
+and \(\langle|\varphi_N|\rangle_Q \le \langle|\varphi|\rangle_Q\). As \(N \to \infty\), \(\langle\varphi_N^2\rangle_Q \to \langle\varphi^2\rangle_Q\), so the left side tends to \(\mathbf b\big(\langle\varphi\rangle_Q, \langle\varphi^2\rangle_Q\big)\) (Lemma 2.4 and the proof of Theorem 1.8). Applied to \(\varphi - \langle\varphi\rangle_J\) on \(J\) with \(\varepsilon = \|\varphi\|_{\mathrm{BMO}^d}\), whose point \(\big(0, \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2\big)\) lies on the segment from \((0, 0)\) to \((0, \varepsilon^2)\), this gives the inequality for the oscillations.</p>
+<p>Conversely, \(\mathbf b\) is the infimum (Theorem 4.2). On the lower boundary the constants give equality. For the upper boundary, let \(Q = (0, 1)^n\), \(Q_k = (0, 2^{-k})^n\), and
+\[ \varphi_* = 2^{-n/2}\big(k(2^n - 1) - 1\big) \]
+on \(Q_k \setminus Q_{k+1}\), \(k = 0, 1, 2, \dots\). Then \(\langle\varphi_*\rangle_Q = 0\), \(\langle\varphi_*^2\rangle_Q = 1\) and \(\|\varphi_*\|_{\mathrm{BMO}^d(Q)} = 1\): the variance of \(\varphi_*\) over every \(Q_k\) is 1, and every other dyadic subcube of \(Q\) lies in some \(Q_k \setminus Q_{k+1}\), where \(\varphi_*\) is constant. Since \(\varphi_* \ge -2^{-n/2}\), for \(a \ge \sqrt\alpha\,\varepsilon\) the function \(a + \varepsilon\varphi_*\) is nonnegative and has the point \((a, a^2 + \varepsilon^2)\), so \(\langle|a + \varepsilon\varphi_*|\rangle_Q = a\), which is \(\mathbf b(a, a^2 + \varepsilon^2)\). For \(a \le -\sqrt\alpha\,\varepsilon\) the function \(a - \varepsilon\varphi_*\) does the same, and the values at the other points of \(\Omega_\varepsilon\) follow from these. For the sharpness of the inequality for the oscillations, Slavin and Vasyunin take functions on \(Q\) with the point \((0, \varepsilon^2)\) and \(\langle|\varphi|\rangle_Q\) close to \(\mathbf b(0, \varepsilon^2)\), which exist by Theorem 4.2. Extended periodically to \(\mathbb R^n\), they keep the dyadic BMO norm \(\varepsilon\).</p>
+<p class="zoo-note">Slavin and Vasyunin prove the lower bound on \(\alpha\)&#8288;-trees, for every \(\alpha\) with \(0 &lt; \alpha \le 1/2\). An \(\alpha\)&#8288;-tree is a family of subsets of a measure space, starting from the whole space, in which every set is the union of disjoint children from the family, each of measure at least \(\alpha\) times the measure of the parent, and which differentiates \(L^1\). The dyadic subcubes of a cube in \(\mathbb R^n\) form a \(2^{-n}\)&#8288;-tree, and the dyadic cubes of M. Christ in a space of homogeneous type give \(\alpha\)&#8288;-trees with \(1/\alpha\) comparable to the doubling constant. With the BMO norm defined by the variances over the sets of the tree, the formula for \(\mathbf b\) gives an \(\alpha\)&#8288;-convex function, and for every function of norm at most \(\varepsilon\) the variance over every set of the tree is at most \((1 + \alpha)\,\varepsilon/\sqrt\alpha\) times the mean oscillation. The sharpness is proved for dyadic cubes.</p>
+<p class="zoo-note">With the same tools Slavin and Vasyunin find the sharp integral John–Nirenberg inequality for dyadic BMO on \(\mathbb R^n\). Let \(\varepsilon_0 = 2^{n/2}\, n\log 2/(2^n - 1)\). For \(0 \le \varepsilon &lt; \varepsilon_0\), every \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}^d} \le \varepsilon\) and every \(Q \in \mathcal D\),
+\[ \langle e^{\varphi}\rangle_Q \ \le\ \frac{2^n - 1}{2^n e^{2^{-n/2}\varepsilon} - e^{2^{n/2}\varepsilon}}\; e^{\langle\varphi\rangle_Q}, \]
+with equality for \(a + \varepsilon\varphi_*\) on \((0, 1)^n\), extended periodically; the constant and the range of \(\varepsilon\) are both sharp. Its Bellman function, the supremum of \(\langle e^{\varphi}\rangle_Q\) in terms of \(\langle\varphi\rangle_Q\) and \(\langle\varphi^2\rangle_Q\), is the function \(B_\delta\) of the entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a> on the domain \(\Omega_\varepsilon\), with a number \(\delta\) between \(\varepsilon\) and 1 in place of \(\varepsilon\), chosen so that \(B_\delta(x)\, e^{-x_1}\) equals the constant above on the upper boundary of \(\Omega_\varepsilon\); it is \(2^{-n}\)&#8288;-concave there. For \(n = 1\), as Slavin and Vasyunin found earlier in the paper of that entry, \(\varepsilon_0 = \sqrt2\log 2\) and the constant is \(1/(2e^{\varepsilon/\sqrt2} - e^{\sqrt2\,\varepsilon})\). For the continuous BMO on an interval they are 1 and \(e^{-\varepsilon}/(1 - \varepsilon)\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1501.00097">Inequalities for BMO on α-trees</a>, <a href="https://doi.org/10.1093/imrn/rnv258">Int. Math. Res. Not. IMRN 2016, no. 13, 4078–4102</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1: (1.1), dyadic BMO; Definition 1.4, \(\alpha\)&#8288;-trees, and Remark 1.5, the dyadic subcubes of a cube as a \(2^{-n}\)&#8288;-tree; Theorem 1.7, with (1.5) sharp for every value of the norm, and (1.6); Theorem 1.8, with (1.7) and (1.8); the remark on the dyadic cubes of M. Christ. Section 2: the domain \(\Omega_\varepsilon\); Definition 2.2, \(\alpha\)&#8288;-convex functions; Lemma 2.3 and Lemma 2.4 (ii), the reduction of the children to two points and the Bellman induction. Section 4: the regions \(\Omega_0\), \(\Omega_1\) and \(\Omega_2\), the function \(b_{\alpha,\varepsilon}\) in (4.1), the largest \(\alpha\)&#8288;-convex analog of the function for \(p = 1\) of their earlier paper on the L<sup>p</sup> norms, and the observation on \(\Omega_2\); Lemma 4.1, \(\alpha\)&#8288;-convexity; the proof of Theorem 1.8 with (4.2) and (4.3); the definition of \(\mathbf b\), written \(b^n_\varepsilon\) there with \(\langle\varphi\rangle_I\) and \(\langle\varphi^2\rangle_I\) for \(\langle\varphi\rangle_Q\) and \(\langle\varphi^2\rangle_Q\); Theorem 4.2, \(b^n_\varepsilon = b_{2^{-n},\varepsilon}\), and the proof of Theorem 1.7. \(\Omega_0\) is printed without the condition \(|x_1| \le \sqrt\alpha\,\varepsilon\); the proof of Lemma 4.1, which uses it, and the three vertices of \(\Omega_0\) in the proof of Theorem 4.2 show that it is meant. In the proof of Theorem 4.2, \(\varepsilon\varphi_* + a\) is said to be negative for \(a \le -2^{-n/2}\varepsilon\); since \(\varphi_*\) is unbounded above, \(a - \varepsilon\varphi_*\) is meant, which by symmetry gives the same bound. For the John–Nirenberg note: (1.3) and Theorems 1.2, 1.3 and 1.6 in Section 1; in Section 3, the functions \(B_\delta\) in (3.2), Lemma 3.1 and the equation for \(\delta\), Lemma 3.2, Theorems 3.3 and 3.4, the function \(\varphi_*\) in (3.5), Lemma 3.5 and the proof of Theorem 1.3.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
