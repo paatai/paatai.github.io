@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The embedding of BLO into BMOₚ — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The embedding of BLO into BMO<sub>p</sub></h1>
+<p class="zoo-tag">Entry 45</p>
+<p>A function \(f\) on an interval has bounded lower oscillation if, on every subinterval, its mean exceeds its essential infimum by a bounded amount. This class, BLO, first appeared in the work of Coifman and Rochberg, who showed that every BMO function is the difference of two BLO functions; BLO is contained in BMO, with \(\|f\|_{\mathrm{BMO}} \le 2\|f\|_{\mathrm{BLO}}\). Osękowski found the norm of the embedding of BLO into \(\mathrm{BMO}_p\) for every \(1 \le p &lt; \infty\): it is the constant \(C_p\) below, with \(C_1 = 2/e\) and \(C_2 = 1\). For this he adapted the Bellman function method to BLO. The two variables are the mean and the essential infimum of \(f\) on an interval; the infimum can only grow when an interval is split, so the Bellman function has to be concave in the mean and nonincreasing in the infimum, and a splitting lemma takes the place of dyadic splitting. For \(|x|^p\) the Bellman function is affine in the mean, and the supremum is attained by a logarithm. The entry on the <a href="../bmo-lp-norms/index.html">L<sup>p</sup> norms of BMO functions</a> treats the corresponding question for BMO, where the \(\mathrm{BMO}_p\) norms are compared with the quadratic BMO norm.</p>
+<p>Notation: for a bounded interval \(J\) and an integrable function \(f\) on \(J\), \(f_J = \frac{1}{|J|}\int_J f\) is the mean of \(f\) over \(J\), and \(\operatorname*{ess\,inf}_J f\) is its essential infimum on \(J\). For an interval \(I^0 \subset \mathbb R\), with the suprema over all bounded intervals \(J \subseteq I^0\),
+\[ \|f\|_{\mathrm{BLO}(I^0)} = \sup_{J}\, \Big( f_J - \operatorname*{ess\,inf}_J f \Big), \qquad \|f\|_{\mathrm{BMO}_p(I^0)} = \sup_{J}\, \Big( \frac{1}{|J|} \int_J |f - f_J|^p \Big)^{1/p} \]
+for \(1 \le p &lt; \infty\); \(\mathrm{BMO}_1\) is BMO. Further,
+\[ C_p = \Big( \int_{-1}^{\infty} |s|^p\, e^{-s-1}\, ds \Big)^{1/p} = \Big( \int_0^1 |\log t + 1|^p\, dt \Big)^{1/p}. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Fix \(1 \le p &lt; \infty\). Osękowski’s function is
+\[ U_p(x, y) = (x - y)\, e^{y} \int_y^{\infty} |s|^p\, e^{-s}\, ds + (1 - x + y)\, |y|^p, \]
+where \(x\) stands for the mean \(f_J\) of \(f\) over an interval \(J\) and \(y\) for its essential infimum \(\operatorname*{ess\,inf}_J f\). It is the Bellman function of the problem:
+\[ U_p(x, y) = \sup\, \frac{1}{|I|} \int_I |f|^p, \]
+the supremum over all bounded intervals \(I\) and all functions \(f\) on \(I\) with \(f_I = x\), \(\operatorname*{ess\,inf}_I f = y\) and \(\|f\|_{\mathrm{BLO}(I)} \le 1\), for \((x, y)\) in the domain \(D\) below. On \(I = [0, 1]\) the supremum is attained by the nonincreasing function
+\[ f(s) = y + \log\frac{x - y}{s} \]
+for \(0 &lt; s \le x - y\), with \(f(s) = y\) for \(x - y &lt; s \le 1\), which has mean \(x\), essential infimum \(y\) and BLO norm at most 1. For \(p = 1\), \(U_1(x, y) = x\) when \(y \ge 0\) and \(U_1(x, y) = 2(x - y)\, e^{y} - x\) when \(y &lt; 0\); for \(p = 2\),
+\[ U_2(x, y) = y^2 + 2(x - y)(1 + y). \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For every fixed \(y \ge -1\), the function \(x \mapsto U(x, y)\) is concave on \([y, y + 1)\), and for every fixed \(x\), the function \(y \mapsto U(x, y)\) is nonincreasing on the set of all \(y\) with \((x, y) \in D\). Together they give the form used in the induction. Split an interval \(J\), on which \(f\) has mean \(x\) and essential infimum \(y\), into intervals \(J_-\) and \(J_+\) with \(|J_\pm| = \alpha_\pm |J|\), on which \(f\) has means \(x_\pm\) and essential infima \(y_\pm\), so that \(x = \alpha_- x_- + \alpha_+ x_+\) and \(y_\pm \ge y\). If \(x_\pm &lt; y + 1\), then
+\[ U(x, y) \ \ge\ \alpha_-\, U(x_-, y_-) + \alpha_+\, U(x_+, y_+). \]
+By Osękowski’s Lemma 2.1, if \(\|f\|_{\mathrm{BLO}(J)} &lt; 1 - \varepsilon\) for some \(0 &lt; \varepsilon &lt; 1/2\), then \(J\) can be split in this way with \(\varepsilon \le \alpha_\pm \le 1 - \varepsilon\). Osękowski’s function is affine in \(x\), and for \(p &gt; 1\)
+\[ \frac{\partial U_p}{\partial y}(x, y) = -p(p - 1)\, (1 - x + y)\, e^{y} \int_y^{\infty} |s|^{p-2}\, e^{-s}\, ds \ \le\ 0, \]
+while \(\partial U_1/\partial y = 0\) for \(y &gt; 0\) and \(\partial U_1/\partial y = -2(1 - x + y)\, e^{y}\) for \(y &lt; 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The set
+\[ D = \{(x, y) \in \mathbb R^2 : -1 \le y \le x &lt; y + 1\}. \]
+For every subinterval \(J\) of \(I\), the point \((f_J, \operatorname*{ess\,inf}_J f)\) satisfies \(y \le x\), and \(x &lt; y + 1\) when \(\|f\|_{\mathrm{BLO}(I)} &lt; 1\). The essential infimum over \(J\) is at least the one over \(I\), which is at least \(-1\) when \(f_I = 0\) and \(\|f\|_{\mathrm{BLO}(I)} \le 1\); this normalization gives the bound \(y \ge -1\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On the diagonal \(y = x\), where only constant functions have mean equal to essential infimum,
+\[ U(x, x) \ \ge\ |x|^p \]
+for \(x \ge -1\), and at the corner \((0, -1)\),
+\[ \lim_{y \downarrow -1} U(0, y) \ \le\ C_p^p. \]
+Osękowski’s function satisfies both with equality: \(U_p(x, x) = |x|^p\), and \(U_p(0, -1) = e^{-1} \int_{-1}^{\infty} |s|^p\, e^{-s}\, ds = C_p^p\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(I^0 \subset \mathbb R\) be an interval and \(1 \le p &lt; \infty\). For every function \(f\) on \(I^0\),
+\[ \|f\|_{\mathrm{BMO}_p(I^0)} \ \le\ C_p\, \|f\|_{\mathrm{BLO}(I^0)}, \]
+and the constant \(C_p\) is the best possible: the function \(f(t) = -\log t - 1\) on \([0, 1]\) has mean 0, BLO norm 1 and \(\int_0^1 |f|^p\, dt = C_p^p\). In particular \(C_1 = 2/e\) and \(C_2 = 1\).</p>
+</div>
+<p>The existence of \(U\) is equivalent to the inequality. More precisely, let \(V\) be a nonnegative continuous function on \([-1, \infty)\) and \(c \ge 0\). By Osękowski’s Theorems 2.2 and 2.3, the bound
+\[ \frac{1}{|I|} \int_I V(f) \ \le\ c \]
+holds for every bounded interval \(I\) and every \(f\) on \(I\) with \(f_I = 0\) and \(\|f\|_{\mathrm{BLO}(I)} \le 1\) if and only if there is a function \(U\) on \(D\) with the main inequality, the obstacle condition \(U(x, x) \ge V(x)\) for \(x \ge -1\), and \(\lim_{y \downarrow -1} U(0, y) \le c\). For \(V(x) = |x|^p\) and \(c = C_p^p\), Osękowski’s function \(U_p\) is such a function, and applying the bound on every bounded interval \(J \subseteq I^0\) to \((f - f_J)/\|f\|_{\mathrm{BLO}(I^0)}\) gives the theorem.</p>
+<p class="zoo-note">Expanding the exponential and applying the theorem for every integer \(p\) gives Osękowski’s integral John–Nirenberg inequality for BLO, his Theorem 1.2: for \(a &gt; 0\),
+\[ \sup_{J \subseteq I^0} \frac{1}{|J|} \int_J e^{a|f - f_J|} \ \le\ K\big(a\, \|f\|_{\mathrm{BLO}(I^0)}\big), \qquad K(u) = \frac{1}{e} \Big( \frac{1}{1 - u} + \frac{e^{u+1} - 1}{1 + u} \Big) \]
+for \(0 &lt; u &lt; 1\), with \(K(u) = \infty\) for \(u \ge 1\); the function \(-\log t - 1\) gives equality. With the indicator function of \(\{|x| \ge \lambda\}\) in place of \(|x|^p\) he finds special functions that are piecewise elementary on \(D\), and the sharp weak form, his Theorem 1.3:
+\[ \sup_{J \subseteq I^0} \frac{1}{|J|}\, \big|\{t \in J : |f(t) - f_J| \ge \lambda\}\big| \ \le\ P\Big( \frac{\lambda}{\|f\|_{\mathrm{BLO}(I^0)}} \Big), \]
+where \(P(\lambda) = 1\) for \(\lambda \le 1/2\), \(P(\lambda) = 1 - \lambda\, (1 - e^{1 - 2\lambda})\) for \(1/2 &lt; \lambda \le 1\), and \(P(\lambda) = e^{-\lambda}\) for \(\lambda &gt; 1\). All three estimates hold, and are sharp, for the anisotropic BLO class on rectangles in \(\mathbb R^d\).</p>
+<p class="zoo-note">For the one-sided distribution function, Zhang used the same three conditions, on the domain \(\{-1 \le y \le x \le y + 1\}\) with the obstacle \(U(x, x) \ge \mathbf 1_{\{x &gt; a\}}\), together with Osękowski’s splitting lemma. His special function is \(U_a(x, y) = \min\{1,\, (x - y)/q(a - y)\}\) for \(y &lt; a\) and \(U_a(x, y) = 1\) for \(y \ge a\), where \(q(t) = t\) for \(0 &lt; t \le 1\) and \(q(t) = e^{t-1}\) for \(t \ge 1\). It gives, for every bounded interval \(J \subseteq I^0\) and \(\lambda &gt; 0\),
+\[ \frac{1}{|J|}\, \big|\{t \in J : f(t) - \operatorname*{ess\,inf}_J f &gt; \lambda\}\big| \ \le\ \min\Big\{ 1,\ \exp\Big( 1 - \frac{\lambda}{\|f\|_{\mathrm{BLO}(I^0)}} \Big) \Big\}, \]
+and the rate 1 in the exponent, and with this rate the factor \(e\), are the best possible.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1017/S0004972712000226">Sharp estimates for functions of bounded lower oscillation</a>, Bull. Aust. Math. Soc. 87 (2013), 68–81. <span class="zoo-what">Theorem 1.1: the inequality and the constant \(C_p\); Theorems 1.2 and 1.3: the exponential and weak-type estimates with \(K(u)\) and \(P(\lambda)\). Section 2: Lemma 2.1, the splitting of an interval; the domain \(D\) and the conditions (2.4)–(2.7), of which (2.6), the monotonicity in \(y\), is stated for \(x \ge 0\) but used in the proof of Theorem 2.2 at every point of \(D\); Theorem 2.2, the bound (2.3) from a function with (2.4)–(2.7); Theorem 2.3, the converse, with \(U(x, y)\) the supremum of \(\int_0^1 V(f)\) over the continuous nonincreasing functions \(f\) on \((0, 1]\) with mean \(x\), \(f(1) = \operatorname*{ess\,inf} f = y\) and BLO norm at most 1; the function (2.10) and the formula (2.11) for the BLO norm of a nonincreasing function. Section 3.1: the function \(U_p\), its derivative in \(y\), and the extremal function \(-\log x - 1\). There the integrand in \(U_p\) is printed as \(|s|^p s e^{-s}\), and the second line of the formula for \(U_{py}\) lacks the factor \(1 - x + y\); the first line of that formula and the equality in (2.7) show that the formulas above are meant. The formula \(U_1(x, y) = x - y + |y|\) printed there agrees with \(U_1\) for \(y \ge 0\); for \(y &lt; 0\) it satisfies (2.4)–(2.6) but gives only the constant 2 in (2.7). Section 3.3: the special functions for Theorem 1.3 and the extremal functions. Section 4, Theorem 4.3: the three estimates for anisotropic BLO.</span></li>
+<li>C. Zhang, <a href="https://arxiv.org/abs/2608.10892">Sharp constants in the one-sided John–Nirenberg inequality for functions of bounded lower oscillation</a>, arXiv:2608.10892 (2026). <span class="zoo-what">Theorem 1.1: the one-sided inequality with the sharp constants \(e\) and 1. Section 2.2: the function \(q\) and the function \(U_a(z, y)\), with \(z\) for the mean; Lemma 2.7 (Bellman induction), with the obstacle, concavity and monotonicity properties and the balanced splitting of Osękowski’s Lemma 2.1; Theorem 2.8, the refined bound \(\min\{1, x_I/q(L)\}\) with \(x_I = (f_I - \operatorname*{ess\,inf}_I f)/\|f\|_{\mathrm{BLO}(I_0)}\) and \(L = \lambda/\|f\|_{\mathrm{BLO}(I_0)}\). Section 3, Lemmas 3.1 and 3.3: the extremal functions \(-\log x\) and \(\mathbf 1_{(0, p)}\).</span></li>
+<li>R. R. Coifman and R. Rochberg, <a href="https://doi.org/10.1090/S0002-9939-1980-0565349-8">Another characterization of BMO</a>, Proc. Amer. Math. Soc. 79 (1980), 249–254. <span class="zoo-what">According to Osękowski: the class BLO and the decomposition of every BMO function as the difference of two BLO functions.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
