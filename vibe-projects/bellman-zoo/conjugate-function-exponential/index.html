@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Zygmund’s exponential inequality for conjugate functions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Zygmund’s exponential inequality for conjugate functions</h1>
+<p class="zoo-tag">Entry 44</p>
+<p>The conjugate function \(\tilde f\) of a bounded real function \(f\) on the circle need not be bounded, but Zygmund proved that it is exponentially integrable: if \(|f| \le 1\), then \(e^{\lambda|\tilde f|}\) is integrable for every \(\lambda &lt; \pi/2\). A short computation of Pichorides gives the sharp form: he integrated the harmonic function \(\mathrm{Re}\,\cos(u + iv) = \cos u\, \cosh v\) of an analytic function \(u + iv\) over circles, and the resulting identity shows that the mean of \(\cosh(\lambda\tilde f)\) is at most \(\cos(\lambda a)/\cos\lambda\), where \(a\) is the mean of \(f\), with equality whenever \(|f| = 1\). Aarão and O’Neill used the same function for orthogonal martingales and, through the stochastic integrals of Gundy and Varopoulos, for the Riesz transforms on \(\mathbb R^n\). The entries on <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a> and on <a href="../conjugate-function-weak-type/index.html">the weak-type (p, p) inequality for conjugate functions and Riesz transforms</a> treat the \(L^p\) bounds for \(1 &lt; p &lt; \infty\) and the weak-type bounds for \(1 \le p \le 2\); this entry treats bounded functions.</p>
+<p>Notation: \(\mathbb D\) is the open unit disc and \(\mathbb T\) the unit circle, with the normalized arc length \(m\), so that \(m(\mathbb T) = 1\). For a real function \(f \in L^1(\mathbb T)\), \(u\) is the Poisson integral of \(f\), \(v\) is the harmonic conjugate of \(u\) with \(v(0) = 0\), and \(F = u + iv\) is analytic in \(\mathbb D\), with \(F(0) = u(0) = \int_{\mathbb T} f\, dm\). The conjugate function \(\tilde f\) is the radial limit of \(v\), which exists almost everywhere on \(\mathbb T\). Throughout, \(0 \le \lambda &lt; \pi/2\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, y) = \frac{\cos(\lambda x)\, \cosh(\lambda y)}{\cos\lambda}, \]
+<p>that is, \(B(x, y) = \mathrm{Re}\, \cos\big(\lambda(x + iy)\big)/\cos\lambda\), where \(x\) stands for the values of \(u\), or of \(f\) on the circle, and \(y\) for the values of \(v\), or of \(\tilde f\). Aarão and O’Neill use \(g = \cos\lambda \cdot B\). On the line \(y = 0\), \(B(x, 0) = \cos(\lambda x)/\cos\lambda\) is the largest possible mean of \(\cosh(\lambda\tilde f)\):
+\[ B(x, 0) = \sup\, \int_{\mathbb T} \cosh(\lambda\tilde f)\, dm, \]
+the supremum over all real \(f\) with \(|f| \le 1\) and \(\int_{\mathbb T} f\, dm = x\), for \(|x| \le 1\). It is attained by every such \(f\) with \(|f| = 1\) almost everywhere.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(B\) is harmonic:
+\[ B_{xx} + B_{yy} = 0. \]
+Identify the point \((x, y)\) with \(x + iy\). For every analytic function \(F = u + iv\) in \(\mathbb D\) with values in the domain below, the function \(B(F) = B(u, v) = \mathrm{Re}\,\cos(\lambda F)/\cos\lambda\) is therefore harmonic in \(\mathbb D\), and
+\[ \int_{\mathbb T} B\big(F(r\zeta)\big)\, dm(\zeta) = B\big(F(0)\big) \]
+for \(0 &lt; r &lt; 1\). For martingales the form used is that, for all real \(h\) and \(k\),
+\[ B_{xx}\, h^2 + B_{yy}\, k^2 = -\lambda^2 B\, (h^2 - k^2), \]
+which is \(\le 0\) when \(|k| \le |h|\), because \(B &gt; 0\) on the domain. So if \(X\) and \(Y\) are continuous martingales that are orthogonal, \(\langle X, Y\rangle = 0\), and \(Y\) is differentially subordinate to \(X\), that is, \(\langle X\rangle_t - \langle Y\rangle_t\) is nondecreasing, then the second-order terms \(\frac12 B_{xx}\, d\langle X\rangle + \frac12 B_{yy}\, d\langle Y\rangle\) in Itô’s formula for \(B(X_t, Y_t)\) are \(\le 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The strip
+\[ S = \{(x, y) \in \mathbb R^2 : |x| \le 1\}. \]
+The values of \(u\) and of \(f\) lie in \([-1, 1]\), while \(v\) and \(\tilde f\) can take any real value. The starting point is \(\big(u(0), v(0)\big) = \big(\int_{\mathbb T} f\, dm,\ 0\big)\). Since \(\lambda &lt; \pi/2\), \(\cos(\lambda x) \ge \cos\lambda &gt; 0\) on \(S\), so \(B &gt; 0\) there.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On the two lines that bound the strip,
+\[ B(\pm 1, y) = \cosh(\lambda y), \]
+and on the whole strip
+\[ B(x, y) \ \ge\ \cosh(\lambda y), \]
+because \(\cos(\lambda x) \ge \cos\lambda\) for \(|x| \le 1\). Since \(\cosh t \ge \frac12 e^{|t|}\), also \(B(x, y) \ge \frac12 e^{\lambda|y|}\) on \(S\); in terms of \(g = \cos\lambda \cdot B\), this is the bound (4) of Aarão and O’Neill.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Zygmund; Pichorides). Let \(f\) be a real function on \(\mathbb T\) with \(|f| \le 1\) almost everywhere, and let \(0 \le \lambda &lt; \pi/2\). Then
+\[ \int_{\mathbb T} \cosh(\lambda\tilde f)\, dm \ \le\ \frac{\cos\big(\lambda \int_{\mathbb T} f\, dm\big)}{\cos\lambda}, \]
+with equality for every \(f\) with \(|f| = 1\) almost everywhere. The right-hand side is at most \(1/\cos\lambda\), and
+\[ \int_{\mathbb T} e^{\lambda|\tilde f|}\, dm \ \le\ \frac{2}{\cos\lambda}. \]</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, Pichorides integrates \(B(F) = \mathrm{Re}\,\cos(\lambda F)/\cos\lambda\) over the circles \(|z| = r\): by the main inequality the integral is \(B\big(u(0), 0\big) = \cos\big(\lambda\int_{\mathbb T} f\, dm\big)/\cos\lambda\), by the obstacle condition it is at least the mean of \(\cosh(\lambda v)\) over the circle, and the limit \(r \to 1\) gives the theorem. When \(|f| = 1\), the boundary values \((f, \tilde f)\) lie on the lines \(x = \pm 1\), where \(B(x, y) = \cosh(\lambda y)\), and the inequality becomes an equality. The bound \(1/\cos\lambda\) holds because \(\cos(\lambda x) \le 1\), and the bound for \(e^{\lambda|\tilde f|}\) because \(e^{|t|} \le 2\cosh t\). That \(e^{\lambda|\tilde f|}\) is integrable for every \(\lambda &lt; \pi/2\) is Zygmund’s theorem. By the equality case, if \(|f| = 1\) and \(\big|\int_{\mathbb T} f\, dm\big| &lt; 1\), the mean of \(\cosh(\lambda\tilde f)\) tends to infinity as \(\lambda\) increases to \(\pi/2\), so the range of \(\lambda\) cannot be enlarged.</p>
+<p>Aarão and O’Neill apply the same function to the Riesz transforms \(R_j\) on \(\mathbb R^n\). They use the background radiation of Gundy and Varopoulos, a Brownian motion \(W_t\) in the upper half-space \(\mathbb R^{n+1}_+\) that starts at infinity, with Lebesgue measure as its initial distribution, and stops when it hits the boundary. With the harmonic extension \(u\) of \(f\), the martingale \(X_t = u(W_t)\) ends at \(f\), and a stochastic integral \(Y_t\) represents \(R_j f\), which is the conditional expectation of its final value given the exit point; \(X\) and \(Y\) are orthogonal, and \(Y\) is differentially subordinate to \(X\). By Itô’s formula and the main inequality, for smooth \(f\) supported in the unit ball \(U\) with \(|f| \le 1\),
+\[ \int_{\mathbb R^n} \Big( \cos(\lambda f)\, \cosh(\lambda R_j f) - 1 \Big)\, dx \ \le\ 0, \]
+and with the obstacle condition this gives their Theorem 1: \(\int_U e^{\lambda|R_j f|}\, dx \le C|U|/\cos\lambda\), with a universal constant \(C\).</p>
+<p class="zoo-note">Pichorides states his theorem as an \(L^2\) bound. Since \(\cosh t - 1 = 2\sinh^2(t/2)\) and \(1 - \cos t = 2\sin^2(t/2)\), the same computation gives, for real \(f\) with \(|f| \le k\) and \(0 &lt; k &lt; \pi/2\),
+\[ \big\|\sinh(\tilde f/2)\big\|_2 \ \le\ \frac{1}{\sqrt{\cos k}}\, \big\|\sin(f/2)\big\|_2, \]
+in the form stated by Yabuta, who proves it in abstract Hardy spaces.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>S. K. Pichorides, <a href="https://doi.org/10.1090/S0002-9904-1975-13675-5">On the conjugate of bounded functions</a>, Bull. Amer. Math. Soc. 81 (1975), 143–144. <span class="zoo-what">The proof of the theorem: the harmonic function \((\cosh v)\cos u\), the real part of \(\cos(u + iv)\); its mean over \(|z| = r\), equal to \(\cos u(0) = \cos\big(\frac{1}{2\pi}\int f\big)\) since \(v(0) = 0\); the bound \(\cos u \ge \cos k\) when \(|f| \le k &lt; \pi/2\); and the remark that the resulting inequality (5) is an equality for every \(f\) of constant absolute value \(k\), that is, \(f = k(2g - 1)\) with \(g\) the characteristic function of a measurable set. He takes \(\lambda = 1\) and \(|f| \le k\); replacing \(f\) by \(\lambda f\) and \(k\) by \(\lambda\) gives the form above. Zygmund’s theorem is quoted as (1).</span></li>
+<li>J. Aarão and M. D. O’Neill, <a href="https://doi.org/10.1090/S0002-9939-2012-11353-X">Sharp estimates in some inequalities of Zygmund type for Riesz transforms</a>, Proc. Amer. Math. Soc. 140 (2012), 4227–4233. <span class="zoo-what">Section 2: the Gundy–Varopoulos representation of the Riesz transforms and the orthogonal martingales \(X\) and \(Y\), with \(Y\) differentially subordinate to \(X\) in the sense of Bañuelos and Wang. Section 3: Theorem 1, the bound for the integral of \(e^{\alpha|R_j f|}\) over the unit ball, for \(\alpha &lt; \pi/2\); in its proof, the function \(g(x, y) = \cos(\alpha x)\cosh(\alpha y)\), the bound (4), \(e^{\alpha|y|}\cos\alpha/2 \le g(x, y)\) for \(|x| &lt; 1\), the identity \(g_{xx} h^2 + g_{yy} k^2 = -\alpha^2 g\, (h^2 - k^2)\), with \(g\) written out, and the inequality \(\int_{\mathbb R^n} \big(g(f, R_j f) - 1\big)\, dx \le 0\).</span></li>
+<li>K. Yabuta, <a href="https://doi.org/10.2748/tmj/1178240702">On the distributions of bounded functions in the abstract Hardy space theory and some of their applications</a>, Tohoku Math. J. (2) 29 (1977), 137–155. <span class="zoo-what">Section 5, Theorem 5.1 (Pichorides): \(\|\sinh(\tilde f/2)\|_2 \le (\cos k)^{-1/2}\, \|\sin(f/2)\|_2\) for real bounded conjugable \(f\) with \(|f| \le k &lt; \pi/2\), in an abstract Hardy space; its proof, with the identity \(\int \cosh v_n \cos u_n\, dm = \cos\int u_n\, dm\) for functions \(u_n + iv_n\) of the Hardy algebra that approximate \(f + i\tilde f\).</span></li>
+<li>A. Zygmund, <a href="https://doi.org/10.1017/CBO9781316036587">Trigonometric Series</a>, Vols. I and II, Cambridge University Press (2nd ed. 1959, 3rd ed. 2002). <span class="zoo-what">According to Pichorides and to Aarão and O’Neill: Volume I, Chapter VII, (2.11), Zygmund’s theorem on the exponential integrability of \(\tilde f\) when \(|f| \le 1\), for every exponent \(\lambda &lt; \pi/2\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
