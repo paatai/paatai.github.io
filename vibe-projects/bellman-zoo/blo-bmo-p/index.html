@@ -49,8 +49,10 @@
 <p class="zoo-tag">Entry 45</p>
 <p>A function \(f\) on an interval has bounded lower oscillation if, on every subinterval, its mean exceeds its essential infimum by a bounded amount. This class, BLO, first appeared in the work of Coifman and Rochberg, who showed that every BMO function is the difference of two BLO functions; BLO is contained in BMO, with \(\|f\|_{\mathrm{BMO}} \le 2\|f\|_{\mathrm{BLO}}\). Osękowski found the norm of the embedding of BLO into \(\mathrm{BMO}_p\) for every \(1 \le p &lt; \infty\): it is the constant \(C_p\) below, with \(C_1 = 2/e\) and \(C_2 = 1\). For this he adapted the Bellman function method to BLO. The two variables are the mean and the essential infimum of \(f\) on an interval; the infimum can only grow when an interval is split, so the Bellman function has to be concave in the mean and nonincreasing in the infimum, and a splitting lemma takes the place of dyadic splitting. For \(|x|^p\) the Bellman function is affine in the mean, and the supremum is attained by a logarithm. The entry on the <a href="../bmo-lp-norms/index.html">L<sup>p</sup> norms of BMO functions</a> treats the corresponding question for BMO, where the \(\mathrm{BMO}_p\) norms are compared with the quadratic BMO norm.</p>
 <p>Notation: for a bounded interval \(J\) and an integrable function \(f\) on \(J\), \(f_J = \frac{1}{|J|}\int_J f\) is the mean of \(f\) over \(J\), and \(\operatorname*{ess\,inf}_J f\) is its essential infimum on \(J\). For an interval \(I^0 \subset \mathbb R\), with the suprema over all bounded intervals \(J \subseteq I^0\),
-\[ \|f\|_{\mathrm{BLO}(I^0)} = \sup_{J}\, \Big( f_J - \operatorname*{ess\,inf}_J f \Big), \qquad \|f\|_{\mathrm{BMO}_p(I^0)} = \sup_{J}\, \Big( \frac{1}{|J|} \int_J |f - f_J|^p \Big)^{1/p} \]
-for \(1 \le p &lt; \infty\); \(\mathrm{BMO}_1\) is BMO. Further,
+\[ \|f\|_{\mathrm{BLO}(I^0)} = \sup_{J}\, \Big( f_J - \operatorname*{ess\,inf}_J f \Big) \]
+and, for \(1 \le p &lt; \infty\),
+\[ \|f\|_{\mathrm{BMO}_p(I^0)}^p = \sup_{J}\, \frac{1}{|J|} \int_J |f - f_J|^p; \]
+\(\mathrm{BMO}_1\) is BMO. Further,
 \[ C_p = \Big( \int_{-1}^{\infty} |s|^p\, e^{-s-1}\, ds \Big)^{1/p} = \Big( \int_0^1 |\log t + 1|^p\, dt \Big)^{1/p}. \]</p>
 
 <h2 class="zoo-h">1. Bellman function</h2>
@@ -65,14 +67,14 @@ for \(0 &lt; s \le x - y\), with \(f(s) = y\) for \(x - y &lt; s \le 1\), which 
 
 <h2 class="zoo-h">2. Main inequality</h2>
 <p>For every fixed \(y \ge -1\), the function \(x \mapsto U(x, y)\) is concave on \([y, y + 1)\), and for every fixed \(x\), the function \(y \mapsto U(x, y)\) is nonincreasing on the set of all \(y\) with \((x, y) \in D\). Together they give the form used in the induction. Split an interval \(J\), on which \(f\) has mean \(x\) and essential infimum \(y\), into intervals \(J_-\) and \(J_+\) with \(|J_\pm| = \alpha_\pm |J|\), on which \(f\) has means \(x_\pm\) and essential infima \(y_\pm\), so that \(x = \alpha_- x_- + \alpha_+ x_+\) and \(y_\pm \ge y\). If \(x_\pm &lt; y + 1\), then
-\[ U(x, y) \ \ge\ \alpha_-\, U(x_-, y_-) + \alpha_+\, U(x_+, y_+). \]
+\[ U(x, y) \ge \alpha_- U(x_-, y_-) + \alpha_+ U(x_+, y_+). \]
 By Osękowski’s Lemma 2.1, if \(\|f\|_{\mathrm{BLO}(J)} &lt; 1 - \varepsilon\) for some \(0 &lt; \varepsilon &lt; 1/2\), then \(J\) can be split in this way with \(\varepsilon \le \alpha_\pm \le 1 - \varepsilon\). Osękowski’s function is affine in \(x\), and for \(p &gt; 1\)
-\[ \frac{\partial U_p}{\partial y}(x, y) = -p(p - 1)\, (1 - x + y)\, e^{y} \int_y^{\infty} |s|^{p-2}\, e^{-s}\, ds \ \le\ 0, \]
+\[ \frac{\partial U_p}{\partial y}(x, y) \nobreak= {-p(p - 1)\, (1 - x + y)} \cdot {e^{y} \int_y^{\infty} |s|^{p-2}\, e^{-s}\, ds} \ \le\ 0, \]
 while \(\partial U_1/\partial y = 0\) for \(y &gt; 0\) and \(\partial U_1/\partial y = -2(1 - x + y)\, e^{y}\) for \(y &lt; 0\).</p>
 
 <h2 class="zoo-h">3. Domain</h2>
-<p>The set
-\[ D = \{(x, y) \in \mathbb R^2 : -1 \le y \le x &lt; y + 1\}. \]
+<p>The domain is the set \(D\) of the points \((x, y) \in \mathbb R^2\) with
+\[ -1 \le y \le x &lt; y + 1. \]
 For every subinterval \(J\) of \(I\), the point \((f_J, \operatorname*{ess\,inf}_J f)\) satisfies \(y \le x\), and \(x &lt; y + 1\) when \(\|f\|_{\mathrm{BLO}(I)} &lt; 1\). The essential infimum over \(J\) is at least the one over \(I\), which is at least \(-1\) when \(f_I = 0\) and \(\|f\|_{\mathrm{BLO}(I)} \le 1\); this normalization gives the bound \(y \ge -1\).</p>
 
 <h2 class="zoo-h">4. Obstacle and boundary condition</h2>
@@ -80,7 +82,7 @@ For every subinterval \(J\) of \(I\), the point \((f_J, \operatorname*{ess\,inf}
 \[ U(x, x) \ \ge\ |x|^p \]
 for \(x \ge -1\), and at the corner \((0, -1)\),
 \[ \lim_{y \downarrow -1} U(0, y) \ \le\ C_p^p. \]
-Osękowski’s function satisfies both with equality: \(U_p(x, x) = |x|^p\), and \(U_p(0, -1) = e^{-1} \int_{-1}^{\infty} |s|^p\, e^{-s}\, ds = C_p^p\).</p>
+Osękowski’s function satisfies both with equality: \(U_p(x, x) = |x|^p\), and \(U_p(0, -1) = C_p^p\) by the first formula for \(C_p\).</p>
 
 <h2 class="zoo-h">5. Theorem</h2>
 <div class="zoo-theorem">
