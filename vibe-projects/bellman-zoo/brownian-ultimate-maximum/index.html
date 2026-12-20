@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Stopping a Brownian motion close to its ultimate maximum — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Stopping a Brownian motion close to its ultimate maximum</h1>
+<p class="zoo-tag">Entry 48</p>
+<p>A Brownian motion \(B\) started at 0 runs over the time interval \([0, 1]\), and its ultimate maximum \(S_1 = \max_{0 \le t \le 1} B_t\) is known only at time 1. Graversen, Peskir and Shiryaev found how close to \(S_1\), in mean square, one can stop without anticipation, that is, at a stopping time of \(B\): for every stopping time \(\tau\) with \(0 \le \tau \le 1\), \(E(B_\tau - S_1)^2 \ge 2\Phi(z_*) - 1 = 0.7384\ldots\), where \(z_* = 1.1228\ldots\) is the root of \(4\Phi(z) - 2z\varphi(z) - 3 = 0\), and equality holds when one stops as soon as the distance \(S_t - B_t\) from the running maximum reaches \(z_*\sqrt{1 - t}\). Stopping at time 0 or at time 1 gives 1, and the best deterministic time, \(t = 1/2\), gives \(1/2 + 1/\pi = 0.8183\ldots\). The Itô–Clark representation of \(S_1\) turns the mean square distance into the expected integral, up to the time of stopping, of a function of \((S_t - B_t)/\sqrt{1 - t}\). By Lévy’s theorem \(S - B\) can be replaced by \(|B|\), and a deterministic change of time turns the problem into a discounted optimal stopping problem for a time-homogeneous diffusion \(Z\). The value of that problem, the Bellman function below, is an explicit function of one variable, built from the normal distribution function and density, and it solves a free-boundary problem with smooth fit at \(\pm z_*\).</p>
+<p>Notation: \(B = (B_t)_{0 \le t \le 1}\) is a standard Brownian motion with \(B_0 = 0\), \(S_t = \max_{0 \le r \le t} B_r\) is its running maximum, and \(\tau\) always denotes a stopping time of \(B\) with \(0 \le \tau \le 1\). \(\varphi(x) = e^{-x^2/2}/\sqrt{2\pi}\) and \(\Phi(x) = \int_{-\infty}^x \varphi(y)\,dy\) are the standard normal density and distribution function, and
+\[ F(x) = 4\Phi(x) - 3. \]
+The number \(z_* = 1.1228\ldots\) is the unique root of
+\[ 4\Phi(z) - 2z\varphi(z) - 3 = 0, \]
+and \(\hat z = 0.6744\ldots\) is the root of \(F\). The process
+\[ Z_s = e^s B_{1 - e^{-2s}}, \]
+for \(s \ge 0\), solves \(dZ_s = Z_s\,ds + \sqrt2\,d\beta_s\) with a standard Brownian motion \(\beta\), so that it is a diffusion with generator
+\[ \mathbb L_Z = z\,\frac{d}{dz} + \frac{d^2}{dz^2}, \]
+and \(E_z\) refers to this diffusion started at \(Z_0 = z\). At the time \(t = 1 - e^{-2s}\), \(Z_s = B_t/\sqrt{1 - t}\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(z \in \mathbb R\),
+\[ W(z) = \inf_\sigma E_z \int_0^\sigma e^{-2s} F(|Z_s|)\,ds, \]
+the infimum over all stopping times \(\sigma\) of \(Z\) with values in \([0, \infty]\). For \(0 \le z \le z_*\),
+\[ W(z) = \Phi(z_*)(1 + z^2) - z\varphi(z) + (1 - z^2)\Phi(z) - \frac32, \]
+\(W(z) = 0\) for \(z \ge z_*\), and \(W\) is even. The infimum is attained at
+\[ \sigma_* = \inf\{ s &gt; 0 : |Z_s| \ge z_* \}. \]
+On \([0, z_*]\), \(W\) increases from \(W(0) = \Phi(z_*) - 1 = -0.1307\ldots\) to 0.</p>
+<p>This is the original problem in other variables. By the Itô–Clark representation theorem,
+\[ S_1 = E S_1 + \int_0^1 H_t\,dB_t, \qquad H_t = 2\Big( 1 - \Phi\Big( \frac{S_t - B_t}{\sqrt{1 - t}} \Big) \Big), \]
+and with the optional sampling theorem this gives
+\[ E(B_\tau - S_1)^2 = 1 + E \int_0^\tau F\Big( \frac{S_t - B_t}{\sqrt{1 - t}} \Big)\,dt \]
+for every \(\tau\). Since the natural filtration of \(S - B\) is that of \(B\), and \(S - B\) has the same law as \(|B|\) by Lévy’s theorem, \(S - B\) can be replaced by \(|B|\), and the change of time \(t = 1 - e^{-2s}\), under which \(\tau = 1 - e^{-2\sigma}\), gives
+\[ \inf_\tau E(B_\tau - S_1)^2 = 1 + 2\,W(0). \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(z \ne \pm z_*\),
+\[ W''(z) + z\,W'(z) - 2\,W(z) \ \ge\ -F(|z|), \]
+with equality for \(|z| &lt; z_*\). Where \(|z| &gt; z_*\) and \(W = 0\), it says \(F(|z|) \ge 0\), which holds because \(F\) is increasing and \(z_* &gt; \hat z\). The left-hand side is \((\mathbb L_Z - 2)W\): the generator of \(Z\), with the term \(-2W\) coming from the discount factor \(e^{-2s}\). \(W\) is \(C^2\) except at \(\pm z_*\), where it is \(C^1\), and by the Itô–Tanaka formula the main inequality makes
+\[ e^{-2s}\, W(Z_s) + \int_0^s e^{-2r} F(|Z_r|)\,dr \]
+a local submartingale, and a local martingale up to \(\sigma_*\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The domain of \(W\) is the real line. Since \(W\) is even, only \(|z|\) matters, and \(|z|\) plays the role of \((S_t - B_t)/\sqrt{1 - t}\), the distance from the running maximum measured in units of the square root of the remaining time. The continuation region, where \(W &lt; 0\), is the interval \(-z_* &lt; z &lt; z_*\), and the stopping region is \(|z| \ge z_*\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(W \le 0\) on \(\mathbb R\): stopping at once, at \(\sigma = 0\), gives 0. Equality holds exactly on the stopping region \(|z| \ge z_*\). At its boundary,
+\[ W(\pm z_*) = 0, \qquad W'(\pm z_*) = 0, \]
+the conditions of instantaneous stopping and of smooth fit, and at the origin
+\[ W'(0) = 0, \]
+since \(W\) is even.</p>
+<p class="zoo-note">These conditions determine \(W\) and \(z_*\). For \(z \ge 0\), the general solution of \(W'' + zW' - 2W = -F(z)\) is
+\[ C_1 (1 + z^2) + C_2 \big( z\varphi(z) + (1 + z^2)\Phi(z) \big) + 2\Phi(z) - \frac32, \]
+and the three conditions \(W'(0) = W(z_*) = W'(z_*) = 0\) give \(C_1 = \Phi(z_*)\), \(C_2 = -1\) and the equation for \(z_*\). Where \(|z| &lt; \hat z\), \(F(|z|) &lt; 0\) and it never pays to stop; the gap between \(\hat z\) and \(z_*\) measures the tendency of \(|Z|\) to return to this favourable region.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Graversen–Peskir–Shiryaev). For every stopping time \(\tau\) of \(B\) with \(0 \le \tau \le 1\),
+\[ E\Big( B_\tau - \max_{0 \le t \le 1} B_t \Big)^2 \ \ge\ 2\Phi(z_*) - 1 = 0.7384\ldots, \]
+and equality holds for
+\[ \tau_* = \inf\big\{ 0 \le t \le 1 : S_t - B_t \ge z_* \sqrt{1 - t} \big\}. \]
+On a time interval \([0, T]\), the bound is \(T\,(2\Phi(z_*) - 1)\), with equality when one stops as soon as \(S_t - B_t \ge z_*\sqrt{T - t}\).</p>
+</div>
+<p>The existence of \(W\) implies the inequality. More precisely, the Itô–Tanaka formula, the main inequality, the obstacle condition \(W \le 0\) and the optional sampling theorem give
+\[ W(z) \ \le\ E_z \int_0^\sigma e^{-2s} F(|Z_s|)\,ds \]
+for every \(z\) and every stopping time \(\sigma\) of \(Z\) (Graversen–Peskir–Shiryaev, (2.26) and (2.27)). At \(z = 0\), with the identity of Section 1 and the change of time, this is \(E(B_\tau - S_1)^2 \ge 1 + 2W(0) = 2\Phi(z_*) - 1\) for every \(\tau\) ((2.8)–(2.16)). Equality holds at \(\sigma_*\), up to which the process of Section 2 is a local martingale and at which \(W(Z_{\sigma_*}) = 0\) ((2.28)); in the original time, \(\sigma_*\) corresponds to \(\tau_*\).</p>
+<p class="zoo-note">Since \(S - B\) has the same law as \(|B|\), \(\tau_*\) has the law of the first time at which \(|B_t| = z_*\sqrt{1 - t}\), and
+\[ E\tau_* = \frac{z_*^2}{1 + z_*^2} = 0.5576\ldots, \qquad \operatorname{Var}\tau_* = \frac{2z_*^4}{(1 + z_*^2)^2\,(3 + 6z_*^2 + z_*^4)} = 0.0511\ldots. \]
+Among deterministic times, \(t = 1/2\) is the best one:
+\[ \min_{0 \le t \le 1} E\Big( B_t - \max_{0 \le s \le 1} B_s \Big)^2 = \frac12 + \frac1\pi = 0.8183\ldots. \]
+As an estimate of \(S_1\), \(B_\tau\) is biased, since \(E B_\tau = 0\) and \(E S_1 = \sqrt{2/\pi}\). Over all real \(a\) and all \(\tau\), the shift \(a = E S_1\) is optimal, and
+\[ \inf_{a,\, \tau} E(a + B_\tau - S_1)^2 = 2\Phi(z_*) - 1 - \frac2\pi = 0.1018\ldots, \]
+against \(1/2 + 1/\pi - 2/\pi = 0.1816\ldots\) over deterministic times. With the integral \(\int_0^1 B_t\,dt\) in place of the maximum, the problem is trivial: the least value of \(E\big(B_\tau - \int_0^1 B_t\,dt\big)^2\) is \(1/12\), attained at \(\tau = 1/2\).</p>
+<p class="zoo-note">Let \(\theta\) be the time at which \(B\) attains its maximum on \([0, 1]\), so that \(B_\theta = S_1\). Urusov proved that
+\[ E(B_\theta - B_\tau)^2 = E|\theta - \tau| + \frac12 \]
+for every \(\tau\). Hence \(\tau_*\) also stops as close as possible to the time of the maximum: it minimizes \(E|\theta - \tau|\), and by the theorem the least value is \(2\Phi(z_*) - 3/2 = 0.2384\ldots\).</p>
+<p class="zoo-note">For a Brownian motion with drift, \(B^\mu_t = B_t + \mu t\), with running maximum \(S^\mu\), du Toit and Peskir solved the same problem on \([0, T]\). They reduce it to an optimal stopping problem for \(S^\mu - B^\mu\) in the original time, whose value is a function of the time and of the distance from the maximum, and to a parabolic free-boundary problem with smooth fit and normal reflection at 0. The change of time works only when \(\mu = 0\), where the optimal boundary is \(z_*\sqrt{T - t}\); for \(\mu \ne 0\), du Toit and Peskir characterize the optimal boundaries as the unique solution of nonlinear Volterra integral equations. If \(\mu &lt; 0\), the optimal rule still stops as soon as \(S^\mu_t - B^\mu_t\) reaches a boundary \(b_1(t)\), and the continuation region is humped. If \(\mu &gt; 0\), it stops at the first time \(t \ge t_*\) at which \(b_1(t) \le S^\mu_t - B^\mu_t \le b_2(t)\), for some \(t_*\) in \([0, T)\) and two boundaries with \(b_1(T) = 0\) and \(b_2(T) = 1/(2\mu)\); the authors call this stopping region a black hole.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>S. E. Graversen, G. Peskir and A. N. Shiryaev, <a href="https://doi.org/10.1137/S0040585X97978075">Stopping Brownian motion without anticipation as close as possible to its ultimate maximum</a>, Theory Probab. Appl. 45 (2001), 41–50 (Teor. Veroyatnost. i Primenen. 45 (2000), 125–136); numbered as in the <a href="https://personalpages.manchester.ac.uk/staff/Goran.Peskir/clairvoyance.pdf">authors’ version</a> (Research Report No. 405, Dept. Theoret. Statist., Aarhus, 1999). <span class="zoo-what">(1.1) and (1.2): the problem; Theorem 2.1, (2.1)–(2.4): the value \(2\Phi(z_*) - 1\), the equation for \(z_*\) and the optimal rule \(\tau_*\); (2.5) and (2.6): the Itô–Clark representation of \(S_1\); (2.7)–(2.10): the identity for \(E(B_\tau - S_1)^2\) and the passage from \(S - B\) to \(|B|\); (2.11)–(2.16): the change of time, the equation and the generator of \(Z\), and the discounted problem; (2.17) and (2.18): the Bellman function, called \(W_*\) there, and the stopping time \(\sigma_*\); (2.19)–(2.23): the free-boundary problem, with instantaneous stopping, smooth fit and \(W'(0) = 0\); (2.24): the general solution; (2.25) and Figure 1: the formula for \(W\); (2.26)–(2.28): the verification, with \(W \le 0\); Remark 1, (2.29)–(2.31): the moments of \(\tau_*\); Remark 2, (2.32)–(2.34): deterministic times; Remark 3: the root \(\hat z\) of \(F\); Remark 4, (2.35) and (2.36): intervals \([0, T]\); Remark 5, (2.37)–(2.39): the integral functional; Remark 6, (2.40): the bias (there \(\widetilde V_* = V_* - 2/\pi = 0.09\ldots\) should read \(0.10\ldots\), since \(V_* = 0.7384\ldots\)); Section 3, (3.1)–(3.10): a direct derivation of the Itô–Clark representation, also with drift.</span></li>
+<li>M. A. Urusov, <a href="https://doi.org/10.1137/S0040585X97980956">On a property of the moment at which Brownian motion attains its maximum and some optimal stopping problems</a>, Theory Probab. Appl. 49 (2005), 169–176 (Teor. Veroyatnost. i Primenen. 49 (2004), 184–190). <span class="zoo-what">Lemma 1, (1): the identity \(E(B_\theta - B_\tau)^2 = E|\theta - \tau| + 1/2\); Theorem 1: \(\tau_*\) is the optimal stopping time for \(\inf_\tau E|\theta - \tau|\).</span></li>
+<li>J. du Toit and G. Peskir, <a href="https://doi.org/10.1214/009117906000000638">The trap of complacency in predicting the maximum</a>, Ann. Probab. 35 (2007), 340–365, <a href="https://arxiv.org/abs/math/0703805">arXiv:math/0703805</a>. <span class="zoo-what">Section 1: the problem with drift, the black hole for \(\mu &gt; 0\), the hump for \(\mu &lt; 0\), and the method of time change for \(\mu = 0\); Lemma 2.1 and (2.8)–(2.22): the reduction to an optimal stopping problem for \(S^\mu - B^\mu\) in the original time; Section 3, (3.1)–(3.16): the free-boundary problems, with smooth fit and normal reflection; Theorem 4.1: the Volterra integral equations for the boundaries.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
