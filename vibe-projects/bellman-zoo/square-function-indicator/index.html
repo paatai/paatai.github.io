@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The dyadic square function of an indicator function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The dyadic square function of an indicator function</h1>
+<p class="zoo-tag">Entry 47</p>
+<p>The dyadic martingale of the indicator function of a set \(A \subset [0,1)\) starts at \(|A|\) and ends at 0 or 1, so its square function cannot be small. The classical estimates for dyadic martingales give \(\|S_2(\mathbf 1_A)\|_1 \ge c\, |A|^*\), where \(|A|^* = \min\{|A|, 1 - |A|\}\). Alpay and Ivanisvili found the exact lower bound for every value of \(|A|\): it is \(\mathbb E\sqrt{\tau}\), where \(\tau\) is the time a standard Brownian motion started at \(|A|\) takes to leave \((0,1)\), and it is of order \(|A|^* \log(1/|A|^*)\). Their Bellman function has two variables, the average of \(\mathbf 1_A\) on a dyadic interval and the square function accumulated up to that interval, and it is the expectation of \(\sqrt{q^2 + \tau}\) for the Brownian motion started at the average. Functions of the form \(\sqrt{b(p)^2 + q^2}\) give less: the largest admissible \(b\) is the Gaussian isoperimetric profile \(I\) of the entry on <a href="../bobkov/index.html">Bobkov’s isoperimetric inequality</a>, and the bound \(I(|A|)\) is only of order \(|A|^* \sqrt{\log(1/|A|^*)}\). For the dyadic variation \(S_1\) in place of \(S_2\), the sharp bound is the Takagi function of the entry on <a href="../edge-isoperimetric/index.html">the edge-isoperimetric inequality on the Hamming cube</a>.</p>
+<p>Notation: \(\mathcal D_n\) is the set of dyadic intervals \([k2^{-n}, (k+1)2^{-n})\) in \([0,1)\), \(\mathcal F_n\) is the \(\sigma\)-algebra they generate, \(I_-\) and \(I_+\) are the left and right halves of an interval \(I\), and \(\langle f\rangle_I\) is the average of \(f\) over \(I\). For a Borel set \(A \subset [0,1)\), \(|A|\) is its Lebesgue measure and \(|A|^* = \min\{|A|, 1 - |A|\}\). The dyadic martingale of \(f = \mathbf 1_A\) is \(f_n = \mathbb E(f \mid \mathcal F_n) = \sum_{I \in \mathcal D_n} \langle f\rangle_I \mathbf 1_I\), its differences are \(d_n = f_n - f_{n-1}\) for \(n \ge 1\), and
+\[ S_2(f) = \Big( \sum_{n \ge 1} |d_n|^2 \Big)^{1/2}. \]
+On each \(I \in \mathcal D_{n-1}\), \(|d_n| = \tfrac12\,|\langle f\rangle_{I_+} - \langle f\rangle_{I_-}|\). Further, \((B_t)_{t \ge 0}\) is a standard Brownian motion, \(\mathbb E_p\) is the expectation when \(B_0 = p \in [0,1]\), and
+\[ \tau = \inf\{t \ge 0 : B_t \notin (0,1)\} \]
+is its first exit time from \((0,1)\). Finally, \(\log\) is the natural logarithm, \(\mathrm{Cl}_2(x) = \sum_{n \ge 1} \sin(nx)/n^2\) is the Clausen function, and Catalan’s constant \(G = 0.9159\ldots\) is the sum of the series \(\sum_{k \ge 0} (-1)^k/(2k+1)^2\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ \widetilde U(p, q) = \mathbb E_p \sqrt{q^2 + \tau}. \]
+<p>The variable \(p\) stands for the average \(\langle \mathbf 1_A\rangle_I\) over an interval \(I \in \mathcal D_n\), and \(q\) for the value on \(I\) of the partial square function \(\big(\sum_{m=1}^{n} |d_m|^2\big)^{1/2}\). At \(q = 0\) it is \(\widetilde U(p, 0) = \mathbb E_p\sqrt{\tau}\), the sharp lower bound of the theorem below:
+\[ \mathbb E_p\sqrt{\tau} = \inf\{\|S_2(\mathbf 1_A)\|_1 : |A| = p\}, \]
+the infimum being over Borel sets \(A \subset [0,1)\). It has the closed form
+\[ \mathbb E_p\sqrt{\tau} = \frac{2\sqrt2}{\pi^{3/2}} \sum_{k=0}^{\infty} \frac{\sin((2k+1)\pi p)}{(2k+1)^2}, \]
+which in terms of the Clausen function is
+\[ \mathbb E_p\sqrt{\tau} = \frac{2\sqrt2}{\pi^{3/2}} \Big( \mathrm{Cl}_2(\pi p) - \frac14\, \mathrm{Cl}_2(2\pi p) \Big), \]
+and also
+\[ \mathbb E_p\sqrt{\tau} = \frac{\sqrt2}{\pi^{3/2}} \int_0^{\pi p} \log\cot\frac{t}{2}\; dt. \]
+It is symmetric about \(p = 1/2\) and concave, with second derivative \(-\sqrt{2\pi}/\sin(\pi p)\) for \(0 &lt; p &lt; 1\). Its largest value is
+\[ \mathbb E_{1/2}\sqrt{\tau} = \frac{2\sqrt2\, G}{\pi^{3/2}} = 0.4652\ldots, \]
+and \(\mathbb E_p\sqrt{\tau} = \sqrt{2/\pi}\; p\log(1/p) + O(p)\) as \(p \to 0\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(p \in [0,1]\), \(q \ge 0\) and \(a \in \mathbb R\) with \(p \pm a \in [0,1]\), and with \(r = \sqrt{q^2 + a^2}\),
+\[ \widetilde U(p + a, r) + \widetilde U(p - a, r) \ge 2\, \widetilde U(p, q). \]
+Here \(p\) is the average of \(\mathbf 1_A\) over an interval \(I \in \mathcal D_{n-1}\), \(p - a\) and \(p + a\) are its averages over \(I_-\) and \(I_+\), and \(|a|\) is the value of \(|d_n|\) on \(I\), so the partial square function grows from \(q\) to \(r\) on both halves. The inequality holds more generally for \(\mathbb E_p\, \varphi(q^2 + \tau)\) in place of \(\widetilde U\), for every concave function \(\varphi\) on \([0, \infty)\) such that \(\mathbb E_r|\varphi(s + \tau)|\) is finite for all \(r \in [0,1]\) and \(s \ge 0\) (Lemma 4.2). Alpay and Ivanisvili derive it from the strong Markov property at the first time at which the Brownian motion started at \(p\) reaches \(p - a\) or \(p + a\), a time with expectation \(a^2\), and from Jensen’s inequality.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(0 \le p \le 1\) and \(q \ge 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(\widetilde U(0, q) = \widetilde U(1, q) = q\) for \(q \ge 0\), since \(\tau = 0\) for the Brownian motion started at 0 or 1. The condition is needed only at \(p = 0\) and \(p = 1\), because an indicator function takes no other values: on an interval on which \(\mathbf 1_A\) is constant, \(\widetilde U\) is evaluated at \(p = 0\) or \(p = 1\), where it equals the partial square function. Alpay and Ivanisvili call it an endpoint obstacle condition (Corollary 4.1).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Alpay–Ivanisvili). For every Borel set \(A \subset [0,1)\),
+\[ \|S_2(\mathbf 1_A)\|_1 \ \ge\ \mathbb E_{|A|}\sqrt{\tau}, \]
+and the bound is sharp: for every \(p \in [0,1]\),
+\[ \inf\big\{\|S_2(\mathbf 1_A)\|_1 : |A| = p\big\} = \mathbb E_p\sqrt{\tau}, \]
+the infimum being over Borel sets \(A \subset [0,1)\). Moreover, for \(0 &lt; p &lt; 1\) and \(p^* = \min\{p, 1 - p\}\),
+\[ c_1\, p^* \log\frac{1}{p^*} \le \mathbb E_p\sqrt{\tau} \le c_2\, p^* \log\frac{1}{p^*}, \]
+where
+\[ c_1 = \sqrt{\frac{2}{\pi}} = 0.7978\ldots, \qquad c_2 = \frac{4\sqrt2\, G}{\pi^{3/2}\log 2} = 1.3424\ldots, \]
+and both constants are best possible: the ratio of \(\mathbb E_p\sqrt{\tau}\) to \(p^*\log(1/p^*)\) tends to \(c_1\) as \(p^* \to 0\), and the upper bound is an equality at \(p = 1/2\).</p>
+</div>
+<p>The existence of \(\widetilde U\) implies the inequality. More precisely, let \(A\) be a finite union of intervals of \(\mathcal D_N\), let \(f = \mathbf 1_A\), and for \(I \in \mathcal D_n\) with \(n \le N\) let \(q_I\) be the value on \(I\) of \(\big(\sum_{m=1}^{n} |d_m|^2\big)^{1/2}\). The sums
+\[ \Phi_n = \sum_{I \in \mathcal D_n} |I|\; \widetilde U\big(\langle f\rangle_I,\, q_I\big) \]
+satisfy \(\Phi_{n-1} \le \Phi_n\): on each \(I \in \mathcal D_{n-1}\) this is the main inequality with \(p = \langle f\rangle_I\), \(a = \tfrac12(\langle f\rangle_{I_+} - \langle f\rangle_{I_-})\) and \(q = q_I\). Here \(\Phi_0 = \widetilde U(|A|, 0)\), and by the boundary condition \(\Phi_N = \|S_2(\mathbf 1_A)\|_1\), since \(f\) is 0 or 1 on each interval of \(\mathcal D_N\) and \(d_n = 0\) for \(n &gt; N\). This gives the inequality for such sets (Lemma 3.1, Corollaries 4.1 and 4.3), and Proposition 4.4 extends it to Borel sets, which it approximates by the sets \(\{f_n &gt; 1/2\}\).</p>
+<p>The bound is attained in the limit by stopped random walks (Lemma 4.9). Let \(r_n(x) = \operatorname{sgn} \sin(2^n \pi x)\) be the Rademacher functions, let \(p_m = k/2^m\) with \(0 &lt; k &lt; 2^m\), and let \(X_0 = p_m\) and \(X_n = X_{n-1} + 2^{-m} r_n\), stopped at the first time \(\tau_m\) at which \(X_n\) is 0 or 1. The set \(A = \{X_{\tau_m} = 1\}\) has measure \(p_m\), the dyadic martingale of \(\mathbf 1_A\) is the stopped walk, \(S_2(\mathbf 1_A)^2 = 4^{-m}\tau_m\), and
+\[ \|S_2(\mathbf 1_A)\|_1 = 2^{-m}\, \mathbb E\sqrt{\tau_m}, \]
+which tends to \(\mathbb E_p\sqrt{\tau}\) as \(p_m \to p\), by Donsker’s invariance principle. For \(m = 1\) and \(p_1 = 1/2\) the set is \([0, 1/2)\), with \(\|S_2(\mathbf 1_A)\|_1 = 1/2\). The infimum in the theorem changes by at most \(|p - p'|^{1/2}\) when \(p\) is replaced by \(p'\) (Lemma 4.8), so the equality holds at every \(p\).</p>
+<p class="zoo-note">With \(\mathbb E_p(q^2 + \tau)^{\alpha/2}\) in place of \(\widetilde U\), whose boundary values are \(q^\alpha\), the same argument gives \(\|S_2(\mathbf 1_A)\|_\alpha^\alpha \ge \mathbb E_{|A|}\tau^{\alpha/2}\) for \(0 &lt; \alpha \le 2\) and every Borel set \(A \subset [0,1)\) (Remark 4.5). For \(\alpha = 2\) both sides equal \(|A|(1 - |A|)\).</p>
+<p class="zoo-note">Section 3 of the paper treats \(\|S_\beta(\mathbf 1_A)\|_\alpha\), where \(S_\beta(f) = \big(\sum_{n \ge 1} |d_n|^\beta\big)^{1/\beta}\) and \(\beta \ge 1 \ge \alpha &gt; 0\), with the functions \(\big(b(p)^\beta + q^\beta\big)^{\alpha/\beta}\), where \(b \ge 0\) is continuous on \([0,1]\), vanishes at 0 and 1, and satisfies the two-point inequality
+\[ b\Big(\frac{x+y}{2}\Big)^\alpha \le \frac12 \big( b(x)^\beta + h^\beta \big)^{\alpha/\beta} + \frac12 \big( b(y)^\beta + h^\beta \big)^{\alpha/\beta} \]
+for all \(x, y \in [0,1]\), where \(h = |x - y|/2\); then \(\|S_\beta(\mathbf 1_A)\|_\alpha \ge b(|A|)\) for every Borel set \(A\) (Theorem 1.4 and Remark 1.6). For \(\alpha = \beta = 1\) the largest such \(b\) is the Takagi function, and the bound is sharp. For \(\alpha = 1\) and \(\beta = 2\) the largest such \(b\) is Bobkov’s \(I\) (Remark 1.5), and the bound \(\|S_2(\mathbf 1_A)\|_1 \ge I(|A|)\) is weaker than the theorem above by a factor of order \(\sqrt{\log(1/|A|^*)}\) for small \(|A|^*\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>N. Alpay and P. Ivanisvili, <a href="https://arxiv.org/abs/2502.16045">Sharp lower bounds for dyadic square functions of indicator functions of sets</a>, arXiv:2502.16045, 2025. <span class="zoo-what">Numbered as in the second arXiv version (2026). Section 1: the dyadic martingale and \(S_\beta\), the bound (1.2), Theorem 1.1, Proposition 1.2, the two-point inequality (1.3), Theorem 1.4, Remarks 1.5 and 1.6, and Theorem 1.8. Section 3: Lemma 3.1, the induction on the dyadic tree, and the functions (3.17). Section 4: Corollary 4.1, the endpoint obstacle condition; Lemma 4.2 with (4.20) and (4.21), the boundary condition and the main inequality for every concave \(\varphi\); Corollary 4.3 with (4.22), the function \(\widetilde U\) and the bound for finite unions of dyadic intervals; Proposition 4.4, Borel sets; Remark 4.5, the bounds in \(L^\alpha\); Lemma 4.6 with (4.23)–(4.26), the series, the Clausen function and the behaviour as \(p \to 0\); Lemma 4.7 and its proof, the integral of \(\log\cot\), the symmetry, the second derivative, the value \(G\) of the series at \(p = 1/2\) and the two-sided bound with its sharp constants; Lemmas 4.8 and 4.9 and the proof of Theorem 1.1, the stopped random walks and the sharpness.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
