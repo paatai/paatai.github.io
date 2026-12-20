@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Melas’s inequality for dyadic A₁ weights — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Melas’s inequality for dyadic A<sub>1</sub> weights</h1>
+<p class="zoo-tag">Entry 46</p>
+<p>A weight satisfies the dyadic \(A_1\) condition with constant \(c\) if on every dyadic cube its average is at most \(c\) times its essential infimum; equivalently, its dyadic maximal function is at most \(c\) times the weight. Such weights satisfy a reverse Hölder inequality, and Melas found the exact range of exponents for dyadic cubes in \(\mathbb R^n\): the bound \(\langle (Mw)^p\rangle_Q \le C\, \langle w\rangle_Q^p\) holds exactly for \(1 \le p &lt; \log 2^n / \log(2^n - (2^n - 1)/c)\), and he found the best constant \(C\). His proof is combinatorial. Osękowski gave a proof by the Bellman function method, for trees of partitions in which every set splits into parts of relative measure at least \(\alpha\); dyadic cubes in \(\mathbb R^n\) have \(\alpha = 2^{-n}\). His function of the average of the weight on a set of the tree, its essential infimum there and the running maximum of the averages does not depend on the infimum: below the running maximum it is affine in the average, and above it it is \(C\) times the \(p\)-th power of the average. The \(A_1\) condition enters through the domain, which limits how much the average can grow when a set splits. With another explicit function Osękowski found the sharp weak-type inequality, which holds also at the endpoint exponent. Melas’s Bellman function for the dyadic maximal operator on all of \(L^p\) is in the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>.</p>
+<p>Notation: \((X, \mu)\) is a nonatomic probability space and \(0 &lt; \alpha \le 1/2\). A sequence \(\mathcal T = (\mathcal T_k)_{k \ge 0}\) of partitions of \(X\) into measurable sets is \(\alpha\)-splitting if \(\mathcal T_0 = \{X\}\) and every \(E \in \mathcal T_k\) is the union of finitely many pairwise disjoint sets \(E_1, \dots, E_m \in \mathcal T_{k+1}\) with \(\mu(E_i) \ge \alpha\, \mu(E)\). For example, the partitions of \((0, 1]^n\) into the dyadic cubes of side \(2^{-k}\), \(k \ge 0\), form a \(2^{-n}\)-splitting sequence for Lebesgue measure. For a nonnegative integrable function \(w\) and a set \(E\) of one of the \(\mathcal T_k\), \(\langle w\rangle_E = \frac{1}{\mu(E)} \int_E w\, d\mu\). The maximal function \(M_{\mathcal T} w(x)\) is the supremum of \(\langle w\rangle_E\) over the sets \(E\) of all the \(\mathcal T_k\) that contain \(x\), and \(M^k_{\mathcal T} w(x)\) is the same supremum over the sets of \(\mathcal T_0, \dots, \mathcal T_k\) only. The function \(w\) is an \(A_1\) weight with respect to \(\mathcal T\) if
+\[ [w]_1 = \sup_E\, \frac{\langle w\rangle_E}{\operatorname*{ess\,inf}_E w} \]
+is finite, the supremum over the sets \(E\) of all the \(\mathcal T_k\); equivalently, \(M_{\mathcal T} w \le [w]_1\, w\) almost everywhere. For \(c &gt; 1\) let
+\[ \rho = \frac{c - 1 + \alpha}{c\alpha}, \qquad p_0 = p_0(\alpha, c) = \frac{\log(1/\alpha)}{\log \rho}, \]
+and, for \(1 \le p &lt; p_0\),
+\[ C = C_{c, \alpha, p} = \frac{1 - \alpha}{1 - \alpha \rho^p}. \]
+Here \(\rho &gt; 1\), and \(\alpha \rho^p &lt; 1\) exactly when \(p &lt; p_0\); the constant \(C\) increases from \(C_{c, \alpha, 1} = c\) to \(\infty\) as \(p\) increases from 1 to \(p_0\). For \(\alpha = 2^{-n}\), \(\rho = 2^n - (2^n - 1)/c\). Further, \(x \vee z = \max(x, z)\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(c &gt; 1\) and \(1 \le p &lt; p_0(\alpha, c)\). Osękowski’s function is
+\[ B(x, y, z) = \frac{(x \vee z)^{p-1}}{c - 1}\, \big[ (C - 1)\, c x + (c - C)(x \vee z) \big]. \]
+The variables \(x\), \(y\) and \(z\) stand for the average \(\langle w\rangle_E\) of \(w\) over a set \(E \in \mathcal T_k\), its essential infimum on \(E\), and the value of \(M^k_{\mathcal T} w\) on \(E\), which is the largest average of \(w\) over the sets of \(\mathcal T_0, \dots, \mathcal T_k\) that contain \(E\). The function does not depend on \(y\). For \(x \le z\),
+\[ B(x, y, z) = z^p + \frac{C - 1}{c - 1}\, z^{p-1} (c x - z), \]
+which is affine in \(x\), equal to \(z^p\) at \(x = z/c\) and to \(C z^p\) at \(x = z\); for \(x \ge z\), \(B(x, y, z) = C x^p\). For \(p = 1\), \(B(x, y, z) = c x\). The function \(B\) is not given as a supremum.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((x, y, z)\) be a point of the domain with \(x \le z\), let \(m \ge 2\), let \(\alpha_1, \dots, \alpha_m \ge \alpha\) be numbers with sum 1, and let \((x_1, y_1, z), \dots, (x_m, y_m, z)\) be points of the domain with \(x = \sum_i \alpha_i x_i\) and \(y = \min_i y_i\). Then
+\[ B(x, y, z) \ge \sum_{i=1}^{m} \alpha_i\, B(x_i, y_i, z). \]
+Here a set \(E \in \mathcal T_k\) with average \(x\), essential infimum \(y\) and running maximum \(z\) splits into the sets \(E_i \in \mathcal T_{k+1}\) with \(\alpha_i = \mu(E_i)/\mu(E)\), averages \(x_i\) and essential infima \(y_i\), and the running maximum is updated automatically, since \(B(x, y, z) = B(x, y, x \vee z)\). The constraints give \(x_i \le \rho x\) for every \(i\) (Lemma 3.1). Osękowski derives the main inequality from a tangent-line bound: with
+\[ A(x, y, z) = \frac{c\, (C - 1)}{c - 1}\, (x \vee z)^{p-1}, \]
+the inequality
+\[ B(x', y', z) \le B(x, y, z) + A(x, y, z)\, (x' - x) \]
+holds whenever \((x', y', z)\) is in the domain, \(x' \le \rho x\) and \(y' \ge y\). For \(x' \le z\) the two sides are equal, since \(B\) is affine in \(x\) there, with slope \(A\). For \(x' &gt; z\), with \(t = x'/z\), the bound becomes
+\[ C\, (c - 1)\, t^p \le (C - 1)\, c\, t + c - C \]
+for \(1 &lt; t \le \rho\); the left-hand side is convex in \(t\), and the two sides are equal at \(t = 1\) and at \(t = \rho\).</p>
+<p>The restriction \(x \le z\) is needed: where \(z &lt; x\) and \(p &gt; 1\), \(B = C x^p\) is strictly convex in \(x\), and the main inequality fails for splittings with all \(x_i\) close to \(x\). Such points do not occur in the induction, because the running maximum is never smaller than the current average.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The domain is the set \(D\) of the points \((x, y, z)\) with nonnegative coordinates and
+\[ y \le x \le c y, \qquad z \le c x. \]
+If \([w]_1 \le c\), then for every set \(E \in \mathcal T_k\) the point formed by \(\langle w\rangle_E\), \(\operatorname*{ess\,inf}_E w\) and the value of \(M^k_{\mathcal T} w\) on \(E\) lies in \(D\), and its third coordinate is at least the first. The function \(B\) depends on \(z\) only through \(x \vee z\), and \(B(\lambda x, \lambda y, \lambda z) = \lambda^p B(x, y, z)\) for \(\lambda &gt; 0\). On the part of \(D\) where \(x \le z\), it is therefore determined by its values at \(z = 1\), the affine function \(1 + \frac{C - 1}{c - 1} (c x - 1)\) of \(x \in [1/c, 1]\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>Besides the main inequality, Osękowski’s method asks for three conditions, for given functions \(\Phi\) and \(\Psi\): \(B(x, y, x \vee z) = B(x, y, z)\) on \(D\), the obstacle condition \(B(x, y, z) \ge \Phi(z)\) on \(D\), and the boundary condition \(B(x, y, x) \le \Psi(x)\). Here \(\Phi(z) = z^p\) and \(\Psi(x) = C x^p\). The function above satisfies the first condition by its form. The obstacle condition holds on all of \(D\): for \(x \le z\),
+\[ B(x, y, z) - z^p = \frac{C - 1}{c - 1}\, z^{p-1} (c x - z), \]
+which is nonnegative and vanishes exactly on the face \(z = c x\), and for \(x &gt; z\), \(B = C x^p &gt; z^p\). On the plane \(z = x\), where the running maximum starts,
+\[ B(x, y, x) = C x^p, \]
+so the boundary condition holds with equality.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Melas; in this generality, Osękowski). Let \(\mathcal T\) be an \(\alpha\)-splitting sequence of partitions of a nonatomic probability space \((X, \mu)\), let \(w\) be an \(A_1\) weight with respect to \(\mathcal T\) with \([w]_1 = c &gt; 1\), and let \(1 \le p &lt; p_0(\alpha, c)\). Then, with \(C = C_{c, \alpha, p}\),
+\[ \int_X (M_{\mathcal T} w)^p\, d\mu \le C \Big( \int_X w\, d\mu \Big)^p. \]
+For the dyadic subcubes of a cube \(Q \subset \mathbb R^n\) this is Melas’s theorem. Let \(w \ge 0\) satisfy \(\langle w\rangle_R \le c \operatorname*{ess\,inf}_R w\) for every dyadic subcube \(R\) of \(Q\), with \(c &gt; 1\) the least such constant, and let \(M_Q w(x)\) be the supremum of \(\langle w\rangle_R\) over the dyadic subcubes \(R\) of \(Q\) that contain \(x\). With \(\rho = 2^n - (2^n - 1)/c\), for \(1 \le p &lt; \log 2^n / \log \rho\),
+\[ \frac{1}{|Q|} \int_Q (M_Q w)^p \le \frac{2^n - 1}{2^n - \rho^p} \Big( \frac{1}{|Q|} \int_Q w \Big)^p, \]
+and both the range of \(p\) and the constant are best possible.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, by Osękowski’s Theorem 3.2, if a function \(B\) on \(D\) satisfies the main inequality and the three conditions above, then
+\[ \int_X \Phi\big(M^k_{\mathcal T} w\big)\, d\mu \le \Psi\Big( \int_X w\, d\mu \Big) \]
+for every \(k\) and every \(A_1\) weight \(w\) with respect to \(\mathcal T\) with \([w]_1 \le c\). If \(w_k\) and \(v_k\) are the average and the essential infimum of \(w\) over the set of \(\mathcal T_k\) that contains the point, the main inequality shows that the integral of \(B(w_k, v_k, M^k_{\mathcal T} w)\) does not increase with \(k\); it starts at \(B(\langle w\rangle_X, \operatorname*{ess\,inf}_X w, \langle w\rangle_X) \le \Psi(\langle w\rangle_X)\), and by the obstacle condition it is at least the integral of \(\Phi(M^k_{\mathcal T} w)\). With \(\Phi(z) = z^p\) and \(\Psi(x) = C x^p\), letting \(k \to \infty\) gives the theorem by monotone convergence.</p>
+<p>The constant is attained. Suppose that \(X = E_0 \supset E_1 \supset E_2 \supset \cdots\) with \(E_k \in \mathcal T_k\) and \(\mu(E_k) = \alpha^k\), for instance the cubes \((0, 2^{-k}]^n\) in \((0, 1]^n\); let \(N(x)\) be the largest \(k\) with \(x \in E_k\), and let \(w = \rho^{N}\). Osękowski computes (Section 4.2) that \(\langle w\rangle_{E_k} = c \rho^k\), so that \(M_{\mathcal T} w = c w\), \([w]_1 = c\) and \(\int_X w\, d\mu = c\). Since
+\[ \int_X w^p\, d\mu = \sum_{k \ge 0} (\alpha^k - \alpha^{k+1})\, \rho^{kp} = C_{c, \alpha, p}, \]
+equality holds in the theorem for every \(1 \le p &lt; p_0\), while \(\int_X w^{p_0}\, d\mu = \infty\). For dyadic cubes, Melas showed that the range of \(p\) and the constant are best possible; for every \(c &gt; 1\) he constructed a weight on \([0, 1]^n\) with \([w]_1 = c\) and \(\int w^{p_0} = \infty\).</p>
+<p class="zoo-note">Osękowski’s main result is the weak-type bound, his Theorem 4.1: for every \(A_1\) weight \(w\) with respect to \(\mathcal T\) and every \(1 \le p \le p_0(\alpha, [w]_1)\), the endpoint included,
+\[ \mu\big(\{x \in X : M_{\mathcal T} w(x) &gt; 1\}\big) \le \Big( \int_X w\, d\mu \Big)^p, \]
+and the range of \(p\) and the constant 1 are best possible already in the bound for \(\mu(\{w &gt; 1\})\). Here \(\Phi\) is the indicator function of \([1, \infty)\), \(\Psi(x) = x^p\) with \(p = p_0(\alpha, c)\), and \(B(x, y, z) = 1\) for \(x \vee z \ge 1\), while for \(x \vee z &lt; 1\)
+\[ B(x, y, z) = \frac{c^p\, y^{p-1} (x - y)}{c - 1} \]
+if \(y \le 1/c\), and \(B(x, y, z) = (x - y)/(1 - y)\) if \(y &gt; 1/c\). This function is nonincreasing in \(y\) on \([x/c, x]\), equals \(x^p\) at \((x, x/c, x)\) for \(x &lt; 1\), and satisfies the main inequality at every point of \(D\). Osękowski checks its tangent-line bound by reducing it, in the main case, to
+\[ t^p \le \frac{c^p}{c - 1}\, (t - 1) \]
+with \(t = x'/y\), for \(c &lt; t \le (c - 1 + \alpha)/\alpha\); the two sides are equal at both ends because \(p = p_0\). For dyadic cubes, \(|\{x \in Q : M_Q w(x) &gt; 1\}| \le |Q|\, \langle w\rangle_Q^p\) for \(1 \le p \le p_0\).</p>
+<p class="zoo-note">Without the dyadic structure the range of exponents is larger. For weights on an interval of the line with \(\langle w\rangle_I \le c \operatorname*{ess\,inf}_I w\) on every subinterval \(I\), Bojarski, Sbordone and Wik proved that \(\langle w^q\rangle_J \le K \langle w\rangle_J^q\) holds exactly for \(1 \le q &lt; c/(c - 1)\), with the best constant \(K = c^{1-q}/(q + (1 - q) c)\); the same range and constant come from Vasyunin’s Bellman functions, see the note on the class \(A_1\) in the entry on the <a href="../reverse-holder/index.html">reverse Hölder inequality for A<sub>∞</sub> weights</a>. For dyadic intervals, \(p_0(1/2, c) = \log 2 / \log(2 - 1/c)\), which is smaller than \(c/(c - 1)\) for every \(c &gt; 1\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1007/s00013-013-0537-9">Sharp inequalities for dyadic A<sub>1</sub> weights</a>, Arch. Math. (Basel) 101 (2013), no. 2, 181–190. <span class="zoo-what">Section 1: Melas’s Theorem 1.1, with the range \(p_0(n, [w]_1)\) and the constant (1.4), and the weak-type Theorem 1.2. In (1.4) the denominator is printed as \(\big(2^n - \frac{2^n - 1}{[w]_1}\big)^p - 2^n\), which is negative for \(p &lt; p_0\); the constant \(C_{c, \alpha, p}\) of Section 5 with \(\alpha = 2^{-n}\), which the paper identifies with the constant in (1.4), shows that \(2^n - \big(2^n - \frac{2^n - 1}{[w]_1}\big)^p\) is meant. Section 2: \(\alpha\)-splitting trees (Definition 2.1), the maximal operator and the class \(A_1\) (Definitions 2.2 and 2.3). Section 3: the domain \(D\), the conditions 1°–4°, Lemma 3.1 (the main inequality) and Theorem 3.2 (the induction). Condition 4° and Lemma 3.1 are stated at every point of \(D\); for the function of Section 5 they hold at the points with \(x \le z\), the only ones used in the proof of Theorem 3.2. Section 4: Theorem 4.1, Lemmas 4.2 and 4.3, the function for the weak-type bound, the reduction (4.3) and the inequality (4.4); Section 4.2: the weight \(w = \rho^{N(x)}\) and the sharpness of \(p_0\). Section 5: the constant \(C_{c, \alpha, p}\), Theorem 5.1, the function \(B\), the slope \(A\) and the inequality (5.2).</span></li>
+<li>A. D. Melas, <a href="https://doi.org/10.1112/S0024609305004765">A sharp L<sup>p</sup> inequality for dyadic A<sub>1</sub> weights in ℝ<sup>n</sup></a>, Bull. London Math. Soc. 37 (2005), no. 6, 919–926. <span class="zoo-what">The abstract: the best range of \(p\) in the reverse Hölder inequality for dyadic \(A_1\) weights, by a linearization of the dyadic maximal operator. According to Osękowski: Theorem 1.1, with the best range and constant, and, for every \(\lambda &gt; 1\), a dyadic weight on \([0, 1]^n\) with \([w]_1 = \lambda\) and \(\int w^{p_0(n, \lambda)} = \infty\).</span></li>
+<li>B. Bojarski, C. Sbordone and I. Wik, <a href="https://doi.org/10.4064/sm-101-2-155-163">The Muckenhoupt class A<sub>1</sub>(ℝ)</a>, Studia Math. 101 (1992), no. 2, 155–163. <span class="zoo-what">According to Nikolidakis: the range \(1 \le p &lt; c/(c - 1)\) and the best constant \(1/(c^{p-1}(c + p - pc))\) in the reverse Hölder inequality for \(A_1\) weights on intervals of the line.</span></li>
+<li>E. N. Nikolidakis, <a href="https://arxiv.org/abs/1312.1742">A<sub>1</sub> weights on ℝ, an alternative approach</a>, arXiv:1312.1742 (2013). <span class="zoo-what">Section 1: Theorem A, the theorem of Bojarski, Sbordone and Wik, and the remark that the dyadic analogue is solved in Melas’s paper.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
