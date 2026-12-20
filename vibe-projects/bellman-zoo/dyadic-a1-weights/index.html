@@ -66,14 +66,14 @@ which is affine in \(x\), equal to \(z^p\) at \(x = z/c\) and to \(C z^p\) at \(
 <h2 class="zoo-h">2. Main inequality</h2>
 <p>Let \((x, y, z)\) be a point of the domain with \(x \le z\), let \(m \ge 2\), let \(\alpha_1, \dots, \alpha_m \ge \alpha\) be numbers with sum 1, and let \((x_1, y_1, z), \dots, (x_m, y_m, z)\) be points of the domain with \(x = \sum_i \alpha_i x_i\) and \(y = \min_i y_i\). Then
 \[ B(x, y, z) \ge \sum_{i=1}^{m} \alpha_i\, B(x_i, y_i, z). \]
-Here a set \(E \in \mathcal T_k\) with average \(x\), essential infimum \(y\) and running maximum \(z\) splits into the sets \(E_i \in \mathcal T_{k+1}\) with \(\alpha_i = \mu(E_i)/\mu(E)\), averages \(x_i\) and essential infima \(y_i\), and the running maximum is updated automatically, since \(B(x, y, z) = B(x, y, x \vee z)\). The constraints give \(x_i \le \rho x\) for every \(i\) (Lemma 3.1). Osękowski derives the main inequality from a tangent-line bound: with
+Here a set \(E \in \mathcal T_k\) with average \(x\), essential infimum \(y\) and running maximum \(z\) splits into the sets \(E_i \in \mathcal T_{k+1}\) with \(\alpha_i = \mu(E_i)/\mu(E)\), averages \(x_i\) and essential infima \(y_i\), and the running maximum is updated automatically, since \(B(x, y, z) = B(x, y, x \vee z)\). The constraints give \(x_i \le \rho x\) for every \(i\), as in the proof of Lemma 3.1. Osękowski derives the main inequality from a tangent-line bound: with
 \[ A(x, y, z) = \frac{c\, (C - 1)}{c - 1}\, (x \vee z)^{p-1}, \]
 the inequality
 \[ B(x', y', z) \le B(x, y, z) + A(x, y, z)\, (x' - x) \]
 holds whenever \((x', y', z)\) is in the domain, \(x' \le \rho x\) and \(y' \ge y\). For \(x' \le z\) the two sides are equal, since \(B\) is affine in \(x\) there, with slope \(A\). For \(x' &gt; z\), with \(t = x'/z\), the bound becomes
 \[ C\, (c - 1)\, t^p \le (C - 1)\, c\, t + c - C \]
 for \(1 &lt; t \le \rho\); the left-hand side is convex in \(t\), and the two sides are equal at \(t = 1\) and at \(t = \rho\).</p>
-<p>The restriction \(x \le z\) is needed: where \(z &lt; x\) and \(p &gt; 1\), \(B = C x^p\) is strictly convex in \(x\), and the main inequality fails for splittings with all \(x_i\) close to \(x\). Such points do not occur in the induction, because the running maximum is never smaller than the current average.</p>
+<p>The restriction \(x \le z\) is needed: where \(z &lt; x\) and \(p &gt; 1\), \(B = C x^p\) is strictly convex in \(x\), and the main inequality fails for splittings whose \(x_i\) are close to \(x\) but not all equal to it. Such points do not occur in the induction, because the running maximum is never smaller than the current average.</p>
 
 <h2 class="zoo-h">3. Domain</h2>
 <p>The domain is the set \(D\) of the points \((x, y, z)\) with nonnegative coordinates and
