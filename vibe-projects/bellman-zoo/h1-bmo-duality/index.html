@@ -49,8 +49,8 @@
 <p class="zoo-tag">Entry 50</p>
 <p>Fefferman’s theorem says that BMO, the space of functions of bounded mean oscillation, is the dual of the Hardy space \(H^1\). In quantitative form, \(\int \varphi\psi \le C\,\|\varphi\|_{H^1}\|\psi\|_{\mathrm{BMO}}\) for every \(\psi\) of mean zero. Osękowski found the best constant in the dyadic setting on an interval, with \(H^1\) normed by the dyadic square function and BMO by the quadratic mean oscillation over dyadic subintervals: it is \(\sqrt2\) for functions with values in any Hilbert space, and \(\sqrt2\) is already best possible for real-valued functions. The proof rests on an explicit function of four variables: the averages of \(\varphi\), \(\psi\) and \(|\psi|^2\) over a dyadic interval, and the square function of \(\varphi\) accumulated on the larger intervals. The existence of such a function is equivalent to the inequality, and Osękowski proves that \(\sqrt2\) cannot be improved from properties of the least such function, avoiding the complicated extremal examples. He also showed that the best constant is again \(\sqrt2\) for continuous-path martingales and for intervals of the line, with \(H^1\) normed by the maximal function. Earlier, Slavin and Volberg had proved the embedding of BMO into the dual of \(H^1\) with a Bellman-type induction on scales.</p>
 <p>Notation: \(H\) is a Hilbert space over \(\mathbb R\), with scalar product \(x\cdot y\) and norm \(|x|\); for \(H = \mathbb R\), \(x\cdot y = xy\). \(I = [0, 1]\), and \(\langle\varphi\rangle_J = |J|^{-1}\int_J \varphi\) is the average of \(\varphi\) over an interval \(J\). The dyadic subintervals of \(I\) are \(I\) and the intervals obtained from it by repeated halving, and \(J_-\) and \(J_+\) are the left and right halves of \(J\). For \(\varphi : I \to H\) and a dyadic subinterval \(J\) of \(I\), let
-\[ \Delta_J\varphi = \tfrac12\big( \langle\varphi\rangle_{J_-} - \langle\varphi\rangle_{J_+} \big) = \frac{1}{|J|}\int_J \varphi\,h_J, \]
-where \(h_J = \mathbf 1_{J_-} - \mathbf 1_{J_+}\) is the Haar function of \(J\). The dyadic square function of \(\varphi\) is
+\[ \Delta_J\varphi = \tfrac12\big( \langle\varphi\rangle_{J_-} - \langle\varphi\rangle_{J_+} \big), \]
+which is \(|J|^{-1}\int_J \varphi\,h_J\) for the Haar function \(h_J = \mathbf 1_{J_-} - \mathbf 1_{J_+}\) of \(J\). The dyadic square function of \(\varphi\) is
 \[ S(\varphi)(t) = \Big( |\langle\varphi\rangle_I|^2 + \sum_{J \ni t} |\Delta_J\varphi|^2 \Big)^{1/2}, \]
 the sum over the dyadic subintervals \(J\) of \(I\) that contain \(t\), and
 \[ \|\varphi\|_{H^1} = \int_I S(\varphi), \qquad \|\psi\|_{\mathrm{BMO}} = \sup_J \big\langle |\psi - \langle\psi\rangle_J|^2 \big\rangle_J^{1/2}, \]
@@ -62,9 +62,9 @@ the supremum over all dyadic subintervals \(J\) of \(I\). Since \(\langle|\psi -
 The variables stand for values attached to a dyadic subinterval \(J\) of \(I\): \(x = \langle\varphi\rangle_J\), \(y = \langle\psi\rangle_J\), \(z = \langle|\psi|^2\rangle_J\), and
 \[ s = \Big( |\langle\varphi\rangle_I|^2 + \sum_{K \supsetneq J} |\Delta_K\varphi|^2 \Big)^{1/2}, \]
 the square function of \(\varphi\) accumulated on the dyadic intervals \(K\) that strictly contain \(J\), which is constant on \(J\). So \(z - |y|^2\) is the mean oscillation \(\langle|\psi - \langle\psi\rangle_J|^2\rangle_J\), and for \(J = I\), \(s = |\langle\varphi\rangle_I|\).</p>
-<p>The function \(U\) is not given as a supremum. Let \(V(x, s, y) = x\cdot y - \sqrt2\, s\). The functions \(\Omega \to (-\infty, \infty]\) that satisfy the main inequality and the two boundary conditions below have a least element (Theorem 2.2),
-\[ U^0(x, s, y, z) = \sup \int_I \Big( \varphi\cdot\psi - \sqrt2\,\big( s^2 - |x|^2 + S^2(\varphi) \big)^{1/2} \Big), \]
-the supremum over all simple \(\varphi\) with \(\langle\varphi\rangle_I = x\) and all simple \(\psi\) with \(\|\psi\|_{\mathrm{BMO}} \le 1\), \(\langle\psi\rangle_I = y\) and \(\langle|\psi|^2\rangle_I = z\). The square root is \(S(\varphi)\) with the term \(|\langle\varphi\rangle_I|^2 = |x|^2\) replaced by \(s^2\). Since \(U\) is one of these functions, \(U \ge U^0\). For real-valued functions, \(U^0\) is homogeneous of degree 1 in \((x, s)\), and for \(a \in \mathbb R\),
+<p>The function \(U\) is not given as a supremum. Let \(V(x, s, y) = x\cdot y - \sqrt2\, s\). The functions \(\Omega \to (-\infty, \infty]\) that satisfy the main inequality and the two boundary conditions below have a least element \(U^0\) (Theorem 2.2). At \((x, s, y, z) \in \Omega\),
+\[ U^0 = \sup \int_I \big( \varphi\cdot\psi - \sqrt2\, S_s(\varphi) \big), \]
+the supremum over all simple \(\varphi\) with \(\langle\varphi\rangle_I = x\) and all simple \(\psi\) with \(\|\psi\|_{\mathrm{BMO}} \le 1\), \(\langle\psi\rangle_I = y\) and \(\langle|\psi|^2\rangle_I = z\). Here \(S_s(\varphi) = \big( s^2 - |x|^2 + S^2(\varphi) \big)^{1/2}\) is \(S(\varphi)\) with the term \(|\langle\varphi\rangle_I|^2 = |x|^2\) replaced by \(s^2\). Since \(U\) is one of these functions, \(U \ge U^0\). For real-valued functions, \(U^0\) is homogeneous of degree 1 in \((x, s)\), and for \(a \in \mathbb R\),
 \[ U^0(x + a, s, y, z) = ay + U^0(x, s, y, z), \qquad U^0(x, s, y + a, z + 2ay + a^2) = ax + U^0(x, s, y, z), \]
 so that
 \[ U^0(x, s, y, z) = xy + s\,\zeta(z - y^2) \]
@@ -72,19 +72,20 @@ for a function \(\zeta\) on \([0, 1]\) (Lemma 3.1). The function \(U\) has this 
 
 <h2 class="zoo-h">2. Main inequality</h2>
 <p>For all \((x, s, y, z) \in \Omega\), all \(d, e \in H\) and all \(f \in \mathbb R\) such that the points \((x \pm d, s_d, y \pm e, z \pm f)\), with \(s_d = (s^2 + |d|^2)^{1/2}\), lie in \(\Omega\),
-\[ 2\,U(x, s, y, z) \ \ge\ U(x - d, s_d, y - e, z - f) + U(x + d, s_d, y + e, z + f). \]
+\[ 2U(x, s, y, z) \ge U(x - d, s_d, y - e, z - f) + U(x + d, s_d, y + e, z + f). \]
 Here \(x - d\), \(y - e\) and \(z - f\) stand for the averages of \(\varphi\), \(\psi\) and \(|\psi|^2\) over the left half of \(J\), and \(x + d\), \(y + e\) and \(z + f\) for those over the right half. Then \(|d| = |\Delta_J\varphi|\), and on both halves the accumulated square function gains the term \(|d|^2\), which turns \(s\) into \(s_d\). For \(U\) the main inequality is equivalent to
 \[ d\cdot e + \frac{s_d - s}{\sqrt2}\,\big( z - |y|^2 - 2 \big) - \frac{s_d}{\sqrt2}\,|e|^2 \ \le\ 0, \]
 which Osękowski deduces from \(z - |y|^2 \le 1\), \(d\cdot e \le |d|\,|e|\) and the sign of the discriminant of a quadratic polynomial in \(|e|\).</p>
 
 <h2 class="zoo-h">3. Domain</h2>
-\[ \Omega = \big\{ (x, s, y, z) \in H \times [0, \infty) \times H \times \mathbb R : |y|^2 \le z \le |y|^2 + 1 \big\}. \]
-<p>When \(\|\psi\|_{\mathrm{BMO}} \le 1\), the point attached to every dyadic interval lies in \(\Omega\): \(z \ge |y|^2\) by the Cauchy–Schwarz inequality, and \(z \le |y|^2 + 1\) by the bound on the mean oscillation over \(J\). For fixed \(x\) and \(s\), the admissible \((y, z)\) form a parabolic strip, and \(\psi\) is constant on \(J\) exactly when \((y, z)\) lies on its lower boundary.</p>
+<p>The domain is the set \(\Omega\) of the points \((x, s, y, z)\) with \(x, y \in H\), \(s \ge 0\), \(z \in \mathbb R\) and
+\[ |y|^2 \le z \le |y|^2 + 1. \]
+When \(\|\psi\|_{\mathrm{BMO}} \le 1\), the point attached to every dyadic interval lies in \(\Omega\): \(z \ge |y|^2\) by the Cauchy–Schwarz inequality, and \(z \le |y|^2 + 1\) by the bound on the mean oscillation over \(J\). For fixed \(x\) and \(s\), the admissible \((y, z)\) form a parabolic strip, and \(\psi\) is constant on \(J\) exactly when \((y, z)\) lies on its lower boundary.</p>
 
 <h2 class="zoo-h">4. Boundary condition</h2>
 <p>On the lower boundary of \(\Omega\),
-\[ U(x, s, y, |y|^2) = x\cdot y - \sqrt2\, s = V(x, s, y), \]
-so \(U \ge V\) there, as required, with equality. On a dyadic interval where \(\varphi\) and \(\psi\) are constant, the attached point is \(\big( \varphi, S(\varphi), \psi, |\psi|^2 \big)\), and the value of \(V\) at it is the integrand \(\varphi\cdot\psi - \sqrt2\, S(\varphi)\) of the inequality. At the starting points, where \(s = |x|\) and \(y = 0\),
+\[ U(x, s, y, |y|^2) = x\cdot y - \sqrt2\, s, \]
+which is \(V(x, s, y)\); so \(U \ge V\) there, as required, with equality. On a dyadic interval where \(\varphi\) and \(\psi\) are constant, the attached point is \(\big( \varphi, S(\varphi), \psi, |\psi|^2 \big)\), and the value of \(V\) at it is the integrand \(\varphi\cdot\psi - \sqrt2\, S(\varphi)\) of the inequality. At the starting points, where \(s = |x|\) and \(y = 0\),
 \[ U(x, |x|, 0, z) = \frac{|x|}{\sqrt2}\,(z - 2) \ \le\ 0 \]
 for \(0 \le z \le 1\). When \(\langle\psi\rangle_I = 0\), the point \(\big( \langle\varphi\rangle_I, |\langle\varphi\rangle_I|, 0, \langle|\psi|^2\rangle_I \big)\) attached to \(I\) is a starting point.</p>
 
@@ -100,14 +101,18 @@ For \(V(x, s, y) = x\cdot y - \sqrt2\, s\) this is the theorem for simple functi
 <p>Osękowski proves that \(\sqrt2\) is best possible without the extremal examples, which have a very complicated structure. Suppose that the inequality holds for real-valued functions with a constant \(C\), and define \(U^0\) with \(C\) in place of \(\sqrt2\). Then \(U^0(x, s, y, z) = xy + s\,\zeta(z - y^2)\) with a finite function \(\zeta\), and \(\zeta \le 0\) by the condition at the starting points. The main inequality at the point \((1, 1, 0, 1)\) of the upper boundary, with \(d = \sqrt2\,\varepsilon\), \(e = \varepsilon\) and \(f = 0\), followed at each of the two new points by the concavity of \(U^0\) in \(z\) between the two boundaries of \(\Omega\), gives
 \[ \zeta(1) \ \ge\ \sqrt2\,\varepsilon^2 - C\varepsilon^2\sqrt{1 + 2\varepsilon^2} + (1 - \varepsilon^2)\sqrt{1 + 2\varepsilon^2}\;\zeta(1). \]
 Since \((1 - \varepsilon^2)\sqrt{1 + 2\varepsilon^2} = 1 + o(\varepsilon^2)\), letting \(\varepsilon \to 0\) gives \(C \ge \sqrt2\).</p>
-<p class="zoo-note">For real-valued continuous-path martingales, with \(H^1\) normed by the maximal function, the best constant is again \(\sqrt2\). Suppose that all martingales of the filtration have continuous paths, as for a Brownian filtration, and let \(\|X\|_{H^1} = E\sup_t |X_t|\) and \(\|Y\|_{\mathrm{BMO}} = \sup_t \big\| E\big( |Y_\infty - Y_t|^2 \,\big|\, \mathcal F_t \big) \big\|_\infty^{1/2}\). Then
+<p class="zoo-note">For real-valued continuous-path martingales, with \(H^1\) normed by the maximal function, the best constant is again \(\sqrt2\). Suppose that all martingales of the filtration have continuous paths, as for a Brownian filtration, and let
+\[ \|X\|_{H^1} = E\sup_t |X_t|, \qquad \|Y\|_{\mathrm{BMO}} = \sup_t \big\| E\big( |Y_\infty - Y_t|^2 \,\big|\, \mathcal F_t \big) \big\|_\infty^{1/2}. \]
+Then
 \[ E\int_0^\infty |d\langle X, Y\rangle_t| \ \le\ \sqrt2\, \|X\|_{H^1}\, \|Y\|_{\mathrm{BMO}}, \]
 and \(\sqrt2\) is best possible already for \(E\langle X, Y\rangle_\infty\) on the left. Osękowski’s special function there is smooth:
 \[ U(x_1, x_2, y, z) = x_1 y - \frac{1}{2\sqrt2}\Big( \frac{x_1^2}{x_2} + 2(y^2 - z)\,x_2 + 3x_2 \Big) \]
 for \(x_2 &gt; 0\), \(|x_1| \le x_2\) and \(y^2 \le z \le y^2 + 1\), where \(x_1\), \(x_2\), \(y\) and \(z\) stand for \(X_t\), \(X^*_t = \sup_{s \le t} |X_s|\), \(Y_t\) and \(E(Y_\infty^2 \,|\, \mathcal F_t)\). It lies above \(x_1 y - \sqrt2\, x_2\), is at most 0 where \(y = 0\), does not increase in \(x_2\), and its Hessian in \((x_1, y, z)\),
 \[ \begin{pmatrix} -1/(\sqrt2\, x_2) &amp; 1 &amp; 0 \\ 1 &amp; -\sqrt2\, x_2 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}, \]
 is negative semidefinite and singular. Nearly extremal pairs move so that \(dX_t = \sqrt2\, X^*_t\, dY_t\), the direction in which the Hessian degenerates; as in the dyadic case, Osękowski proves that \(\sqrt2\) is best possible from properties of the least special function, without computing the \(H^1\) norm of such an \(X\).</p>
-<p class="zoo-note">On an interval of the line, with \(H^1\) normed by the maximal function, the best constant is also \(\sqrt2\). For an interval \(I \subset \mathbb R\), let \(Mf(t) = \sup |\langle f\rangle_{[a, b]}|\), the supremum over the intervals \([a, b] \subseteq I\) that contain \(t\), let \(\|f\|_{H^1(I)} = \int_I Mf\), and let \(\|\varphi\|_{\mathrm{BMO}(I)} = \sup_{[a, b] \subseteq I} \big( \langle\varphi^2\rangle_{[a, b]} - \langle\varphi\rangle_{[a, b]}^2 \big)^{1/2}\). Osękowski proved that
+<p class="zoo-note">On an interval of the line, with \(H^1\) normed by the maximal function, the best constant is also \(\sqrt2\). For an interval \(I \subset \mathbb R\), let \(Mf(t) = \sup_J |\langle f\rangle_J|\), the supremum over the intervals \(J \subseteq I\) that contain \(t\), let \(\|f\|_{H^1(I)} = \int_I Mf\), and let
+\[ \|\varphi\|_{\mathrm{BMO}(I)} = \sup_J \big( \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2 \big)^{1/2}, \]
+the supremum over all intervals \(J \subseteq I\). Osękowski proved that
 \[ \int_I f\varphi \ \le\ \sqrt2\, \|f\|_{H^1(I)}\, \|\varphi\|_{\mathrm{BMO}(I)} \]
 for real-valued \(f\) and \(\varphi\) with \(\int_I \varphi = 0\), and showed with explicit examples that \(\sqrt2\) is best possible. For small \(\varepsilon &gt; 0\) he uses the function of the previous note with \(\sqrt2\) replaced by \(\sqrt{2(1 - \varepsilon)}\),
 \[ B(u, v, y, z) = uy - \frac{v}{2\sqrt{2(1 - \varepsilon)}}\Big( \frac{u^2}{v^2} + 2(y^2 - z) + 3 \Big) \]
