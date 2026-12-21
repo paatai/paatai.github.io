@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The expected value of a stopped Brownian bridge — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The expected value of a stopped Brownian bridge</h1>
+<p class="zoo-tag">Entry 49</p>
+<p>A Brownian bridge \(X\) runs from 0 at time 0 back to 0 at time 1, and one may stop it at any time, without anticipation, and collect its current value. Shepp found the best one can do: for every stopping time \(\tau\) of \(X\) with \(0 \le \tau \le 1\), \(E X_\tau \le \sqrt{\pi/2}\,(1 - B^2) = 0.3691\ldots\), where \(B = 0.8399\ldots\) is the root of \(\sqrt{2\pi}\,(1 - B^2)\,e^{B^2/2}\,\Phi(B) = B\), and equality holds when one stops as soon as \(X_t \ge B\sqrt{1 - t}\). The problem is a continuous version of an urn problem: an urn holds \(n\) red balls, each worth a dollar, and \(n\) black balls, each a fine of a dollar, which are drawn at random without replacement, and one may stop drawing at any time. Shepp wrote the bridge as a time-changed Brownian motion \(W\), which turns the problem into that of maximizing \(E\,W_\tau/(1 + \tau)\), the continuous version of the problem of Chow and Robbins of stopping the averages \(S_n/n\) of a random walk, and he solved that problem explicitly. Ekström and Wanntorp solved the bridge problem directly. Its value as a function of the starting time and point, the Bellman function below, is \(\sqrt{1 - t}\) times an explicit function of \(x/\sqrt{1 - t}\), built from the normal distribution function, and it solves a free-boundary problem with smooth fit along the curve \(x = B\sqrt{1 - t}\).</p>
+<p>Notation: for \(0 \le t &lt; 1\) and \(x \in \mathbb R\), \(X = (X_s)_{t \le s \le 1}\) is the Brownian bridge from \(x\) at time \(t\) to 0 at time 1, the solution of
+\[ dX_s = -\frac{X_s}{1 - s}\,ds + d\beta_s, \qquad X_t = x, \]
+for \(t \le s &lt; 1\), with a standard Brownian motion \(\beta\). The drift forces \(X_1 = 0\) almost surely, and \(E_{t,x}\) refers to this process. The standard Brownian bridge is the case \(t = x = 0\), a standard Brownian motion on \([0, 1]\) conditioned to be 0 at time 1. Stopping times are those of the filtration of \(X\). \(\Phi(y) = \int_{-\infty}^y e^{-z^2/2}\,dz/\sqrt{2\pi}\) is the standard normal distribution function, and \(B = 0.8399\ldots\) is the unique root of
+\[ \sqrt{2\pi}\,(1 - B^2)\,e^{B^2/2}\,\Phi(B) = B. \]
+The process \((s, X_s)\) has the generator
+\[ \mathbb L = \frac{\partial}{\partial t} - \frac{x}{1 - t}\,\frac{\partial}{\partial x} + \frac12\,\frac{\partial^2}{\partial x^2}. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(0 \le t &lt; 1\) and \(x \in \mathbb R\),
+\[ V(t, x) = \sup_\tau E_{t,x} X_\tau, \]
+the supremum over all stopping times \(\tau\) with \(t \le \tau \le 1\), and \(V(1, 0) = 0\). Then
+\[ V(t, x) = \sqrt{1 - t}\;f\Big( \frac{x}{\sqrt{1 - t}} \Big), \]
+where
+\[ f(y) = \sqrt{2\pi}\,(1 - B^2)\,e^{y^2/2}\,\Phi(y) \]
+for \(y &lt; B\), and \(f(y) = y\) for \(y \ge B\). In particular, \(V(t, x) = x\) for \(x \ge B\sqrt{1 - t}\). The supremum is attained at
+\[ \tau_* = \inf\big\{ s \ge t : X_s \ge B\sqrt{1 - s} \big\}. \]
+For the standard Brownian bridge,
+\[ V(0, 0) = \sqrt{\frac\pi2}\,(1 - B^2) = 0.3691\ldots. \]</p>
+<p>This is Shepp’s problem in other variables. For \(u \in \mathbb R\) and \(b &gt; 0\), let
+\[ \mathcal V(u, b) = \sup_\tau E\,\frac{u + W_\tau}{b + \tau}, \]
+the supremum over all stopping times \(\tau\) of a standard Brownian motion \(W\) started at 0, with values in \([0, \infty]\), where the payoff is taken to be 0 on \(\{\tau = \infty\}\). Then
+\[ \mathcal V(u, b) = (1 - B^2) \int_0^\infty e^{\lambda u - \lambda^2 b/2}\,d\lambda \]
+for \(u \le B\sqrt b\), and \(\mathcal V(u, b) = u/b\) for \(u \ge B\sqrt b\). In this form the equation for \(B\) reads
+\[ B = (1 - B^2) \int_0^\infty e^{\lambda B - \lambda^2/2}\,d\lambda. \]
+By Doob’s representation, the process
+\[ \frac{1 - s}{1 - t}\,\big( x + W_{\theta(s)} \big), \]
+where \(\theta(s) = (1 - t)(s - t)/(1 - s)\) and \(t \le s &lt; 1\), is a Brownian bridge from \(x\) at time \(t\) to 0 at time 1. At time \(s\) its value is \((1 - t)(x + W_\theta)/(1 - t + \theta)\), with \(\theta = \theta(s)\). The change of time is one-to-one, the time 1 corresponds to \(\theta = \infty\), and
+\[ V(t, x) = (1 - t)\,\mathcal V(x, 1 - t). \]
+For the standard Brownian bridge, the process is \((1 - s)\,W_{s/(1 - s)}\), and \(V(0, 0) = \mathcal V(0, 1)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 \le t &lt; 1\) and \(x \ne B\sqrt{1 - t}\),
+\[ V_t - \frac{x}{1 - t}\,V_x + \frac12\,V_{xx} \ \le\ 0, \]
+with equality for \(x &lt; B\sqrt{1 - t}\). The left-hand side is \(\mathbb L V\). Where \(x &gt; B\sqrt{1 - t}\) and \(V = x\), it equals \(-x/(1 - t) &lt; 0\): there the drift pulls the bridge down. \(V_t\) and \(V_x\) are continuous across the curve \(x = B\sqrt{1 - t}\), and \(0 &lt; V_x \le 1\). By Itô’s formula the main inequality makes \(V(s, X_s)\), for \(t \le s \le 1\), the sum of a martingale and a nonincreasing process, hence a supermartingale, and a martingale up to \(\tau_*\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The domain of \(V\) is \([0, 1) \times \mathbb R\) together with the point \((1, 0)\), where the bridge ends. The continuation region, where \(V(t, x) &gt; x\), is \(x &lt; B\sqrt{1 - t}\), and the stopping region is \(x \ge B\sqrt{1 - t}\). In the variable \(y = x/\sqrt{1 - t}\), the position measured in units of the square root of the remaining time, they are the half-lines \(y &lt; B\) and \(y \ge B\), and by Brownian scaling \(V(t, x)/\sqrt{1 - t} = f(y)\) depends on \(y\) alone.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>\(V(t, x) \ge \max(x, 0)\) on the domain: stopping at once gives \(x\), and waiting until time 1 gives 0. \(V(t, x) = x\) exactly on the stopping region. Along its boundary, the curve \(x = B\sqrt{1 - t}\),
+\[ V(t, x) = x, \qquad V_x(t, x) = 1, \]
+the conditions of instantaneous stopping and of smooth fit. Far below the boundary,
+\[ \lim_{x \to -\infty} V(t, x) = 0, \]
+and at the end of the bridge \(V(1, 0) = 0\).</p>
+<p class="zoo-note">These conditions determine \(V\) and \(B\). With \(V(t, x) = \sqrt{1 - t}\,f(y)\) and \(y = x/\sqrt{1 - t}\), the equation \(\mathbb L V = 0\) becomes
+\[ f''(y) - y f'(y) - f(y) = 0 \]
+for \(y &lt; B\), whose general solution is \(C e^{y^2/2}\Phi(y) + D e^{y^2/2}\). The condition at \(-\infty\) gives \(D = 0\), and \(f(B) = B\) and \(f'(B) = 1\) give \(C = \sqrt{2\pi}\,(1 - B^2)\) and the equation for \(B\). Without the condition at \(-\infty\), the free-boundary problem has a second solution, with \(C = 0\), \(D = e^{-1/2}\) and the boundary at \(y = 1\): \(\sqrt{1 - t}\,\exp\big( x^2/(2(1 - t)) - 1/2 \big)\) for \(x &lt; \sqrt{1 - t}\), and \(x\) for \(x \ge \sqrt{1 - t}\). Shepp rejected it because it does not tend to 0 as \(x \to -\infty\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Shepp; Ekström–Wanntorp). For \(0 \le t &lt; 1\), \(x \in \mathbb R\) and every stopping time \(\tau\) with \(t \le \tau \le 1\),
+\[ E_{t,x} X_\tau \ \le\ V(t, x), \]
+and equality holds for \(\tau_*\). In particular, for the standard Brownian bridge and every stopping time \(\tau\) with \(0 \le \tau \le 1\),
+\[ E X_\tau \ \le\ \sqrt{\frac\pi2}\,(1 - B^2) = 0.3691\ldots, \]
+with equality when one stops as soon as \(X_s \ge B\sqrt{1 - s}\). Equivalently, for a standard Brownian motion \(W\) started at 0 and every stopping time \(\tau\) of \(W\) with values in \([0, \infty]\), the payoff being 0 on \(\{\tau = \infty\}\),
+\[ E\,\frac{W_\tau}{1 + \tau} \ \le\ \sqrt{\frac\pi2}\,(1 - B^2), \]
+with equality when one stops as soon as \(W_s \ge B\sqrt{1 + s}\). For a Brownian bridge on a time interval \([0, T]\), from 0 to 0, the bound is \(\sqrt T\) times as large, with equality when one stops as soon as \(X_s \ge B\sqrt{T - s}\).</p>
+</div>
+<p>The existence of \(V\) implies the inequality. More precisely, Itô’s formula, the main inequality, the continuity of \(V_t\) and \(V_x\) across the boundary, the obstacle condition \(V(t, x) \ge x\) and the optional sampling theorem give
+\[ E_{t,x} X_\tau \ \le\ E_{t,x} V(\tau, X_\tau) \ \le\ V(t, x) \]
+for every \(\tau\) (Ekström–Wanntorp, Theorem 2.1 and (2.7)). Equality holds at \(\tau_*\), up to which \(V(s, X_s)\) is a martingale and at which \(V(\tau_*, X_{\tau_*}) = X_{\tau_*}\). Shepp proved the theorem in the form of his problem for \(W\) (Theorem 1) without the free-boundary problem: Wald’s identity gives the expected payoff of each rule that stops as soon as \(u + W_s \ge c\sqrt{b + s}\), the best of these rules is the one with \(c = B\), and he proved its optimality among all stopping times with results of Chow, Robbins and Dvoretzky (Section 7). The change of time then gives the bridge problem ((6.2)–(6.5)).</p>
+<p class="zoo-note">For \(c &gt; 0\), the rule that stops the standard bridge as soon as \(X_s \ge c\sqrt{1 - s}\) gives
+\[ E X_\tau = \frac{c\,e^{-c^2/2}}{2\,\Phi(c)}, \]
+by Shepp’s formula (3.3) and the change of time, and the maximum over \(c\) is attained at \(c = B\).</p>
+<p class="zoo-note">Shepp’s problem is the continuous version of the problem of Chow and Robbins: stop the partial sums \(S_n = \xi_1 + \cdots + \xi_n\) of independent random variables with a common distribution so as to maximize \(E\,S_N/N\). The optimal rule stops at the first \(n\) with \(S_n \ge \beta_n\), for some numbers \(\beta_n\) (Chow and Robbins for two-point distributions; Dvoretzky, and Teicher and Wolfowitz, for distributions with a finite second moment), and Dvoretzky conjectured that \(\beta_n/\sqrt n\) converges when the \(\xi_i\) have mean 0 and variance 1. Shepp proved that \((\beta_n - \mu n)/(\sigma\sqrt n) \to B\) when the \(\xi_i\) have mean \(\mu\) and finite variance \(\sigma^2\) (Theorem 3). For the urn with \(m\) black and \(p\) red balls, the urns with a positive expected profit under optimal stopping are those with \(m \le \beta(p)\), for some numbers \(\beta(p)\). The approximation of the urn by the bridge, with a passage to the limit that Shepp carried out formally, gives \((\beta(p) - p)/\sqrt{2p} \to B\), and \((1 - B^2)\sqrt{\pi n} = 0.3691\ldots\sqrt{2n}\) as the asymptotic value of the best expected profit for \(n\) balls of each colour; Shepp noted that a rigorous proof of the latter had not been carried out ((6.1) and (6.7)).</p>
+<p class="zoo-note">For the absolute value of the bridge the answer is even simpler. Ekström and Wanntorp give
+\[ \sup_\tau E_{t,x} |X_\tau| = \sqrt{1 - t}\,\exp\Big( \frac{x^2}{2(1 - t)} - \frac12 \Big) \]
+for \(|x| &lt; \sqrt{1 - t}\), and \(|x|\) for \(|x| \ge \sqrt{1 - t}\), with the optimal rule that stops as soon as \(|X_s| \ge \sqrt{1 - s}\) (Theorem 3.2 with \(q = 1\) and the second Remark after it, with a verification along the lines of Theorem 2.1 that is not written out). For \(x &gt; -\sqrt{1 - t}\) this is the second solution of the free-boundary problem above. For the standard bridge, \(\sup_\tau E|X_\tau| = e^{-1/2} = 0.6065\ldots\); Shepp found this value in the form of his problem, as \(\sup_\tau E\,|W_\tau|/(1 + \tau)\) ((6.10) and (6.14)).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. A. Shepp, <a href="https://doi.org/10.1214/aoms/1177697604">Explicit solutions to some problems of optimal stopping</a>, Ann. Math. Statist. 40 (1969), 993–1010. <span class="zoo-what">Introduction: the problem of Chow and Robbins and Dvoretzky’s conjecture; (1.1)–(1.4) and Theorem 1: the problem \(\mathcal V(u, b)\), called \(V(u, b)\) there, the equation (1.3) for \(B\), called \(\alpha\) there, the formula (1.4) and the optimal rule \(\tau_\alpha\); (1.5) and (1.6): scale invariance; Section 2: Wald’s identity; (3.3): the payoff of the rule \(\tau_c\), maximal at \(c = \alpha\); Theorem 3, (4.2) and (4.3): the boundary \(\beta_n\) of the Chow–Robbins problem; (5.1)–(5.4): the free-boundary problem and its second solution, rejected because it does not tend to 0 as \(u \to -\infty\); Section 6a and b, (6.1)–(6.7): the urn problem, Doob’s representation of the pinned Brownian motion, the bridge problem \(G(u, b) = -u + b\,\mathcal V(u, b)\) and its optimal rule (6.5); Section 6d, (6.10)–(6.14): the problem for \(|u + W_\tau|/(b + \tau)\), with the value \(e^{-1/2}\) at \(u = 0\) and \(b = 1\) (in (6.14), \(|u| &lt; b\) and \(|u| \ge b\) should read \(|u| &lt; b^{1/2}\) and \(|u| \ge b^{1/2}\), and below it \(u &lt; b^{1/2}\) should read \(|u| &lt; b^{1/2}\)); Section 7: the proof of Theorem 1.</span></li>
+<li>E. Ekström and H. Wanntorp, <a href="https://doi.org/10.1239/jap/1238592123">Optimal stopping of a Brownian bridge</a>, J. Appl. Probab. 46 (2009), 170–180. <span class="zoo-what">Section 1, (1.1): the problem and the urn problem; Definition 2.1: the Brownian bridge; (2.1): the Bellman function; (2.2a)–(2.2d): the free-boundary problem, with smooth fit and the condition at \(-\infty\); (2.3)–(2.5): the reduction to an ordinary differential equation, its solution and the equation for \(B\), with the uniqueness of its root in the Remark after it; the next Remark: the reduction, by a change of time, to a perpetual problem for an Ornstein–Uhlenbeck process; (2.6) and Theorem 2.1: the formula for \(V\), called \(V^*\) there, and the optimal rule \(\tau_*\); Figure 1: \(B \approx 0.8399\) and \(V(0, 0) \approx 0.3691\); the proof of Theorem 2.1 and (2.7): the verification; the Remark after it: bridges pinned at a level \(a\) at a time \(T\); Section 3: odd powers of the bridge (Theorem 3.1), the powers \(|X|^q\) of the reflected bridge (Theorem 3.2 and, for \(q = 1\), the second Remark after it) and the integral of the bridge (Theorem 3.3), with verifications along the lines of Theorem 2.1 that are not written out.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
