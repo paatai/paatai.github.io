@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Tail estimates for martingales with bounded square functions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Tail estimates for martingales with bounded square functions</h1>
+<p class="zoo-tag">Entry 51</p>
+<p>If the square function \(S\varphi\) of a martingale \(\varphi\) is bounded, then \(\varphi\) is a BMO martingale, so by the John–Nirenberg inequality the tails of its limit \(\varphi_\infty\) decay at least exponentially. For dyadic martingales they are even Gaussian, by the Chang–Wilson–Wolff inequality, but for general martingales no bound better than exponential holds. Stolyarov, Vasyunin, Zatitskiy and Zlotnikov found the sharp exponential bound
+\[ P(\varphi_\infty - \varphi_0 \ge \lambda) \ \le\ \frac e2\, e^{-\lambda/\|S\varphi\|_\infty}. \]
+For martingales whose square function is constant they also found the best bound for every \(\lambda\). It is given by the Bellman function below, the supremum of the probability that \(\varphi_\infty \ge 0\) when \(\varphi_0\) and the constant \(S\varphi\) are given. This function is explicit and depends only on the ratio \(v = \varphi_0/S\varphi\): it is an exponential for \(v \le -1\), where it agrees with the bound above, it is 1 for \(v \ge 1\), and in between it contains an arcsine. The rate 1 in the exponent and the constant \(e/2\) are the same as in the one-sided tail bound for BMO functions on an interval (see the entry on <a href="../john-nirenberg-weak/index.html">the weak-form John–Nirenberg inequality</a>), although the Bellman functions of the two problems are different.</p>
+<p>Notation: \(P\) and \(E\) are the probability and the expectation on a probability space without atoms. As in their paper, all martingales \(\varphi = (\varphi_n)_{n \ge 0}\) are real-valued and adapted to a filtration of finite \(\sigma\)-algebras \(\mathcal F_n\), which may depend on \(\varphi\), and \(\mathcal F_0\) is trivial, so that \(\varphi_0\) is a constant. Let \(\varphi_\infty = \lim_n \varphi_n\), and let
+\[ S\varphi = \Big( \sum_{n=0}^\infty (\varphi_{n+1} - \varphi_n)^2 \Big)^{1/2} \]
+be the square function of \(\varphi\), which does not contain the term \(\varphi_0^2\). The essential supremum of \(S\varphi\) is \(\|S\varphi\|_\infty\). A martingale is simple if \(\varphi_{n+1} = \varphi_n\) for all large \(n\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(y &gt; x^2\),
+\[ B(x, y) = \Psi\Big( \frac{x}{\sqrt{y - x^2}} \Big), \]
+where \(\Psi(v) = \frac12\, e^{1 + v}\) for \(v \le -1\), \(\Psi(v) = 1\) for \(v \ge 1\), and
+\[ \Psi(v) = 1 - \frac{\sqrt{2 - v^2} - v}{4}\, \exp\Big( -\frac\pi4 - \arcsin\frac{v}{\sqrt2} \Big) \]
+for \(-1 \le v \le 1\). For \(y = x^2\), \(B(x, x^2)\) is 1 if \(x \ge 0\) and 0 if \(x &lt; 0\). The function \(\Psi\) is continuous and increases on \((-\infty, 1]\) from 0 to 1, with \(\Psi(-1) = \frac12\). Its derivative is continuous except at \(v = 1\), where it jumps from \(\frac12\, e^{-\pi/2}\) to 0.</p>
+<p>\(B\) is a supremum of probabilities,
+\[ B(x, y) = \sup P(\varphi_\infty \ge 0), \]
+over all simple martingales \(\varphi\) with \(\varphi_0 = x\) and \(S\varphi = \sqrt{y - x^2}\) almost surely. The variable \(y\) is the second moment of \(\varphi_\infty\): the increments of \(\varphi\) are orthogonal, so \(E\varphi_\infty^2 = x^2 + E(S\varphi)^2 = y\). Multiplying \(\varphi\) by \(t &gt; 0\) shows that \(B(tx, t^2y) = B(x, y)\).</p>
+<p>In the paper, \(B\) is a part of a function of three variables. For \(f \ge 0\), \(0 \le z \le 1\) and \(x^2 \le y \le x^2 + 1 - z^2\), let
+\[ \mathbf B(x, y, z) = \sup E f(\varphi_\infty), \]
+the supremum over all simple martingales \(\varphi\) with \(\varphi_0 = x\), \(E\varphi_\infty^2 = y\) and \(S\varphi \le \sqrt{1 - z^2}\) almost surely. On the upper boundary, where \(y = x^2 + 1 - z^2\), the conditions force \(S\varphi\) to be equal to \(\sqrt{1 - z^2}\) almost surely. So for the indicator function \(f = \mathbf 1_{[0, \infty)}\) and \(x^2 \le y \le x^2 + 1\),
+\[ B(x, y) = \mathbf B\big( x, y, \sqrt{1 - y + x^2} \big). \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((x, y)\) and \((x_1, y_1), \dots, (x_N, y_N)\) be points of the domain and let \(\alpha_j \ge 0\), with \(\sum_j \alpha_j = 1\) and \(\sum_j \alpha_j x_j = x\). If \(y_j - y = 2x(x_j - x)\) for every \(j\), then
+\[ B(x, y) \ \ge\ \sum_{j=1}^N \alpha_j\, B(x_j, y_j). \]
+The condition on \(y_j\) says that all the points lie on the line through \((x, y)\) that is tangent there to a vertical translate of the parabola \(y = x^2\). It can also be written as
+\[ y_j - x_j^2 = (y - x^2) - (x_j - x)^2. \]
+Here \(x\) stands for \(\varphi_n\) and \(y\) for the conditional expectation \(E(\varphi_\infty^2 \,|\, \mathcal F_n)\), so \(y - x^2\) is the square of the part of the square function that is still to come, and a step from \(x\) to \(x_j\) uses up \((x_j - x)^2\) of it.</p>
+<p>The main inequality holds because along this line \(B\) lies below its tangent at \((x, y)\). In terms of \(\Psi\), with \(v = x/\sqrt{y - x^2}\) and with \(d\) equal to the step \(x_j - x\) divided by \(\sqrt{y - x^2}\), this is the inequality
+\[ \Psi\Big( \frac{v + d}{\sqrt{1 - d^2}} \Big) \ \le\ \Psi(v) + d\,\Psi'(v) \]
+for \(v &lt; 1\) and \(-1 &lt; d &lt; 1\); for \(d = \pm 1\) the left-hand side is the boundary value, 0 or 1, and for \(v \ge 1\) there is nothing to prove, since \(B \le 1\). For \(-1 &lt; v &lt; 1\) there is equality at \(d = 0\) and at \(d = \frac12\big( \sqrt{2 - v^2} - v \big)\), where the line meets the right half of the parabola \(y = 2x^2\), on which \(B = 1\). For \(v &lt; -1\) there is equality at \(d = 0\) and at \(d = -1\), where \(B = 0\). This gives the equations
+\[ \frac{\sqrt{2 - v^2} - v}{2}\; \Psi'(v) = 1 - \Psi(v) \]
+for \(-1 &lt; v &lt; 1\) and \(\Psi' = \Psi\) for \(v &lt; -1\), which together with \(\Psi(-1) = \frac12\) determine \(\Psi\) on \((-\infty, 1)\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The set
+\[ \{ (x, y) \in \mathbb R^2 \,:\, y \ge x^2 \}. \]
+Each of its points belongs to a martingale, for example to the one that makes a single symmetric step, from \(x\) to \(x \pm \sqrt{y - x^2}\). In the paper the domain is the parabolic strip \(x^2 \le y \le x^2 + 1\), which corresponds to \(S\varphi \le 1\); by the homogeneity of \(B\) the height of the strip does not matter.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>On the lower boundary, where \(\varphi\) is constant, \(B\) is the indicator function of \([0, \infty)\):
+\[ B(x, x^2) = \mathbf 1_{[0, \infty)}(x), \]
+that is, 1 for \(x \ge 0\) and 0 for \(x &lt; 0\). \(B\) is continuous on the domain except at the origin, where \(B(0, 0) = 1\), while for every \(y &gt; 0\)
+\[ B(0, y) = \Psi(0) = 1 - \frac{\sqrt2}{4}\, e^{-\pi/4} = 0.8388\ldots \]
+Among all functions on the strip \(x^2 \le y \le x^2 + 1\) with this boundary condition and the main inequality, \(B\) is the least (Section 4.2).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Stolyarov–Vasyunin–Zatitskiy–Zlotnikov). Let \(\varphi\) be a martingale with \(0 &lt; \|S\varphi\|_\infty &lt; \infty\). Then for every \(\lambda &gt; 0\),
+\[ P(\varphi_\infty - \varphi_0 \ge \lambda) \ \le\ \frac e2\, e^{-\lambda/\|S\varphi\|_\infty}. \]
+The rate 1 in the exponent is best possible, and for this rate so is the constant \(e/2\). If \(\varphi\) is simple and \(S\varphi = s\) almost surely, where \(s &gt; 0\) is a constant, then for every real \(\lambda\),
+\[ P(\varphi_\infty - \varphi_0 \ge \lambda) \ \le\ \Psi(-\lambda/s), \]
+and the right-hand side is the supremum of the left-hand side over all such \(\varphi\). For \(\lambda \ge s\) it is equal to \(\frac e2\, e^{-\lambda/s}\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(\varphi\) be simple with \(S\varphi = s\) almost surely, and let \(y_n = E(\varphi_\infty^2 \,|\, \mathcal F_n)\). Then \(y_n - \varphi_n^2\) is \(s^2\) minus the sum of the squares of the first \(n\) increments, so by the main inequality \(E B(\varphi_n, y_n)\) does not increase with \(n\). It starts from \(\Psi(\varphi_0/s)\), and for large \(n\) it is \(P(\varphi_\infty \ge 0)\) by the boundary condition. Hence
+\[ P(\varphi_\infty \ge 0) \ \le\ \Psi(\varphi_0/s), \]
+and for \(\varphi - \varphi_0 - \lambda\) in place of \(\varphi\) this is the second bound of the theorem. When \(S\varphi\) is only bounded, by 1 say, the same induction works with the function \(\mathbf B\) of three variables for \(f = \mathbf 1_{[0, \infty)}\), where \(z^2\) stands for the sum of the squares of the increments so far. The authors bound \(\mathbf B\) from above by the Bellman function \(b_\varepsilon\) of the first note below, and find that the supremum of \(e^\lambda\, \mathbf B(-\lambda, y, 0)\) over all \(\lambda\) and \(y\) is \(e/2\), with equality for \(\lambda = 1\) and \(y = 2\) (Section 4.3). For \(0 &lt; \lambda &lt; s\) the second bound needs \(S\varphi\) to be constant: over the simple \(\varphi\) with \(S\varphi \le s\) the supremum of \(P(\varphi_\infty - \varphi_0 \ge \lambda)\) is \(1 - \lambda/(2s)\), by the estimates of Section 4.3 and Theorem 2.6 of the second source, and this is larger than \(\Psi(-\lambda/s)\).</p>
+<p>Nearly extremal martingales follow the cases of equality in the main inequality. Let \(\lambda &gt; s\). The martingale climbs from \(\varphi_0\) to about \(\varphi_0 + \lambda - s\) in many equal small steps. Each of them is balanced by a small probability of a jump down that uses up the whole remaining square function, after which the martingale stops. The small steps themselves use up almost nothing, and the probability that no such jump occurs is close to \(e^{-(\lambda - s)/s}\). Then one symmetric step of length about \(s\) reaches \(\varphi_0 + \lambda\) with probability \(\frac12\). In the limit this gives \(\frac12\, e^{1 - \lambda/s}\). For \(-s &lt; \lambda &lt; s\) the small steps go down instead, again to about \(\varphi_0 + \lambda - s\), where one symmetric step follows as before, and the rare jumps go up, to a height above \(\varphi_0 + \lambda\) equal to the remaining square function, from which a last symmetric step does not lead below \(\varphi_0 + \lambda\). For \(\lambda = s\) a single symmetric step of length \(s\) gives equality in both bounds of the theorem.</p>
+<p class="zoo-note">For \(f \ge 0\), let \(b_\varepsilon(x, y)\) be the supremum of the average \(\langle f(\psi)\rangle_J\) over the functions \(\psi\) on an interval \(J\) with BMO norm at most \(\varepsilon\), \(\langle\psi\rangle_J = x\) and \(\langle\psi^2\rangle_J = y\), with the quadratic norm of the entry on <a href="../john-nirenberg-weak/index.html">the weak-form John–Nirenberg inequality</a>. Then \(\mathbf B(x, y, z) \le b_\varepsilon(x, y)\) for \(\varepsilon = \sqrt{1 - z^2}\) (Lemma 1.8). For \(f = \mathbf 1_{[0, \infty)}\), \(b_\varepsilon\) is the function \(\mathbf B_{\max}\) of Vasyunin and Volberg, given in that entry, with \(\lambda = 0\). For \(\varepsilon = \sqrt{y - x^2}\) it depends only on \(v = x/\sqrt{y - x^2}\). It is equal to \(\Psi(v)\) for \(|v| \ge 1\), but for \(|v| &lt; 1\) it is \(1 - \frac18(1 - v)^2\), which is larger than \(\Psi(v)\); for \(v = 0\) the two values are \(0.875\) and \(0.8388\ldots\) Nevertheless, the two sharp tail bounds are the same: for every nonconstant \(\psi\) of bounded mean oscillation on \(J\), with BMO norm \(\|\psi\|\), and every \(\lambda &gt; 0\),
+\[ \big|\{ t \in J : \psi(t) - \langle\psi\rangle_J \ge \lambda \}\big| \ \le\ \frac e2\, e^{-\lambda/\|\psi\|}\, |J|, \]
+with the best constant \(e/2\).</p>
+<p class="zoo-note">For many other \(f\) the two functions agree. If \(f\) satisfies certain conditions of smoothness and growth, and \(f''\) is monotone or increases up to some point and then decreases, then \(\mathbf B(x, y, z) = b_\varepsilon(x, y)\) for \(\varepsilon = \sqrt{1 - z^2}\) on the whole domain of \(\mathbf B\) (Theorem 1.10). This leads to two more sharp bounds. If \(S\varphi \le \varepsilon\) almost surely, where \(0 &lt; \varepsilon &lt; 1\), then
+\[ E e^{\varphi_\infty - \varphi_0} \ \le\ \frac{e^{-\varepsilon}}{1 - \varepsilon}, \]
+with the same best constant as in the entry on <a href="../john-nirenberg/index.html">the integral John–Nirenberg inequality</a> (Corollary 1.12). For \(1 \le p \le 2\), \(\|\varphi_\infty - \varphi_0\|_p \le \|S\varphi\|_\infty\), and the constant 1 is best possible (Corollary 1.11).</p>
+<p class="zoo-note">If the filtration is dyadic, that is, every atom of \(\mathcal F_n\) consists of two atoms of \(\mathcal F_{n+1}\) of equal probability, then for \(\lambda &gt; 0\)
+\[ P(\varphi_\infty - \varphi_0 \ge \lambda) \ \le\ e^{-\lambda^2/(2\|S\varphi\|_\infty^2)} \]
+(Chang–Wilson–Wolff). More generally, if every atom of \(\mathcal F_{n+1}\) has at least \(\alpha\) times the probability of the atom of \(\mathcal F_n\) that contains it, where \(0 &lt; \alpha \le \frac12\), then
+\[ P(\varphi_\infty - \varphi_0 \ge \lambda) \ \le\ e^{-\alpha\lambda^2/\|S\varphi\|_\infty^2} \]
+(Ivanisvili–Treil). The proof of Ivanisvili and Treil uses the function \(U_\alpha(x, y) = e^{x - y^2/(4\alpha)}\) of the current value \(x\) of the martingale and its current square function \(y\). It satisfies
+\[ U_\alpha(x, y) \ \ge\ \sum_j p_j\, U_\alpha\Big( x + c_j, \sqrt{y^2 + c_j^2} \Big) \]
+whenever \(p_j \ge \alpha\), \(\sum_j p_j = 1\) and \(\sum_j p_j c_j = 0\), and the bound follows by applying it to multiples of \(\varphi\). They also show that as \(\alpha \to 0\) the constant \(\alpha\) in the exponent is asymptotically best possible, so no Gaussian bound holds for all filtrations.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>D. Stolyarov, V. Vasyunin, P. Zatitskiy and I. Zlotnikov, <a href="https://arxiv.org/abs/2102.11568">Sharp moment estimates for martingales with uniformly bounded square functions</a>, <a href="https://doi.org/10.1007/s00209-022-03064-x">Math. Z. 302 (2022), no. 1, 181–217</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 1.1: the setting and the bounds (1.2)–(1.4). Section 1.3: the function \(\mathbf B\) of three variables, (1.11) and (1.12), and its domain (1.13); Lemma 1.8, Theorem 1.10 and Corollaries 1.11 and 1.12; \(b_\varepsilon\) for the indicator function (1.18); Theorem 1.13: \(B\) on the upper boundary (1.19), given by (1.20) and (1.21); Corollary 1.14: the tail bound (1.22) with its best constants, and (1.23) for BMO. Section 2: Lemma 2.1 (the boundary condition, the main inequality with the rules (2.1), and the Bellman induction) and the supremum (2.10); in the proof of part (iv) the third argument of \(G\) should be \(\sqrt{(S\varphi_n)^2 + z^2}\), and the process is a supermartingale. Section 4.1: the problem on the region \(2x^2 \le y \le x^2 + 1\), the equation (4.6) and the function \(\Psi\) of (4.7), found in Section 4.1.3; in (4.2), \(\alpha_0\) and \(\alpha_1\) should read \(\alpha_+\) and \(\alpha_-\). Section 4.2: the main inequality (4.44), \(B\) as the least function, Lemma 4.5 (the case \(y \le 2x^2\)) and the tangent-line inequality (4.50). Section 4.3: the constant \(e/2\).</span></li>
+<li>D. Stolyarov, V. Vasyunin, P. Zatitskiy and I. Zlotnikov, <a href="https://comptes-rendus.academie-sciences.fr/mathematique/item/10.1016/j.crma.2019.08.003.pdf">Distribution of martingales with bounded square functions</a>, <a href="https://doi.org/10.1016/j.crma.2019.08.003">C. R. Math. Acad. Sci. Paris 357 (2019), no. 8, 671–675</a>. <span class="zoo-what">The announcement, with some of the proofs. Theorem 2.6: for the indicator function, \(\mathbf B\) and \(b_\varepsilon\) agree for all \(z\) on three of the four regions of the strip but not everywhere on the fourth, and the best constants in the two tail bounds are both \(e/2\).</span></li>
+<li>V. Vasyunin and A. Volberg, <a href="https://arxiv.org/abs/1204.1782">Sharp constants in the classical weak form of the John–Nirenberg inequality</a>, <a href="https://doi.org/10.1112/plms/pdt063">Proc. Lond. Math. Soc. (3) 108 (2014), no. 6, 1417–1434</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 2, formula (2.8): the function \(\mathbf B_{\max}\).</span></li>
+<li>P. Ivanisvili and S. Treil, <a href="https://arxiv.org/abs/1711.07084">Superexponential estimates and weighted lower bounds for the square function</a>, <a href="https://doi.org/10.1090/tran/7795">Trans. Amer. Math. Soc. 372 (2019), no. 2, 1139–1157</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.3): the Chang–Wilson–Wolff inequality, for a square function that is equal to \(S\) when the filtration is dyadic; Theorems 2.1–2.3 with the bound (2.2); Section 3.1: the function \(U_\alpha\), its main inequality (3.2) and Lemma 3.1; Theorem 6.1: the sharpness as \(\alpha \to 0\).</span></li>
+<li>S.-Y. A. Chang, J. M. Wilson and T. H. Wolff, <a href="https://doi.org/10.1007/BF02567411">Some weighted norm inequalities concerning the Schrödinger operators</a>, Comment. Math. Helv. 60 (1985), 217–246. <span class="zoo-what">According to the first and the fourth source: Theorem 3.1, the Gaussian bound.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
