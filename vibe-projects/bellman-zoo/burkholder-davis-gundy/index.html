@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The sharp Burkholder–Davis–Gundy inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The sharp Burkholder–Davis–Gundy inequality</h1>
+<p class="zoo-tag">Entry 54</p>
+<p>The Burkholder–Davis–Gundy inequalities compare a martingale with its square function or, when its paths are continuous, with its quadratic variation. This entry is about one of them with its best constant. For \(p \ge 3\) and martingales \(f\) with conditionally symmetric differences, such as dyadic martingales, \(\|f\|_p \le \mu_p\|S(f)\|_p\), where \(\mu_p\) is the largest zero of the parabolic cylinder function \(D_p\). For an integer \(p\) this is the largest zero of a Hermite polynomial, so \(\mu_3 = \sqrt3\). Davis found the constant \(\mu_p\) in 1976 for stopped Brownian motions, with the elapsed time in place of \(S(f)^2\); there the inequality holds for every \(p \ge 2\). Wang proved the inequality for conditionally symmetric martingales in 1991. His proof uses an explicit function of the current value of the martingale and the square of its square function, and this function is the exact Bellman function of both problems. The opposite inequality has a different best constant and a different function, described in the entry on <a href="../square-function-lp/index.html">Davis’s L<sup>p</sup> bound for the dyadic square function</a>.</p>
+<p>Notation: \(p \ge 2\). A martingale \(f = (f_1, f_2, \dots)\) has values in \(\mathbb R\) or in a Hilbert space with norm \(|\cdot|\). Its differences are \(d_1 = f_1\) and \(d_n = f_n - f_{n-1}\) for \(n \ge 2\), and
+\[ S_n(f) = \Big( \sum_{k=1}^{n} |d_k|^2 \Big)^{1/2}, \quad S(f) = \lim_{n \to \infty} S_n(f). \]
+The norm \(\|f\|_p\) is the supremum of \(\|f_n\|_p\) over \(n\). The martingale is conditionally symmetric if, for every \(n \ge 1\), \(d_{n+1}\) and \(-d_{n+1}\) have the same conditional distribution given \(d_1, \dots, d_n\). For a function \(\varphi\) on an interval \(J\), \(\langle\varphi\rangle_J\) is its average, and its dyadic square function \(S_J\varphi\) is given by
+\[ (S_J\varphi)^2 = \sum_I \tfrac14 \big( \langle\varphi\rangle_{I_+} - \langle\varphi\rangle_{I_-} \big)^2 \mathbf 1_I, \]
+the sum over all dyadic subintervals \(I\) of \(J\), with halves \(I_-\) and \(I_+\). So \(S(f)\) contains the first value \(f_1\), but \(S_J\varphi\) does not contain the average \(\langle\varphi\rangle_J\). A dyadic step function on \(J\) is a function that, for some \(n\), is constant on each dyadic subinterval of \(J\) of length \(2^{-n}|J|\). \(W\) is a standard Brownian motion with \(W_0 = 0\).</p>
+<p>\(D_p\) is the parabolic cylinder function, and \(h_p(s) = e^{s^2/4} D_p(s)\). This is the solution of the Hermite equation
+\[ h'' - s\,h' + p\,h = 0 \]
+with \(h(s)/s^p \to 1\) as \(s \to \infty\), and \(h_p' = p\,h_{p-1}\). Let \(\mu_p\) be the largest zero of \(h_p\), and
+\[ \alpha_p = \frac{p\,\mu_p^{p-1}}{h_p'(\mu_p)} = \frac{\mu_p^{p-1}}{h_{p-1}(\mu_p)}. \]
+For an integer \(p\), \(h_p\) is the Hermite polynomial \(\mathrm{He}_p\): \(h_2(s) = s^2 - 1\), \(h_3(s) = s^3 - 3s\) and \(h_4(s) = s^4 - 6s^2 + 3\). So \(\mu_2 = 1\), \(\mu_3 = \sqrt3\) and \(\mu_4 = (3 + \sqrt6)^{1/2} = 2.3344\ldots\), with \(\alpha_2 = 1\), \(\alpha_3 = \frac32\) and \(\alpha_4 = 1 + \frac12\sqrt6 = 2.2247\ldots\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(t &gt; 0\), Wang’s function is
+\[ B(x, t) = |x|^p - \mu_p^p\, t^{p/2} \]
+when \(|x| \le \mu_p\sqrt t\), and
+\[ B(x, t) = \alpha_p t^{p/2}\, h_p\Big( \frac{|x|}{\sqrt t} \Big) = \alpha_p t^{p/2} e^{x^2/(4t)} D_p\Big( \frac{|x|}{\sqrt t} \Big) \]
+when \(|x| \ge \mu_p\sqrt t\); on the line \(t = 0\), \(B(x, 0) = \alpha_p |x|^p\). For \(p = 2\), \(B(x, t) = x^2 - t\). For \(p = 3\), \(B(x, t)\) is \(|x|^3 - 3\sqrt3\, t^{3/2}\) when \(x^2 \le 3t\) and \(\frac32\big( |x|^3 - 3|x|\,t \big)\) when \(x^2 \ge 3t\). For \(p = 4\), \(\mu_4^4 = 15 + 6\sqrt6\), and the second formula is \(\alpha_4\,(x^4 - 6x^2t + 3t^2)\).</p>
+<p>\(B\) is the Bellman function of two problems. For \(p \ge 3\),
+\[ B(x, t) \ =\ \sup \Big\langle |\varphi|^p - \mu_p^p \big( t + (S_J\varphi)^2 \big)^{p/2} \Big\rangle_J, \]
+the supremum over all dyadic step functions \(\varphi\) on \(J\) with \(\langle\varphi\rangle_J = x\). For every \(p \ge 2\),
+\[ B(x, t) \ =\ \sup_\tau\, E\Big[ |x + W_\tau|^p - \mu_p^p\, (t + \tau)^{p/2} \Big], \]
+the supremum over all stopping times \(\tau\) of \(W\) with \(E\,\tau^{p/2} &lt; \infty\). If \(|x| \le \mu_p\sqrt t\), the suprema are attained by \(\varphi = x\) and \(\tau = 0\). If \(p &gt; 2\) and \(|x| &gt; \mu_p\sqrt t\), they are not attained. For \(a &gt; \mu_p\), let \(\tau_a\) be the first time \(s \ge 0\) with \(|x + W_s| \le a\sqrt{t + s}\). If \(t &gt; 0\) and \(|x| \ge a\sqrt t\), the expectation for \(\tau = \tau_a\) is
+\[ \frac{a^p - \mu_p^p}{h_p(a)}\; t^{p/2}\, h_p\Big( \frac{|x|}{\sqrt t} \Big), \]
+and it increases to \(B(x, t)\) as \(a\) decreases to \(\mu_p\). Dyadic step functions that imitate these stopped Brownian motions with small steps come arbitrarily close as well.</p>
+<p>\(B\) is homogeneous: \(B(\lambda x, \lambda^2 t) = \lambda^p B(x, t)\) for \(\lambda &gt; 0\). The choice of \(\alpha_p\) makes \(\partial B/\partial x\) and \(\partial B/\partial t\) continuous across the parabola \(|x| = \mu_p\sqrt t\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(p \ge 3\). For all \(x, a \in \mathbb R\) and \(t \ge 0\),
+\[ 2B(x, t) \ge B(x - a, t + a^2) + B(x + a, t + a^2). \]
+Here \(a\) and \(-a\) are two equally likely values of the next difference of the martingale, which is added to \(x\), while its square is added to \(t\). The same inequality holds for vectors \(x\) and \(a\) in a Hilbert space, with \(B(|x|, t)\) as the function and \(|a|^2\) in place of \(a^2\).</p>
+<p>The infinitesimal form of the main inequality is
+\[ \frac{\partial B}{\partial t} + \frac12\,\frac{\partial^2 B}{\partial x^2} \ \le\ 0. \]
+It holds for every \(p \ge 2\). Where \(|x| &gt; \mu_p\sqrt t\) it is an equality, by the Hermite equation. Where \(|x| &lt; \mu_p\sqrt t\), the left-hand side is
+\[ \frac p2\,\Big( (p - 1)\,|x|^{p-2} - \mu_p^p\, t^{p/2-1} \Big), \]
+which is at most 0 because \(\mu_p^2 \ge p - 1\). For \(2 &lt; p &lt; 3\) the main inequality itself fails (Wang, Section 8). The reason is that the fourth derivative of \(h_p\), equal to \(p(p-1)(p-2)(p-3)\,h_{p-4}\), is then negative on \((\mu_p, \infty)\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, t) : x \in \mathbb R,\ t \ge 0\}. \]
+<p>The variable \(x\) stands for the current value \(f_n\) of the martingale, and \(t\) for \(S_n(f)^2\); for a Brownian motion, \(t\) is the elapsed time. The parabola \(|x| = \mu_p\sqrt t\) divides \(\Omega\) into two parts. Where \(|x| \le \mu_p\sqrt t\), \(B\) is equal to the obstacle below. Where \(|x| &gt; \mu_p\sqrt t\), it solves the backward heat equation \(\partial B/\partial t + \frac12\,\partial^2 B/\partial x^2 = 0\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ B(x, t) \ \ge\ |x|^p - \mu_p^p\, t^{p/2}, \]
+with equality where \(|x| \le \mu_p\sqrt t\); for \(p &gt; 2\) the inequality is strict on the rest of \(\Omega\). On the boundary line of \(\Omega\),
+\[ B(x, 0) = \alpha_p\, |x|^p, \]
+and \(B = 0\) on the parabola \(|x| = \mu_p\sqrt t\). A martingale starts at \(f_1\) with \(S_1(f) = |f_1|\), so the condition at the starting points is
+\[ B(a, a^2) = \big( 1 - \mu_p^p \big)\, |a|^p \ \le\ 0 \]
+for \(a \in \mathbb R\). It holds because \(\mu_p \ge 1\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Davis; Wang). Let \(p \ge 3\), and let \(f\) be a conditionally symmetric martingale with values in a Hilbert space. Then
+\[ \|f\|_p \ \le\ \mu_p\, \|S(f)\|_p. \]
+Let \(p \ge 2\), and let \(M\) be a real-valued martingale with continuous paths, \(M_0 = 0\) and quadratic variation \(\langle M \rangle\). Then, for every \(t \ge 0\),
+\[ \|M_t\|_p \ \le\ \mu_p\, \big\| \langle M \rangle_t^{1/2} \big\|_p. \]
+In both inequalities \(\mu_p\) is best possible, already for real-valued dyadic martingales and for stopped Brownian motions, respectively.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(p \ge 3\), and suppose that \(f\) is real-valued and that every \(f_n\) takes only finitely many values. The main inequality with \(x = f_n\), \(t = S_n(f)^2\) and \(a = d_{n+1}\), together with the conditional symmetry, shows that \(B(f_n, S_n(f)^2)\) is a supermartingale. By the obstacle condition and the condition at the starting points,
+\[ E\Big[ |f_n|^p - \mu_p^p S_n(f)^p \Big] \le E\,B(f_n, S_n(f)^2) \le E\,B(f_1, |f_1|^2) \le 0 \]
+for every \(n\) (Wang, Section 3). The vector form of the main inequality gives the same for a Hilbert space, and the general case follows by approximation. For continuous paths, Itô’s formula and the infinitesimal form take the place of the main inequality, so \(p \ge 2\) is enough.</p>
+<p>For the dyadic square function the inequality is equivalent to the existence of such a function. Precisely, let \(C &gt; 0\) and \(K \ge 1\). By Theorem 1.5 of Holmes and Volberg, the bound
+\[ \big\langle |\varphi|^p \big\rangle_J \ \le\ C^p\, \big\langle (S_J\varphi)^p \big\rangle_J + K\, \big| \langle\varphi\rangle_J \big|^p \]
+holds for all dyadic step functions \(\varphi\) if and only if some finite function on \(\Omega\) satisfies the main inequality, is at least \(|x|^p - C^p\, t^{p/2}\), and is at most \(K|x|^p\) on the line \(t = 0\). For \(p \ge 3\) and \(C = \mu_p\) the least such function is \(B\), and so the bound holds exactly for \(K \ge \alpha_p\). For \(C &lt; \mu_p\) it fails for every \(K\), since \(\mu_p\) is best possible.</p>
+<p class="zoo-note">To see that \(\mu_p\) is best possible, let \(T_a\) be the first time \(t \ge 1\) with \(|W_t| \le a\sqrt t\). For \(a &gt; \mu_p\), \(E\,T_a^{p/2}\) is finite, and it tends to \(\infty\) as \(a\) decreases to \(\mu_p\), by results of Novikov. Since \(|W_{T_a}|^p = a^p\, T_a^{p/2}\) unless \(T_a = 1\), the ratio of \(\|W_{T_a}\|_p\) to \(\|T_a^{1/2}\|_p\) tends to \(\mu_p\).</p>
+<p class="zoo-note">For \(2 &lt; p &lt; 3\), the best constant for the dyadic square function is not known, as Holmes and Volberg note. For all martingales, without conditional symmetry, the best constant for \(p \ge 2\) is \(p - 1\) (Burkholder). It grows faster than \(\mu_p\): by Carlen and Krée, \(\mu_p \le 2\sqrt p\), and \(\mu_p/\sqrt p\) tends to 2 as \(p \to \infty\).</p>
+<p class="zoo-note">The sharp constant for continuous paths is also used for stochastic partial differential equations. Let \(u\) be the solution of \(\partial_t u = \kappa\,\partial_x^2 u + \lambda u\,\dot w\), where \(\dot w\) is space-time white noise and \(u(0, \cdot)\) is bounded and bounded away from 0. Foondun and Khoshnevisan proved with it that, for even \(p\), the exponential growth rate of \(E\,|u(t, x)|^p\) as \(t \to \infty\) is at most \(p\,\mu_p^4\lambda^4/(16\kappa)\). For \(p = 2\) this is the exact rate, \(\lambda^4/(8\kappa)\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>G. Wang, <a href="https://doi.org/10.1090/S0002-9947-1991-1018577-3">Sharp square-function inequalities for conditionally symmetric martingales</a>, Trans. Amer. Math. Soc. 328 (1991), no. 1, 393–419. <span class="zoo-what">Theorem 1, (1.7): the inequality for \(p \ge 3\) and its sharpness, also for Haar functions. Section 1: Davis’s best constants for a stopped Brownian motion, among them \(\mu_p\) for \(p \ge 2\), and Burkholder’s constant \(p - 1\) (Theorem A). Section 2: \(D_p\), \(h_p\) and \(\mu_p\). Section 3: the method, with the three properties (3.3), (3.4) and (3.7), which are the obstacle condition, the main inequality and the condition at the starting points. Section 4: the function, called \(U_p(x, t)\) there, and \(\alpha_p\); (4.4)–(4.6): the three properties, proved in Sections 5–7. Lemma 5.1: \(\mu_p\) does not decrease as \(p\) increases, and Novikov’s results (5.3) and (5.4); Lemma 5.4: \(\mu_p^2 \ge p - 1\). Section 8: the main inequality fails for \(2 &lt; p &lt; 3\). Section 9: Hilbert spaces. Section 11: the sharpness, by Davis’s method. The suprema in Section 1 above are not in the paper.</span></li>
+<li>B. Davis, <a href="https://doi.org/10.1215/S0012-7094-76-04354-4">On the L<sup>p</sup> norms of stochastic integrals and other martingales</a>, Duke Math. J. 43 (1976), no. 4, 697–704. <span class="zoo-what">According to Wang and to Carlen and Krée: the best constant \(\mu_p\) for stopped Brownian motions and for martingales with continuous paths, for \(p \ge 2\).</span></li>
+<li>I. Holmes and A. Volberg, <a href="https://arxiv.org/abs/1809.06469">Obstacle problems generated by the estimates of square function</a>, in <a href="https://doi.org/10.1007/978-3-030-72058-2_12">Geometric Aspects of Harmonic Analysis</a>, Springer INdAM Ser. 45, Springer, 2021, 425–453. <span class="zoo-what">Numbered as in the arXiv version, where the second variable is \(q = \sqrt t\). Section 1.1, for an arbitrary obstacle: the main inequality (1.5), the Bellman induction (Theorem 1.2), the equivalence (Theorem 1.5) and the least function as a supremum (Theorem 1.7). For Wang’s obstacle, Theorem 1.2 with (4.4) and (4.5) of Wang bounds this supremum by \(B\), and the times \(\tau_a\) show that it is not smaller. Introduction: the range \(2 &lt; p &lt; 3\).</span></li>
+<li>E. Carlen and P. Krée, <a href="https://doi.org/10.1214/aop/1176990549">L<sup>p</sup> estimates on iterated stochastic integrals</a>, Ann. Probab. 19 (1991), no. 1, 354–368. <span class="zoo-what">(2) and (7): the inequality for martingales with continuous paths, with the best constant, called \(b_p\) there, and the bound \(b_p \le 2\sqrt p\). Appendix: Theorem A, that the supremum of \(b_p/\sqrt p\) is 2, and, after Davis, \(b_p\) for \(p \ge 2\) as the largest zero of a solution of (A3), which is \(D_p\).</span></li>
+<li>M. Foondun and D. Khoshnevisan, <a href="https://doi.org/10.1214/EJP.v14-614">Intermittence and nonlinear parabolic stochastic partial differential equations</a>, Electron. J. Probab. 14 (2009), 548–568. <span class="zoo-what">(3.12): Davis’s constant, called \(z_p\) there, as a supremum over martingales with continuous paths; Theorem 2.1 and (2.9), for the exponent 2 of the Laplacian: the growth of the moments; Remark 2.2: \(z_2 = 1\) and \(z_4\).</span></li>
+<li>A. A. Novikov, <a href="https://doi.org/10.1137/1116049">On stopping times for a Wiener process</a>, Theory Probab. Appl. 16 (1971), no. 3, 449–456. <span class="zoo-what">According to Wang: the moments of the first times at which \(W\) meets a curve \(a\sqrt t - 1\), and the constant \(\mu_4\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
