@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Hanner’s inequality and the uniform convexity of Lᵖ — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Hanner’s inequality and the uniform convexity of L<sup>p</sup></h1>
+<p class="zoo-tag">Entry 52</p>
+<p>A normed space is uniformly convex if the midpoint of any two unit vectors at distance at least \(\varepsilon\) from each other has norm at most \(1 - \delta(\varepsilon)\), where \(\delta(\varepsilon) &gt; 0\) for every \(\varepsilon &gt; 0\). Clarkson introduced this notion in 1936 and proved that \(L^p\) is uniformly convex for \(1 &lt; p &lt; \infty\). The best possible \(\delta(\varepsilon)\) follows from the sharp lower bound for \(\|f+g\|_p^p + \|f-g\|_p^p\) in terms of \(\|f\|_p\) and \(\|g\|_p\). For \(p \ge 2\) this bound is linear in \(\|f\|_p^p\) and \(\|g\|_p^p\) and goes back to Clarkson. For \(1 &lt; p \le 2\) it is Hanner’s inequality, which for \(p \ge 2\) reverses and becomes the sharp upper bound. According to Hanner, Beurling proved it at a seminar in Uppsala in 1945, apparently without publishing it; Hanner’s paper gives a reconstruction of Beurling’s proof. In today’s terms it is a Bellman function proof: the bound is an explicit function of \(\|f\|_p^p\) and \(\|g\|_p^p\), and the inequality holds because this function is convex for \(1 &lt; p \le 2\) and concave for \(p \ge 2\).</p>
+<p>Notation: \(1 &lt; p &lt; \infty\), and \(f\) and \(g\) are real-valued or complex-valued functions in \(L^p\) of a measure space \((X, \mu)\), with \(\|f\|_p^p = \int_X |f|^p\,d\mu\). The variables are \(u = \|f\|_p^p\) and \(v = \|g\|_p^p\). For \(0 &lt; \varepsilon \le 2\) the modulus of convexity \(\delta(\varepsilon)\) of \(L^p([0, 1])\) is the largest number such that
+\[ \Big\| \frac{f+g}{2} \Big\|_p \ \le\ 1 - \delta(\varepsilon) \]
+for all \(f, g \in L^p([0, 1])\) with \(\|f\|_p = \|g\|_p = 1\) and \(\|f-g\|_p \ge \varepsilon\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(u, v \ge 0\),
+\[ B(u, v) = \big( u^{1/p} + v^{1/p} \big)^p + \big| u^{1/p} - v^{1/p} \big|^p. \]
+\(B\) is continuous, symmetric and homogeneous of degree one, that is, \(B(tu, tv) = t\,B(u, v)\) for \(t \ge 0\). For \(p = 2\) it is the linear function \(2(u + v)\), and for \(p = 4\) it is \(2(u + 6\sqrt{uv} + v)\).</p>
+<p>Optimization representation: for \(p \ge 2\),
+\[ B(u, v) = \sup \big( \|f+g\|_p^p + \|f-g\|_p^p \big), \]
+and for \(1 &lt; p \le 2\),
+\[ B(u, v) = \inf \big( \|f+g\|_p^p + \|f-g\|_p^p \big), \]
+over all functions \(f\) and \(g\) on \([0, 1]\) with \(\|f\|_p^p = u\) and \(\|g\|_p^p = v\). Both are attained, for instance by the constants \(f = u^{1/p}\) and \(g = v^{1/p}\). The opposite extremum of the same quantity, the infimum for \(p \ge 2\) and the supremum for \(1 &lt; p \le 2\), is the linear function \(2(u + v)\), and it is attained when \(fg = 0\) almost everywhere.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(B\) is concave for \(p \ge 2\) and convex for \(1 &lt; p \le 2\). That is, for points \(P_1\) and \(P_2\) of the domain and \(0 \le t \le 1\),
+\[ B\big( tP_1 + (1-t)P_2 \big) \ \ge\ t\,B(P_1) + (1-t)\,B(P_2) \]
+if \(p \ge 2\), and the reverse inequality holds if \(1 &lt; p \le 2\). Since \(B\) is homogeneous of degree one, this follows from the same property of the function \(\eta(u) = B(u, 1)\) of one variable. Its second derivative is
+\[ \eta''(u) = \frac{p-1}{p}\, u^{\frac1p - 2} \Big( \big| 1 - u^{1/p} \big|^{p-2} - \big( 1 + u^{1/p} \big)^{p-2} \Big) \]
+for \(u &gt; 0\), \(u \ne 1\), which is negative for \(p &gt; 2\) and positive for \(1 &lt; p &lt; 2\), and \(\eta'\) is continuous at \(u = 1\). For \(p \ne 2\) every segment on which \(B\) is linear lies on a ray from the origin.</p>
+<p>\(B\) is also an envelope of linear functions. For \(r &gt; 0\) let
+\[ \alpha(r) = (1+r)^{p-1} + |1-r|^{p-1} \operatorname{sign}(1-r). \]
+For \(1 &lt; p \le 2\),
+\[ B(u, v) = \sup_{r &gt; 0} \big( \alpha(r)\,u + \alpha(1/r)\,v \big), \]
+and for \(p \ge 2\) the same holds with an infimum in place of the supremum. For \(u, v &gt; 0\) both are attained at \(r = (v/u)^{1/p}\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The closed quadrant
+\[ \{ (u, v) \in \mathbb R^2 \,:\, u \ge 0,\ v \ge 0 \}. \]
+Each of its points is \((\|f\|_p^p, \|g\|_p^p)\) for some pair of functions, for example for two constants on \([0, 1]\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all complex numbers \(a\) and \(b\),
+\[ |a+b|^p + |a-b|^p \ \le\ B\big( |a|^p, |b|^p \big) \]
+if \(p \ge 2\), and the reverse inequality holds if \(1 &lt; p \le 2\). For \(p \ne 2\) equality holds exactly when \(a\bar b\) is real, so for real \(a\) and \(b\) there is always equality. Thus \(B(u, v)\) is itself the obstacle, that is, the largest value for \(p \ge 2\), and the smallest value for \(1 &lt; p \le 2\), of \(|a+b|^p + |a-b|^p\) over all \(a\) and \(b\) with \(|a|^p = u\) and \(|b|^p = v\). The Bellman function is equal to its obstacle because the obstacle is already concave, respectively convex.</p>
+<p>On the boundary of the domain one of the two functions is zero, and
+\[ B(u, 0) = 2u, \qquad B(0, v) = 2v. \]</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Beurling, Hanner). Let \(f, g \in L^p(X, \mu)\). If \(p \ge 2\), then
+\[ \|f+g\|_p^p + \|f-g\|_p^p \ \le\ {\big( \|f\|_p + \|g\|_p \big)^p} + {\big|\, \|f\|_p - \|g\|_p \big|^p}, \]
+and if \(1 &lt; p \le 2\), then the reverse inequality holds. For \(p = 2\) there is always equality, the parallelogram law. For \(p \ne 2\) there is equality if and only if \(f = 0\), or \(g = 0\), or there is a number \(a &gt; 0\) such that \((f - ag)(f + ag) = 0\) almost everywhere.</p>
+<p>For \(1 &lt; p \le 2\) and \(0 &lt; \varepsilon \le 2\) the modulus of convexity \(\delta = \delta(\varepsilon)\) of \(L^p([0, 1])\), which is also that of \(\ell^p\), is the solution in \([0, 1]\) of the equation
+\[ \Big( 1 - \delta + \frac\varepsilon2 \Big)^p + \Big| 1 - \delta - \frac\varepsilon2 \Big|^p = 2, \]
+that is, of \(B\big( (1-\delta)^p, (\varepsilon/2)^p \big) = 2\). For \(p \ge 2\) it is
+\[ \delta(\varepsilon) = 1 - \Big( 1 - \Big( \frac\varepsilon2 \Big)^p \Big)^{1/p}. \]</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(p \ge 2\), and let \(H\) be a concave function on the domain that is homogeneous of degree one and satisfies \(|a+b|^p + |a-b|^p \le H(|a|^p, |b|^p)\) for all complex \(a\) and \(b\). Then
+\[ \|f+g\|_p^p + \|f-g\|_p^p \ \le\ \int_X H\big( |f|^p, |g|^p \big)\, d\mu \ \le\ H\big( \|f\|_p^p, \|g\|_p^p \big), \]
+where the second step is Jensen’s inequality. For \(1 &lt; p \le 2\) take \(H\) convex and reverse all the inequalities. With \(H = B\) this is the theorem.</p>
+<p>For \(1 &lt; p \le 2\) the equation for \(\delta(\varepsilon)\) comes from the theorem applied to \(\frac12(f+g)\) and \(\frac12(f-g)\) in place of \(f\) and \(g\). An extremal pair is
+\[ f = 1 - \delta + \frac\varepsilon2\,\sigma, \quad g = 1 - \delta - \frac\varepsilon2\,\sigma, \]
+where \(\sigma = 1\) on \([0, \frac12]\) and \(\sigma = -1\) on \((\frac12, 1]\). For \(p \ge 2\) the formula for \(\delta(\varepsilon)\) comes in the same way from the linear bound
+\[ \|f+g\|_p^p + \|f-g\|_p^p \ \ge\ 2\|f\|_p^p + 2\|g\|_p^p \]
+of Clarkson and Boas, which reverses for \(1 &lt; p \le 2\). As \(\varepsilon \to 0\), \(\delta(\varepsilon)\) is asymptotic to \(\frac{p-1}{2}(\varepsilon/2)^2\) for \(1 &lt; p \le 2\) and to \(\frac1p(\varepsilon/2)^p\) for \(p \ge 2\).</p>
+<p class="zoo-note">Ivanisvili, Stolyarov and Zatitskiy start from the definition of \(\delta(\varepsilon)\) instead, and look for
+\[ M(x_1, x_2, x_3) = \sup \Big\| \frac{f+g}{2} \Big\|_p^p \]
+over all functions \(f\) and \(g\) on \([0, 1]\) with \(\|f\|_p^p = x_1\), \(\|g\|_p^p = x_2\) and \(\|f-g\|_p^p = x_3\), so that \(\delta(\varepsilon) = 1 - M(1, 1, \varepsilon^p)^{1/p}\). The domain of \(M\) is the convex cone of all \(x\) with nonnegative coordinates for which \(x_1^{1/p}\), \(x_2^{1/p}\) and \(x_3^{1/p}\) satisfy the triangle inequality. On the boundary of the cone the norm of one of the functions \(f\), \(g\) and \(f - g\) is the sum of the norms of the other two. This determines \(M\) there, and \(M\) is the least concave function on the cone with these boundary values. For \(1 &lt; p \le 2\) it is constant on every segment of the cone on which \(x_1 + x_2\) and \(x_3\) are constant. In terms of the function \(B\) above, \(M(x)\) is then the solution of
+\[ B\big( M(x),\, 2^{-p}x_3 \big) = x_1 + x_2. \]
+For \(p \ge 2\), \(M(x_1, x_1, x_3) = x_1 - 2^{-p}x_3\) on the plane \(x_1 = x_2\).</p>
+<p class="zoo-note">For \(1 &lt; p \le 2\) Gross’s two-point inequality says that
+\[ B(u, v) \ \ge\ 2\big( u^{2/p} + (p-1)\,v^{2/p} \big)^{p/2}. \]
+Together with the theorem it gives
+\[ \Big( \frac{\|f+g\|_p^p + \|f-g\|_p^p}{2} \Big)^{2/p} \ \ge\ \|f\|_p^2 + (p-1)\|g\|_p^2, \]
+the optimal 2-uniform convexity of \(L^p\), which Ball, Carlen and Lieb attribute to Ball and Pisier. Both inequalities reverse for \(p \ge 2\), and the constant \(p - 1\) is best possible. Ball, Carlen and Lieb prove the second one also for operators in the Schatten classes \(S_p\). For Hanner’s inequality itself they do this for \(1 \le p \le \frac43\) and for \(p \ge 4\), and they conjectured it for all \(p\). Heinävaara proved the conjecture: he showed that the span of any two operators in \(S_p\) is isometric to a subspace of \(L^p\) of some measure, so the inequality for \(S_p\) follows from the one for functions.</p>
+<p class="zoo-note">The entry on <a href="../triangle-inequality/index.html">sharpening the triangle inequality in L<sup>p</sup></a> has the sharp bounds for \(\|f+g\|_p^p\) alone when \(f\) and \(g\) are nonnegative and \(\|fg\|_{p/2}\) is also given.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>O. Hanner, <a href="https://doi.org/10.1007/BF02589410">On the uniform convexity of L<sup>p</sup> and l<sup>p</sup></a>, Ark. Mat. 3 (1956), no. 3, 239–244. <span class="zoo-what">Introduction: the attribution to Beurling, and of the linear bound to Clarkson and Boas. Theorem 1, (1): both bounds and their cases of equality, for \(L^p([0, 1])\) and \(\ell^p\); after it, the remark that they give the maximum and the minimum of \(\|f+g\|_p^p + \|f-g\|_p^p\) for given norms, and the case \(p = 2\). (3) and (4): the obstacle condition. Pages 240–241: the function \(B\), denoted by \(\zeta\), its symmetry and homogeneity, \(\eta\) and \(\eta''\), the convexity for \(1 &lt; p &lt; 2\) and the concavity for \(p &gt; 2\). (7) and (8): the linear bound. Theorem 2, (9): the modulus of convexity, for \(0 &lt; \varepsilon &lt; 2\), with the extremal pairs. Page 244: the behaviour of \(\delta(\varepsilon)\) for small \(\varepsilon\).</span></li>
+<li>P. Ivanisvili, <a href="https://arxiv.org/abs/1402.4690">Bellman function approach to the sharp constants in uniform convexity</a>, <a href="https://doi.org/10.1515/acv-2016-0008">Adv. Calc. Var. 11 (2018), no. 1, 89–93</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1: the Bellman function of a problem of this kind is the least concave function above the obstacle; observations 2 and 4 after it: the obstacle, and the case when the obstacle is concave and equal to the Bellman function. Section 3, (2) and (3): the function \(M\), its cone and its boundary values; (4) and (5): tangent planes to the graph of \(M\), which are enough to find \(\delta(\varepsilon)\). In the introduction the range \([1, 3/4] \cup [4, \infty)\) for matrices should be \([1, 4/3] \cup [4, \infty)\).</span></li>
+<li>P. Ivanisvili, D. M. Stolyarov and P. B. Zatitskiy, <a href="https://arxiv.org/abs/1405.6229">Bellman vs. Beurling: sharp estimates of uniform convexity for L<sup>p</sup> spaces</a>, <a href="https://doi.org/10.1090/spmj/1390">St. Petersburg Math. J. 27 (2016), no. 2, 333–343</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorems 2 and 3: Hanner’s inequality and the modulus of convexity, for \(0 &lt; \varepsilon \le 2\). Section 2: the function \(2^pM\), denoted by \(\mathbf B_3\), its cone and boundary values, and Propositions 1 and 2, that it is concave and the least such function. Sections 4 and 5: the segments on which it is linear, and its values for \(x_1 = x_2\). Section 6: for \(p &lt; 2\) these segments give \(M\) at every point; the equation for \(M\) in terms of \(B\) is the same description in other words. For \(p &gt; 2\) the values away from \(x_1 = x_2\) are not computed.</span></li>
+<li>K. Ball, E. A. Carlen and E. H. Lieb, <a href="https://doi.org/10.1007/BF01231769">Sharp uniform convexity and smoothness inequalities for trace norms</a>, Invent. Math. 115 (1994), 463–482. <span class="zoo-what">Theorem 1, (1.7): the optimal 2-uniform convexity, for functions and for operators; Theorem 2, (1.8): Hanner’s inequality for functions and for operators; the first proof of Proposition 3: (1.7) from (1.8) and Gross’s inequality; Lemma 4: \(\alpha(r)\) and the formulas for \(B\) as a supremum and as an infimum of linear functions; the conjecture at the end of the paper.</span></li>
+<li>O. Heinävaara, <a href="https://arxiv.org/abs/2310.03227">Tracial joint spectral measures</a>, <a href="https://doi.org/10.1007/s00222-024-01309-6">Invent. Math. 239 (2025), no. 2, 505–526</a>. <span class="zoo-what">Numbered as in the arXiv version. Corollary 1.1: Hanner’s inequality in \(S_p\) for \(p \ge 2\); Corollary 1.5: the embedding of the span of two operators, for every \(p &gt; 0\).</span></li>
+<li>J. A. Clarkson, <a href="https://doi.org/10.1090/S0002-9947-1936-1501880-4">Uniformly convex spaces</a>, Trans. Amer. Math. Soc. 40 (1936), no. 3, 396–414, and R. P. Boas, <a href="https://doi.org/10.1090/S0002-9904-1940-07207-6">Some uniformly convex spaces</a>, Bull. Amer. Math. Soc. 46 (1940), 304–311. <span class="zoo-what">According to Hanner: the uniform convexity of \(L^p\) (Clarkson) and the linear bound (page 400 of Clarkson’s paper, page 305 of Boas’s).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
