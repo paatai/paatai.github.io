@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The Dubins–Savage inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The Dubins–Savage inequality</h1>
+<p class="zoo-tag">Entry 53</p>
+<p>Chebyshev’s inequality bounds the probability that a random variable is far from its mean, in terms of its variance. Dubins and Savage found a sharp inequality of this kind for a whole stochastic process. For every \(n\), it compares the sum of the first \(n\) terms with the sum of their conditional means, given the past. The probability that the difference ever reaches \(\beta\) plus \(\alpha\) times the sum of the conditional variances is less than \(1/(1 + \alpha\beta)\). The only assumption is that the conditional means are finite, and the bound cannot be improved for any \(\alpha, \beta &gt; 0\). The proof uses an explicit Bellman function of one variable, equal to \(1/(1 - \alpha x)\) for \(x \le 0\) and to 1 for \(x \ge 0\). This is the best probability of ever reaching a nonnegative fortune for a gambler whose fortune is \(x\) and who may only make bets with an expected loss of at least \(\alpha\) times their variance. The inequality is part of the authors’ theory of gambling, in which the method is general: a function that lies above the payoff, and that no permitted bet increases on average, bounds what a gambler can achieve.</p>
+<p>Notation: \(X_1, X_2, \dots\) is a real-valued stochastic process, and \(\mu_n\) and \(V_n\) are the conditional expectation and the conditional variance of \(X_n\) given the past, that is, given \(X_1, \dots, X_{n-1}\). Every \(\mu_n\) is assumed to be finite almost surely, while \(V_n\) may be infinite. Let \(S_0 = A_0 = 0\) and, for \(n \ge 1\),
+\[ S_n = \sum_{k=1}^{n} (X_k - \mu_k), \qquad A_n = \sum_{k=1}^{n} V_k. \]
+If the \(X_n\) are square-integrable, then \(S_n\) is a martingale and \(A_n\) is its predictable quadratic variation. Throughout, \(\alpha\) and \(\beta\) are positive numbers, and \(\mathbf 1_{[0, \infty)}(x)\) is 1 if \(x \ge 0\) and 0 otherwise.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>The function of Dubins and Savage is
+\[ B(x) = \frac{1}{1 - \alpha x} \]
+for \(x \le 0\), and \(B(x) = 1\) for \(x \ge 0\). It is the best probability of success in the following problem. For \(x \in \mathbb R\), let \(\tau_x\) be the first \(n \ge 0\) with
+\[ x + S_n - \alpha A_n \ \ge\ 0, \]
+and let \(\tau_x = \infty\) if there is no such \(n\). Then
+\[ B(x) = \sup P(\tau_x &lt; \infty), \]
+the supremum over all processes \(X_1, X_2, \dots\) as above. For \(x &lt; 0\) the supremum is not attained. \(B\) is continuous and nondecreasing, it is convex on \((-\infty, 0]\), where \(B' = \alpha B^2\), and it depends only on the product \(\alpha x\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(X\) be a random variable with finite mean \(\mu\) and variance \(\sigma^2\), and suppose that \(-\mu \ge \alpha\sigma^2\). Then, for every \(x \in \mathbb R\),
+\[ E\,B(x + X) \ \le\ B(x). \]
+So a bet whose expected loss is at least \(\alpha\) times its variance does not increase \(B\) on average. For \(x \ge 0\) this is clear, since \(B \le 1\). For \(x \le 0\) there is a pointwise form: for every \(h \in \mathbb R\),
+\[ B(x + h) \ \le\ B(x) + B'(x)\,(h + \alpha h^2), \]
+where \(B'(0) = \alpha\) is the left derivative. With \(x + \mu\) in place of \(x\) and \(h = X - \mu\), and with the convexity of \(B\) on \((-\infty, 0]\), it gives the main inequality. If \(x &lt; 0\), the pointwise inequality is an equality exactly for \(h = 0\) and \(h = -x\), that is, if the fortune stays where it is or jumps exactly to 0.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The domain of \(B\) is the real line. The variable \(x\) stands for the current value of
+\[ f_n = -\beta + S_n - \alpha A_n, \]
+which starts at \(f_0 = -\beta\). It is nonnegative exactly if \(S_n \ge \beta + \alpha A_n\), so the goal is the half-line \([0, \infty)\). Where \(V_{n+1}\) is finite, the step \(f_{n+1} - f_n\) has, given the past, the mean \(-\alpha V_{n+1}\) and the variance \(V_{n+1}\). In the language of gambling, \(f_n\) is the fortune of a gambler who makes fair bets and pays, for each of them, a fee of \(\alpha\) times its variance.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For every \(x \in \mathbb R\),
+\[ B(x) \ \ge\ \mathbf 1_{[0, \infty)}(x), \]
+with equality exactly for \(x \ge 0\), where the goal is reached. The boundary values are
+\[ B(0) = 1, \qquad \lim_{x \to -\infty} B(x) = 0. \]</p>
+<p class="zoo-note">The formula for \(B\) can be found from the bets that either take a small step down or jump exactly to 0, with \(-\mu = \alpha\sigma^2\). In the limit of small steps, the equality \(E\,B(x + X) = B(x)\) for these bets becomes
+\[ -x\,(1 - \alpha x)\,B'(x) = 1 - B(x) \]
+for \(x &lt; 0\). The solutions are \(1 + Cx/(1 - \alpha x)\) with a constant \(C\), and the condition at \(-\infty\) gives \(C = \alpha\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dubins–Savage). Let \(\alpha\) and \(\beta\) be positive numbers, and let \(X_1, X_2, \dots\) be a real-valued stochastic process whose conditional expectations \(\mu_n\) given the past are finite almost surely. Then
+\[ P\big( \exists\, n \ge 1 : S_n \ge \beta + \alpha A_n \big) \ &lt;\ \frac{1}{1 + \alpha\beta}, \]
+and this bound is sharp: for all \(\alpha\) and \(\beta\) there are processes, even sequences of independent random variables with mean 0, for which the probability is arbitrarily close to \(1/(1 + \alpha\beta)\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, the main inequality with \(x = f_n\) shows that \(B(f_0), B(f_1), B(f_2), \dots\) is a supermartingale with values in \([0, 1]\); if \(V_{n+1} = \infty\), then \(f_{n+1} = -\infty\), and \(B(-\infty) = 0\). Let \(\tau\) be the first \(n\) with \(f_n \ge 0\). By the obstacle condition and optional stopping,
+\[ P(\tau \le N) \ \le\ E\,B(f_{\tau \wedge N}) \ \le\ B(-\beta) = \frac{1}{1 + \alpha\beta} \]
+for every \(N\), and \(N \to \infty\) gives the bound. Dubins and Savage remark that it is not attained.</p>
+<p>For the sharpness, they take a small \(s &gt; 0\) and independent random variables \(Y_1, Y_2, \dots\) such that \(Y_{n+1}\) is \(\beta + ns\) with probability \(w_n\) and \(-s\) with probability \(1 - w_n\), where \(w_n\) is determined by the condition that \(-E\,Y_{n+1}\) is \(\alpha\) times the variance of \(Y_{n+1}\). Let \(X_n = Y_n - E\,Y_n\). Then
+\[ f_n = -\beta + Y_1 + \cdots + Y_n, \]
+so \(f_n\) decreases in steps of \(s\) until it jumps exactly to 0, and the probability that this jump ever occurs tends to \(1/(1 + \alpha\beta)\) as \(s \to 0\). In the limit, these are the steps for which the pointwise inequality of Section 2 is an equality. The example also shows that \(B\) is the least nonnegative Borel function on \(\mathbb R\) that satisfies the main inequality and the obstacle condition.</p>
+<p class="zoo-note">For a single random variable, and for continuous paths, there are smaller bounds. The one-sided Chebyshev inequality says that \(P(X_1 - \mu_1 \ge t)\) is at most \(V_1/(V_1 + t^2)\) for \(t &gt; 0\), and it gives
+\[ P\big( X_1 - \mu_1 \ge \beta + \alpha V_1 \big) \ \le\ \frac{1}{1 + 4\alpha\beta}, \]
+with equality if \(X_1 - \mu_1\) is \(2\beta\) with probability \(1/(1 + 4\alpha\beta)\) and \(-1/(2\alpha)\) otherwise. For a locally square-integrable martingale \((S_t)_{t \ge 0}\) with continuous paths, \(S_0 = 0\) and quadratic variation \(\langle S \rangle_t\),
+\[ P\big( \exists\, t &gt; 0 : S_t \ge \beta + \alpha \langle S \rangle_t \big) \ \le\ e^{-2\alpha\beta}, \]
+with equality if \(\langle S \rangle_t \to \infty\) as \(t \to \infty\) (see Howard, Ramdas, McAuliffe and Sekhon). Here the function \(e^{2\alpha x}\), for \(x \le 0\), takes the place of \(B\); it solves \(\frac12 u'' = \alpha u'\).</p>
+<p class="zoo-note">Applied to \(X_1, X_2, \dots\) and to \(-X_1, -X_2, \dots\), the theorem gives
+\[ P\big( \exists\, n \ge 1 : |S_n| \ge \beta + \alpha A_n \big) \ \le\ \frac{2}{1 + \alpha\beta}. \]
+Dubins and Freedman deduced from this that \(S_n/A_n \to 0\) almost surely on the event that \(A_n \to \infty\). If the \(X_n\) take only the values 0 and 1, and \(p_n\) is the conditional probability that \(X_n = 1\) given the past, they obtain that
+\[ \frac{X_1 + \cdots + X_n}{p_1 + \cdots + p_n} \ \to\ 1 \]
+almost surely on the event that \(p_1 + p_2 + \cdots = \infty\), which sharpens Lévy’s conditional form of the Borel–Cantelli lemma.</p>
+<p class="zoo-note">Dubins and Savage also state a version with a lower level: for \(\gamma &gt; 0\), the probability that \(S_n \ge \beta + \alpha A_n\) for some \(n\) before the first \(n\) with \(S_n \le -\gamma + \alpha A_n\) is less than
+\[ \frac{\gamma}{\gamma + \beta} \cdot \frac{1}{1 + \alpha\beta}, \]
+and this bound is sharp. The statement needs a condition that their paper does not mention: \(f_n\) must not jump below \(-D\), where \(D = \beta + \gamma\). The Bellman function is then
+\[ \frac{1 + x/D}{1 - \alpha x} \]
+for \(-D \le x \le 0\), the solution of the equation in Section 4 that vanishes at \(x = -D\), and 1 for \(x \ge 0\). Without the condition, the two-valued variable \(X_1\) described above, with \(X_1 - \mu_1\) equal to \(2\beta\) or \(-1/(2\alpha)\), reaches the goal in one step with probability \(1/(1 + 4\alpha\beta)\) for every \(\gamma\), while the bound tends to 0 as \(\gamma \to 0\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. E. Dubins and L. J. Savage, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC219506/">A Tchebycheff-like inequality for stochastic processes</a>, <a href="https://doi.org/10.1073/pnas.53.2.274">Proc. Nat. Acad. Sci. U.S.A. 53 (1965), 274–275</a>. <span class="zoo-what">The Theorem and (1): the inequality, strict, and its sharpness; Lemma 1 and (2): the general principle; Lemma 2, (3)–(5): the function, called \(Q(f)\) there, and the main inequality; the proof of the Theorem: the process \(f_n\), the remark that the bound is not attained, and the variables \(Y_n\); after it: the version with a lower level \(\gamma\). The two lemmas are stated without proof; for the proofs the paper refers to Theorems 2.12.1 and 9.4.1 of the authors’ book How to Gamble If You Must (McGraw-Hill, New York, 1965), then forthcoming.</span></li>
+<li>L. E. Dubins and D. A. Freedman, <a href="https://doi.org/10.1214/aoms/1177700054">A sharper form of the Borel–Cantelli lemma and the strong law</a>, Ann. Math. Statist. 36 (1965), 800–807. <span class="zoo-what">Theorem (1): the ratio for variables with the values 0 and 1; (2): Lévy’s form of the Borel–Cantelli lemma; Lemma (6): the inequality of Dubins and Savage, for a general filtration and with \(\le\), and its sharpness; Corollary (7): the two-sided version; Lemma (8): the limit of \(S_n/A_n\); Section 3, Theorem (22) and (23)–(25): the general principle, in the language of gambling, with the payoff \(u\) and the function \(Q\).</span></li>
+<li>S. R. Howard, A. Ramdas, J. McAuliffe and J. Sekhon, <a href="https://arxiv.org/abs/1808.03204">Time-uniform Chernoff bounds via nonnegative supermartingales</a>, <a href="https://doi.org/10.1214/18-PS321">Probab. Surv. 17 (2020), 257–317</a>. <span class="zoo-what">Numbered as in the preprint at the link. Corollary 11(a), (4.30): martingales with continuous paths; (1.8): Brownian motion; Appendix B, (B.1) and (B.2): the Dubins–Savage inequality and the one-sided Chebyshev inequality.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
