@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The square function of a nonnegative submartingale — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The square function of a nonnegative submartingale</h1>
+<p class="zoo-tag">Entry 57</p>
+<p>The square function \(S(f)\) of a martingale or a submartingale \(f\) is the square root of the sum of the squares of its differences. Burkholder’s weak-type inequality says that \(\lambda\, P(S(f) \ge \lambda)\) is at most a constant times the \(L^1\) norm of \(f\), if \(f\) is a martingale or a nonnegative submartingale. In 1973 he gave a short proof with the constant 3. The best constants for these two classes are different. For real-valued martingales the best constant is \(\sqrt e = 1.6487\ldots\), as Cox proved in 1982. For nonnegative submartingales it is \(\pi/2 = 1.5707\ldots\), as Osękowski proved in 2009. His proof uses an explicit function of the current value \(x\) of \(f\) and the current value \(y\) of its square function. Outside the unit circle this function is affine in \(x\). Inside the circle it contains a square root and an arcsine. Other sharp weak-type inequalities are in the entries on <a href="../square-function-weak-type/index.html">the dyadic square function</a>, on <a href="../square-function-one-sided-maximum/index.html">the square function and the one-sided maximum</a>, and on <a href="../submartingale-weak-type/index.html">nonnegative submartingales and their subordinates</a>.</p>
+<p>Notation: \(f = (f_n)_{n \ge 0}\) is a nonnegative submartingale with respect to \(\sigma\)-fields \(\mathcal F_0 \subset \mathcal F_1 \subset \cdots\). So \(f_n \ge 0\), \(E f_n &lt; \infty\), and \(E(f_{n+1} \,|\, \mathcal F_n) \ge f_n\). Its differences are \(df_0 = f_0\) and \(df_n = f_n - f_{n-1}\) for \(n \ge 1\), and
+\[ S_n(f) = \Big( \sum_{k=0}^{n} |df_k|^2 \Big)^{1/2}. \]
+The square function \(S(f)\) is the limit of \(S_n(f)\) as \(n \to \infty\), and \(\|f\|_1 = \sup_n E f_n\). The submartingale is simple if every \(f_n\) takes finitely many values and there is an \(N\) with \(f_n = f_N\) for all \(n \ge N\); then \(f_\infty = f_N\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is defined for \(x \ge 0\) and \(y \ge 0\). Where \(x^2 + y^2 &lt; 1\),
+\[ U(x, y) = 1 - \sqrt{1 - x^2 - y^2} - x \arcsin \frac{x}{\sqrt{1 - y^2}}, \]
+and where \(x^2 + y^2 \ge 1\),
+\[ U(x, y) = 1 - \frac \pi2\, x. \]
+The variables \(x\) and \(y\) stand for the current values \(f_n\) and \(S_n(f)\). For \(x, y &gt; 0\) the function is continuously differentiable. Its derivative in \(x\) is
+\[ U_x(x, y) = -\arcsin \frac{x}{\sqrt{1 - y^2}} \]
+where \(x^2 + y^2 &lt; 1\), and \(-\pi/2\) where \(x^2 + y^2 \ge 1\). In the quarter disc \(x^2 + y^2 &lt; 1\) the formulas are simpler in terms of the angle \(\theta\) with \(0 \le \theta &lt; \pi/2\) and \(x = \sqrt{1 - y^2}\, \sin\theta\): then \(U_x(x, y) = -\theta\) and
+\[ U(x, y) = 1 - \sqrt{1 - y^2}\, \big( \cos\theta + \theta \sin\theta \big). \]</p>
+<p>\(U\) is the exact value of an extremal problem. For a submartingale \(f\) with \(f_0 = x\), let \(T = y^2 - x^2 + S(f)^2\). This is the sum of \(y^2\) and the squares of all differences after \(df_0 = x\). Then
+\[ U(x, y) = \sup_f \Big[ P( T \ge 1 ) - \frac \pi2\, E f_\infty \Big], \]
+the supremum over all simple nonnegative submartingales \(f\) with \(f_0 = x\). There is an equivalent problem, with a condition in place of the probability. Let \(W(x, y)\) be the infimum of \(E f_\infty\) over the simple nonnegative submartingales \(f\) with \(f_0 = x\) and \(T \ge 1\) almost surely. Then
+\[ W(x, y) = \frac 2\pi\, \big( 1 - U(x, y) \big). \]
+In particular, \(W(0, 0) = 2/\pi\), and \(W(x, y) = x\) where \(x^2 + y^2 \ge 1\). For \(y &lt; 1\) the scaling is
+\[ W(x, y) = \sqrt{1 - y^2}\ W\Big( \frac{x}{\sqrt{1 - y^2}},\, 0 \Big). \]
+The function of Bollobás in the entry on <a href="../square-function-weak-type/index.html">the dyadic square function</a> is an infimum of the same kind, for dyadic martingales.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x, y \ge 0\) and every \(d \ge -x\),
+\[ U\big( x + d,\ \sqrt{y^2 + d^2} \big) \ \le\ U(x, y) + U_x(x, y)\, d, \]
+where \(U_x(0, y)\) is the limit of \(U_x(x, y)\) as \(x\) decreases to 0. Also, \(U_x \le 0\) everywhere. So for every integrable random variable \(d\) with \(d \ge -x\) and \(E\,d \ge 0\),
+\[ E\,U\big( x + d,\ \sqrt{y^2 + d^2} \big) \ \le\ U(x, y). \]
+Here \(d\) is the next difference of the submartingale, given the past. So \(x + d\) is the next value of \(f\), and \(\sqrt{y^2 + d^2}\) is the next value of its square function.</p>
+<p>For \(d = -x\) the first inequality is an equality, so a jump to 0 costs nothing. In the quarter disc this equality is
+\[ U(x, y) - x\, U_x(x, y) = 1 - \sqrt{1 - x^2 - y^2}, \]
+and the right-hand side is the value of \(U\) at the point \((0, \sqrt{x^2 + y^2})\). In the quarter disc the first inequality is strict for all \(d\) except 0 and \(-x\). The infinitesimal form of the main inequality, for steps with mean 0, is
+\[ U_{xx} + \frac 1y\, U_y \ =\ -\frac{x^2}{(1 - y^2) \sqrt{1 - x^2 - y^2}} \ \le\ 0 \]
+in the quarter disc, for \(y &gt; 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y) : x \ge 0,\ y \ge 0\}. \]
+<p>The submartingale starts on the diagonal \(x = y\), because \(S_0(f) = f_0\). The difficult part of \(\Omega\) is the quarter disc. At a point with \(x^2 + y^2 \ge 1\) one more step is enough to make the square function at least 1: a jump from \(x\) to 0 or to \(2x\), with probability \(1/2\) each. This step does not change the mean of \(f\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>Let \(\mathbf 1_{\{y \ge 1\}}\) be 1 if \(y \ge 1\) and 0 if \(y &lt; 1\). On \(\Omega\),
+\[ \mathbf 1_{\{y \ge 1\}} - \frac \pi2\, x \ \le\ U(x, y) \ \le\ 1 - \frac \pi2\, x. \]
+The left inequality is the obstacle condition. It is an equality exactly where \(y \ge 1\) and at the origin. The right inequality is an equality exactly where \(x^2 + y^2 \ge 1\). On the edge \(x = 0\),
+\[ U(0, y) = 1 - \sqrt{1 - y^2} \]
+for \(y \le 1\), and \(U(0, y) = 1\) for \(y \ge 1\). At the starting points,
+\[ U(x, x) \ \le\ 0, \]
+with equality only for \(x = 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(f\) be a nonnegative submartingale. Then for every \(\lambda &gt; 0\),
+\[ \lambda\, P\big( S(f) \ge \lambda \big) \ \le\ \frac \pi2\, \|f\|_1. \]
+The constant \(\pi/2\) is best possible, even for simple submartingales with \(S(f) \ge \lambda\) almost surely. The inequality is strict unless \(\|f\|_1 = 0\).</p>
+</div>
+<p>The existence of \(U\) implies the inequality. More precisely, given the past, the main inequality with \(x = f_n\), \(y = S_n(f)\) and \(d = df_{n+1}\) shows that \(U(f_n, S_n(f))\) is a supermartingale. By the obstacle condition and the values at the starting points,
+\[ P\big( S_n(f) \ge 1 \big) - \frac \pi2\, E f_n \ \le\ E\,U\big( f_n, S_n(f) \big) \ \le\ E\,U(f_0, f_0) \ \le\ 0 \]
+for every \(n\). This is used for \(f/\mu\) in place of \(f\), where \(0 &lt; \mu &lt; \lambda\). Then \(n \to \infty\) and \(\mu \to \lambda\) give the theorem.</p>
+<p class="zoo-note">This is where \(\pi/2\) comes from. Suppose that \(U(0, 0) = 0\), and that \(U(x, y) = 1 - Kx\) where \(x^2 + y^2 \ge 1\), with some constant \(K\). If \(1 - U\) has the same scaling as \(W\), then \(U(0, y) = 1 - \sqrt{1 - y^2}\) for \(y &lt; 1\). A jump to 0 should cost nothing. This gives the equation for \(U - x\,U_x\) in Section 2. A submartingale can also step up from 0 with probability 1, and a small step of this kind should cost nothing to first order. So \(U_x(0, y) = 0\) for \(y &lt; 1\). In the quarter disc the only solution is the function in Section 1. On the circle it is equal to \(1 - \frac \pi2\, x\), so \(K = \pi/2\).</p>
+<p class="zoo-note">An almost extremal submartingale climbs from 0 in small steps, with rare jumps back to 0. For example, let \(N\) be a large integer, and let the submartingale start at 0. Each time it is at 0, let \(s\) be the current value of its square function, and let \(\delta = \sqrt{1 - s^2}/(N + 1)\). It moves from 0 to \(\delta\). From \(n\delta\), where \(1 \le n \le N\), it moves to \((n + 1)\delta\) with probability \(n/(n + 1)\), and it jumps to 0 with probability \(1/(n + 1)\). From \((N + 1)\delta\) it jumps to 0 or to \(2(N + 1)\delta\), with probability \(1/2\) each, and stops. Only the steps from 0 to \(\delta\) increase the mean. Then \(S(f) \ge 1\) almost surely, and \(\|f\|_1\) tends to \(2/\pi = 0.6366\ldots\) as \(N \to \infty\). For \(N = 100\) it is about \(0.6387\). Osękowski proves that \(\pi/2\) is best possible with the corresponding inequalities for \(W\), without an example.</p>
+<p class="zoo-note">For nonnegative martingales and \(0 &lt; p &lt; 1\), the \(L^p\) norm of \(S(f)\) is at most a constant times the \(L^p\) norm of \(f\), the supremum of \((E f_n^p)^{1/p}\) over \(n\). Osękowski found the best constant,
+\[ C_p = \Big( \int_1^\infty (1 + t^2)^{p/2}\, \frac{dt}{t^2} \Big)^{1/p}, \]
+with another explicit function of \(f_n\) and \(S_n(f)\). It tends to infinity as \(p\) increases to 1.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://www.mimuw.edu.pl/~ados/publications/papers/subsquare.pdf">Weak type inequality for the square function of a nonnegative submartingale</a>, <a href="https://www.impan.pl/en/publishing-house/journals-and-series/bulletin-polish-acad-sci-math/all/57/1/85739/weak-type-inequality-for-the-square-function-of-a-nonnegative-submartingale">Bull. Polish Acad. Sci. Math. 57 (2009), no. 1, 81–89</a>. <span class="zoo-what">Section 1: the inequality with the constant 3, the result of Cox, and Theorem 1, which is the theorem above. Section 2: the function \(U\); Lemma 2: \(U\) is continuously differentiable, \(U_x \le 0\) (2.3), the obstacle condition (2.4), the upper bound (2.5), the main inequality (2.6), the values at the starting points (2.7) and the derivatives (2.8); (2.9) and (2.10): the induction and the limit. Section 3: when the inequality is strict; Lemma 3: the infimum \(W\) and its properties (3.1)–(3.3); (3.4) and (3.5): the proof that \(W(0, 0) \le 2/\pi\). The supremum and the formula for \(W\) in Section 1 above are not in the paper. They follow from the main inequality and from Lemma 3. There are misprints in two proofs. In the proof of Lemma 1, \(F_x(x, d)(x + d)^2\) is nonpositive, not nonnegative. In the proof of Lemma 2 (iv), the term \(\sqrt{1 - x^2 - y^2}\) needs a minus sign in both displayed forms of (2.6), and the second form should not contain the term \(-1\).</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176997023">Distribution function inequalities for martingales</a>, Ann. Probab. 1 (1973), no. 1, 19–42. <span class="zoo-what">Theorem 3.1: the inequality with the constant 3, for martingales and for nonnegative submartingales.</span></li>
+<li>D. C. Cox, <a href="https://doi.org/10.1090/S0002-9939-1982-0656117-9">The best constant in Burkholder’s weak-L<sup>1</sup> inequality for the martingale square function</a>, Proc. Amer. Math. Soc. 85 (1982), 427–433. <span class="zoo-what">Introduction: the inequality (1) for real-valued martingales, with the best constant \(C = e^{1/2}\).</span></li>
+<li>A. Osękowski, <a href="https://www.math.uni.wroc.pl/~pms/files/30.1/Article/30.1.3.pdf">Sharp inequalities for the square function of a nonnegative martingale</a>, Probab. Math. Statist. 30 (2010), no. 1, 61–72. <span class="zoo-what">Theorem 1.1 (i): the \(L^p\) inequality; Section 3.1: its proof, with the function \(U_p\); Section 4.1: the constant \(C_p\) is best possible.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
