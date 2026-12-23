@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The conditional square function of a martingale — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The conditional square function of a martingale</h1>
+<p class="zoo-tag">Entry 56</p>
+<p>Let \(d_1, d_2, \dots\) be the differences of a martingale \(f\). Its square function \(S(f)\) is the square root of the sum of the numbers \(|d_n|^2\). In the conditional square function \(s(f)\), each \(|d_n|^2\) is replaced by its conditional expectation given the past. For \(p = 2\), the \(L^p\) norms of \(f\), \(S(f)\) and \(s(f)\) are equal. Burkholder and Gundy proved in 1970 that the norms of \(f\) and \(S(f)\) are at most a constant times the norm of \(s(f)\) if \(0 &lt; p \le 2\), and at least a constant times this norm if \(p \ge 2\). Wang found the best constant in 1991. It is \(\sqrt{2/p}\) in all these inequalities, also for martingales with values in a Hilbert space. His proof uses an explicit function of the current value \(x\) of the martingale and the current value \(y\) of \(s(f)^2\), which is affine in \(|x|^2\). Inequalities between \(f\) and \(S(f)\) with best constants, for dyadic martingales, are in the entries on <a href="../square-function-lp/index.html">Davis’s L<sup>p</sup> bound for the dyadic square function</a> and on <a href="../burkholder-davis-gundy/index.html">the sharp Burkholder–Davis–Gundy inequality</a>. The <a href="../dubins-savage-inequality/index.html">Dubins–Savage inequality</a> is another sharp inequality with conditional variances.</p>
+<p>Notation: \(p &gt; 0\). A martingale \(f = (f_1, f_2, \dots)\) has values in \(\mathbb R\) or in a Hilbert space with norm \(|\cdot|\). It is adapted to \(\sigma\)-fields \(\mathcal F_1 \subset \mathcal F_2 \subset \cdots\), and \(\mathcal F_0\) is the trivial \(\sigma\)-field. Its differences are \(d_1 = f_1\) and \(d_n = f_n - f_{n-1}\) for \(n \ge 2\), and
+\[ s_n(f)^2 = \sum_{k=1}^{n} E\big( |d_k|^2 \,\big|\, \mathcal F_{k-1} \big), \quad S_n(f)^2 = \sum_{k=1}^{n} |d_k|^2. \]
+The functions \(s(f)\) and \(S(f)\) are the limits of \(s_n(f)\) and \(S_n(f)\) as \(n \to \infty\), and \(f^* = \sup_n |f_n|\). The norm \(\|f\|_p\) is the supremum of \(\|f_n\|_p = (E|f_n|^p)^{1/p}\) over \(n\). The martingale is conditionally symmetric if, for every \(n \ge 1\), \(d_n\) and \(-d_n\) have the same conditional distribution given \(f_1, \dots, f_{n-1}\). It is simple if every \(f_n\) takes finitely many values and there is an \(N\) with \(f_n = f_N\) for all \(n \ge N\); then \(f_\infty = f_N\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(y &gt; 0\), Wang’s function is
+\[ B(x, y) = \Big( \frac{2y}{p} \Big)^{p/2-1} \Big( \frac p2\, |x|^2 - y \Big). \]
+For \(p = 1\), \(B(x, y) = (|x|^2 - 2y)/\sqrt{8y}\). For \(p = 2\), \(B(x, y) = |x|^2 - y\). For \(p = 4\), \(B(x, y) = y\,|x|^2 - \frac12 y^2\). \(B\) is homogeneous: \(B(\lambda x, \lambda^2 y) = \lambda^p B(x, y)\) for \(\lambda &gt; 0\). As a function of \(r = |x|^2\), it is the tangent line to the graph of \(r^{p/2} - (2y/p)^{p/2}\) at \(r = 2y/p\).</p>
+<p>At \(x = 0\), \(B\) is the exact value of an extremal problem. For \(0 &lt; p \le 2\),
+\[ B(0, y) = \sup_f\, E\Big[ |f_\infty|^p - \Big( \frac{2y + 2s(f)^2}{p} \Big)^{p/2} \Big], \]
+the supremum over all simple real-valued martingales \(f\) with mean 0. For \(p \ge 2\), \(B(0, y)\) is the infimum of the same expectation. It is enough to take conditionally symmetric martingales. For \(p \ne 2\) the supremum and the infimum are not attained, but the following martingales come arbitrarily close. Let \(0 &lt; a &lt; \sqrt{2/p}\). The martingale stays at 0 until it jumps, with equal probabilities, to one of the two points \(\pm a\,(y + s_n(f)^2)^{1/2}\), where \(n\) is the step of the jump, and then it stops. If the number of steps tends to infinity, and then the probability of a jump in one step tends to 0, the expectation tends to
+\[ \frac{a^p - (2/p)^{p/2}}{1 - a^2 p/2}\ y^{p/2}, \]
+and this tends to \(B(0, y)\) as \(a\) increases to \(\sqrt{2/p}\).</p>
+<p>For any \(x\), the same expectation with \(x + f_\infty\) in place of \(f_\infty\) is at most \(B(x, y)\) if \(p \le 2\), and at least \(B(x, y)\) if \(p \ge 2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(y &gt; 0\), and let \(d\) be a random vector with \(E\,d = 0\) and \(\sigma^2 = E|d|^2 &lt; \infty\). For \(0 &lt; p \le 2\),
+\[ B(x, y) \ \ge\ E\,B(x + d,\, y + \sigma^2), \]
+and for \(p \ge 2\) the opposite inequality holds. Here \(d\) is the next difference of the martingale, given the past. It is added to \(x\), and its conditional variance \(\sigma^2\) is added to \(y\). For \(x = 0\) the condition \(E\,d = 0\) is not needed.</p>
+<p>Since \(B\) is affine in \(|x|^2\) and \(E|x + d|^2 = |x|^2 + \sigma^2\), the main inequality is about adding the same number \(\sigma^2\) to \(|x|^2\) and to \(y\): then \(B\) does not increase if \(p \le 2\), and does not decrease if \(p \ge 2\). In the infinitesimal form, with \(r = |x|^2\),
+\[ \frac{\partial B}{\partial r} + \frac{\partial B}{\partial y} \ =\ \Big( \frac p2 - 1 \Big) \Big( \frac{2y}{p} \Big)^{p/2-2} |x|^2. \]
+For \(p \ne 2\) the main inequality is strict unless \(d = 0\). For small \(\sigma\), the difference of its two sides is of order \(\sigma^2\) if \(x \ne 0\), but only of order \(\sigma^4\) if \(x = 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y) : x \in \mathbb R,\ y &gt; 0\}. \]
+<p>For martingales with values in a Hilbert space, \(x\) runs over that space. The variable \(x\) stands for the current value \(f_n\) of the martingale, and \(y\) for \(s_n(f)^2\). A martingale starts with \(y = 0\), but for \(p &lt; 2\) and \(x \ne 0\), \(B(x, y) \to \infty\) as \(y \to 0\). So the proof uses \(y = \delta + s_n(f)^2\) with \(\delta &gt; 0\), and at the end \(\delta\) tends to 0.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\), for \(0 &lt; p \le 2\),
+\[ B(x, y) \ \ge\ |x|^p - \Big( \frac{2y}{p} \Big)^{p/2}, \]
+and for \(p \ge 2\) the opposite inequality holds. For \(p \ne 2\), equality holds only on the parabola \(|x|^2 = 2y/p\), where both sides are 0. At the starting points,
+\[ B(0, y) = -\Big( \frac 2p \Big)^{p/2-1} y^{p/2}. \]
+These values are negative and tend to 0 as \(y \to 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Garsia; Wang). Let \(f\) be a martingale with values in a Hilbert space. If \(0 &lt; p \le 2\), then
+\[ \|f\|_p \ \le\ \sqrt{\frac 2p}\ \|s(f)\|_p, \quad \|S(f)\|_p \ \le\ \sqrt{\frac 2p}\ \|s(f)\|_p. \]
+If \(p \ge 2\), then
+\[ \|f\|_p \ \ge\ \sqrt{\frac 2p}\ \|s(f)\|_p, \quad \|S(f)\|_p \ \ge\ \sqrt{\frac 2p}\ \|s(f)\|_p. \]
+The constant \(\sqrt{2/p}\) is best possible in all four inequalities, already for real-valued conditionally symmetric martingales. For \(p \ge 2\) it is best possible also with \(f^*\) in place of \(f\). For \(p \ne 2\), each inequality is strict unless both sides are 0 or both are \(\infty\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(0 &lt; p \le 2\), \(\|s(f)\|_p &lt; \infty\) and \(\delta &gt; 0\). Put \(f_0 = 0\), \(y_0 = \delta\) and \(y_n = \delta + s_n(f)^2\). Given the past, the main inequality with \(x = f_n\), \(y = y_n\) and \(d = d_{n+1}\) shows that \(B(f_n, y_n)\) is a supermartingale. By the obstacle condition and the values at the starting points,
+\[ E\Big[ |f_n|^p - \Big( \frac{2y_n}{p} \Big)^{p/2} \Big] \ \le\ E\,B(f_n, y_n) \ \le\ B(0, \delta) \ &lt;\ 0 \]
+for every \(n\), and \(\delta \to 0\) gives the first inequality (Wang, (12)). For \(p \ge 2\), the expectation on the left is at least \(B(0, \delta)\), which tends to 0. The proof for \(S(f)\) is the same, with \(S_n(f)^2\) in place of \(|f_n|^2\): given the past, the expected increase of both is \(E(|d_{n+1}|^2\,|\,\mathcal F_n)\).</p>
+<p class="zoo-note">According to Wang, Garsia proved these inequalities in 1973 for real-valued martingales, except the first one, where he had the constant \(4\sqrt{2/p}\). Wang removed the factor 4 and proved that \(\sqrt{2/p}\) is best possible.</p>
+<p class="zoo-note">The function \(B\) shows what an almost extremal martingale should do for \(p \ne 2\). The two sides of the main inequality are closest at \(x = 0\), and \(B\) is equal to the obstacle only on the parabola \(|x|^2 = 2y/p\). So the martingale should wait at 0 and then jump to this parabola. Wang’s example is of this kind. Let \(0 &lt; p &lt; 2\) and \(p/2 &lt; b^2 &lt; 1\). In step \(n\), if the martingale is still at 0, it jumps to \(\sqrt n\) or to \(-\sqrt n\), with probability \(b^2/(2n)\) each. After the jump it stops. If \(N\) is the step of the jump, then \(|f_N|^2 = S(f)^2 = N\) and \(s(f)^2 = b^2 N\). So \(\|f\|_p = \|S(f)\|_p = \|s(f)\|_p/b\). These norms are finite, and \(1/b\) can be as close to \(\sqrt{2/p}\) as we like. For \(p &gt; 2\), let \(b^2 &gt; p/2\) and let the jumps begin at a step \(n_0 &gt; b^2\). As \(b^2\) decreases to \(p/2\), the norms tend to infinity and the ratio of \(\|f\|_p\) to \(\|s(f)\|_p\) tends to \(\sqrt{2/p}\).</p>
+<p class="zoo-note">There are no reverse inequalities for \(p \ne 2\). If \(f_1 = \pm 1\) with probability \(\varepsilon/2\) each, \(f_1 = 0\) otherwise, and \(f_n = f_1\) for all \(n\), then \(\|f\|_p = \varepsilon^{1/p}\) and \(\|s(f)\|_p = \varepsilon^{1/2}\). For dyadic martingales, \(s(f) = S(f)\), because the past determines \(|d_{n+1}|\), and for \(p \ne 2\) the constant \(\sqrt{2/p}\) is not best possible. The best constant for \(\|f\|_p\) is then the smallest positive zero \(t\) of the confluent hypergeometric function \({}_1F_1(-\frac p2; \frac12; \frac{t^2}2)\). For \(p \ge 2\) this is the constant \(c_p\) in the entry on <a href="../square-function-lp/index.html">Davis’s bound</a>. For example, \(c_4 = 0.7419\ldots\), while \(\sqrt{2/4} = 0.7071\ldots\).</p>
+<p class="zoo-note">The same function, with a nonnegative number in place of \(|x|^2\), gives the best constant for sums of nonnegative random variables \(e_0, e_1, \dots\) (Wang, Theorem 2). For \(0 &lt; q \le 1\),
+\[ \Big\| \sum_{n \ge 0} e_n \Big\|_q \ \le\ \frac 1q\, \Big\| \sum_{n \ge 0} E(e_n \,|\, \mathcal F_n) \Big\|_q, \]
+and for \(q \ge 1\) the opposite inequality holds. The constant \(1/q\) is best possible. With \(q = p/2\) and \(e_n = |d_{n+1}|^2\), these are the inequalities for \(S(f)\).</p>
+<p class="zoo-note">The same constant appears in Lenglart’s domination inequality, which is often used for stochastic differential equations. Let \(X\) and \(G\) be nonnegative right-continuous adapted processes, with \(G\) nondecreasing and predictable, such that \(E(X_\tau \,|\, \mathcal F_0) \le E(G_\tau \,|\, \mathcal F_0)\) for every bounded stopping time \(\tau\). Geiss and Scheutzow proved that \(E\,X_\tau^q \le q^{-q}\,E\,G_\tau^q\) for \(0 &lt; q &lt; 1\) and every finite stopping time \(\tau\), and that \(q^{-q}\) is best possible. For the suprema of \(X_t\) and \(G_t\) over \(t\), in place of \(X_\tau\) and \(G_\tau\), the best constant is \(q^{-q}/(1 - q)\). Let \(M\) be a square-integrable martingale in continuous time with \(M_0 = 0\) and predictable quadratic variation \(\langle M \rangle\). With \(X = |M|^2\), \(G = \langle M \rangle\) and \(q = p/2\), this gives the first inequality of the theorem for \(M\) and \(0 &lt; p &lt; 2\), with \(\langle M \rangle\) in place of \(s(f)^2\).</p>
+<p class="zoo-note">Osękowski found other explicit functions of \(|f_n|^2\) and \(s_n(f)^2\), which give sharp bounds for probabilities. For \(0 &lt; p \le 2\), \(\lambda &gt; 0\) and every \(n\),
+\[ \lambda^p\, P(|f_n| \ge \lambda) \ \le\ \Gamma\Big( \frac p2 + 1 \Big)^{-1} \|s(f)\|_p^p, \]
+and for \(p \ge 2\),
+\[ \lambda^p\, P(s(f) \ge \lambda) \ \le\ \Big( \frac p2 \Big)^{p/2-1} \|f\|_p^p. \]
+If \(|f_n| \le 1\) for all \(n\), then \(P(s(f) \ge \lambda) \le e^{1-\lambda^2}\) for \(\lambda \ge 1\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>G. Wang, <a href="https://doi.org/10.1214/aop/1176990229">Sharp inequalities for the conditional square function of a martingale</a>, Ann. Probab. 19 (1991), no. 4, 1679–1688. <span class="zoo-what">Section 1: the results of Burkholder and Gundy and of Garsia; Theorem 1, (5)–(8) and (6′): the inequalities, the best constant, and when they are strict; the constant for dyadic martingales, called \(z_p\) there; the example which shows that there are no reverse inequalities; Theorem 2, (9) and (10): sums of nonnegative random variables. Section 2: the main inequality is the Lemma, with \(|x|^2\) and \(\sigma^2\) called \(x\) and \(d\); the function is called \(W(x, y)\); the obstacle condition is (11) for \(p \le 2\), and the first inequality after (12) for \(p \ge 2\); (12): the induction; (13)–(17): a proof without examples that \(\sqrt{2/p}\) is best possible; Remark 3: the extremal martingale for \(p &lt; 2\). The supremum in Section 1 above is \(U_1(0, y)\) in the paper, where its value is not computed.</span></li>
+<li>S. Geiss and M. Scheutzow, <a href="https://doi.org/10.1214/21-ECP413">Sharpness of Lenglart’s domination inequality and a sharp monotone version</a>, Electron. Commun. Probab. 26 (2021), paper no. 44, 8 pp.; <a href="https://arxiv.org/abs/2101.10884">arXiv:2101.10884</a>. <span class="zoo-what">Theorems 1.1 and 2.1: Lenglart’s inequality with the best constant; Theorem 2.2: the best constant for nondecreasing \(X\); Remark 2.3: its sharpness follows from Theorem 2 of Wang; Remark 2.4: any \(X\), at a stopping time.</span></li>
+<li>A. Osękowski, <a href="https://alea.impa.br/articles/v7/07-13.pdf">Sharp inequalities for sums of nonnegative random variables and for a martingale conditional square function</a>, ALEA Lat. Am. J. Probab. Math. Stat. 7 (2010), 243–256. <span class="zoo-what">(1.1) and (1.2): Wang’s inequalities; (1.6), (1.9) and (1.12): the weak-type inequalities and the tail bound; Theorem 2.2: the method, for functions of \(|f_n|^2\) and \(s_n(f)^2\); Section 3: the functions; Section 4: the sharpness.</span></li>
+<li>D. L. Burkholder and R. F. Gundy, <a href="https://doi.org/10.1007/BF02394573">Extrapolation and interpolation of quasi-linear operators on martingales</a>, Acta Math. 124 (1970), 249–304. <span class="zoo-what">According to Wang: the inequalities with constants that are not specified.</span></li>
+<li>A. M. Garsia, Martingale Inequalities: Seminar Notes on Recent Progress, Benjamin, 1973. <span class="zoo-what">According to Wang: the bounds for the best constants.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
