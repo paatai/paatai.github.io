@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>A prophet inequality for dependent random variables — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">A prophet inequality for dependent random variables</h1>
+<p class="zoo-tag">Entry 58</p>
+<p>A player sees random rewards \(X_1, X_2, \dots\) one after another. The player can stop at any time and then receives the last reward seen. A prophet knows all the rewards in advance and takes the largest one. A prophet inequality bounds the expected reward of the prophet in terms of \(V\), the best expected reward of the player. If the rewards are nonnegative and independent, the prophet can expect at most \(2V\). This was proved by Krengel, Sucheston and Garling in 1977. For dependent rewards there is no such constant: there are examples with \(n\) rewards in which the prophet can expect almost \(nV\). But if all rewards are between 0 and 1, the prophet can expect at most \(V - V \log V\). This bound was proved by Hill and Kertz in 1983, and it is sharp. Osękowski found the sharp bound for dependent rewards that are not bounded, but have bounded \(p\)-th moments at all stopping times. His proof uses an explicit function of three variables: the current value of a nonnegative supermartingale, its largest value so far, and a bound for its \(p\)-th moments at later stopping times. The formula contains a logarithm in one part of the domain and a power in the other part. Two related entries are the ones on <a href="../supermartingale-maximal/index.html">transforms of nonnegative supermartingales</a> and on <a href="../dubins-savage-inequality/index.html">the Dubins–Savage inequality</a>, which comes from the theory of gambling.</p>
+<p>Notation: \(p &gt; 1\) is a fixed number. The random variables \(X_1, X_2, \dots\) are nonnegative and may depend on each other in any way. A stopping time is a random time \(\tau\) with values in \(\{1, 2, \dots\}\) such that, for every \(n\), the values of \(X_1, \dots, X_n\) determine whether \(\tau = n\). The best expected reward of the player is
+\[ V = \sup_\tau E\,X_\tau, \]
+the supremum over all stopping times. The expected reward of the prophet is \(E \sup_n X_n\). The sequence is a supermartingale if, for every \(n\), the conditional expectation of \(X_{n+1}\) given \(X_1, \dots, X_n\) is at most \(X_n\). In this case \(V = E\,X_1\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is
+\[ B(x, y, t) = y + \frac{x}{p - 1}\, \log \frac{e\,t}{x\,y^{p-1}} \]
+where \(x\,y^{p-1} \le t\), and
+\[ B(x, y, t) = y + \frac{t}{(p - 1)\,y^{p-1}} \]
+where \(x\,y^{p-1} \ge t\). For \(x = 0\) the value is \(B(0, y, t) = y\), also when \(t = 0\). The variable \(x\) stands for the current value of a nonnegative supermartingale, \(y\) for its largest value so far, and \(t\) for a bound for its \(p\)-th moments at later stopping times. For \(p = 2\) the two formulas are \(y + x \log(e\,t/(xy))\) and \(y + t/y\). For \(x &gt; 0\) the function \(B\) is continuously differentiable. \(B\) is homogeneous: \(B(\lambda x, \lambda y, \lambda^p t) = \lambda\, B(x, y, t)\) for \(\lambda &gt; 0\).</p>
+<p>\(B\) is the exact value of an extremal problem:
+\[ B(x, y, t) = \sup\, E \max\{y, X_1, \dots, X_n\}, \]
+the supremum over all \(n\) and all nonnegative supermartingales \(X_1, \dots, X_n\) that take finitely many values, start at \(X_1 = x\), and satisfy \(E\,X_\tau^p \le t\) for every stopping time \(\tau\). The two formulas can be written as one:
+\[ B(x, y, t) = y + \int_y^\infty \min\Big\{ \frac x\lambda,\ \frac{t}{\lambda^p} \Big\}\, d\lambda. \]
+For \(\lambda \ge y\), the integrand is the largest probability with which one of these supermartingales can reach the level \(\lambda\). This probability is attained by a single jump, from \(x\) to \(\lambda\) or to 0.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((x, y, t)\) be a point of the domain, and let \((X', T')\) be a random point with \(X' \ge 0\), \((X')^p \le T'\), \(E\,X' \le x\) and \(E\,T' \le t\). Then
+\[ E\,B\big( X', \max\{X', y\}, T' \big) \ \le\ B(x, y, t). \]
+Here \(X'\) and \(T'\) are the next values of the first and the third variable, given the past. The next value of the second variable is \(\max\{X', y\}\). The main inequality holds because, for every \(y\), the function
+\[ (x, t) \mapsto B(x, \max\{x, y\}, t) \]
+is concave on the convex set of all \((x, t)\) with \(x \ge 0\) and \(t \ge x^p\), and it is nondecreasing in \(x\) and in \(t\).</p>
+<p>Where \(x &gt; 0\) and \(x\,y^{p-1} &lt; t\), the second derivatives are
+\[ B_{xx} = -\frac{1}{(p-1)\,x}, \quad B_{xt} = \frac{1}{(p-1)\,t}, \quad B_{tt} = -\frac{x}{(p-1)\,t^2}. \]
+Where \(x\,y^{p-1} &gt; t\), all three are 0. So, for every fixed \(y\), both formulas for \(B\) solve the Monge–Ampère equation
+\[ B_{xx}\, B_{tt} - B_{xt}^2 = 0. \]
+The derivative in \(y\) is
+\[ B_y = 1 - \min\Big\{ \frac xy,\ \frac{t}{y^p} \Big\}. \]
+This derivative is 0 on the diagonal \(x = y\), where a new maximum is reached.</p>
+<p>For fixed \(y\), \(B - y\) is linear along every ray from \((x, t) = (0, 0)\). So a jump to 0 costs nothing: the main inequality is an equality if \((X', T')\) is either \((0, 0)\) or a fixed point on the ray through \((x, t)\), with \(X' \le y\), \(E\,X' = x\) and \(E\,T' = t\). Where \(x\,y^{p-1} \ge t\), \(B\) does not depend on \(x\). So in this part of the domain even a decrease of the mean of the supermartingale costs nothing.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y, t) : 0 \le x \le y,\ x^p \le t\}. \]
+<p>For a nonnegative supermartingale \(X_1, X_2, \dots\), let \(Y_n = \max\{X_1, \dots, X_n\}\), and let \(T_n\) be the largest conditional expectation of \(X_\tau^p\), given \(X_1, \dots, X_n\), over all stopping times \(\tau \ge n\). The point \((X_n, Y_n, T_n)\) lies in \(\Omega\), because \(\tau = n\) is one of these stopping times. The sequence \(T_1, T_2, \dots\) is a supermartingale, too.</p>
+<p>For fixed \(y\), the domain consists of the points \((x, t)\) on or above the curve \(t = x^p\) with \(0 \le x \le y\). The chord \(t = x\,y^{p-1}\) joins \((0, 0)\) to the corner \((y, y^p)\). The first formula for \(B\) holds above the chord, and the second formula holds between the chord and the curve.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ B(x, y, t) \ \ge\ y, \]
+with equality exactly for \(x = 0\). A nonnegative supermartingale that reaches 0 stays at 0, so its maximum does not increase any more. On the curve \(t = x^p\),
+\[ B(x, y, x^p) = y + \frac{x^p}{(p-1)\,y^{p-1}}. \]
+At the starting points \(y = x\),
+\[ B(x, x, t) = x + \frac{x}{p - 1}\, \log \frac{e\,t}{x^p}. \]
+This is the right-hand side of the theorem with \(x = V\). For \(t = x^p\) its value is \(\frac{p}{p-1}\,x\). The number \(\frac{p}{p-1}\) is also the constant in Doob’s maximal inequality for the \(L^p\) norm.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(p &gt; 1\) and \(t &gt; 0\). Let \(X_1, X_2, \dots\) be nonnegative random variables, not necessarily independent, with \(E\,X_\tau^p \le t\) for every stopping time \(\tau\). If \(V = \sup_\tau E\,X_\tau\) is positive, then
+\[ E \sup_n X_n \ \le\ V + \frac{V}{p - 1}\, \log \frac{e\,t}{V^p}. \]
+The bound is sharp: for all \(V\) and \(t\) with \(0 &lt; V^p \le t\), the right-hand side cannot be replaced by a smaller number.</p>
+</div>
+<p>For nonnegative supermartingales, the inequality is equivalent to the existence of such a \(B\), that is, of a function on \(\Omega\) that satisfies the main inequality and the obstacle condition and is at most the right-hand side of the theorem at the points \((V, V, t)\). The function in Section 1 is the least function with the first two properties. More precisely, let \(X_1, \dots, X_n\) be a nonnegative supermartingale that takes finitely many values, with \(X_1 = V\). By the main inequality, \(B(X_k, Y_k, T_k)\) is a supermartingale, too. So, by the obstacle condition,
+\[ E\,Y_n \ \le\ E\,B(X_n, Y_n, T_n) \ \le\ B(V, V, t). \]</p>
+<p>Other sequences can be reduced to supermartingales. Let \(X_1, \dots, X_n\) be a finite sequence with \(X_1 = 0\). Replace \(X_k\) by the largest conditional expectation of \(X_\tau\), given \(X_1, \dots, X_k\), over all stopping times \(\tau \ge k\). The new sequence is a supermartingale that starts at \(V\). It is not smaller than the old sequence, and it satisfies the same bound for the \(p\)-th moments. The assumption \(X_1 = 0\) is no restriction, because a 0 in front of a sequence changes neither \(V\) nor the supremum. Infinite sequences are limits of finite ones.</p>
+<p class="zoo-note">Almost extremal sequences climb from level to level until they fall to 0. Let \(0 &lt; x^p \le t\), and let \(\xi\) be a random variable with
+\[ P(\xi \ge \lambda) = \min\Big\{ 1,\ \frac x\lambda,\ \frac{t}{\lambda^p} \Big\} \]
+for all \(\lambda &gt; 0\). Choose levels \(x = \lambda_1 &lt; \lambda_2 &lt; \cdots\) that tend to infinity. Let \(X_n = \lambda_n\) if \(\xi \ge \lambda_n\), and \(X_n = 0\) if \(\xi &lt; \lambda_n\). Let \(r = (t/x)^{1/(p-1)}\), which is the level with \(x/r = t/r^p\). If \(\lambda_n \le r\), then \(E\,X_n = x\). If \(\lambda_n \ge r\), then \(E\,X_n^p = t\). Before its fall the sequence is not random, so a stopping time is no better than a fixed time. This gives \(V = x\), and \(t\) is the largest value of \(E\,X_\tau^p\). Moreover,
+\[ E \sup_n X_n = x + \sum_{n \ge 2} (\lambda_n - \lambda_{n-1})\, P(\xi \ge \lambda_n). \]
+The sum is a lower Riemann sum for the integral in Section 1 with \(y = x\). If all the ratios \(\lambda_n/\lambda_{n-1}\) are close to 1, then \(E \sup_n X_n\) is close to \(B(x, x, t)\). Osękowski describes these sequences for levels in geometric progression.</p>
+<p class="zoo-note">There is also a direct proof of the upper bound. Let the player stop at the first \(n\) with \(X_n &gt; \lambda\). This shows that \(P(\sup_n X_n &gt; \lambda)\) is at most \(V/\lambda\) and at most \(t/\lambda^p\). The integral of \(\min\{1, V/\lambda, t/\lambda^p\}\) over all \(\lambda &gt; 0\) is the right-hand side of the theorem. For martingales with values in \([0, 1]\), Hill and Kertz give this argument in a remark.</p>
+<p class="zoo-note">The bound of Hill and Kertz is a limit case. For \(t = 1\) and \(p \to \infty\), the bound of the theorem tends to \(V - V \log V\). For \(0 \le x \le y \le 1\), \(B(x, y, 1)\) tends to
+\[ y - x \log y = y + \int_y^1 \frac x\lambda\, d\lambda. \]
+This is the exact value of the same extremal problem for supermartingales with values in \([0, 1]\). As \(p\) decreases to 1, the bound of the theorem tends to infinity.</p>
+<p class="zoo-note">The assumption of the theorem holds, for example, if all \(X_n\) are at most \(Z\), for some random variable \(Z\) with \(E\,Z^p \le t\). It is not enough to assume that \(E\,X_n^p \le t\) for every \(n\). Osękowski shows that, for every \(K\), there are nonnegative random variables with \(E\,X_n^p \le 1\) for every \(n\), with \(V = 1\), and with \(E \sup_n X_n \ge K\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1007/s11117-014-0295-3">A prophet inequality for L<sup>p</sup>-bounded dependent random variables</a>, Positivity 19 (2015), no. 2, 289–303, open access; <a href="https://www.mimuw.edu.pl/~ados/publications/papers/prophet_dependent.pdf">an earlier version</a>. <span class="zoo-what">Numbered as in the journal. Introduction: earlier results, the remark on the equivalence, and Theorem 1.1, which is the theorem above. Lemma 2.1: the reduction to supermartingales. Section 3: the domain, called \(D\), and the supremum, called \(\mathbb B\); the obstacle condition (3.1); the main inequality (3.2) for random points with two values, and after (3.3) for finitely many values; Theorem 3.1: \(\mathbb B\) is the least function with these two properties. Section 4: the formula; Section 4.1: the second derivatives and the concavity; (4.1): the homogeneity; Section 4.3: almost extremal sequences. Section 5: moments that are bounded only for every fixed \(n\). The integral form of \(B\), the direct proof and the function \(y - x \log y\) are not in the paper. They follow by short calculations. There are some misprints. In the introduction, the bound \(V - V^2\) for independent random variables with values in \([0, 1]\) should be \(2V - V^2\). In (3.3), \(B(X, y, T)\) should be \(B(X, \max\{X, y\}, T)\). At the end of Section 5, \(mL + 1\) should be \(mN + 1\), and the similar times should be changed in the same way, because the blocks have length \(N\).</span></li>
+<li>T. P. Hill and R. P. Kertz, <a href="https://doi.org/10.1090/S0002-9947-1983-0697070-7">Stop rule inequalities for uniformly bounded sequences of random variables</a>, Trans. Amer. Math. Soc. 278 (1983), no. 1, 197–207. <span class="zoo-what">Theorem 4.2: all possible pairs of \(V\) and \(E \sup_n X_n\) for random variables with values in \([0, 1]\), which gives the bound \(V - V \log V\) and its sharpness; Theorem 3.2: the same for finite sequences; (8): the factor \(n\) for \(n\) dependent rewards, stated there for \(n + 1\); the remark after Corollary 4.3: the direct proof; (1): the bound \(2V - V^2\) for independent random variables, due to Hill.</span></li>
+<li>U. Krengel and L. Sucheston, <a href="https://doi.org/10.1090/S0002-9904-1977-14378-4">Semiamarts and finite values</a>, Bull. Amer. Math. Soc. 83 (1977), no. 4, 745–747. <span class="zoo-what">Theorem 7: the bound \(2V\) for independent random variables. The authors had shown that the best constant is between 2 and 4. The proof that 2 is enough is due to Garling.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
