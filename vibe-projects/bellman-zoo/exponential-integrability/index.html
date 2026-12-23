@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Exponential integrability in Gauss space — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Exponential integrability in Gauss space</h1>
+<p class="zoo-tag">Entry 55</p>
+<p>Let \(\gamma_n\) be the standard Gaussian measure on \(\mathbb R^n\) and \(f\) a smooth function. If \(e^{\alpha|\nabla f|^2}\) is integrable for some \(\alpha &gt; \frac12\), then \(e^f\) is integrable too, with a bound due to Bobkov and Götze. For \(\alpha &lt; \frac12\) this fails, as \(f(x) = \frac12|x|^2\) shows. At the critical exponent \(\alpha = \frac12\) the bound of Bobkov and Götze breaks down, but \(e^f\) is still integrable, as Talagrand observed. Ivanisvili and Russell found a bound for this case. It is the same in every dimension, and it needs even less: it is enough that \(e^{|\nabla f|^2/2}/(1 + |\nabla f|)\) is integrable. Their proof uses an explicit Bellman function. As in the entries on <a href="../bobkov/index.html">Bobkov’s inequality</a>, <a href="../log-sobolev/index.html">Gross’s inequality</a> and <a href="../beckner/index.html">Beckner’s inequality</a>, it depends on the value of a function and the length of its gradient.</p>
+<p>Notation: \(d\gamma_n(x) = (2\pi)^{-n/2} e^{-|x|^2/2}\,dx\), and \(\log\) is the natural logarithm. For \(t \in \mathbb R\), let
+\[ k(t) = \log\int_{-\infty}^t e^{(t^2-s^2)/2}\,ds = \log\frac{\Phi(t)}{\Phi'(t)}, \]
+where \(\Phi(t) = \gamma_1((-\infty, t])\). The derivative \(k'(t) = t + e^{-k(t)}\) is positive, and it increases from 0 to \(\infty\) as \(t\) goes from \(-\infty\) to \(\infty\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, y) = \log x + F\Big(\frac yx\Big), \]
+<p>where the function \(F\) on \([0, \infty)\) is given by \(F(0) = 0\) and
+\[ F(k'(t)) = \int_{-\infty}^t k''(s)\,e^{k(s)}\,ds \]
+for \(t \in \mathbb R\). In other words, \(F'(k'(t)) = e^{k(t)}\). The variable \(x\) stands for the value of a positive function \(g\), and \(y\) for the length of its gradient \(|\nabla g|\). The inequality is applied to \(g = e^f\), and then \(y/x\) stands for \(|\nabla f|\).</p>
+<p>\(F\) is increasing and convex, with \(F'(0) = 0\) and \(F''(0) = 1\), and
+\[ F(z) \ \le\ 3\sqrt{2\pi}\;\frac{e^{z^2/2}}{1+z} \]
+for \(z \ge 0\).</p>
+<p>There is also a description of \(B\) without inverse functions. For \(p \in \mathbb R\) and \(t &gt; 0\), let
+\[ N(p, t) = \int_0^\infty \Big( e^{-u} - e^{-pu-tu^2/2} \Big)\,\frac{du}{u}. \]
+Every pair of numbers \(x, y &gt; 0\) can be written in exactly one way as
+\[ x = \int_0^\infty e^{-pu-tu^2/2}\,du, \quad y = \sqrt t\int_0^\infty u\,e^{-pu-tu^2/2}\,du, \]
+and then \(B(x, y) = -N(p, t)\), \(p = B_x(x, y)\) and \(\sqrt t = B_y(x, y)\). For \(x, y &gt; 0\), \(B\) also has the representation
+\[ B(x, y) + 1 \ =\ \sup_{t &gt; 0}\inf_{p \in \mathbb R}\big( px + \sqrt t\,y - N(p, t) \big), \]
+where the supremum and the infimum are attained at the same \(p\) and \(t\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(x &gt; 0\) and \(y &gt; 0\), the matrix
+\[ \begin{pmatrix} B_{xx} + \dfrac{B_y}{y} &amp; B_{xy} \\[6pt] B_{xy} &amp; B_{yy} \end{pmatrix} \]
+is positive semidefinite: with \(z = y/x\), its quadratic form at \((\xi, \eta)\) is
+\[ \frac{F''(z)}{x^2}\,\big( \eta - c(z)\,\xi \big)^2, \quad c(z) = z + \frac{F'(z)}{F''(z)}. \]
+Its determinant vanishes identically, so \(B\) solves the degenerate equation
+\[ B_{xx}B_{yy} - B_{xy}^2 + \frac{B_y\,B_{yy}}{y} = 0. \]
+For a function of the form \(\log x + F(y/x)\) this is the equation \(F''(z)\,\big( F'(z) - z \big) = z\,F'(z)^2\).</p>
+<p class="zoo-note">The Bellman functions in the entries on Bobkov’s and Gross’s inequalities solve the same degenerate equation. There the matrix is negative semidefinite, and the integral inequality goes in the opposite direction.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(x &gt; 0\), \(y \ge 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(x, 0) = \log x\) for \(x &gt; 0\): on the edge \(y = 0\), \(B\) is the concave function whose Jensen gap \(\log\int g\,d\gamma_n - \int \log g\,d\gamma_n\) is the left side of the inequality below when \(g = e^f\). Also \(B_y(x, 0) = 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Ivanisvili–Russell). For every \(n \ge 1\) and every smooth function \(f : \mathbb R^n \to \mathbb R\) with compact support,
+\[ \log\int_{\mathbb R^n} e^f\,d\gamma_n - \int_{\mathbb R^n} f\,d\gamma_n \ \le\ \int_{\mathbb R^n} F(|\nabla f|)\,d\gamma_n \ \le\ 10\int_{\mathbb R^n} \frac{e^{|\nabla f|^2/2}}{1 + |\nabla f|}\,d\gamma_n. \]
+In terms of \(g = e^f\), the first inequality says that \(B\big(\int g\,d\gamma_n,\, 0\big)\) is at most \(\int B(g, |\nabla g|)\,d\gamma_n\). In the last integral, \(1 + |\nabla f|\) cannot be replaced by \((1 + |\nabla f|)^c\) with \(c &gt; 1\), whatever the constant in front.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More generally, let \(M\) be a function of class \(C^2\) on \((0, \infty) \times [0, \infty)\) with \(M_y(x, 0) = 0\) for which the matrix in Section 2, with \(M\) in place of \(B\), is positive semidefinite. Let \(g : \mathbb R^n \to (0, \infty)\) be a smooth function, bounded and bounded away from 0, with bounded first and second derivatives, and let \(U_s g(x) = \int g(x + \sqrt s\,v)\,d\gamma_n(v)\). For \(0 \le s \le 1\), let \(A(s)\) be the value at the origin of the function
+\[ U_s\,M\big( U_{1-s}\,g,\ \sqrt s\,|\nabla U_{1-s}\,g| \big). \]
+Then \(A\) is nondecreasing (Ivanisvili–Russell, Theorem 2.4). Since \(A(0) = M\big(\int g\,d\gamma_n,\, 0\big)\) and \(A(1) = \int M(g, |\nabla g|)\,d\gamma_n\), the first of these numbers is at most the second.</p>
+<p>Let \(d\mu = e^{-V}dx\) be a probability measure on \(\mathbb R^n\) with \(\operatorname{Hess} V \ge R\cdot\mathrm{Id}\) for some \(R &gt; 0\). Then both inequalities hold with \(\mu\) in place of \(\gamma_n\) and \(|\nabla f|/\sqrt R\) in place of \(|\nabla f|\) (Corollary 1.2 and its proof).</p>
+<p>The first inequality is sharp. For every \(m &gt; 0\) it is an equality for \(f(x) = k(x_1 - m)\), where \(x_1\) is the first coordinate of \(x\), and then \(\int e^f\,d\gamma_n = 1/m\). Since \(|\nabla f|\) takes every positive value here, and \(f\) can be approximated, up to additive constants, by smooth functions with compact support, \(F\) cannot be replaced by a smaller continuous function. Applied to \(\varepsilon f\) with \(\varepsilon \to 0\), the first inequality gives the Gaussian Poincaré inequality, because \(F''(0) = 1\): the variance of \(f\) with respect to \(\gamma_n\) is at most \(\int |\nabla f|^2\,d\gamma_n\).</p>
+<p class="zoo-note">For \(M = B\) and \(g(x) = e^{k(x_1 - m)}\), \(A(s)\) does not depend on \(s\). The reason is that \(B\big( U_{1-s}\,g,\ \sqrt s\,|\nabla U_{1-s}\,g| \big)\) is the function \(-N(m - x_1, s)\) for \(0 &lt; s \le 1\), and \(N\) solves the backward heat equation \(N_t + \frac12 N_{pp} = 0\).</p>
+<p class="zoo-note">The constant 10 is not sharp. By the first inequality it can be replaced by the maximum of \(F(z)(1 + z)e^{-z^2/2}\), which is \(3.607\ldots\), but not by a number less than \(\sqrt{2\pi} = 2.506\ldots\), as the functions \(f(x) = k(x_1 - m)\) with \(m \to 0\) show. The denominator \(1 + |\nabla f|\) is close to the best possible one: Barki, Bobkov, Bou Dagher and Roberto show that it cannot be replaced by \(H(|\nabla f|)\) if \(H \ge 1\) is a nondecreasing function and \(1/H\) is integrable at infinity.</p>
+<p>Ivanisvili and Russell also prove a dual inequality, for martingales, with the function \(N\) of Section 1. For \(p &gt; 0\),
+\[ N(p, t) = \log p + G\Big(\frac{p}{\sqrt t}\Big), \quad G(s) = \int_s^\infty\!\int_r^\infty e^{(r^2-v^2)/2}\,\frac{dv}{v^2}\,dr, \]
+and \(N(p, 0) = \log p\). If \(t \ge 0\) and \(p \pm a &gt; 0\), then
+\[ 2N(p, t) \ \le\ N(p - a, t + a^2) + N(p + a, t + a^2) \]
+(Lemma 3.1). Let \(\xi_0, \xi_1, \dots, \xi_m\) be a positive dyadic martingale on \([0, 1)\), and let \([\xi]\) be the sum of the squares of its differences \(\xi_{j+1} - \xi_j\). Then
+\[ \log E\,\xi_m - E\log \xi_m \ \le\ E\,G\Big( \frac{\xi_m}{[\xi]^{1/2}} \Big), \]
+with \(G(\infty) = 0\) (Theorem 1.3). With \(\frac12\log(p^2 + t)\) in place of \(N\), the same argument gives the explicit bound \(\frac12\,E\log\big( 1 + [\xi]/\xi_m^2 \big)\) for the left side (Section 4).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili and R. Russell, <a href="https://doi.org/10.2140/apde.2023.16.1271">Exponential integrability in Gauss space</a>, Anal. PDE 16 (2023), no. 5, 1271–1288; <a href="https://arxiv.org/abs/2004.09704">arXiv:2004.09704</a>, with the title “Exponential integrability for log-concave measures”. <span class="zoo-what">Numbered as in the journal. Theorem 1.1: the bound with the constant 10, followed by the sharpness of the factor; (1-10): the first inequality of the theorem; Corollary 1.2: the measures \(\mu\). Section 2A: \(k\) and \(F\), with their properties (Lemma 2.1) and the bound for \(F\) (Lemma 2.2). Section 2B: \(B\), called \(M\) there, and its matrix (Lemma 2.3). Section 2C: Theorem 2.4. Section 3: the function \(N\) for \(p &gt; 0\) and dyadic martingales. Section 4: the duality between such functions \(M\) and solutions \(u(p, t)\) of the backward heat equation, with \(p &lt; 0\) and \(u(p, t) = 1 + N(-p, t)\). In the two formulas for \(M\) printed there, \(u(p, t)\) must have a minus sign. The representation as a supremum of infima is only expected there; for \(B\) it follows from the formulas of Section 1 above, because the expression in brackets is convex in \(p\) and its infimum over \(p\) is concave in \(\sqrt t\). The integrals for \(N\), \(x\) and \(y\), the cases of equality and the remarks about the constant 10 are not in the paper.</span></li>
+<li>S. G. Bobkov and F. Götze, <a href="https://doi.org/10.1006/jfan.1998.3326">Exponential integrability and transportation cost related to logarithmic Sobolev inequalities</a>, J. Funct. Anal. 163 (1999), no. 1, 1–28. <span class="zoo-what">Theorem 2.1: the bound for \(\alpha &gt; \frac12\), from the logarithmic Sobolev inequality. After Corollary 2.2: the exponent \(\frac12\) as a necessary condition, the question about \(\alpha = \frac12\), and Talagrand’s answer.</span></li>
+<li>A. Barki, S. Bobkov, E. Bou Dagher and C. Roberto, <a href="https://arxiv.org/abs/2306.00209">Exponential inequalities in probability spaces revisited</a>, <a href="https://doi.org/10.4171/RMI/1635">Rev. Mat. Iberoam. 42 (2026), no. 6, 2289–2330</a>. <span class="zoo-what">Corollary 4.2: a different proof of the bound of Ivanisvili and Russell, by convex duality, with \((1 + |\nabla f|^2/2)^{1/2}\) in place of \(1 + |\nabla f|\) and 8 in place of 10. Section 2.4: the condition on \(H\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
