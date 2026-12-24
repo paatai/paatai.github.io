@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Biconcave functions, UMD spaces and Hilbert spaces — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Biconcave functions, UMD spaces and Hilbert spaces</h1>
+<p class="zoo-tag">Entry 59</p>
+<p>A martingale transform changes the signs of some of the differences of a martingale. If the values of the martingale lie in a Banach space, this can change its size a lot. Suppose that a martingale starts at 0 and that one of its transforms stays in the unit ball. How large can the \(L^1\) norm of the martingale be? In a Hilbert space the answer is 1. In every other Banach space it is larger than 1. It is finite if and only if the space is a UMD space, that is, a space in which martingale transforms are bounded on \(L^p\) for \(1 &lt; p &lt; \infty\). The letters stand for “unconditional martingale differences”. By theorems of Burkholder and Bourgain, the UMD spaces are also the spaces \(\mathbb X\) for which the Hilbert transform on the circle is bounded, for the same \(p\), on \(L^p\) functions with values in \(\mathbb X\). Lee showed in 1993 that one Bellman function of two vectors recognizes both classes of spaces. It is biconcave, that is, concave in each of its two variables. The space is UMD if and only if this function is finite, and it is a Hilbert space if and only if the value of the function at the origin is as small as possible. This is a dual form of an earlier criterion of Burkholder with biconvex functions. In a Hilbert space of real dimension at least 2, the Bellman function is a square root, found by Lee. On the real line it is a different function, found by Burkholder. Three related entries are the ones on <a href="../burkholder/index.html">Burkholder’s inequality for martingale transforms</a>, on <a href="../martingale-weak-type/index.html">the weak-type inequality for martingale transforms</a> and on <a href="../bounded-martingales/index.html">transforms of bounded martingales</a>.</p>
+<p>Notation: \(\mathbb X\) is a real or complex Banach space with norm \(|\cdot|\), other than \(\{0\}\). For a martingale \(f = (f_n)_{n \ge 0}\) with values in \(\mathbb X\), let \(d_0 = f_0\) and \(d_k = f_k - f_{k-1}\) for \(k \ge 1\). Let \(\varepsilon_0, \varepsilon_1, \dots\) be signs, that is, fixed numbers equal to 1 or \(-1\). The transform of \(f\) by these signs is the martingale \(g\) with
+\[ g_n = \sum_{k=0}^n \varepsilon_k d_k. \]
+Then \(f\) is the transform of \(g\) by the same signs. Let \(\|f\|_p = \sup_n \|f_n\|_p\) for \(1 \le p \le \infty\). The space \(\mathbb X\) is a UMD space if, for every \(p\) with \(1 &lt; p &lt; \infty\), there is a finite constant \(\beta\) such that \(\|g\|_p \le \beta\,\|f\|_p\) for all martingales \(f\) with values in \(\mathbb X\) and all their transforms \(g\) by signs. It is enough to know this for one \(p\). A martingale is simple if every \(f_n\) takes only finitely many values and \(f_n\) does not depend on \(n\) for large \(n\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(\mathbb X\) be a Hilbert space whose dimension over the real numbers is at least 2. Lee’s function is
+\[ B(x, y) = 2\sqrt{1 + x \cdot y}, \]
+where \(x \cdot y\) is the real part of the inner product of \(x\) and \(y\). On the real line there is a smaller function, found by Burkholder. It is
+\[ B(x, y) = x + y + (y - x + 2)\,e^{-y} \]
+where \(0 \le y \le x \le y + 2\), and
+\[ B(x, y) = 2(1 + y) - (y - x + 2)\,\log(1 + y) \]
+where \(-1 &lt; y \le 0\) and \(-y \le x \le y + 2\). The symmetries \(B(x, y) = B(y, x) = B(-x, -y)\) give the other values, and \(B(1, -1) = B(-1, 1) = 0\).</p>
+<p>In both cases \(B\) is the exact value of an extremal problem:
+\[ B(x, y) = \sup\, E\,|x_n + y_n|. \]
+The supremum is over all \(n\) and all simple zigzag martingales with \((x_0, y_0) = (x, y)\) and \(|x_k - y_k| \le 2\) for all \(k\). A zigzag martingale is a martingale of pairs \((x_k, y_k)\) of vectors in \(\mathbb X\) in which only one of the two vectors moves at each step: for every \(k \ge 1\), \(x_k = x_{k-1}\) everywhere or \(y_k = y_{k-1}\) everywhere. The problem makes sense in every Banach space, but the supremum can be infinite.</p>
+<p>Zigzag martingales are martingale transforms in other coordinates. Let \(f\) and \(g\) be simple martingales with \(g_k - g_{k-1} = \varepsilon_k (f_k - f_{k-1})\) for \(k \ge 1\), where the \(\varepsilon_k\) are signs. Let \(x_k = f_k + g_k\) and \(y_k = f_k - g_k\). If \(\varepsilon_k = 1\), then only \(x\) moves at step \(k\). If \(\varepsilon_k = -1\), then only \(y\) moves. Moreover, \(|x_k + y_k| = 2|f_k|\) and \(|x_k - y_k| = 2|g_k|\). So \(\frac12 B(x, y)\) is the supremum of \(E\,|f_n|\) over all \(n\) and all such pairs that start at \(f_0 = \frac12(x + y)\) and \(g_0 = \frac12(x - y)\) and satisfy \(|g_k| \le 1\) for all \(k\). For Lee’s function,
+\[ \tfrac12 B(x, y) = \sqrt{1 + |f_0|^2 - |g_0|^2}. \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(B\) is biconcave. This means that \(B(x, y)\) is concave in \(x\) on the ball \(|x - y| \le 2\) for every fixed \(y\), and concave in \(y\) on the ball \(|x - y| \le 2\) for every fixed \(x\). So
+\[ E\,B(x', y) \ \le\ B(x, y) \]
+for every random vector \(x'\) with finitely many values, \(E\,x' = x\) and \(|x' - y| \le 2\), and
+\[ E\,B(x, y') \ \le\ B(x, y) \]
+for every random vector \(y'\) with finitely many values, \(E\,y' = y\) and \(|x - y'| \le 2\). Here \(x'\) and \(y'\) stand for the next value of the variable that moves.</p>
+<p>Lee’s function is biconcave because \(1 + x \cdot y\) is affine in \(x\) and affine in \(y\), and the square root is concave. If \(z\) is orthogonal to \(x\), then \(B(x, y + sz)\) does not depend on the number \(s\). So \(y\) can jump along the line \(y + sz\), at no cost, to one of the two points of this line at distance 2 from \(x\). One such jump is already extremal.</p>
+<p>On the real line there is no orthogonal direction. Burkholder’s function is affine in the variable with the larger absolute value and concave in the other variable. Its second derivative in \(y\) is \(-(x - y)\,e^{-y}\) in the first region of Section 1 and \(-(x + y)/(1 + y)^2\) in the second region. On the diagonals \(y = x\) and \(y = -x\), almost extremal martingales go towards \((0, 0)\) in small steps, and the two variables move in turn. At each step the variable that moves comes a little closer to 0 or, with a small probability, jumps away from 0 to the boundary \(|x - y| = 2\). At \((0, 0)\), one variable jumps to 2 or to \(-2\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ T = \{(x, y) \in \mathbb X \times \mathbb X : |x - y| \le 2\}. \]
+<p>The condition \(|x - y| \le 2\) is the bound \(|g_k| \le 1\) for the transform. In a Hilbert space, \(1 + x \cdot y \ge (|x| - 1)^2\) on \(T\), so the square root in Lee’s function makes sense. For the real line, \(T\) is a strip in the plane.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(T\),
+\[ B(x, y) \ \ge\ |x + y|. \]
+For both functions of Section 1, equality holds exactly on the boundary \(|x - y| = 2\). Lee’s function satisfies the identity
+\[ B(x, y)^2 - |x + y|^2 = 4 - |x - y|^2. \]
+For Burkholder’s function, \(B(x, y) - |x + y|\) is the product of \(2 - |x - y|\) and \(e^{-y}\) in the first region of Section 1, and the product of \(2 - |x - y|\) and \(1 - \log(1 + y)\) in the second region.</p>
+<p>The martingales in the theorem start at \((0, 0)\). There, both functions have the value
+\[ B(0, 0) = 2. \]
+This is the smallest possible value: in every Banach space, a biconcave function on \(T\) with \(B(x, y) \ge |x + y|\) has \(B(0, 0) \ge 2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Lee). Let \(C\) be the best constant, possibly infinite, in the inequality
+\[ \|f\|_1 \ \le\ C\,\|g\|_\infty \]
+for all simple martingales \(f\) with values in \(\mathbb X\) and \(f_0 = 0\), and all their transforms \(g\) by signs. Then \(C\) is finite if and only if \(\mathbb X\) is a UMD space, and \(C = 1\) if and only if \(\mathbb X\) is a Hilbert space. Moreover, \(\mathbb X\) is a Hilbert space if and only if
+\[ E\,|x + Y| \ \le\ 2 \]
+for all \(x \in \mathbb X\) and all integrable random vectors \(Y\) with values in \(\mathbb X\) such that \(E\,Y = 0\) and \(|x - Y| \le 2\) almost surely.</p>
+</div>
+<p>For every number \(c\), the first inequality with \(c\) in place of \(C\) is equivalent to the existence of such a \(B\), that is, of a biconcave function on \(T\) with \(B(x, y) \ge |x + y|\) and \(B(0, 0) \le 2c\). More precisely, let \((x_k, y_k)\) be a simple zigzag martingale that starts at \((0, 0)\) and stays in \(T\). By the obstacle condition and the main inequality,
+\[ E\,|x_n + y_n| \ \le\ E\,B(x_n, y_n) \ \le\ B(0, 0). \]
+With \(x_n = f_n + g_n\) and \(y_n = f_n - g_n\), this says that \(E\,|f_n| \le \frac12 B(0, 0)\) if \(\|g\|_\infty \le 1\). Conversely, if \(C\) is finite, then the supremum in Section 1 is finite on \(T\). By a theorem of Burkholder, this supremum is then the least biconcave function on \(T\) with \(B(x, y) \ge |x + y|\), and \(C = \frac12 B(0, 0)\) for this function. Lee states the theorem in these terms: \(\mathbb X\) is a UMD space if and only if there is a biconcave function on \(T\) with \(B(x, y) \ge |x + y|\), and \(\mathbb X\) is a Hilbert space if and only if there is such a function with \(B(0, 0) = 2\).</p>
+<p>The second inequality of the theorem is about zigzag martingales with only two steps. They move from \((0, 0)\) to \((x, 0)\) or \((-x, 0)\), with equal probabilities, and then to \((x, Y)\) or \((-x, -Y)\). So two steps are enough to recognize a Hilbert space.</p>
+<p class="zoo-note">In a Hilbert space there is also a direct proof of the upper bound. If \(g_k - g_{k-1} = \pm(f_k - f_{k-1})\) for every \(k \ge 1\), then
+\[ E\,|f_n|^2 - |f_0|^2 = E\,|g_n|^2 - |g_0|^2, \]
+because the differences of a martingale are orthogonal. If \(|g_n| \le 1\), it follows that \(E\,|f_n| \le \sqrt{1 + |f_0|^2 - |g_0|^2}\). This bound is sharp in real dimension at least 2, but not on the real line. For \(f_0 = a &gt; 0\) and \(g_0 = 0\) the bound is \(\sqrt{1 + a^2}\), while the supremum on the real line is \(a + e^{-a}\). These numbers are 1.414… and 1.367… for \(a = 1\).</p>
+<p class="zoo-note">In every Banach space that is not a Hilbert space, Lee finds \(x\) and \(Y\) such that \(E\,Y = 0\) and \(|x - Y| = 2\), but \(E\,|x + Y| &gt; 2\). Here is an example in the plane with the norm \(|(s, t)| = |s| + |t|\). Let \(x = (\frac12, \frac12)\). Let \(Y\) be \((-\frac32, \frac12)\) or \((\frac12, -\frac32)\), with probability \(\frac38\) each, or \((\frac32, \frac32)\), with probability \(\frac14\). Then \(E\,|x + Y| = \frac52\). So \(C \ge \frac54\) for this space.</p>
+<p class="zoo-note">All finite-dimensional spaces and the spaces \(L^q(0, 1)\) with \(1 &lt; q &lt; \infty\) are UMD spaces. The spaces \(L^1(0, 1)\) and \(C([0, 1])\) are not, so they have no function \(B\) as above. For \(L^1(0, 1)\) there is a short example. Let \(r_1, r_2, \dots\) be independent random signs, and let \(h_1, h_2, \dots\) be the Rademacher functions on \((0, 1)\). The products
+\[ g_n = \prod_{k=1}^n (1 + r_k h_k), \]
+with \(g_0 = 1\), form a martingale with values in \(L^1(0, 1)\), and \(|g_n| = 1\) for all \(n\). Its transform \(f\) by the signs \(\varepsilon_k = (-1)^k\) satisfies \(|f_n| \ge \frac23 n\) for all \(n\). Here \(f_0\) is not 0, but this makes no difference: one can multiply \(f\) and \(g\) by another independent random sign and put a 0 in front of both.</p>
+<p class="zoo-note">Burkholder’s criterion uses biconvex functions. A Banach space \(\mathbb X\) is a UMD space if and only if there is a real function \(\zeta\) on \(\mathbb X \times \mathbb X\) that is convex in each of its two variables, with \(\zeta(0, 0) &gt; 0\), and with \(\zeta(x, y) \le |x + y|\) whenever \(|x| = |y| = 1\). It is a Hilbert space if and only if there is such a function with \(\zeta(0, 0) = 1\). In a Hilbert space one can take \(\zeta(x, y) = 1 + x \cdot y\), and then Lee’s function is \(2\sqrt\zeta\).</p>
+<p class="zoo-note">There are also Bellman functions for the \(L^p\) bounds in the definition of UMD spaces. By another theorem of Burkholder, \(\mathbb X\) is a UMD space if and only if, for every \(p\) with \(1 &lt; p &lt; \infty\), there are a constant \(\beta\) and a real function \(U\) on \(\mathbb X \times \mathbb X\) with
+\[ U(f, g) \ \ge\ |g|^p - \beta^p |f|^p \]
+such that \(U(f, g)\) is convex in \(g\), and \(U(f + z, g + \varepsilon z)\) is concave in \(z\) for all \(f\), \(g\) and all \(\varepsilon \in [-1, 1]\). The smallest such \(\beta\) is the best constant in \(\|g\|_p \le \beta\,\|f\|_p\). For Hilbert spaces it is \(p^* - 1\), where \(p^*\) is the larger of \(p\) and \(p/(p - 1)\); see the entry on <a href="../burkholder/index.html">Burkholder’s inequality</a>.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>J. M. Lee, <a href="https://doi.org/10.1017/S0004972700012533">Biconcave-function characterisations of UMD and Hilbert spaces</a>, Bull. Austral. Math. Soc. 47 (1993), no. 2, 297–306. <span class="zoo-what">Lee writes \(\eta\) for \(B\), \(T_{\mathbf X}\) for \(T\) and \((x, y)\) for \(x \cdot y\). (1.1): Burkholder’s criterion with biconvex functions. (1.2): the obstacle condition. (2.1): the lower bound for \(B(0, 0)\). (2.2): Burkholder’s function for the real line. Theorem 1: the function for Hilbert spaces; its proof contains the biconcavity, the bound \((|x| - 1)^2\), the boundary condition and the jump along \(y + sz\). Lemma 1 and Theorem 2: the inequality \(E\,|x + Y| \le 2\). Theorem 3: Hilbert spaces and \(B(0, 0) = 2\). Section 3: UMD spaces, zigzag martingales and the supremum, called \(U\). Theorem 4: UMD spaces and the existence of \(B\). Lemma 4: the supremum is the least such function. Lemma 5: it is finite on \(T\) if it is finite at \((0, 0)\). (3.1): \(U(0, 0) = 2C\), with \(C\) written as the supremum of \(\|f\|_1\) for \(\|g\|_\infty \le 1\). Up to signs, the example in the plane is the limit case \(t = -s\) of the construction in the proof of Theorem 2. The formula with \(f_0\) and \(g_0\), the almost extremal martingales on the real line, the direct proof for Hilbert spaces and the example in \(L^1(0, 1)\) are not in the paper. They follow by short calculations. There are three misprints: at the end of the proof of Theorem 1, \(T_{\mathbf X}\) should be \(T_{\mathbf H}\); at the end of the proof of Theorem 2, \((0, 2]\) should be \((0, s]\); at the end of the proof of Theorem 4, “Theorem 1” should be “Theorem 4”.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176993220">Boundary value problems and sharp inequalities for martingale transforms</a>, Ann. Probab. 12 (1984), no. 3, 647–702. <span class="zoo-what">According to Lee: the function for the real line, on page 683.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1007/BFb0076300">Martingales and Fourier analysis in Banach spaces</a>, in Probability and Analysis (Varenna, 1985), Lecture Notes in Math. 1206, Springer, Berlin, 1986, 61–108. <span class="zoo-what">According to Lee: the proof that the supremum over zigzag martingales is the least biconcave function, in a more general setting; the criterion with biconvex functions.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aop/1176994270">A geometrical characterization of Banach spaces in which martingale difference sequences are unconditional</a>, Ann. Probab. 9 (1981), no. 6, 997–1011; <a href="https://doi.org/10.1007/BFb0090607">Martingale transforms and the geometry of Banach spaces</a>, in Probability in Banach Spaces III, Lecture Notes in Math. 860, Springer, Berlin, 1981, 35–50. <span class="zoo-what">According to Lee: the criterion with biconvex functions for UMD spaces and for Hilbert spaces.</span></li>
+<li>A. Osękowski and I. Yaroslavtsev, <a href="https://arxiv.org/abs/1805.03948">The Hilbert transform and orthogonal martingales in Banach spaces</a>, <a href="https://doi.org/10.1093/imrn/rnz187">Int. Math. Res. Not. IMRN 2021, no. 15, 11670–11730</a>. <span class="zoo-what">Numbered as in the arXiv version. Section 2.2: UMD spaces, for one or for all \(p\), and examples. Remark 2.1: the bounds between the best constant \(\beta\) and the norm of the Hilbert transform on the circle, from papers of Burkholder and Bourgain. Theorem 4.29: Burkholder’s criterion with the function \(U\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
