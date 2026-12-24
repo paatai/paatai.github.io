@@ -4,9 +4,15 @@
   "date": "2026-12-20",
   "title": "Low-temperature stability of a three-dimensional passive quantum memory in a shared bath",
   "status": "raw output",
+  "lean": true,
   "line": "A twenty-page note curated by Paata Ivanisvili.",
   "pdf": "low-temperature-stability-passive-quantum-memory/low-temperature-stability-passive-quantum-memory.pdf",
-  "files": []
+  "files": [
+   [
+    "Lean formalization",
+    "https://github.com/paatai/PassiveQuantumMemoryLean"
+   ]
+  ]
  },
  {
   "n": 39,
