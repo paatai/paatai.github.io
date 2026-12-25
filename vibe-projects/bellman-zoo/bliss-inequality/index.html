@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Bliss’s inequality and the Sobolev inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Bliss’s inequality and the Sobolev inequality</h1>
+<p class="zoo-tag">Entry 60</p>
+<p>Take a nonnegative function \(f\) on the half-line \((0, \infty)\), and replace its value at each point \(t\) by its average over \((0, t)\). Hardy’s inequality says that this increases the \(L^p\) norm at most by the factor \(p/(p - 1)\), for every \(p &gt; 1\). The factor is the best possible, but no function attains it, except 0. Hardy and Littlewood extended the inequality to two exponents: \(p\) for \(f\), and a larger exponent \(q\) for the averages, with a power of \(t\) as a weight. Here extremal functions exist. Hardy and Littlewood found the right candidates, and Bliss proved in 1930 that they are extremal. The Sobolev inequality bounds the \(L^q\) norm of a function on \(\mathbb R^n\) by the \(L^p\) norm of its gradient, for \(q = np/(n - p)\). For decreasing radial functions, it is Bliss’s inequality in other coordinates. Aubin and Talenti found the best constant in the Sobolev inequality in 1976, and both proofs go through this radial case. In 2015 Osękowski gave a new proof of Bliss’s inequality, with a Bellman function of three variables: the average of \(f\) over \((0, t)\), the average of \(f^p\) over \((0, t)\), and \(t\) itself. Its main inequality is a differential inequality of first order, and it reduces to Bernoulli’s inequality. For two pairs of exponents, the function has a short closed form. A related entry is the one on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>.</p>
+<p>Notation: \(1 &lt; p &lt; q\) and \(\alpha = q/p - 1\). The functions \(f\) are nonnegative and measurable on \((0, \infty)\), and \(f^p\) is integrable on \((0, t)\) for every \(t &gt; 0\). Let
+\[ X_t = \frac1t \int_0^t f(s)\,ds, \qquad Y_t = \frac1t \int_0^t f(s)^p\,ds. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(p = 3/2\) and \(q = 3\), the Bellman function is
+\[ B(x, y, t) = \frac{t^2}{2} \Big( y + \sqrt{y^2 - x^3}\, \Big)^2. \]
+For \(p = 2\) and \(q = 4\), it is
+\[ B(x, y, t) = \frac{t^2}{4} \Big( 3y^2 - x^4 + \frac{1}{\sqrt 3}\, \sqrt{y - x^2}\; (3y + x^2)^{3/2} \Big). \]
+For all exponents \(1 &lt; p &lt; q\) and for \(x &gt; 0\), Osękowski’s formula is
+\[ B(x, y, t) = t^{q/p}\, x^q\, \varphi\Big( \frac{y}{x^p} \Big). \]
+Here \(\varphi(1) = p/q\), and
+\[ \varphi(r) = \frac{p\,(r - u^{p-1})}{q\,(p - 1)\,(1 - u)\,u^{p-1}} \]
+for \(r &gt; 1\), where \(u = u(r)\) is the only solution in \((0, 1)\) of the equation
+\[ \frac{(1 + \alpha)(p - 1)}{\alpha} \int_u^1 (1 - w)^{1/\alpha}\, w^{(p-1)/\alpha + p - 2}\,dw = (r - u^{p-1})\,(1 - u)^{1/\alpha}\, u^{(p-1)/\alpha}. \]
+The values at \(x = 0\) are limits; see Section 4. If \(q = 2p\), then \(\alpha = 1\), and the equation for \(u\) simplifies to
+\[ r = \frac{1 - u^{2p-1}}{(2p - 1)\,(1 - u)\,u^{p-1}}. \]
+For \(p = 3/2\) this is a quadratic equation for \(\sqrt u\), and for \(p = 2\) it is a quadratic equation for \(u\). This gives the two closed forms.</p>
+<p>\(B\) is the exact value of an extremal problem. For \(x &gt; 0\),
+\[ B(x, y, t) = \sup \int_0^t s^\alpha X_s^q\,ds, \]
+where the supremum is over all \(f\) with \(X_t = x\) and \(Y_t = y\). It is attained. If \(y &gt; x^p\), an extremal function on \((0, t)\) is
+\[ f(s) = c\,(1 + b s^\alpha)^{-(1+\alpha)/\alpha}, \]
+where \(b\) and \(c\) are given by \(1 + b t^\alpha = 1/u\) and \(c = x\,u^{-1/\alpha}\), with \(u = u(y/x^p)\). Its averages are \(X_s = c\,(1 + b s^\alpha)^{-1/\alpha}\). So \(u\) is the quotient \(f(t)/X_t\), that is, the last value of \(f\) divided by the average of \(f\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(v \ge 0\), \(x &gt; 0\), \(y &gt; x^p\) and \(t &gt; 0\),
+\[ \frac{v - x}{t}\,B_x + \frac{v^p - y}{t}\,B_y + B_t \ \ge\ t^\alpha x^q, \]
+where \(B_x\), \(B_y\) and \(B_t\) are the partial derivatives of \(B\) at \((x, y, t)\). Here \(v\) stands for the value \(f(t)\), because
+\[ \frac{d}{dt}\,X_t = \frac{f(t) - X_t}{t}, \qquad \frac{d}{dt}\,Y_t = \frac{f(t)^p - Y_t}{t}. \]
+So the main inequality says that, for every \(f\), the function
+\[ B(X_t, Y_t, t) - \int_0^t s^\alpha X_s^q\,ds \]
+does not decrease in \(t\).</p>
+<p>This is a form of Bernoulli’s inequality. Let \(u = u(y/x^p)\) and \(\eta = v/(ux)\). The left side of the main inequality minus the right side is equal to
+\[ \frac{u\,t^\alpha x^q}{(p - 1)(1 - u)}\, \big( \eta^p - 1 - p\,(\eta - 1) \big). \]
+It is 0 only for \(\eta = 1\), that is, for \(v = ux\). So the minimum of the left side over \(v\) is equal to the right side, and \(B\) solves a partial differential equation of first order. For \(p = 2\) this equation is
+\[ B_t - \frac{x B_x + y B_y}{t} - \frac{B_x^2}{4t B_y} = t^\alpha x^q. \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{(x, y, t) : x \ge 0,\ \ y \ge x^p,\ \ t &gt; 0\}. \]
+<p>The condition \(y \ge x^p\) is Jensen’s inequality \(X_t^p \le Y_t\). \(B\) is continuous on the domain, and its partial derivatives are continuous where \(x &gt; 0\) and \(y &gt; x^p\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>If \(y = x^p\), then \(f\) can only be the constant function \(x\) on \((0, t)\), and
+\[ B(x, x^p, t) = \frac pq\, t^{q/p}\, x^q. \]
+At \(x = 0\),
+\[ B(0, y, t) = C\,(ty)^{q/p}, \]
+where \(C\) is the constant in the theorem below. It is 2 for \(p = 3/2\) and \(q = 3\), and it is \(3/2\) for \(p = 2\) and \(q = 4\). On the whole domain,
+\[ 0 \ \le\ B(x, y, t) \ \le\ C\,(ty)^{q/p}, \]
+and the second inequality is strict for \(x &gt; 0\). If \(y = Y_t\), then \(ty\) is the integral of \(f^p\) over \((0, t)\). So \(B(X_t, Y_t, t)\) tends to 0 as \(t\) tends to 0.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Bliss). Let \(1 &lt; p &lt; q\) and \(\alpha = q/p - 1\). For every nonnegative measurable function \(f\) on \((0, \infty)\),
+\[ \int_0^\infty t^\alpha \Big( \frac1t \int_0^t f(s)\,ds \Big)^q dt \ \le\ C\, \Big( \int_0^\infty f(t)^p\,dt \Big)^{q/p}, \]
+where
+\[ C = \frac{1}{q - \alpha - 1} \bigg( \frac{\alpha\,\Gamma(q/\alpha)}{\Gamma(1/\alpha)\,\Gamma((q - 1)/\alpha)} \bigg)^{\alpha}. \]
+The constant \(C\) is the best possible. Suppose that the right side is finite and that \(f\) is not 0 almost everywhere. Then equality holds if and only if there are positive numbers \(b\) and \(c\) such that
+\[ f(t) = c\,(1 + b t^\alpha)^{-(1+\alpha)/\alpha} \]
+for almost all \(t\).</p>
+</div>
+<p>For every number \(K\), the inequality with \(K\) in place of \(C\) is equivalent to the existence of such a \(B\), that is, of a function \(B\) on the domain with two properties: \(0 \le B(x, y, t) \le K\,(ty)^{q/p}\), and for every \(f\) the function \(B(X_t, Y_t, t) - \int_0^t s^\alpha X_s^q\,ds\) does not decrease in \(t\). More precisely, the two properties give
+\[ \int_0^t s^\alpha X_s^q\,ds \ \le\ B(X_t, Y_t, t) \ \le\ K\, \Big( \int_0^t f(s)^p\,ds \Big)^{q/p} \]
+for every \(t &gt; 0\). Conversely, if the inequality holds with the constant \(K\), then the supremum in Section 1 has the two properties, if one sets \(B(0, y, t) = 0\).</p>
+<p class="zoo-note">By dilation, \(\alpha = q/p - 1\) is the only power for which such an inequality can hold. On a bounded interval \((0, T)\) in place of the half-line, the best constant is still \(C\), but no function attains it, except 0. The reason is that \(B(x, y, T)\) is smaller than \(C\,(Ty)^{q/p}\) for \(x &gt; 0\).</p>
+<p class="zoo-note">Let \(n &gt; p\) be an integer and \(q = np/(n - p)\). For \(f\) as in the theorem, let \(g\) be the function
+\[ g(z) = \int_0^{|z|^{-a}} f(t)\,dt, \qquad a = \frac{n - p}{p - 1}, \]
+on \(\mathbb R^n\). It is radial and decreases in \(|z|\). The integral of \(g^q\) over \(\mathbb R^n\) is a constant times the left side of Bliss’s inequality, and the integral of \(|\nabla g|^p\) is a constant times the integral of \(f^p\). The constants depend only on \(n\) and \(p\). So Bliss’s inequality is the Sobolev inequality
+\[ \int_{\mathbb R^n} g^q\,dz \ \le\ S\, \Big( \int_{\mathbb R^n} |\nabla g|^p\,dz \Big)^{q/p} \]
+for decreasing radial functions, with the best constant \(S\). The extremal functions become
+\[ g(z) = c\,\big( b + |z|^{p/(p-1)} \big)^{-(n-p)/p}. \]
+Symmetrization does not change the integral of \(g^q\) and does not increase the integral of \(|\nabla g|^p\), so \(S\) is also the best constant for all functions. The two closed forms in Section 1 belong to \(n = 3\) and \(p = 3/2\), where \(S = 1/(18\pi)\), and to \(n = 4\) and \(p = 2\), where \(S = 3/(32\pi^2)\).</p>
+<p class="zoo-note">As \(q\) decreases to \(p\), the constant \(C\) tends to \((p/(p - 1))^p\), and the theorem becomes Hardy’s inequality. The function \(B(x, y, t)\) tends to
+\[ t\,y\;\omega_p\Big( \frac{x^p}{y} \Big)^p, \]
+where \(\omega_p(r)\) is the solution \(z \ge 1\) of the equation \(p\,z^{p-1} - (p - 1)\,z^p = r\). For \(p = 2\) this is \(t\,\big(\sqrt y + \sqrt{y - x^2}\,\big)^2\). Without the factor \(t\), it is Melas’s function for the dyadic maximal operator; see the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality</a>, with \(f = L = x\) and \(F = y\). In the limit, the extremal functions on \((0, t)\) are the powers \(c\,s^{-\theta}\) with \(0 \le \theta &lt; 1/p\). On the half-line their \(L^p\) norms are infinite, and Hardy’s inequality has no extremal functions.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1007/s00013-014-0722-5">A new approach to Hardy-type inequalities</a>, Arch. Math. (Basel) 104 (2015), no. 2, 165–176. <span class="zoo-what">Osękowski writes \(k\) and \(\ell\) for \(p\) and \(q\), \(s\) for \(r\), and \(d\) for both \(v\) and \(b\). He takes \(0 &lt; t \le 1\), which is enough by dilation. Theorem 1.1, (1.2) and (1.3): the theorem without the equality case. (2.3), (2.4), (2.5): the properties of \(B\). Lemmas 2.1 and 2.2: the equivalence, in a more general setting. (2.6) and Lemma 2.3: the main inequality. (3.1) and Lemma 3.1: the equation for \(u\). (3.3) and Lemma 3.2: the function \(\varphi\). (3.5): its derivative. (3.7) and Lemma 3.3: the upper bound for \(B\). Section 3.2: the formula for \(B\) and, in (3.9) and (3.10), the minimum over \(v\). Section 3.3: the supremum and the extremal functions, found by a heuristic argument. The two closed forms, the equation for \(q = 2p\), the formula with \(\eta\), the partial differential equation, the values at \(x = 0\), the remark on bounded intervals and the limit \(q \to p\) are not in the paper. They follow by short calculations, and so does the fact that the supremum is attained and equal to \(B\). There are some misprints. In Section 3.3, \(\varphi(1)\) should be \(k/\ell\), the second formula for the supremum should have the weight \(s^\alpha\) and the exponent \(\ell\), and the denominator of the last quotient should have the exponent \(\ell/k\). A few others, in the proofs of Lemmas 2.2, 3.2 and 3.3, do not affect the results.</span></li>
+<li>G. A. Bliss, <a href="https://doi.org/10.1112/jlms/s1-5.1.40">An integral inequality</a>, J. London Math. Soc. 5 (1930), no. 1, 40–46. <span class="zoo-what">According to Osękowski: the theorem. According to Li and Zhu: the theorem with the equality case.</span></li>
+<li>G. H. Hardy and J. E. Littlewood, <a href="https://doi.org/10.1112/jlms/s1-5.1.34">Notes on the theory of series (XII): On certain inequalities connected with the calculus of variations</a>, J. London Math. Soc. 5 (1930), no. 1, 34–39. <span class="zoo-what">According to Osękowski: the inequality with the constant \((p/(p - 1))^p\), which is not the best one, and the right guess for the best constant. According to Baernstein and Loss: the candidates for the extremal functions.</span></li>
+<li>S. Li and M. Zhu, <a href="https://arxiv.org/abs/0710.4324">A sharp inequality and its applications</a>, <a href="https://doi.org/10.1142/S0219199709003430">Commun. Contemp. Math. 11 (2009), no. 3, 433–446</a>. <span class="zoo-what">Section 1 of the arXiv version: Bliss’s theorem with the equality case, and its history.</span></li>
+<li>A. Baernstein II and M. Loss, <a href="https://doi.org/10.1007/BF02930488">Some conjectures about \(L^p\) norms of \(k\)-plane transforms</a>, Rend. Sem. Mat. Fis. Milano 67 (1997), 9–26. <span class="zoo-what">Section 3: Bliss’s theorem and its history.</span></li>
+<li>T. Aubin, <a href="https://doi.org/10.4310/jdg/1214433725">Problèmes isopérimétriques et espaces de Sobolev</a>, J. Differential Geom. 11 (1976), no. 4, 573–598. <span class="zoo-what">Theorem 7: the best constant in the Sobolev inequality on \(\mathbb R^n\). Lemma 2: symmetrization. Lemma 3: decreasing radial functions, by Bliss’s inequality. Remark 2: the change of variables \(t = |z|^{-a}\).</span></li>
+<li>G. Talenti, <a href="https://doi.org/10.1007/BF02418013">Best constant in Sobolev inequality</a>, Ann. Mat. Pura Appl. (4) 110 (1976), 353–372. <span class="zoo-what">(1), (2) and (3): the Sobolev inequality, the best constant and the extremal functions. Lemma 1: symmetrization. Lemma 2: radial functions, with the calculus of variations; a footnote says that the lemma and its proof are closely related to Bliss’s paper. The two values of \(S\) agree with (2).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
