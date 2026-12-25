@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The sharp Young inequality for convolutions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The sharp Young inequality for convolutions</h1>
+<p class="zoo-tag">Entry 62</p>
+<p>Young’s inequality bounds the norm of a convolution \(f * g\) by the product of the norms of \(f\) and \(g\), with the constant 1. On the circle it is sharp, because constant functions give equality. On the real line it is not sharp, except for extreme exponents. Beckner found the best constant there in 1975, and Brascamp and Lieb gave an independent proof in a more general setting. The constant is less than 1, and only Gaussian functions attain it. With a third function \(h\), the inequality becomes a bound for the integral of \(f(s)\,g(t)\,h(-s-t)\) over the plane, and then the three functions play the same role. Carlen, Lieb and Loss proved it with the heat equation: \(f^p\), \(g^q\) and \(h^r\) spread out, each at its own speed, and the integral grows to its value for Gaussian functions. Ivanisvili and Volberg asked which functions \(B(x, y, z)\) can take the place of the product \(x^{1/p} y^{1/q} z^{1/r}\) in this argument, and they called them Bellman functions of Brascamp–Lieb type. Here such a function is homogeneous of degree 2, and it satisfies a condition that lies between concavity in each variable and joint concavity. For given exponents, the product is the only such function, up to a constant factor.</p>
+<p>In the entry on <a href="../hypercontractivity/index.html">Nelson’s hypercontractive inequality</a>, the Bellman function is a product of two powers, and the measure is Gaussian. Beckner showed that Nelson’s inequality on the line is the special case of the inequality here in which one of the three functions is Gaussian.</p>
+<p>Notation: \(p\), \(q\) and \(r\) are numbers in \((1, \infty)\) with
+\[ \frac1p + \frac1q + \frac1r = 2. \]
+The conjugate exponents are \(p' = p/(p-1)\), \(q' = q/(q-1)\) and \(r' = r/(r-1)\), so \(1/p' + 1/q' + 1/r' = 1\). For \(m &gt; 1\) and \(m' = m/(m-1)\), let
+\[ A_m = \bigg( \frac{m^{1/m}}{(m')^{1/m'}} \bigg)^{1/2}. \]
+The norm \(\|f\|_p\) is taken with respect to the Lebesgue measure, and \((f * g)(x) = \int_{\mathbb R} f(s)\,g(x-s)\,ds\). All double integrals are over the plane.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, y, z) = x^{1/p}\, y^{1/q}\, z^{1/r}. \]
+<p>The variables \(x\), \(y\) and \(z\) stand for the values of \(f^p\), \(g^q\) and \(h^r\), where \(f\), \(g\) and \(h\) are the three functions in the theorem. Up to a constant factor, \(B\) is also the exact value of an extremal problem. For nonnegative functions \(u\), \(v\) and \(w\) on \(\mathbb R\), let
+\[ I_B(u, v, w) = \iint B(u(s), v(t), w(-s-t))\,ds\,dt. \]
+For \(x, y, z \ge 0\),
+\[ A_pA_qA_r\, B(x, y, z) = \sup I_B(u, v, w), \]
+where the supremum is over all \(u\), \(v\) and \(w\) whose integrals are \(x\), \(y\) and \(z\). For \(m &gt; 1\), let
+\[ G_m(s) = \sqrt{\frac{mm'}{\pi}}\; e^{-mm's^2}. \]
+The integral of \(G_m\) is 1. The supremum is attained by \(u = xG_p\), \(v = yG_q\) and \(w = zG_r\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(x, y, z &gt; 0\), the matrix
+\[ \begin{pmatrix} \dfrac{B_{xx}}{p-1} &amp; -B_{xy} &amp; -B_{xz} \\[8pt] -B_{xy} &amp; \dfrac{B_{yy}}{q-1} &amp; -B_{yz} \\[8pt] -B_{xz} &amp; -B_{yz} &amp; \dfrac{B_{zz}}{r-1} \end{pmatrix} \]
+is negative semidefinite. Its quadratic form at \((\xi, \eta, \zeta)\) is
+\[ -B(x, y, z)\, \Big( \frac{\xi}{px} + \frac{\eta}{qy} + \frac{\zeta}{rz} \Big)^2. \]
+So the matrix has rank 1, and all its minors of order 2 vanish. For example, \(B_{xx}B_{yy} = (p-1)(q-1)\,B_{xy}^2\).</p>
+<p>Every concave function with continuous second derivatives satisfies the main inequality, and every function that satisfies it is concave in each variable. \(B\) itself is not concave, because \(B(\lambda x, \lambda y, \lambda z) = \lambda^2 B(x, y, z)\).</p>
+<p>The main inequality comes from the heat equation. Let \(u(s, \tau)\), \(v(s, \tau)\) and \(w(s, \tau)\) be the solutions of
+\[ u_\tau = \frac{u_{ss}}{pp'}, \qquad v_\tau = \frac{v_{ss}}{qq'}, \qquad w_\tau = \frac{w_{ss}}{rr'} \]
+for \(\tau &gt; 0\), where the initial values are nonnegative functions with positive integrals \(x\), \(y\) and \(z\), and they are bounded by Gaussian functions. The integrals of \(u\), \(v\) and \(w\) do not depend on \(\tau\), and
+\[ \frac{d}{d\tau}\, I_B(u, v, w) = \iint B(u, v, w)\, \Big( \frac{u_s}{pp'u} + \frac{v_s}{qq'v} + \frac{w_s}{rr'w} \Big)^2\,ds\,dt. \]
+On the right, \(u\) and \(u_s\) are taken at \((s, \tau)\), \(v\) and \(v_s\) at \((t, \tau)\), and \(w\) and \(w_s\) at \((-s-t, \tau)\). The function under the integral is minus the quadratic form above, at the point \((u, v, w)\) and with \(\xi = u_s/p'\), \(\eta = v_s/q'\) and \(\zeta = w_s/r'\). So \(I_B(u, v, w)\) does not decrease in \(\tau\). As \(\tau \to \infty\), it tends to \(A_pA_qA_r\,B(x, y, z)\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, y, z) \,:\, x \ge 0,\ y \ge 0,\ z \ge 0 \}. \]
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(x, y, z) = 0\) if one of the variables is 0. The normalization is \(B(1, 1, 1) = 1\), and
+\[ B(\lambda x, \lambda y, \lambda z) = \lambda^2\, B(x, y, z) \]
+for \(\lambda \ge 0\). The degree 2 is the dimension of the plane. If \(u(s)\), \(v(s)\) and \(w(s)\) are replaced by \(u(s/\lambda)\), \(v(s/\lambda)\) and \(w(s/\lambda)\), then their integrals are multiplied by \(\lambda\), and \(I_B(u, v, w)\) is multiplied by \(\lambda^2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Beckner; Brascamp and Lieb). Let \(1 &lt; p, q, r &lt; \infty\) with \(1/p + 1/q + 1/r = 2\). For all nonnegative functions \(f \in L^p(\mathbb R)\), \(g \in L^q(\mathbb R)\) and \(h \in L^r(\mathbb R)\),
+\[ \iint f(s)\,g(t)\,h(-s-t)\,ds\,dt \ \le\ A_pA_qA_r\, \|f\|_p\, \|g\|_q\, \|h\|_r. \]
+Equivalently, for all \(f \in L^p(\mathbb R)\) and \(g \in L^q(\mathbb R)\),
+\[ \|f * g\|_{r'} \ \le\ A_pA_qA_r\, \|f\|_p\, \|g\|_q. \]
+The constant \(A_pA_qA_r\) is the best possible. Suppose that none of the three functions \(f\), \(g\) and \(h\) is 0 almost everywhere. Then equality holds in the first inequality if and only if there are numbers \(\lambda &gt; 0\), \(\alpha\) and \(\beta\) such that, up to positive constant factors and for almost all \(s\),
+\[ f(s) = e^{-\lambda p'(s-\alpha)^2}, \quad g(s) = e^{-\lambda q'(s-\beta)^2}, \quad h(s) = e^{-\lambda r'(s+\alpha+\beta)^2}. \]
+For functions on \(\mathbb R^n\), the best constant is \((A_pA_qA_r)^n\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M\) be a nonnegative function on the domain, not identically 0, with the following properties. \(M\) is continuous, and it has continuous second derivatives in the interior of the domain. It is homogeneous of degree 2. The function \(M(e^{-s^2}, e^{-t^2}, e^{-(s+t)^2})\) is integrable over the plane. The main inequality holds with \(M\) in place of \(B\). Let \(I_M\) be defined like \(I_B\), with \(M\) in place of \(B\). Then
+\[ I_M(u, v, w) \ \le\ I_M(xG_p,\, yG_q,\, zG_r) \]
+for all nonnegative functions \(u\), \(v\) and \(w\) on \(\mathbb R\) that are bounded by Gaussian functions and have positive integrals \(x\), \(y\) and \(z\) (Ivanisvili–Volberg, Theorem 1). For \(M = B\), the right side is \(A_pA_qA_r\,B(x, y, z)\). With \(u = f^p\), \(v = g^q\) and \(w = h^r\), this is the theorem for such functions, and the general case follows by approximation. Moreover, every function \(M\) with these properties is a constant multiple of \(B\).</p>
+<p class="zoo-note">For \(p = q = r = 3/2\), the Bellman function is \((xyz)^{2/3}\), and the inequality is \(\|f * g\|_3 \le (\sqrt3/2)\,\|f\|_{3/2}\,\|g\|_{3/2}\). For \(p = q = 4/3\) and \(r = 2\), the constant is \(2 \cdot 3^{-3/4}\), which is about 0.877. By an elementary computation, \(\sqrt3/2\) is the smallest value of \(A_pA_qA_r\), and only the exponents \(p = q = r = 3/2\) give it. The constant tends to 1 if one of the exponents tends to 1.</p>
+<p class="zoo-note">Nelson’s inequality is the case \(h(s) = e^{-r's^2}\). Let
+\[ f(s) = F\big( \sqrt{2pp'}\,s \big)\,e^{-p's^2}, \qquad g(t) = G\big( {-\sqrt{2qq'}}\,t \big)\,e^{-q't^2}. \]
+Then the first inequality of the theorem becomes
+\[ \mathbb E\,F(X)G(Y) \le \big( \mathbb E\,F(X)^p \big)^{1/p} \big( \mathbb E\,G(Y)^q \big)^{1/q}, \]
+where \(X\) and \(Y\) are standard normal random variables with the correlation \(\rho = \sqrt{(p-1)(q-1)}\). This is the largest correlation for which Nelson’s inequality holds. The main inequality contains the one in the entry on <a href="../hypercontractivity/index.html">Nelson’s inequality</a>, for the same \(\rho\): one fixes \(z\) and uses only the derivatives in \(x\) and \(y\).</p>
+<p class="zoo-note">The theorem is a special case of the inequality of Brascamp and Lieb. There \(a_1, \dots, a_n\) are vectors in \(\mathbb R^k\), the exponents satisfy \(1/p_1 + \dots + 1/p_n = k\), and the integral of \(f_1(\langle a_1, x\rangle) \cdots f_n(\langle a_n, x\rangle)\) over \(\mathbb R^k\) is bounded by a constant times the product of the norms \(\|f_j\|_{p_j}\). The best constant may be infinite, and it can be computed with Gaussian functions. The Bellman function is \(y_1^{1/p_1} \cdots y_n^{1/p_n}\). Here \(n = 3\) and \(k = 2\), and the vectors are \((1, 0)\), \((0, 1)\) and \((-1, -1)\). For \(k = 1\), the main inequality is concavity, and the theorem is Hölder’s inequality. For \(k = n\), the main inequality is concavity in each variable. Ivanisvili and Volberg proved that for \(k = n - 1\) every Bellman function of this type is a product of powers, if none of its second derivatives vanishes at any interior point.</p>
+<p class="zoo-note">Brascamp and Lieb also proved a reversed inequality. If \(0 &lt; p, q &lt; 1\) and \(r &lt; 0\), still with \(1/p + 1/q + 1/r = 2\), then \(0 &lt; r' &lt; 1\), and
+\[ \|f * g\|_{r'} \ \ge\ A_pA_qA_r\, \|f\|_p\, \|g\|_q \]
+for all nonnegative \(f \in L^p(\mathbb R)\) and \(g \in L^q(\mathbb R)\). Here \(A_m = \big( |m|^{1/m} / |m'|^{1/m'} \big)^{1/2}\), and the constant is again the best possible.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili and A. Volberg, <a href="https://arxiv.org/abs/1411.5349">Hessian of Bellman functions and uniqueness of the Brascamp–Lieb inequality</a>, <a href="https://doi.org/10.1112/jlms/jdv040">J. Lond. Math. Soc. (2) 92 (2015), no. 3, 657–674</a>. <span class="zoo-what">Numbered as in the arXiv version. The case here is \(n = 3\) and \(k = 2\). For it the paper takes the vectors \((1, 0)\), \((1, -1)\) and \((0, 1)\), which is the same up to a change of variables. (1.3) and (1.4): the inequality of Brascamp and Lieb. (1.6) and (1.7): Hölder’s inequality. Lemma 3 and Corollary 1: the heat equations and the monotonicity. L1–L5 in Section 1.2: the properties of \(M\). L3 is the main inequality: the entrywise product of the Hessian with the matrix \(A^*CA\) is negative semidefinite, where \(A\) has the columns \(a_1, \dots, a_n\) and \(C\) is a symmetric matrix. Theorem 1: the inequality for \(M\). Theorem 2 and Corollary 2: an equation for the second derivatives of \(M\), and the bound \(n - k\) for the rank. Sections 2.1 and 2.2: the cases \(k = 1\) and \(k = n\). Theorem 3: the products of powers for \(k = n - 1\). Section 2.4: the function \(B\), and the equation (2.10) for \(C\). The paper does not compute \(C\) for the case here. For the vectors in the note above, the diagonal entries of \(C\) are \(1/(pp')\) and \(1/(qq')\), and the other two are \(-1/(p'q')\). The matrix in Section 2 above is the matrix in L3 with its rows and columns multiplied by \(p'\), \(q'\) and \(r'\). That \(M\) is a multiple of \(B\) for given exponents is not stated in the paper. It follows from Theorem 2 with this \(C\) and from the homogeneity of \(M\). In Corollary 1 and in (1.19), \(\mathbb R^n\) should be \(\mathbb R^k\).</span></li>
+<li>W. Beckner, <a href="https://doi.org/10.2307/1970980">Inequalities in Fourier analysis</a>, Ann. of Math. (2) 102 (1975), no. 1, 159–182. <span class="zoo-what">Theorem 3 and Lemma 3: the second inequality of the theorem, on \(\mathbb R^n\). (9) and (14): the form with three functions, and its constant. Introduction: the inequality is sharp on the circle. Theorem 5 and its proof: Nelson’s inequality as the case of a Gaussian function. In (13), \(A_m\) is printed without the exponent \(1/2\).</span></li>
+<li>H. J. Brascamp and E. H. Lieb, <a href="https://doi.org/10.1016/0001-8708(76)90184-5">Best constants in Young’s inequality, its converse, and its generalization to more than three functions</a>, Adv. Math. 20 (1976), no. 2, 151–173. <span class="zoo-what">According to its abstract: the best constant for three functions, the reversed inequality, the inequality for more than three functions, and a proof of Nelson’s inequality.</span></li>
+<li>F. Barthe, <a href="https://arxiv.org/abs/math/9704210">Optimal Young’s inequality and its converse: a simple proof</a>, <a href="https://doi.org/10.1007/s000390050054">Geom. Funct. Anal. 8 (1998), no. 2, 234–242</a>. <span class="zoo-what">The exponent \(r\) there is \(r'\) here. Theorem 1: the second inequality of the theorem and the reversed inequality, on \(\mathbb R^n\). Theorem 3: the cases of equality for \(f\) and \(g\), after a change of variables.</span></li>
+<li>E. A. Carlen, E. H. Lieb and M. Loss, <a href="https://arxiv.org/abs/math/0408030">A sharp analog of Young’s inequality on S<sup>N</sup> and related entropy inequalities</a>, <a href="https://doi.org/10.1007/BF02922101">J. Geom. Anal. 14 (2004), no. 3, 487–520</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 3.1 and Lemma 3.2: the proof with heat equations. Theorem 5.2: the cases of equality for nonnegative functions, with \(s_j^2 = p_j'\) here. Section 1, after (1.21): the constant \(\sqrt3/2\).</span></li>
+<li>J. Bennett and N. Bez, <a href="https://arxiv.org/abs/0806.2086">Closure properties of solutions to heat inequalities</a>, <a href="https://doi.org/10.1007/s12220-009-9070-2">J. Geom. Anal. 19 (2009), no. 3, 584–600</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.3): the speeds of the heat equations. (1.6), (1.7) and (1.9): the inequality, the reversed one and the form with three functions.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
