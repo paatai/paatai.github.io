@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The dyadic maximal operator from BMO to BLO — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The dyadic maximal operator from BMO to BLO</h1>
+<p class="zoo-tag">Entry 61</p>
+<p>The maximal function of a BMO function is again in BMO, unless it is infinite everywhere. This is a theorem of Bennett, DeVore and Sharpley. Bennett then showed that the maximal function lies in a smaller class, BLO. These are the functions of bounded lower oscillation: on every cube, the average of the function exceeds its infimum by at most a constant. Osękowski, Slavin and Vasyunin found the sharp form of Bennett’s theorem for the dyadic maximal operator on \(\mathbb R^n\). With the quadratic norm on dyadic BMO, the norm of the operator from BMO to BLO is equal to 1 in every dimension. For this they computed a Bellman function of three variables: the averages of \(\varphi\) and \(\varphi^2\) over a cube, and the infimum of the maximal function on this cube. In one part of the domain it has a short closed form, the same for all \(n\). In the other part it depends on \(n\), and it is linear on explicit segments. There it also repeats itself: if the two averages are shifted in a certain way, the difference between the Bellman function and the infimum is multiplied by \(2^{-n}\). So the average of the maximal function is exponentially close to its infimum when this infimum is much larger than the average of \(\varphi\).</p>
+<p>The entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a> has a Bellman function of the same three variables if \(p = 2\). The parabolic strip \(\Omega\) below is, up to scaling, also the domain in the entry on <a href="../dyadic-bmo-oscillations/index.html">the \(L^1\) and \(L^2\) oscillations of dyadic BMO functions</a>. Another sharp inequality for BLO is in the entry on <a href="../blo-bmo-p/index.html">the embedding of BLO into \(\mathrm{BMO}_p\)</a>.</p>
+<p>Notation: \(n \ge 1\) is the dimension, \(\mathcal D\) is the family of the dyadic cubes in \(\mathbb R^n\), and \(\langle\varphi\rangle_J\) is the average of \(\varphi\) over a cube \(J\). All infima of functions are essential infima. For \(Q \in \mathcal D\), let
+\[ \|\varphi\|_{\mathrm{BMO}^d(Q)} = \sup_J\, \big( \langle\varphi^2\rangle_J - \langle\varphi\rangle_J^2 \big)^{1/2}, \]
+where the supremum is over all \(J \in \mathcal D\) with \(J \subseteq Q\). Let \(\|\varphi\|_{\mathrm{BMO}^d}\) be the same supremum over all \(J \in \mathcal D\), and let
+\[ \|\varphi\|_{\mathrm{BLO}^d} = \sup_{J \in \mathcal D}\, \big( \langle\varphi\rangle_J - \inf_J \varphi \big). \]
+The dyadic maximal operator \(M\) and the natural dyadic maximal operator \(N\) are
+\[ M\varphi(y) = \sup_{J \ni y}\, \langle|\varphi|\rangle_J, \qquad N\varphi(y) = \sup_{J \ni y}\, \langle\varphi\rangle_J, \]
+where \(J \in \mathcal D\). So \(M\varphi = N|\varphi|\). The infimum of \(N\varphi\) on a cube \(Q \in \mathcal D\) is equal to the supremum of the averages \(\langle\varphi\rangle_R\) over all \(R \in \mathcal D\) that contain \(Q\). Finally, let \(\tau = 2^{n/2} - 2^{-n/2}\), write \(x = (x_1, x_2)\) for the points of the plane, and let
+\[ \Omega = \{ x : x_1^2 \le x_2 \le x_1^2 + 1 \}. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(Q \in \mathcal D\). The Bellman function is
+\[ \mathbf B(x_1, x_2, L) = \sup\, \langle N\varphi\rangle_Q, \]
+where the supremum is over all locally integrable functions \(\varphi\) on \(\mathbb R^n\) with \(\|\varphi\|_{\mathrm{BMO}^d(Q)} \le 1\), \(\langle\varphi\rangle_Q = x_1\), \(\langle\varphi^2\rangle_Q = x_2\) and \(\inf_Q N\varphi = L\). It depends on \(n\), but not on \(Q\). Osękowski, Slavin and Vasyunin proved that
+\[ \mathbf B = x_1 + \sqrt{x_2 - 2Lx_1 + L^2} \]
+if \(x_1 \le L\) and \(x_2 - 2Lx_1 + L^2 \le 1\). This part of the formula is the same for all \(n\).</p>
+<p>For the other points, one subtracts \(L\) from \(\varphi\). Since \(N(\varphi - L) = N\varphi - L\),
+\[ \mathbf B(x_1, x_2, L) = L + \mathbf B(x_1 - L,\, x_2 - 2Lx_1 + L^2,\, 0). \]
+So it remains to describe \(\mathbf B(x_1, x_2, 0)\) on the part of \(\Omega\) where \(x_1 \le 0\) and \(x_2 \ge 1\). Let \(k \ge 0\) be an integer and let \(2^{-n/2} \le z \le 2^{n/2}\), with \(z \le 1\) if \(k = 0\). Put
+\[ u = \frac12 \Big( z - \frac1z \Big) - 1 - k\tau, \qquad v = u + \min\Big\{ z, \frac1z \Big\}, \]
+and draw the segment from the point \((u, u^2)\) of the lower boundary of \(\Omega\) to the point \((v, v^2 + 1)\) of the upper boundary. As \(z\) decreases, the segments move to the left, and the last segment for \(k\) is the first one for \(k + 1\). They fill this part of \(\Omega\), and they do not cross. On the segment with the numbers \(k\) and \(z\),
+\[ \mathbf B(x_1, x_2, 0) = 2^{-nk}\, \frac{1 + z^2}{2}\, (x_1 - u). \]
+So \(\mathbf B\) is linear on each segment, and it is 0 at the lower end. If \(\varphi\) is replaced by \(\varphi - \tau\), then the point \((x_1, x_2)\) moves to \((x_1 - \tau, x_2 - 2\tau x_1 + \tau^2)\). This map takes the segment with the numbers \(k\) and \(z\) to the one with \(k + 1\) and \(z\), and for all \((x_1, x_2)\) in this part of \(\Omega\)
+\[ \mathbf B(x_1 - \tau,\, x_2 - 2\tau x_1 + \tau^2,\, 0) = 2^{-n}\, \mathbf B(x_1, x_2, 0). \]</p>
+<p>On the upper boundary of \(\Omega\) there is a formula without \(z\). For \(t \ge 0\),
+\[ \mathbf B(L - t,\, (L - t)^2 + 1,\, L) = L + \Phi_n(t), \]
+where \(\Phi_n\) is the following function on \([0, \infty)\). Let \(t_n = 1 + \frac12 \big( 2^{n/2} - 3 \cdot 2^{-n/2} \big)\). Then \(0 &lt; t_n &lt; \tau\). For \(0 \le t \le t_n\),
+\[ \Phi_n(t) = \frac{2y^3 + 9y + 2(y^2 + 3)^{3/2}}{27}, \]
+where \(y = 1 - t\). For \(t_n \le t \le \tau\),
+\[ \Phi_n(t) = 2^{-n}\, (1 + \tau - t), \]
+and \(\Phi_n(t + \tau) = 2^{-n}\, \Phi_n(t)\) for all \(t \ge 0\). The first formula is the maximum of \(s + ys^2 - s^3\) over \(0 \le s \le 1\). The function \(\Phi_n\) is decreasing and convex, and \(\Phi_n(k\tau) = 2^{-nk}\) for every integer \(k \ge 0\). For example, \(\Phi_1\) is halved when \(t\) grows by \(\sqrt2/2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Write \(\mathbf B(x, L)\) for \(\mathbf B(x_1, x_2, L)\). For \(x_1 &gt; L\), put
+\[ \mathbf B(x_1, x_2, L) = \mathbf B(x_1, x_2, x_1) = x_1 + \sqrt{x_2 - x_1^2}. \]
+Let \(x^{(1)}, \dots, x^{(2^n)}\) be points of \(\Omega\) whose average \(x\) also lies in \(\Omega\). Then, for every real \(L\),
+\[ \mathbf B(x, L) \ \ge\ \frac{1}{2^n} \sum_{i=1}^{2^n} \mathbf B\big( x^{(i)}, L \big). \]
+Here \(x\) is the pair of the averages of \(\varphi\) and \(\varphi^2\) over \(Q\), and \(x^{(i)}\) are the pairs for the \(2^n\) dyadic children of \(Q\). If \(L\) is the infimum of \(N\varphi\) on \(Q\), then \(\max\{x^{(i)}_1, L\}\) is the infimum on the \(i\)-th child. This change of \(L\) does not change the value of \(\mathbf B\), because of the definition for \(x_1 &gt; L\).</p>
+<p>The main inequality follows from an inequality for two points. For \(2^{-n} \le \beta \le 1/2\),
+\[ \mathbf B\big( (1 - \beta)x^- + \beta x^+, L \big) \ \ge\ (1 - \beta)\, \mathbf B(x^-, L) + \beta\, \mathbf B(x^+, L) \]
+whenever the points \(x^-\), \(x^+\) and \((1 - \beta)x^- + \beta x^+\) lie in \(\Omega\). Slavin and Vasyunin call such functions \(\alpha\)-concave, with \(\alpha = 2^{-n}\). The segment from \(x^-\) to \(x^+\) may leave \(\Omega\), so this is more than concavity on the convex subsets of \(\Omega\). For example, equality holds for \(\beta = 2^{-n}\), \(x^- = (a, a^2)\) and \(x^+ = (b, b^2 + 1)\), if \(b = a + 2^{n/2}\) and \(a \le L - 1 - \tau/2\). In this case, a part of the segment lies outside of \(\Omega\).</p>
+<p>For every \(L\), the first derivatives of \(\mathbf B\) in \(x_1\) and \(x_2\) are continuous in the interior of \(\Omega\). For \(x_1 &lt; L\), except on the segments where the formula changes, \(\mathbf B\) solves the homogeneous Monge–Ampère equation
+\[ \frac{\partial^2 \mathbf B}{\partial x_1^2}\, \frac{\partial^2 \mathbf B}{\partial x_2^2} = \Big( \frac{\partial^2 \mathbf B}{\partial x_1\, \partial x_2} \Big)^2. \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x_1, x_2, L) : x \in \Omega,\ x_1 \le L \}. \]
+<p>The condition \(x \in \Omega\) consists of the Cauchy–Schwarz inequality \(x_2 \ge x_1^2\) and of the condition \(x_2 \le x_1^2 + 1\) on the BMO norm. The condition \(x_1 \le L\) holds because \(N\varphi \ge \langle\varphi\rangle_Q\) on \(Q\). The domain is not convex.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>If \(x_2 = x_1^2\), then \(\varphi\) is the constant \(x_1\) on \(Q\), and
+\[ \mathbf B(x_1, x_1^2, L) = L. \]
+On the face \(x_1 = L\), the derivative in \(L\) is 0 if \(x_2 &gt; x_1^2\):
+\[ \frac{\partial \mathbf B}{\partial L}(x_1, x_2, x_1) = 0. \]
+On the whole domain,
+\[ L \ \le\ \mathbf B(x_1, x_2, L) \ \le\ L + 1. \]
+The first inequality holds because \(N\varphi \ge L\) on \(Q\). In the second one, equality holds only at the points \((L, L^2 + 1, L)\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski, Slavin and Vasyunin). Let \(\varphi\) be a function on \(\mathbb R^n\) with \(\|\varphi\|_{\mathrm{BMO}^d} &lt; \infty\). If \(N\varphi\) is finite almost everywhere, then
+\[ \|N\varphi\|_{\mathrm{BLO}^d} \ \le\ \|\varphi\|_{\mathrm{BMO}^d}. \]
+If \(M\varphi\) is finite almost everywhere, then
+\[ \|M\varphi\|_{\mathrm{BLO}^d} \ \le\ \|\varphi\|_{\mathrm{BMO}^d}. \]
+In both inequalities the constant 1 is the best possible, for every \(n\). More precisely, let \(\varphi\) be locally integrable and \(Q \in \mathcal D\), let \(c = \|\varphi\|_{\mathrm{BMO}^d(Q)}\) be positive and finite, and suppose that \(N\varphi\) is not infinite everywhere on \(Q\). Let \(L = \inf_Q N\varphi\) and \(t = L - \langle\varphi\rangle_Q\). Then
+\[ \langle N\varphi\rangle_Q \ \le\ L + c\, \Phi_n\Big( \frac tc \Big). \]
+For given \(c &gt; 0\), \(t \ge 0\) and \(L\), no smaller bound holds for all such \(\varphi\).</p>
+</div>
+<p>The existence of \(\mathbf B\) implies the inequality. More precisely, suppose that a function \(A\) on \(\Omega \times \mathbb R\) satisfies the main inequality, that \(A(x_1, x_2, L) = A(x_1, x_2, x_1)\) for \(x_1 \ge L\), and that \(A(x_1, x_2, L) \ge L\) for \(x_1 \le L\). Then
+\[ \langle N\varphi\rangle_Q \ \le\ A\Big( \langle\varphi\rangle_Q,\ \langle\varphi^2\rangle_Q,\ \inf_Q N\varphi \Big) \]
+for all \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}^d(Q)} \le 1\) such that \(N\varphi\) is not infinite everywhere on \(Q\). The function \(\mathbf B\) has these three properties, so it is the smallest function that has them. It increases in \(x_2\), so its value at \((L - t, x_2, L)\) is at most \(L + \Phi_n(t)\). With \(\varphi/c\) in place of \(\varphi\), this gives the theorem for \(N\). The theorem for \(M\) follows with \(|\varphi|\) in place of \(\varphi\), because the BMO norm of \(|\varphi|\) is at most the BMO norm of \(\varphi\).</p>
+<p class="zoo-note">The norm 1 also follows from a simpler function, which does not depend on \(n\). For \(x_1 \le L\) and \(x_2 \ge x_1^2\), let
+\[ \mathbf B_0(x_1, x_2, L) = x_1 + \sqrt{x_2 - 2Lx_1 + L^2}, \]
+and let \(\mathbf B_0(x_1, x_2, L) = \mathbf B_0(x_1, x_2, x_1)\) for \(x_1 &gt; L\). For every \(L\), this function is concave in \((x_1, x_2)\), so it satisfies the main inequality, and it is at most \(L + 1\) on the domain. It is equal to \(\mathbf B\) if \(x_2 - 2Lx_1 + L^2 \le 1\), and it is larger if \(x_2 - 2Lx_1 + L^2 &gt; 1\) and \(x_2 &gt; x_1^2\). In the theorem, it gives only \(\sqrt{t^2 + 1} - t\) in place of \(\Phi_n(t)\). \(\mathbf B_0\) is the value of the same supremum without the condition on the BMO norm. For \(x_1 = L\), it is the bound of Dubins and Schwarz for the expected maximum of a martingale with a given mean and variance; see the entry on <a href="../brownian-maximum/index.html">the expected maximum of a stopped Brownian motion</a>.</p>
+<p class="zoo-note">The following functions show that the constant 1 is the best possible. Let \(j \ge 1\) be an integer, \(\gamma = (1 + 2^{1-j})^{-1/2}\) and \(\delta = 2^{1-j}\gamma\). Let \(\psi\) be the function on \((0, 1)\), defined almost everywhere, such that \(\psi(s) = -\gamma\) for \(0 &lt; s &lt; 2^{-j}\), \(\psi(s) = \psi(2^i s - 1)\) for \(2^{-i} &lt; s &lt; 2^{1-i}\) and \(2 \le i \le j\), and \(\psi(s) = \psi(2s - 1) + \delta\) for \(1/2 &lt; s &lt; 1\). So the graph of \(\psi\) consists of a constant piece and of copies of itself, and the last copy is raised by \(\delta\). Let \(Q = (0, 1)^n\), let \(\varphi(y) = \psi(y_1)\) for \(y \in Q\), and let \(\varphi = 0\) outside of \(Q\). Then \(\langle\varphi\rangle_Q = 0\), \(\langle\varphi^2\rangle_Q = 1\), \(\|\varphi\|_{\mathrm{BMO}^d} = 1\), and \(N\varphi = \varphi + \gamma\) on \(Q\). So \(\inf_Q N\varphi = 0\) and \(\langle N\varphi\rangle_Q = \gamma\), and \(\gamma\) tends to 1 as \(j \to \infty\). The function \(\varphi + \gamma\) is nonnegative, and it shows the same for \(M\).</p>
+<p class="zoo-note">The values \(\Phi_n(k\tau) = 2^{-nk}\) come from a chain of cubes. Let \(Q = Q_0 \supset Q_1 \supset \dots \supset Q_k\) be dyadic cubes such that \(Q_{i+1}\) is a child of \(Q_i\). For \(0 \le i &lt; k\), let \(\varphi\) be the constant \(-(k - i)\tau - 2^{-n/2}\) on \(Q_i \setminus Q_{i+1}\). On \(Q_k\), let \(\varphi\) be a copy of the function in the previous note, and let \(\varphi = 0\) outside of \(Q\). Then \(\langle\varphi\rangle_Q = -k\tau\), \(\|\varphi\|_{\mathrm{BMO}^d(Q)} = 1\) and \(\inf_Q N\varphi = 0\). On \(Q \setminus Q_k\) the function \(N\varphi\) is 0, and its average over \(Q_k\) is \(\gamma\). So \(\langle N\varphi\rangle_Q = 2^{-nk}\gamma\).</p>
+<p class="zoo-note">Osękowski, Slavin and Vasyunin prove both bounds also for the maximal operators of \(\alpha\)-trees with \(0 &lt; \alpha \le 1/2\). These are families of sets in which every set is divided into parts of relative measure at least \(\alpha\); see the entry on <a href="../dyadic-bmo-oscillations/index.html">the \(L^1\) and \(L^2\) oscillations</a>. The formulas are the same, with \(\alpha\) in place of \(2^{-n}\). The sharpness is claimed only for dyadic cubes.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1908.04028">The BMO→BLO action of the maximal operator on α-trees</a>, Algebra i Analiz 31 (2019), no. 5, 106–153; <a href="https://doi.org/10.1090/spmj/1625">St. Petersburg Math. J. 31 (2020), no. 5, 831–863</a>. <span class="zoo-what">Numbered as in the arXiv version, where \(\alpha = 2^{-n}\) for dyadic cubes. Theorems 1.1 and 1.4 and Remark 1.2: the theorem, for dyadic cubes and for \(\alpha\)-trees. (2.1) and (2.2): the definition of \(\mathbf B\). Lemma 2.1: the infimum of \(N\varphi\) on a cube. Lemmas 2.3 and 2.5: the boundary condition at \(x_2 = x_1^2\) and the reduction to \(L = 0\). Definition 2.6 and Lemma 2.7: the inequality for two points and the one for the children. Lemma 2.8: the bound for \(\langle N\varphi\rangle_Q\) from the three properties. (2.10)–(2.19), and in the form used here (4.1) and (4.2): the formula for \(\mathbf B(x_1, x_2, 0)\). Lemma 2.9: the values on the upper boundary, with \(\Phi_n(t) = b(-t)\). Lemma 2.10: \(\mathbf B\) increases in \(x_2\). Lemmas 2.11 and 2.12: the three properties of the formula. Theorem 2.13: the formula is equal to the supremum. Section 2.5: the function \(\mathbf B_0\). Section 3: the lower bound for the supremum; (3.6) and Lemma 3.7: the function \(\psi\). (4.5): the Monge–Ampère equation. Section 5: how the function was found, with the condition at \(x_1 = L\), with \(\Phi_n\) as a maximum and with the case of equality. Two remarks in the notes are not in the paper: that \(\mathbf B_0\) is the supremum without the condition on the norm, which follows by scaling and from the concavity of \(\mathbf B_0\), and the function on the chain of cubes, which is implicit in the proof of Lemma 3.6. A few statements need small corrections. In (1.3) and (1.6), the argument \(t\) should be \(t/c\), where \(c\) is the BMO norm; the proof is for \(c \le 1\). If \(N\) is replaced by \(M\) there, then \(t\) should be \(L - \langle|\varphi|\rangle_Q\). In the norm bound (1.5), \(N\varphi\) should be finite almost everywhere; the first part of the theorem has a condition of this kind. In (2.11), \(\Omega_1\) needs the condition \(x_1 \le 0\), and the second inequality for \(\Omega_2\) is meant only for \(x_1 \le -\tau\).</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1501.00097">Inequalities for BMO on α-trees</a>, <a href="https://doi.org/10.1093/imrn/rnv258">Int. Math. Res. Not. IMRN 2016, no. 13, 4078–4102</a>. <span class="zoo-what">Definition 2.2: \(\alpha\)-concave functions. Lemma 2.3 and (2.3): from two points to the children of a set. Lemma 2.5: the conditions for \(\alpha\)-concavity that are checked in Section 4 of the paper above.</span></li>
+<li>C. Bennett, <a href="https://doi.org/10.1090/S0002-9939-1982-0660603-5">Another characterization of BLO</a>, Proc. Amer. Math. Soc. 85 (1982), no. 4, 552–556. <span class="zoo-what">According to Osękowski, Slavin and Vasyunin: the maximal operator maps BMO to BLO, with an elementary proof whose estimates are not sharp.</span></li>
+<li>C. Bennett, R. A. DeVore and R. Sharpley, <a href="https://doi.org/10.2307/2006999">Weak-\(L^\infty\) and BMO</a>, Ann. of Math. (2) 113 (1981), no. 3, 601–611. <span class="zoo-what">According to Osękowski, Slavin and Vasyunin: the maximal operator maps BMO to itself. According to Claros: the maximal function must not be infinite everywhere, and \(\log|x|\) is a counterexample without this condition.</span></li>
+<li>A. Claros, <a href="https://arxiv.org/abs/2511.18949">Quantitative BMO–BLO estimates for the Hardy–Littlewood maximal function</a>, arXiv:2511.18949 (2025). <span class="zoo-what">Section 1: the two theorems on the maximal operator and BMO, and Remark 1.2 on the condition.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
