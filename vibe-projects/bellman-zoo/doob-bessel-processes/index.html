@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Doob’s inequality for Bessel processes — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Doob’s inequality for Bessel processes</h1>
+<p class="zoo-tag">Entry 63</p>
+<p>Doob’s maximal inequality bounds the \(p\)-&#8288;th moment of the maximum of a nonnegative submartingale by \((p/(p-1))^p\) times the \(p\)-&#8288;th moment of its last value, for every \(p &gt; 1\). For the distance of a Brownian motion on the line from the origin, this constant is the best possible. For a Brownian motion in \(\mathbb R^n\) with \(n \ge 2\), the best constant for the distance from the origin is smaller, and it is finite for every \(p &gt; 0\). This distance is a Bessel process of dimension \(n\). It has a drift away from the origin, so it is harder for it to fall far below its maximum. Pedersen found the best constant for Bessel processes of every dimension \(\alpha &gt; 0\), integer or not. In the plane it is \(e\) for every \(p &gt; 0\), and it tends to 1 as the dimension tends to infinity. He also found the best second term, a multiple of the \(p\)-&#8288;th power of the starting value. The proof solves an optimal stopping problem: when should one stop the process, if the reward is the \(p\)-&#8288;th power of the maximum so far, and the cost is \(c\) times the \(p\)-&#8288;th power of the current value? The largest expected profit is an explicit function of the current value and of the maximum so far. The Bellman function below is this function in the case when \(c\) is the best constant in the inequality.</p>
+<p>The Bellman functions in the entries on <a href="../brownian-maximum/index.html">the expected maximum of a stopped Brownian motion</a> and on <a href="../hardy-littlewood-llogl/index.html">the L log L inequality of Hardy and Littlewood</a> depend on the same two variables. There the process is the distance of a Brownian motion on the line from the origin, the reward is the maximum so far, and the cost is \(c\) times the time, or \(c\,x\log^+ x\), where \(x\) is the current value.</p>
+<p>Notation: \(\alpha &gt; 0\) and \(p &gt; 0\) are real numbers with \(p &gt; 2 - \alpha\). A Bessel process of dimension \(\alpha\) is the process \(Z_t = \sqrt{Y_t}\), where \(Y\) is the nonnegative solution of
+\[ dY_t = \alpha\,dt + 2\sqrt{Y_t}\;d\beta_t \]
+and \(\beta\) is a Brownian motion on the line. If \(W\) is a Brownian motion in \(\mathbb R^n\), then \(|W_t|\) is a Bessel process of dimension \(n\). For a point \((x, s)\) with \(0 \le x \le s\), let \(Z_0 = x\) and
+\[ S_t = \max\Big\{ s,\ \max_{0 \le r \le t} Z_r \Big\}. \]
+So \(S\) is the maximum so far, started at \(s\). Throughout, \(\tau\) is a stopping time with \(\mathbb E\,\tau^{p/2} &lt; \infty\). For \(\alpha \ne 2\), let
+\[ K = \Big( \frac{p}{p+\alpha-2} \Big)^{p/(2-\alpha)}, \qquad \rho = \Big( \frac{p+\alpha-2}{p} \Big)^{1/(2-\alpha)}. \]
+For \(\alpha = 2\), let \(K = e\) and \(\rho = e^{-1/p}\). These are the limits as \(\alpha \to 2\). In all cases \(K = \rho^{-p}\) and \(0 &lt; \rho &lt; 1\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(s &gt; 0\). If \(\rho s \le x \le s\) and \(\alpha \ne 2\), then
+\[ B(x, s) = \frac{p}{2-\alpha}\, \Big( s^p - \frac{p\,s^{p+\alpha-2}\,x^{2-\alpha}}{p+\alpha-2} \Big). \]
+If \(\rho s \le x \le s\) and \(\alpha = 2\), then
+\[ B(x, s) = s^p\, \Big( p \log \frac sx - 1 \Big). \]
+If \(0 \le x \le \rho s\), then
+\[ B(x, s) = s^p - Kx^p. \]
+\(B\) is the value of an optimal stopping problem:
+\[ B(x, s) = \sup_\tau\, \mathbb E\big[ S_\tau^p - K Z_\tau^p \big]. \]
+If \(x \le \rho s\), the supremum is attained at \(\tau = 0\). If \(x &gt; \rho s\), it is not attained. For \(\rho &lt; \ell &lt; 1\), let
+\[ \tau_\ell = \inf\{ t \ge 0 \,:\, Z_t \le \ell S_t \}. \]
+As \(\ell\) decreases to \(\rho\), the expected values at the times \(\tau_\ell\) tend to \(B(x, s)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 &lt; x &lt; s\) and \(x \ne \rho s\),
+\[ \frac12\, B_{xx} + \frac{\alpha-1}{2x}\, B_x \ \le\ 0. \]
+Equality holds for \(x &gt; \rho s\). For \(x &lt; \rho s\), the left side is \(-\frac12 Kp\,(p+\alpha-2)\,x^{p-2}\).</p>
+<p>The left side is the generator of \(Z\), applied to \(B\) as a function of \(x\). There is no derivative in \(s\), because \(S_t\) does not change while \(Z_t &lt; S_t\). By Itô’s formula, the main inequality and the conditions in Section 4 make \(B(Z_t, S_t)\) a local supermartingale.</p>
+<p>The derivative \(B_x\) is continuous for \(0 &lt; x \le s\). So the main inequality means that, for a fixed \(s\), \(B\) is a concave function of \(x^{2-\alpha}\), or of \(\log x\) if \(\alpha = 2\). In this variable, the graph of \(B\) is the graph of \(s^p - Kx^p\) for \(x \le \rho s\), and it is the tangent line at the point \(x = \rho s\) for \(x \ge \rho s\). If \(\alpha = n\) is an integer, then \(B(|w|, s)\) is a superharmonic function of \(w\) in the ball \(|w| &lt; s\) of \(\mathbb R^n\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, s) \,:\, 0 \le x \le s \}. \]
+<p>The pair \((Z_t, S_t)\) never leaves it. \(B\) is continuous on the domain, \(B(0, 0) = 0\), and
+\[ B(rx, rs) = r^p\, B(x, s) \]
+for \(r \ge 0\). The half-line \(x = \rho s\) is the free boundary. Where \(x \le \rho s\), it is best to stop at once. Where \(x &gt; \rho s\), it is better to wait.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>The obstacle is the profit from stopping at once:
+\[ B(x, s) \ \ge\ s^p - Kx^p. \]
+Equality holds if and only if \(x \le \rho s\). On the free boundary \(x = \rho s\), for \(s &gt; 0\),
+\[ B(\rho s, s) = 0, \qquad B_x(\rho s, s) = -\frac p\rho\, s^{p-1}. \]
+These are also the value and the derivative in \(x\) of the obstacle, so the formulas for \(B\) fit together smoothly. On the diagonal,
+\[ B_s(s, s) = 0, \qquad B(s, s) = -\frac{p}{p+\alpha-2}\, s^p. \]
+The first condition is needed because \(S_t\) grows only when \(Z_t = S_t\). The second gives the last term in the theorem.</p>
+<p>If \(\alpha &lt; 2\), the process also returns to 0. The condition there is that \(x^{\alpha-1} B_x(x, s)\) tends to 0 as \(x \to 0\). It holds because \(p &gt; 2 - \alpha\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Pedersen; Graversen and Peskir for \(\alpha = 1\)). Let \(\alpha &gt; 0\), \(p &gt; 0\) and \(p &gt; 2 - \alpha\). Let \(Z\) be a Bessel process of dimension \(\alpha\) with \(Z_0 = z \ge 0\), and let \(\tau\) be a stopping time with \(\mathbb E\,\tau^{p/2} &lt; \infty\). If \(\alpha \ne 2\), then
+\[ \mathbb E \max_{0 \le t \le \tau} Z_t^p \ \le\ \Big( \frac{p}{p+\alpha-2} \Big)^{p/(2-\alpha)}\, \mathbb E\,Z_\tau^p \,-\, \frac{p}{p+\alpha-2}\, z^p. \]
+If \(\alpha = 2\), then
+\[ \mathbb E \max_{0 \le t \le \tau} Z_t^p \ \le\ e\,\mathbb E\,Z_\tau^p - z^p. \]
+The constants in both terms are the best possible. For \(z &gt; 0\) and \(\rho &lt; \ell &lt; 1\), let \(\tau_\ell\) be the first time \(t\) when \(Z_t \le \ell \max_{r \le t} Z_r\). For \(\tau = \tau_\ell\), the difference of the two sides tends to 0 as \(\ell\) decreases to \(\rho\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, the obstacle condition and the local supermartingale in Section 2 give
+\[ \mathbb E\big[ S_\tau^p - K Z_\tau^p \big] \ \le\ B(x, s) \]
+for every starting point \((x, s)\) in the domain and every stopping time \(\tau\) with \(\mathbb E\,\tau^{p/2} &lt; \infty\). For \(x = s = z\), this is the theorem. Pedersen proves the corresponding bound with a constant \(c &gt; K\) in place of \(K\), and then he lets \(c\) tend to \(K\).</p>
+<p class="zoo-note">At the time \(\tau_\ell\), the process is at \(\ell\) times its maximum. If it starts at \(z &gt; 0\) with \(S_0 = z\), then the maximum \(S\) at this time satisfies
+\[ \mathbb P(S \ge r) = \Big( \frac zr \Big)^{\kappa} \]
+for \(r \ge z\), where \(\kappa = (2-\alpha)/(1-\ell^{2-\alpha})\) for \(\alpha \ne 2\) and \(\kappa = 1/\log(1/\ell)\) for \(\alpha = 2\). As \(\ell\) decreases to \(\rho\), \(\kappa\) decreases to \(p\), and the \(p\)-&#8288;th moment of \(S\) tends to infinity. This is why the supremum in Section 1 is not attained for \(x &gt; \rho s\). An optimal stopping time could not come before \(\tau_\rho\), but \(\mathbb E\,\tau_\rho^{p/2} = \infty\).</p>
+<p class="zoo-note">For \(\alpha \le 2\), the condition on \(\tau\) cannot be dropped. Let \(z = 1\), and let \(\tau\) be the first time when \(Z_t = \varepsilon\), where \(0 &lt; \varepsilon &lt; 1\). This time is finite with probability 1, and \(\mathbb E\,Z_\tau^p = \varepsilon^p\), but the maximum is at least 1. So the inequality fails for small \(\varepsilon\).</p>
+<p class="zoo-note">Pedersen’s optimal stopping problem has a constant \(c &gt; K\) in place of \(K\). Let \(\lambda\) be the larger root in \((0, 1)\) of the equation
+\[ \lambda^{1-(2-\alpha)/p} - \lambda = \frac{2-\alpha}{c\,(p+\alpha-2)}, \]
+or of \(\lambda \log(1/\lambda) = 1/c\) if \(\alpha = 2\). The supremum of \(\mathbb E[S_\tau^p - cZ_\tau^p]\) is attained at the first time when \(Z_t^p \le \lambda S_t^p\). It is \(s^p - cx^p\) for \(x^p \le \lambda s^p\). For \(x^p \ge \lambda s^p\), it is given by the first formula for \(B\), or by the second one if \(\alpha = 2\), multiplied by
+\[ \frac{p+\alpha-2}{p}\; c\,\lambda^{1-(2-\alpha)/p}. \]
+As \(c\) decreases to \(K\), \(\lambda\) tends to \(1/K\), and this factor tends to 1. For \(c &lt; K\), the supremum is infinite, and the equation has no root in \((0, 1)\).</p>
+<p class="zoo-note">The constants depend only on the number \(u = (\alpha-2)/p\). For \(u \ne 0\),
+\[ K = (1+u)^{1/u}, \qquad \frac{p}{p+\alpha-2} = \frac{1}{1+u}. \]
+So \(K\) decreases as the dimension grows, and it tends to 1 as \(\alpha \to \infty\). For a fixed \(\alpha\), it tends to \(e\) as \(p \to \infty\). For \(p = 2\), the constants are \((\alpha/2)^{2/(\alpha-2)}\) and \(2/\alpha\). The first of them is 4 for \(\alpha = 1\), \(9/4\) for \(\alpha = 3\) and 2 for \(\alpha = 4\).</p>
+<p class="zoo-note">For \(\alpha = 1\), \(K\) is Doob’s constant \((p/(p-1))^p\), and the first formula for \(B\) is linear in \(x\):
+\[ B(x, s) = p\,s^p - pq\,x\,s^{p-1}, \]
+where \(q = p/(p-1)\). In this case the inequality also holds for every nonnegative uniformly integrable submartingale that starts at \(z\) and has right-continuous paths with left limits. Its limit as \(t \to \infty\) then takes the place of \(Z_\tau\) (Graversen and Peskir, Corollary 2.3). The function \(q^p y + p\,s^p - pq\,x\,s^{p-1}\) also appears, with other names for the variables, in the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>, as a simple bound for the Bellman function of Melas.</p>
+<p class="zoo-note">For other dimensions, one can compare \(K\) with what Doob’s inequality gives for powers of \(Z\). For \(\alpha &lt; 2\), \(K\) is Doob’s constant for the exponent \(p/(2-\alpha)\) and the process \(Z^{2-\alpha}\). For \(\alpha \ge 2\), every positive power of \(Z\) is a submartingale. The constants that Doob’s inequality gives for smaller and smaller powers decrease to \(e\). The constant \(e\) is the best possible for \(\alpha = 2\), but \(K &lt; e\) for \(\alpha &gt; 2\).</p>
+<p class="zoo-note">The case \(\alpha = 2\) has a consequence for analytic functions, which is not in the papers below. Let \(F\) be an analytic function in the unit disc, and let \(W\) be a Brownian motion in the plane that starts at 0 and leaves the disc at the time \(T\). By a theorem of Lévy, \(F(W_t)\) is a Brownian motion in the plane with a change of time. It follows that
+\[ \mathbb E \sup_{t &lt; T} |F(W_t)|^p \ \le\ e\,\|F\|_{H^p}^p - |F(0)|^p \]
+for every \(p &gt; 0\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>J. L. Pedersen, <a href="https://doi.org/10.1006/jmva.1999.1892">Best bounds in Doob’s maximal inequality for Bessel processes</a>, J. Multivariate Anal. 75 (2000), no. 1, 36–46. <span class="zoo-what">The paper works with \(X = Z^p\) and its maximum, so \(x\) and \(s\) there are \(x^p\) and \(s^p\) here. (1.1): the equation for \(Y\). Theorem 2.1: the inequality, the best constants, the stopping times \(\tau_\ell\) with \(\ell^p = \lambda\), the condition for \(\mathbb E\,\tau_\ell^{q/2} &lt; \infty\), and the case \(\alpha = 2\). (1.6): the inequality for \(c \ge K\). (2.2): the optimal stopping problem for \(c &gt; K\). (2.3)–(2.7): the generator, the equation in the region where one waits, instantaneous stopping, smooth fit, and normal reflection on the diagonal. (2.11): the equation for \(\lambda\). (2.12) and (2.13): the Bellman function and the optimal stopping time for \(c &gt; K\) and \(\alpha \ne 2\). Between (2.14) and (2.15): the distribution of the maximum at the time \(\tau_\ell\). (2.16)–(2.18): the upper bound, from Itô’s formula. Remark 2.2: the powers of \(Z\) and Doob’s constant. Here \(B\) is the limit of (2.12) as \(c\) decreases to \(K\) and, for \(\alpha = 2\), also as \(\alpha \to 2\). The factor in the note on \(c &gt; K\) is computed from (2.12).</span></li>
+<li>S. E. Graversen and G. Peskir, <a href="https://doi.org/10.1016/S0304-4149(97)00032-X">On Doob’s maximal inequality for Brownian motion</a>, Stochastic Process. Appl. 69 (1997), no. 1, 111–125. <span class="zoo-what">The case \(\alpha = 1\). Theorem 2.1: \(p = 2\), with the constants 4 and 2. Corollary 2.2: \(p &gt; 1\). Corollary 2.3: submartingales. Section 2: the inequality for \(\alpha = 1\) also follows from Burkholder’s proof of Doob’s inequality, and Cox found the analogue for discrete martingales.</span></li>
+<li>G. Peskir, <a href="https://doi.org/10.1214/aop/1022855875">Optimal stopping of the maximum process: the maximality principle</a>, Ann. Probab. 26 (1998), no. 4, 1614–1640. <span class="zoo-what">Theorem 3.1: the maximality principle, by which Pedersen chooses the larger root \(\lambda\). (4.2)–(4.5): the case \(\alpha = 1\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
