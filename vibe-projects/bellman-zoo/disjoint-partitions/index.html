@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Convolutions on the Hamming cube and disjoint partitions — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Convolutions on the Hamming cube and disjoint partitions</h1>
+<p class="zoo-tag">Entry 65</p>
+<p>Let \(X\) be a finite family of sets. How many triples \((A_1, A_2, A)\) of sets in \(X\) are there such that \(A\) is the disjoint union of \(A_1\) and \(A_2\)? There are at most \(|X|^2\), because \(A_1\) and \(A_2\) determine \(A\). Kane and Tao proved in 2017 that there are at most \(|X|^{1.72598\ldots}\), and that this exponent is the best possible. The question comes from the running time of ASTRAL, an algorithm that reconstructs evolutionary trees. Ivanisvili extended the bound to disjoint unions of any fixed number of sets. The number of triples can be written as a convolution of three functions on the Hamming cube \(\{0,1\}^m\), taken at the corner \((1, \dots, 1)\). So the bound follows from a sharp inequality for such convolutions, and this inequality is proved by induction on \(m\). The Bellman function is a power of the product of its variables. Its main inequality is the inequality for \(m = 1\), and this is the difficult part.</p>
+<p>In the entries on <a href="../hypercontractivity/index.html">Nelson’s hypercontractive inequality</a> and on the <a href="../young-convolution/index.html">sharp Young inequality</a>, the Bellman function is also a product of powers. There the main inequality is a condition on the second derivatives. Here it compares the values of the function at \(n + 1\) points. As in the entries on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a> and on the <a href="../kahn-park/index.html">Kahn–Park inequality</a>, it leads from the inequality for the cube of dimension \(m\) to the inequality for the cube of dimension \(m + 1\).</p>
+<p>Notation: \(n \ge 2\) is the number of functions, and \(m\) is the dimension of the Hamming cube \(\{0,1\}^m\). The corner \((1, \dots, 1)\) of the cube is denoted by \(1^m\). For functions \(f_1, \dots, f_n : \{0,1\}^m \to \mathbb R\),
+\[ (f_1 * \dots * f_n)(1^m) = \sum_{x_1 + \dots + x_n = 1^m} f_1(x_1) \nobreak\cdots\nobreak f_n(x_n). \]
+The sum is over all points \(x_1, \dots, x_n\) of the cube whose sum in \(\mathbb Z^m\) is \(1^m\). So in each coordinate, exactly one of these points has a 1, and the others have a 0. For \(p \ge 1\), the norm is
+\[ \|f\|_p = \bigg( \sum_{x \in \{0,1\}^m} |f(x)|^p \bigg)^{1/p}, \]
+with a sum and not an average. The exponent in the theorem is
+\[ p_n = \frac{1}{\ln n}\, \ln \frac{n^n}{(n-1)^{n-1}}. \]
+In other words, \(n^{p_n} = n^n/(n-1)^{n-1}\). The numbers \(p_2 = 2\), \(p_3 = \log_3(27/4) = 1.73814\ldots\), \(p_4 = 1.62255\ldots\) and so on decrease, and they tend to 1.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(y_1, \dots, y_n) = (y_1 \cdots y_n)^{1/p_n}. \]
+<p>The variable \(y_j\) stands for \(\|f_j\|_{p_n}^{p_n}\), the sum of \(|f_j|^{p_n}\) over the cube. For \(n = 3\), the function is \((y_1 y_2 y_3)^{0.57532\ldots}\). By the theorem below, \(B\) is also the exact value of an extremal problem. For every \(m \ge 1\) and all \(y_1, \dots, y_n \ge 0\),
+\[ B(y_1, \dots, y_n) = \sup\, (f_1 * \dots * f_n)(1^m), \]
+where the supremum is over all nonnegative functions \(f_1, \dots, f_n\) on \(\{0,1\}^m\) with \(\|f_j\|_{p_n}^{p_n} = y_j\) for every \(j\). The supremum is attained. For example, let \(f_1\) be \(y_1^{1/p_n}\) at the corner \(1^m\) and 0 at all other points, and for \(j \ge 2\), let \(f_j\) be \(y_j^{1/p_n}\) at the origin and 0 at all other points.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all nonnegative numbers \(u_1, \dots, u_n\) and \(v_1, \dots, v_n\),
+\[ \sum_{j=1}^n B(u_1, \dots, u_{j-1}, v_j, u_{j+1}, \dots, u_n) \ \le\ B(u_1 + v_1, \dots, u_n + v_n). \]
+For \(n = 3\), this is
+\[ B(v_1, u_2, u_3) + B(u_1, v_2, u_3) + B(u_1, u_2, v_3) \ \le\ B(u_1 + v_1, u_2 + v_2, u_3 + v_3). \]
+Here \(u_j\) and \(v_j\) stand for the sums of \(|f_j|^{p_n}\) over the two halves of a cube, in which the last coordinate is 0 and 1, respectively. Each term on the left side contains exactly one of the numbers \(v_1, \dots, v_n\), because exactly one of the points \(x_1, \dots, x_n\) has a 1 in the last coordinate.</p>
+<p>If all \(u_j\) are positive, let \(t_j = v_j/u_j\). Then the main inequality is
+\[ \bigg( \sum_{j=1}^n t_j^{1/p_n} \bigg)^{p_n} \ \le\ \prod_{j=1}^n (1 + t_j). \]
+Equality holds for \(t_1 = \dots = t_n = 1/(n-1)\), where both sides are \((n/(n-1))^n\). If \(p_n\) is replaced by a larger number, the inequality fails at this point. Equality also holds if \(u_1 = 0\) and \(v_2 = \dots = v_n = 0\), because then both sides of the main inequality are \(B(v_1, u_2, \dots, u_n)\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(y_1, \dots, y_n \ge 0\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all \(y_1, \dots, y_n \ge 0\),
+\[ B(y_1, \dots, y_n) \ \ge\ (y_1 \cdots y_n)^{1/p_n}. \]
+The right side is the value of the extremal problem for \(m = 0\). In this case the cube is a single point, each \(f_j\) is a number, and the convolution is the product \(f_1 \cdots f_n\). For the function \(B\), equality holds everywhere. So \(B\) is the least function that satisfies the main inequality and lies above the obstacle.</p>
+<p>\(B(y_1, \dots, y_n) = 0\) if one of the variables is 0, and \(B(1, \dots, 1) = 1\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Kane and Tao for \(n = 3\); Ivanisvili). Let \(n \ge 2\) and \(m \ge 1\). For all functions \(f_1, \dots, f_n : \{0,1\}^m \to \mathbb R\),
+\[ (f_1 * \dots * f_n)(1^m) \ \le\ \|f_1\|_{p_n} \cdots \|f_n\|_{p_n}. \]
+The exponent \(p_n\) cannot be replaced by a larger number.</p>
+<p><strong>Corollary</strong>. Let \(X\) be a finite family of sets. The number of \(n\)-tuples \((A_1, \dots, A_{n-1}, A)\) of sets in \(X\) such that \(A\) is the disjoint union of \(A_1, \dots, A_{n-1}\) is at most \(|X|^{n/p_n}\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M\) be a function on the domain with \(M(y_1, \dots, y_n) \ge (y_1 \cdots y_n)^{1/p_n}\), and suppose that the main inequality holds with \(M\) in place of \(B\). Then
+\[ (f_1 * \dots * f_n)(1^m) \ \le\ M\big( \|f_1\|_{p_n}^{p_n}, \dots, \|f_n\|_{p_n}^{p_n} \big) \]
+for every \(m\) and all functions \(f_1, \dots, f_n\) on \(\{0,1\}^m\). For \(M = B\), this is the theorem.</p>
+<p class="zoo-note">For every \(m\), equality holds in the theorem if \(f_j(x) = (n-1)^{(m-|x|)/p_n}\) for all \(j\), where \(|x|\) is the number of ones in \(x\). Then both sides are \(n^{mn/p_n}\). Now let \(p &gt; p_n\). For the functions \(f_j(x) = (n-1)^{(m-|x|)/p}\), the left side is \(n^{m(1-p_n/p)}\) times the product of the norms \(\|f_j\|_p\). So for \(p &gt; p_n\), the inequality fails, even with a constant factor on the right side that does not depend on \(m\).</p>
+<p class="zoo-note">In the corollary, one may assume that the sets in \(X\) are subsets of \(\{1, \dots, m\}\). Such a set \(A\) corresponds to the point of the cube whose \(i\)-th coordinate is 1 if \(i \in A\) and 0 otherwise. Let each of \(f_1, \dots, f_{n-1}\) be the indicator function of \(X\), and let \(f_n\) be the indicator function of the family of the complements of the sets in \(X\). Then the convolution at \(1^m\) is the number of \(n\)-tuples, and each norm is \(|X|^{1/p_n}\). In the same way, for finite families \(X_1, \dots, X_n\) of sets, there are at most \(B(|X_1|, \dots, |X_n|)\) ways to choose one set \(A_j\) from each \(X_j\) such that \(A_n\) is the disjoint union of \(A_1, \dots, A_{n-1}\).</p>
+<p class="zoo-note">The exponent \(n/p_n\) in the corollary is \(1.72598\ldots\) for \(n = 3\), \(2.46524\ldots\) for \(n = 4\) and \(3.21628\ldots\) for \(n = 5\). The trivial exponent is \(n - 1\), because \(A_1, \dots, A_{n-1}\) determine \(A\). The exponent \(n/p_n\) is the best possible. To see this for \(n \ge 3\), let \(N\) be a multiple of \(n\), and let \(X\) be the family of all subsets of \(\{1, \dots, N\}\) with \(N/n\) or \((n-1)N/n\) elements. Then the number of \(n\)-tuples is \(N!/((N/n)!)^n\), and its logarithm divided by \(\ln |X|\) tends to \(n/p_n\) as \(N \to \infty\).</p>
+<p class="zoo-note">For \(n = 2\), the theorem is the Cauchy–Schwarz inequality. For \(n \ge 3\), Young’s inequality gives the theorem only with the exponent \(n/(n-1)\) in place of \(p_n\). This exponent is smaller than \(p_n\), and it leads to the trivial bound in the corollary. Kane and Tao compare the gain with hypercontractivity on the cube.</p>
+<p class="zoo-note">Let \(\gamma = 1 - 3/(2p_3)\), which is about 0.137. For \(n = 3\) and the families \(X\) above, the number of triples is at least a constant times \(|X|^{3/p_3} (\ln |X|)^{-\gamma}\). So for \(n = 3\), the bound in the corollary can be improved at most by this power of \(\ln |X|\), up to a constant factor. A <a href="../../../ai-proofs/bellman-n3/bellman-n3.pdf">note</a> in the <a href="../../../ai-proofs/index.html#2">Vibe proofs</a> on this site proposes an explicit Bellman function for \(y_1, y_2, y_3 \ge 1\) that gives this improvement. The note is not refereed.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Ivanisvili, <a href="https://arxiv.org/abs/1705.08529">Convolution estimates and number of disjoint partitions</a>, <a href="https://doi.org/10.37236/7042">Electron. J. Combin. 24 (2017), no. 2, Paper No. 2.43</a>. <span class="zoo-what">Theorem 1: the theorem. Corollary 2: the corollary. (3): the main inequality for the numbers \(f_j(0)\) and \(f_j(1)\). (4) in Lemma 3: the main inequality for the ratios \(t_j\), which are called \(x_j\) there. The proof of Lemma 3: \(p_n\) is decreasing. Remark 4: the point of equality, and the sharpness of \(p_n\). Section 2.2: the function \(B\), and the induction on \(m\). Section 2.3: the functions \(f_j\) for the corollary. The theorem is stated there for \(n \ge 1\), but \(p_1\) is not defined. In (3), the letters \(u\) and \(v\) are interchanged on the left side. This does not matter, because the right side is symmetric. The paper does not state the formula for \(B\) as a supremum, the inequality for \(M\), the case of equality for \(m &gt; 1\) or the sharpness of the exponent in the corollary. They follow from the theorem, from the same induction and from short computations.</span></li>
+<li>D. Kane and T. Tao, <a href="https://arxiv.org/abs/1702.00912">A bound on partitioning clusters</a>, <a href="https://doi.org/10.37236/6797">Electron. J. Combin. 24 (2017), no. 2, Paper No. 2.31</a>. <span class="zoo-what">Theorems 1 and 2: the corollary and the theorem for \(n = 3\). Introduction: ASTRAL, the trivial bound, and the families \(X\) with sets of \(N/3\) and \(2N/3\) elements. Remark 3: Young’s inequality and hypercontractivity. Remark 4: different families \(X_j\). Proposition 5: the induction on the dimension. (4): the main inequality for \(n = 3\), normalized by \(u_j + v_j = 1\), and the points of equality. Remark 6: both bounds for every \(n \ge 3\), with a sketch of the proof.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
