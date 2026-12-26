@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Burkholder’s inequality for conformal martingales — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Burkholder’s inequality for conformal martingales</h1>
+<p class="zoo-tag">Entry 64</p>
+<p>Suppose that a martingale \(Y\) starts no farther from the origin than a martingale \(X\), and that it never moves faster than \(X\). Burkholder’s inequality says that the \(L^p\) norm of \(Y\) is at most \(p^*-1\) times the \(L^p\) norm of \(X\), where \(1 &lt; p &lt; \infty\) and \(p^*-1\) is the larger of the numbers \(p-1\) and \(1/(p-1)\). In general, this constant is the best possible. For conformal martingales and \(p \ne 2\), the best constant is smaller. A conformal martingale in \(\mathbb R^d\), with \(d \ge 2\), is a Brownian motion in \(\mathbb R^d\) that runs at a random speed. For example, let \(F\) be an analytic function in the unit disc, and let \(W\) be a Brownian motion in the plane that starts at 0 and stops when it leaves a smaller disc \(|w| &lt; r\). Then \(F(W_t)\) is a conformal martingale. Such martingales appear in the study of the norm of the Beurling–Ahlfors transform, and the question about their best constant comes from there. Borichev, Janakiraman and Volberg answered it for \(d = 2\) and \(p \ge 2\), and Bañuelos and Osękowski for all \(d \ge 2\) and \(p &gt; 0\). The constant comes from a zero of a Legendre function if \(d = 2\), and from a zero of a similar function if \(d &gt; 2\). For \(d = 2\) and \(p = 6\), it is \(2+\sqrt3 \approx 3.73\), while \(p^*-1 = 5\).</p>
+<p>The norms depend only on the distances \(|X|\) and \(|Y|\) from the origin, and the Bellman function is a function of these two distances. Each of them is a Bessel process of dimension \(d\) with a change of time. In almost extremal pairs, the same Brownian motion drives the two distances in opposite directions.</p>
+<p>The entry on <a href="../burkholder/index.html">Burkholder’s inequality for martingale transforms</a> has the Bellman function for martingales that need not be conformal. The entry on <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a> compares an analytic function with its real part, but here one conformal martingale is compared with another. The entry on <a href="../doob-bessel-processes/index.html">Doob’s inequality for Bessel processes</a> compares a Bessel process with its maximum.</p>
+<p>Notation: \(d \ge 2\) is an integer and \(1 \le p &lt; \infty\). All martingales have continuous paths, \(X\) and \(Y\) have the same filtration, and \([\,\cdot\,,\cdot\,]\) is the quadratic covariation. A martingale \(X = (X^1, \dots, X^d)\) in \(\mathbb R^d\) is conformal if \(d[X^i, X^j]_t = 0\) for \(i \ne j\) and \(d[X^1, X^1]_t = \dots = d[X^d, X^d]_t\). Let \([X, X] = \sum_j [X^j, X^j]\) and \(\|X\|_p = \sup_t\, (\mathbb E\,|X_t|^p)^{1/p}\). A martingale \(Y\) is differentially subordinate to \(X\) if \(|Y_0| \le |X_0|\) and \([X, X]_t - [Y, Y]_t\) is a nondecreasing function of \(t\).</p>
+<p>Let \(G\) be the solution of the equation
+\[ (1-s^2)\,G''(s) - 2(d-1)\,s\,G'(s) + p(d-1)\,G(s) = 0 \]
+on \((-1, 1)\) that is bounded near \(s = 1\), with \(G(1) = 1\). It is the hypergeometric function
+\[ G(s) = {}_2F_1\Big( {-\alpha},\ \alpha+2d-3;\ d-1;\ \frac{1-s}{2} \Big), \]
+where \(\alpha &gt; 0\) is the number with \(\alpha(\alpha+2d-3) = p(d-1)\). For \(d = 2\), it is the Legendre function \(P_\alpha\), with \(\alpha(\alpha+1) = p\). For \(d &gt; 2\), it is a multiple of a Gegenbauer function. If \(\alpha\) is an integer, \(G\) is a polynomial. For \(p = 2\), \(G(s) = s\). Let \(z\) be the largest zero of \(G\) in \((-1, 1)\). It is negative for \(p &lt; 2\), zero for \(p = 2\) and positive for \(p &gt; 2\). Let
+\[ C = \frac{1+|z|}{1-|z|}, \qquad a = \frac{p}{(1-|z|)\,G'(z)} \Big( \frac{1+|z|}{2} \Big)^{p-1}. \]</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(x, y \ge 0\), and let \(B(0, 0) = 0\). If \(p \ge 2\) and \(y \ge Cx\), then
+\[ B(x, y) = a\,(x+y)^p\; G\Big( \frac{y-x}{x+y} \Big). \]
+If \(1 \le p \le 2\) and \(y \le Cx\), then
+\[ B(x, y) = -a\,(x+y)^p\; G\Big( \frac{x-y}{x+y} \Big). \]
+At all other points,
+\[ B(x, y) = y^p - C^p x^p. \]
+For \(p = 2\), \(C = 1\) and all three formulas give \(y^2 - x^2\).</p>
+<p>For \(d = 2\) and \(p = 6\), \(G\) is the Legendre polynomial \((3s^2-1)/2\), \(z = 1/\sqrt3\) and \(C = 2+\sqrt3\). If \(y \ge (2+\sqrt3)\,x\), then
+\[ B(x, y) = \frac{45+26\sqrt3}{36}\, (x+y)^4\, (x^2-4xy+y^2). \]
+If \(y \le (2+\sqrt3)\,x\), then
+\[ B(x, y) = y^6 - (2+\sqrt3)^6\, x^6. \]</p>
+<p>Optimization representation:
+\[ B(x, y) = \sup\, \big\{ \|Y\|_p^p - C^p\, \|X\|_p^p \big\}, \]
+the supremum over all pairs of conformal martingales \(X\) and \(Y\) in \(\mathbb R^d\), on any probability space and filtration, with \(|X_0| = x\), \(|Y_0| = y\) and \(\|X\|_p &lt; \infty\), for which \([X, X]_t - [Y, Y]_t\) is nondecreasing.</p>
+<p>At the points where \(B(x, y) = y^p - C^p x^p\), the supremum is attained by constant martingales. At the other points, let \(X\) be a Brownian motion in \(\mathbb R^d\), and let \(dY_t = -Q_t\,dX_t\), where the orthogonal matrix \(Q_t\) takes \(X_t/|X_t|\) to \(Y_t/|Y_t|\). Then, for a Brownian motion \(\beta\) on the line,
+\[ d|X_t| = d\beta_t + \frac{d-1}{2|X_t|}\,dt, \qquad d|Y_t| = -d\beta_t + \frac{d-1}{2|Y_t|}\,dt. \]
+So the sum \(|X_t| + |Y_t|\) only increases. Stop both processes at the first time when \(|Y_t| = \theta\,|X_t|\), where \(\theta\) is a number between \(y/x\) and \(C\), or any number greater than \(C\) if \(x = 0\). As \(\theta\) tends to \(C\), \(\|Y\|_p^p - C^p\,\|X\|_p^p\) tends to \(B(x, y)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \(x, y &gt; 0\) and \(y \ne Cx\). For all real numbers \(h\) and \(k\) with \(|k| \le |h|\),
+\[ \Big( B_{xx} + \frac{d-1}{x}\, B_x \Big) h^2 + 2 B_{xy}\, hk + \Big( B_{yy} + \frac{d-1}{y}\, B_y \Big) k^2 \ \le\ 0. \]
+At the points where \(B(x, y) &gt; y^p - C^p x^p\), equality holds for \(k = -h\). At the points where \(B(x, y) = y^p - C^p x^p\), the left side is
+\[ p\,(p+d-2)\, \big( y^{p-2}\, k^2 - C^p x^{p-2}\, h^2 \big). \]</p>
+<p>The derivatives \(B_x\) and \(B_y\) are continuous for \(x, y &gt; 0\), also on the half-line \(y = Cx\). The two expressions in parentheses are the Laplacians of \(B(|\xi|, y)\) and \(B(x, |\eta|)\) as functions of \(\xi\) and \(\eta\) in \(\mathbb R^d\). By Itô’s formula, the main inequality makes \(B(|X_t|, |Y_t|)\) a local supermartingale for all \(X\) and \(Y\) in the supremum in Section 1. For \(d = 2\) and analytic functions \(F_1\) and \(F_2\) with \(|F_2'| \le |F_1'|\), it implies that \(B(|F_1|, |F_2|)\) is superharmonic.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, y) \,:\, x \ge 0,\ y \ge 0 \}. \]
+<p>The variables \(x\) and \(y\) are the values of \(|X_t|\) and \(|Y_t|\). \(B\) is continuous on the domain, and
+\[ B(rx, ry) = r^p\, B(x, y) \]
+for \(r \ge 0\). So \(B\) is determined by its values on the segment \(x + y = 1\), and there it is a function of \(s = y - x\), with \(-1 \le s \le 1\). The half-line \(y = Cx\) is the free boundary.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>For all \(x, y \ge 0\),
+\[ B(x, y) \ \ge\ y^p - C^p x^p. \]
+For \(p &gt; 2\), equality holds if and only if \(y \le Cx\). For \(p &lt; 2\), equality holds if and only if \(y \ge Cx\). For \(p = 2\), it holds everywhere. On the free boundary \(y = Cx\), for \(x &gt; 0\),
+\[ B = 0, \qquad B_x = -p\,C^p x^{p-1}, \qquad B_y = p\,C^{p-1} x^{p-1}. \]
+The obstacle \(y^p - C^p x^p\) has the same value and the same derivatives there, so the formulas for \(B\) fit together smoothly.</p>
+<p>The condition at the starting point is
+\[ B(x, y) \ \le\ 0 \]
+for \(y \le x\), because \(|Y_0| \le |X_0|\) in the theorem. In fact, \(B(x, y) \le 0\) if and only if \(y \le Cx\).</p>
+<p>On the edges of the domain, \(B(x, 0) = -C^p x^p\) and \(B(0, y) = a\,y^p\) for \(p \ge 2\), and \(B(x, 0) = -a\,x^p\) and \(B(0, y) = y^p\) for \(1 \le p \le 2\). For \(p &gt; 1\) and \(x, y &gt; 0\), \(B_y(x, 0) = 0\) and \(B_x(0, y) = 0\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Borichev, Janakiraman and Volberg for \(d = 2\) and \(p \ge 2\); Bañuelos and Osękowski). Let \(d \ge 2\) and \(1 \le p &lt; \infty\). If \(X\) and \(Y\) are conformal martingales in \(\mathbb R^d\) and \(Y\) is differentially subordinate to \(X\), then
+\[ \|Y\|_p \ \le\ C\, \|X\|_p. \]
+The constant \(C = (1+|z|)/(1-|z|)\) is the best possible.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, the main inequality and the conditions in Section 4 give
+\[ \mathbb E\,|Y_t|^p - C^p\, \mathbb E\,|X_t|^p \ \le\ \mathbb E\, B(|X_0|, |Y_0|) \ \le\ 0 \]
+for every \(t\), if \(\|X\|_p &lt; \infty\).</p>
+<p>For \(d = 2\) and \(p \ge 2\), Borichev, Janakiraman and Volberg also show that the best constant is the smallest number \(c\) for which there is a function of \(x\) and \(y\) that is homogeneous of degree \(p\), satisfies the main inequality in the sense of distributions, and is at least \(y^p - c^p x^p\).</p>
+<p class="zoo-note">For \(d = 2\) and \(p = 12\), \(C = 4+\sqrt{15} \approx 7.87\), while \(p^*-1 = 11\). For \(d = 3\) and \(p = 5\), \(C = (3+\sqrt5)/2 \approx 2.62\), while \(p^*-1 = 4\). For \(p = 1\), \(C \approx 2.81\) if \(d = 2\), and \(C \approx 2.11\) if \(d = 3\), while \(p^*-1\) tends to infinity as \(p\) decreases to 1. For a fixed \(p\), \(C\) tends to 1 as \(d \to \infty\). For \(d = 2\),
+\[ \frac Cp \ \to\ \frac{4}{j_0^2} \approx 0.69 \]
+as \(p \to \infty\), where \(j_0 \approx 2.405\) is the first positive zero of the Bessel function \(J_0\).</p>
+<p class="zoo-note">The constant has a geometric meaning. On the unit sphere in \(\mathbb R^{2d-1}\), let \(\varphi\) be the angle from the north pole. The equation for \(G\) says that the Laplacian of \(G(\cos\varphi)\) on the sphere is \(-p(d-1)\,G(\cos\varphi)\). This function is positive on the spherical cap \(\varphi &lt; \varphi_0\), where \(\cos\varphi_0 = z\), and it is zero on the boundary of the cap. So the first Dirichlet eigenvalue of this cap is \(p(d-1)\), and
+\[ C = \cot^2(\varphi_0/2) \]
+for \(p \ge 2\), and \(C = \tan^2(\varphi_0/2)\) for \(p \le 2\). For \(p = 2\), the cap is a hemisphere. For \(d = 2\), Borichev, Janakiraman and Volberg use superharmonic functions in \(\mathbb R^3\) to prove that \(C\) is the best possible.</p>
+<p class="zoo-note">Bañuelos and Osękowski prove the theorem for all \(p &gt; 0\), with the same formula for \(C\). For \(p &lt; 1\), they choose \(a\) and the free boundary in another way, because the obstacle condition is harder to prove. Their proof uses only the processes \(|X|\) and \(|Y|\), so it also works for Bessel processes of any dimension \(d &gt; 1\), integer or not. There \(G\) is again the hypergeometric function above. Let \(R\) and \(S\) be two such processes with the same filtration and \(S_0 \le R_0\). If \(p &gt; 0\) and \(p &gt; 2-d\), then
+\[ \|S_\tau\|_p \ \le\ C\, \|R_\tau\|_p \]
+for every stopping time \(\tau\) with \(\mathbb E\,\tau^{p/2} &lt; \infty\), and \(C\) is the best possible. If \(0 &lt; p \le 2-d\), the inequality fails for every finite constant. For \(d = 3/2\), the constant is elementary: \(C = \cot^2(\pi/\sqrt{8p})\) for \(p \ge 2\), and \(C = \tan^2(\pi/\sqrt{8p})\) for \(1/2 &lt; p \le 2\).</p>
+<p class="zoo-note">The theorem has a consequence for analytic functions \(F_1\) and \(F_2\) in the unit disc. If \(|F_2(0)| \le |F_1(0)|\) and \(|F_2'| \le |F_1'|\) in the disc, then
+\[ \|F_2\|_{H^p} \ \le\ C\, \|F_1\|_{H^p}, \]
+with the constant \(C\) for \(d = 2\). Bañuelos and Osękowski do not expect this constant to be the best possible for analytic functions if \(p \ne 2\).</p>
+<p class="zoo-note">Now let \(d = 2\), and suppose that only one of the two martingales has to be conformal. Borichev, Janakiraman and Volberg found the best constant if this is \(X\) and \(p \ge 2\), and if this is \(Y\) and \(1 &lt; p \le 2\). It is given by a zero of a Laguerre function. For \(p = 6\) and conformal \(X\), it is about 4.93, which lies between \(C \approx 3.73\) and \(p^*-1 = 5\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>R. Bañuelos and A. Osękowski, <a href="https://doi.org/10.1353/ajm.2013.0050">Burkholder inequalities for submartingales, Bessel processes and conformal martingales</a>, Amer. J. Math. 135 (2013), no. 6, 1675–1698. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/1112.0551">arXiv version</a>. Their function \(g\) and its smallest zero \(z_0\) are \(g(s) = -G(-s)\) and \(z_0 = -z\) here. Section 1: conformal martingales, differential subordination, and Burkholder’s inequality in this setting, (1.1). (1.7): the constant \(C\). Theorem 1.4: the inequality for submartingales, the best constant, and the case \(p \le 2-d\). Corollary 1.5: conformal martingales. Corollary 1.6: Bessel processes. (2.4)–(2.6): the equation and the power series of \(g\), which gives the hypergeometric form of \(G\). Lemmas 2.2 and 2.3: the existence and the sign of \(z_0\). Lemma 2.4: the obstacle condition. Section 3: the function \(B\), denoted by \(U\), first for \(p &lt; 1\), then for \(1 \le p \le 2\) and for \(p &gt; 2\). Lemma 3.1, (3.1)–(3.5): the obstacle condition and the differential inequalities for \(B\). In its proof, the factor \(p(p+d-2)\) is printed as \(p^2\), its value for \(d = 2\). Lemma 3.2, (3.6): the main inequality, for a smoothed function. End of Section 3: the stopped pairs of Bessel processes, which show that \(C\) is the best possible. The paper does not state the supremum formula in Section 1. The stopped pairs show that the supremum is at least \(B\), and the proof of the inequality shows that it is at most \(B\). Theorem 4.1 and Remark 4.1: analytic functions. The special values of \(C\), its limit as \(d \to \infty\) and the spherical caps are not in the paper. They follow by short calculations.</span></li>
+<li>A. Borichev, P. Janakiraman and A. Volberg, <a href="https://doi.org/10.1353/ajm.2013.0004">On Burkholder function for orthogonal martingales and zeros of Legendre polynomials</a>, Amer. J. Math. 135 (2013), no. 1, 207–236. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/1002.2314">arXiv version</a>. The case \(d = 2\) and \(p \ge 2\), for martingales on the filtration of a Brownian motion in the plane. Theorem 7: the inequality and the best constant. Section 3.2: the supremum, denoted by \(\Phi\), and Corollary 10, on the smallest number \(c\). (3.13): the main inequality. Section 5, for \(p = n(n+1)\), and Section 7, for \(p &gt; 2\): the function \(B\) on the segment \(x + y = 1\), denoted by \(g_p\). Section 8: superharmonic functions in \(\mathbb R^3\). Section 10: the limit of \(C/p\). Section 11: \(\Phi\) is equal to \(B\).</span></li>
+<li>A. Borichev, P. Janakiraman and A. Volberg, <a href="https://doi.org/10.1215/00127094-2081372">Subordination by conformal martingales in \(L^p\) and zeros of Laguerre polynomials</a>, Duke Math. J. 162 (2013), no. 5, 889–924. <span class="zoo-what">Theorem 4.1, numbered as in the <a href="https://arxiv.org/abs/1012.0943">arXiv version</a>: the best constants when only one of the two martingales is conformal.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
