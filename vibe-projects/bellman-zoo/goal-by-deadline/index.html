@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Reaching a goal by a deadline — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Reaching a goal by a deadline</h1>
+<p class="zoo-tag">Entry 66</p>
+<p>A gambler has \(x\) dollars, where \(0 &lt; x &lt; 1\), and needs 1 dollar by a fixed deadline. The game is favorable, and the gambler can change the stake at any moment. What is the largest probability of success? In the continuous version of the game, the fortune is driven by a Brownian motion with a drift \(\theta &gt; 0\), which measures how favorable the game is. Kulldorff proved that the largest probability is \(\Phi(\Phi^{-1}(x) + \theta\sqrt T)\), where \(T\) is the time until the deadline and \(\Phi\) is the distribution function of a standard Gaussian random variable. For \(x = 1/2\) and \(\theta\sqrt T = 1\), this is \(\Phi(1) \approx 0.84\). The best strategy does not depend on \(\theta\). So the gambler does not need to know how favorable the game is.</p>
+<p>The same Bellman function solves a problem about Gaussian measure. How much can the Gaussian measure of a set grow if the set is shifted by a vector \(h\)? Kuelbs and Li found the sharp bound. It is the formula above with \(|h|\) in place of \(\theta\sqrt T\), and half-spaces attain it. The two problems are related, because every set gives a strategy for the gambler, and a half-space gives the best one.</p>
+<p>In the entry on the <a href="../dubins-savage-inequality/index.html">Dubins–Savage inequality</a>, the gambler may only make unfavorable bets, but there is no deadline. The entries on <a href="../bobkov/index.html">Bobkov’s isoperimetric inequality</a> and on <a href="../ehrhard/index.html">Ehrhard’s inequality</a> are also about Gaussian measure. For \(a = b = 1\), Ehrhard’s Bellman function is \(\Phi(\Phi^{-1}(x) + \Phi^{-1}(y))\). Here \(\theta\sqrt t\) takes the place of \(\Phi^{-1}(y)\).</p>
+<p>Notation: \(\Phi\) is the distribution function of a standard Gaussian random variable, and \(\varphi = \Phi'\) is its density. Let \(\Phi^{-1}(0) = -\infty\) and \(\Phi^{-1}(1) = +\infty\). The numbers \(\theta &gt; 0\) and \(T &gt; 0\) are fixed. \(W\) is a Brownian motion on the line with \(W_0 = 0\), and \(Y_s = W_s + \theta s\). A gambler who starts with \(x\) dollars and has the stake \(\pi_s\) at the time \(s\) has the fortune
+\[ X_s = x + \int_0^s \pi_r\,dY_r = x + \int_0^s \pi_r\,dW_r + \theta \int_0^s \pi_r\,dr. \]
+A strategy is a progressively measurable process \(\pi\) with \(\int_0^T \pi_s^2\,ds &lt; \infty\) almost surely for which \(X_s\) stays in the interval \([0, 1]\) until the time \(T\). So the stake may depend on the past, but not on the future. If the fortune reaches 0 or 1, it stays there.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, t) = \Phi\big( \Phi^{-1}(x) + \theta\sqrt t\, \big) \]
+<p>The variable \(x\) stands for the current fortune, and \(t\) for the time that is left. \(B\) is the value of two optimal control problems:
+\[ B(x, T) = \sup\, \mathbb P(X_T = 1) = \sup\, \mathbb E\,X_T. \]
+Both suprema are over all strategies that start with \(x\) dollars. For \(0 &lt; x &lt; 1\), the same strategy attains both of them. Its stake at the time \(s &lt; T\) is
+\[ \pi_s = \frac{1}{\sqrt{T-s}}\; \varphi\big( \Phi^{-1}(X_s) \big). \]
+It does not depend on \(\theta\). With this strategy, the fortune at the time \(s &lt; T\) is
+\[ X_s = \Phi\Big( \frac{Y_s + \sqrt T\,\Phi^{-1}(x)}{\sqrt{T-s}} \Big). \]
+At the deadline, the fortune is 1 if \(Y_T &gt; -\sqrt T\,\Phi^{-1}(x)\), and 0 otherwise.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 &lt; x &lt; 1\), \(t &gt; 0\) and every real number \(a\),
+\[ \theta a\,B_x + \frac{a^2}{2}\,B_{xx} \ \le\ B_t. \]
+Equality holds if and only if \(a = \varphi(\Phi^{-1}(x))/\sqrt t\). This is the stake of the best strategy.</p>
+<p>The number \(a\) stands for the stake. By Itô’s formula, the main inequality makes \(B(X_s, T-s)\) a supermartingale for every strategy. For the best strategy, it is a martingale.</p>
+<p>Let \(u = \Phi^{-1}(x)\) and \(v = u + \theta\sqrt t\). Then
+\[ B_x = \frac{\varphi(v)}{\varphi(u)}, \qquad B_{xx} = -\theta\sqrt t\; \frac{\varphi(v)}{\varphi(u)^2}, \qquad B_t = \frac{\theta\,\varphi(v)}{2\sqrt t}. \]
+So the right side of the main inequality minus the left side is
+\[ \frac{\theta\sqrt t\;\varphi(v)}{2\,\varphi(u)^2}\, \Big( a - \frac{\varphi(u)}{\sqrt t} \Big)^2. \]
+In other words, the matrix
+\[ \begin{pmatrix} B_{xx} &amp; \theta B_x \\ \theta B_x &amp; -2B_t \end{pmatrix} \]
+is negative semidefinite, and its determinant is 0. So \(B\) solves the equation
+\[ 2B_t\,B_{xx} + \theta^2 B_x^2 = 0. \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, t) \,:\, 0 \le x \le 1,\ t \ge 0 \}. \]
+<p>At the time \(s\), the game is at the point \((X_s, T-s)\). \(B\) is continuous on the domain, and it is smooth for \(0 &lt; x &lt; 1\) and \(t &gt; 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>For \(0 \le x \le 1\) and \(t \ge 0\),
+\[ B(x, 0) = x, \qquad B(0, t) = 0, \qquad B(1, t) = 1. \]
+The first condition is the reward in the problem of the largest expected fortune. In the problem of the largest probability, the reward at the deadline is 1 if \(x = 1\), and 0 if \(x &lt; 1\). But this problem has the same value \(B(x, t)\) for every \(t &gt; 0\), because the best strategy ends at 0 or 1. So for \(0 &lt; x &lt; 1\), its value tends to \(x\) as \(t \to 0\), and not to the reward. Even if very little time is left, very large stakes lead to the goal with a probability larger than \(x\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Kulldorff). Let \(0 &lt; x &lt; 1\). For every strategy that starts with \(x\) dollars,
+\[ \mathbb P(X_T = 1) \ \le\ \mathbb E\,X_T \ \le\ \Phi\big( \Phi^{-1}(x) + \theta\sqrt T\, \big). \]
+For the strategy in Section 1, both inequalities are equalities.</p>
+<p><strong>Corollary</strong> (Kuelbs and Li). Let \(Z\) be a standard Gaussian random vector in \(\mathbb R^n\). For every Borel set \(A \subset \mathbb R^n\) and every vector \(h \in \mathbb R^n\),
+\[ \mathbb P(Z + h \in A) \ \le\ \Phi\big( \Phi^{-1}(\mathbb P(Z \in A)) + |h| \big). \]
+Equality holds if \(A\) is a half-space \(\{ y : \langle y, h \rangle \ge c \}\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M\) be a continuous function on the domain with \(M(x, 0) \ge x\) for all \(x\). Suppose that \(M\) is smooth for \(0 &lt; x &lt; 1\) and \(t &gt; 0\), and that the main inequality holds with \(M\) in place of \(B\). Then
+\[ \mathbb E\,X_T \ \le\ M(x, T) \]
+for every strategy that starts with \(x\) dollars. So \(B\) is the least function with these properties. For \(\theta = |h| &gt; 0\), such a function \(M\) also gives
+\[ \mathbb P(Z + h \in A) \ \le\ M\big( \mathbb P(Z \in A),\, 1 \big). \]
+For \(M = B\), this is the corollary.</p>
+<p class="zoo-note">Every Borel set \(A\) gives a strategy. Let \(n = 1\), \(T = 1\) and \(h = \theta\), and let \(X_s\) be the probability that \(y + \sqrt{1-s}\,Z\) lies in \(A\), taken at the point \(y = Y_s\). Then \(X_s\) is the fortune for a strategy that starts with \(\mathbb P(Z \in A)\) dollars. At the deadline, the fortune is 1 if \(Y_1 \in A\), and 0 otherwise. Since \(Y_1\) has the same distribution as \(Z + \theta\), the probability of success is \(\mathbb P(Z + \theta \in A)\). The strategy in Section 1 comes from the half-line \(A = (-\Phi^{-1}(x), \infty)\). In \(\mathbb R^n\), the gambler plays \(n\) independent games at the same time.</p>
+<p class="zoo-note">For the complement of \(A\), the corollary gives the lower bound
+\[ \mathbb P(Z + h \in A) \ \ge\ \Phi\big( \Phi^{-1}(\mathbb P(Z \in A)) - |h| \big). \]
+The Gaussian isoperimetric inequality is about many shifts at the same time. If a set has Gaussian measure \(x\), then its shift by one vector of length \(r\) has Gaussian measure at most \(\Phi(\Phi^{-1}(x) + r)\). The union of its shifts by all vectors of length at most \(r\) has at least this measure.</p>
+<p class="zoo-note">In the discrete version of the game, the gambler makes \(n\) bets. The stake is at most the current fortune. Each bet is won with probability \(w &gt; 1/2\), and then the fortune grows by the stake. Otherwise the stake is lost. There are \(2^n\) sequences of wins and losses. If the gambler starts with \(k/2^n\) dollars, where \(k\) is an integer, then the largest probability of reaching 1 dollar is the sum of the probabilities of the \(k\) most likely sequences. This result is due to Breiman, and Kulldorff extended it to other odds. For \(w = \frac12 + \frac\theta2 \sqrt{T/n}\), the sum tends to \(B(x, T)\) if \(n \to \infty\) and \(k/2^n \to x\).</p>
+<p class="zoo-note">\(B(x, T)\) also has a meaning in statistics. Suppose that we observe the path of \(Y\) until the time \(T\), and that we want to know whether its drift is 0 or \(\theta\). Consider a test that finds a drift where there is none with probability at most \(x\). Then it finds the drift \(\theta\) with probability at most \(B(x, T)\). By the Neyman–Pearson lemma, the best test checks whether \(Y_T &gt; -\sqrt T\,\Phi^{-1}(x)\), and this is the event that the best strategy reaches the goal. Heath used this lemma for another proof of the theorem.</p>
+<p class="zoo-note">If the drift \(\theta_s\) is positive and depends on the time, let \(m_s = \big( \int_s^T \theta_r^2\,dr \big)^{1/2}\). Then \(\theta\sqrt T\) is replaced by \(m_0\), and the stake of the best strategy is \(\pi_s = (\theta_s/m_s)\, \varphi(\Phi^{-1}(X_s))\). If the goal is to reach \(u\) by the deadline without falling to \(l\) before, where \(l &lt; x &lt; u\), then \(x\) is replaced by \((x-l)/(u-l)\). Karatzas studies a random drift that is independent of \(W\) and unknown to the gambler. If it is never negative, the strategy in Section 1 is still the best one. If it can have both signs, the best strategy is different.</p>
+<p class="zoo-note">In finance, the game is the trade with a stock whose price \(S\) satisfies \(dS_s = \sigma S_s\,dY_s\), where \(\sigma &gt; 0\) is the volatility and the interest rate is 0. Browne shows that the best strategy has the same result as one purchase at the time 0. The gambler spends the \(x\) dollars on a contract that pays 1 dollar at the time \(T\) if \(S_T\) is at least \(K\), and nothing otherwise. The number \(K\) is determined by the price \(x\) of the contract, which is called a digital option.</p>
+<p class="zoo-note">The equation for \(B\) is not linear, but the Legendre transform makes it linear. For \(p &gt; 0\), let \(v(p, t)\) be the maximum of \(B(x, t) - px\) over \(0 \le x \le 1\). Then
+\[ v_t = \frac{\theta^2 p^2}{2}\, v_{pp}, \qquad v(p, 0) = \max\{ 1-p,\, 0 \}. \]
+This is the Black–Scholes equation with volatility \(\theta\) and interest rate 0, and \(v(p, t)\) is the price of a put option with strike 1. For \(t &gt; 0\),
+\[ v(p, t) = \Phi(d) - p\,\Phi\big( d - \theta\sqrt t\, \big), \qquad d = \frac{\theta\sqrt t}{2} - \frac{\ln p}{\theta\sqrt t}. \]
+For \(0 &lt; x &lt; 1\), \(B(x, t)\) is the minimum of \(v(p, t) + px\) over \(p &gt; 0\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>M. Kulldorff, <a href="https://doi.org/10.1137/0331005">Optimal control of favorable games with a time limit</a>, SIAM J. Control Optim. 31 (1993), no. 1, 52–69. <span class="zoo-what">Numbered as in the <a href="https://hdl.handle.net/1813/8709">technical report</a> of 1988. Section 2.2: the discrete game, the most likely sequences, and Breiman’s result of 1961. Theorems 1–3: other odds. Theorem 4: the limit. Section 3: the game in continuous time. Theorem 6, which is Theorem 7 in the paper according to Browne, and the remark after it: the function \(B\), called \(U\), and the best stake, for the expected fortune and for a drift that may depend on the time. Lemma 2 and its proof: the main inequality and the supermartingale. Inequality 3: the probability of reaching \(u\) before \(l\). In the corollary to Theorem 6 in the report, \(m + m_t\) should be \((m^2 + m_t^2)^{1/2}\). The inequality for \(M\), the link between the game and Gaussian shifts, the comparison with the isoperimetric inequality and the Legendre transform are not in the report, and not in the next two papers. They follow by short calculations.</span></li>
+<li>I. Karatzas, <a href="https://doi.org/10.4310/AJM.1997.v1.n2.a7">Adaptive control of a diffusion to a goal and a parabolic Monge–Ampère-type equation</a>, Asian J. Math. 1 (1997), no. 2, 295–313. <span class="zoo-what">(1.4)–(1.8): the strategies and the largest probability of success. (1.9) and (1.10): Kulldorff’s formula and the best strategy. Section 5: Heath’s unpublished proof with the Neyman–Pearson lemma, for a random drift. (5.11)–(5.14): the strategy that comes from the set of the best test. Every Borel set gives a strategy in the same way. (6.3) and (6.4): the best strategy and its fortune, if the drift is never negative. After (6.5): the value does not tend to the reward at the deadline. (6.6) and (6.7): the function \(B\) and its equation. Sections 8 and 9: a random drift that can have both signs.</span></li>
+<li>S. Browne, <a href="https://doi.org/10.1239/aap/1029955147">Reaching goals by a deadline: digital options and continuous-time active portfolio management</a>, Adv. in Appl. Probab. 31 (1999), no. 2, 551–577. <span class="zoo-what">Theorem 3.1 and Remark 3.2: the largest probability of success and the best strategy for several stocks and a positive interest rate. With several stocks, the best strategy depends on the drift. Proposition 4.1: the digital option. Section 6.1: the equation, and a proof that the best strategy ends at 0 or at the goal.</span></li>
+<li>J. Kuelbs and W. V. Li, <a href="https://doi.org/10.1007/978-3-0348-8829-5_13">Some shift inequalities for Gaussian measures</a>, in High Dimensional Probability, Progr. Probab. 43, Birkhäuser, 1998, 233–243. <span class="zoo-what">According to the next paper: the corollary and the lower bound.</span></li>
+<li>F. Barthe, D. Cordero-Erausquin and M. Fradelizi, <a href="https://doi.org/10.4064/sm146-3-3">Shift inequalities of Gaussian type and norms of barycentres</a>, Studia Math. 146 (2001), no. 3, 245–259. <span class="zoo-what">Introduction: the two bounds of Kuelbs and Li, with equality for half-spaces orthogonal to \(h\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
