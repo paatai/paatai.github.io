@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The most exciting game — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The most exciting game</h1>
+<p class="zoo-tag">Entry 67</p>
+<p>Two teams play a game that ends at a fixed time \(T\). At every moment, the spectators know the probability that the home team wins. It is \(x\) at the start, and 0 or 1 at the end. The game is dull if it is decided early, and also if nothing happens until the last minute. Which game is the most exciting one? Aldous asked for the game whose course is as random as possible. To make this precise, let \(M_s\) be the probability at the time \(s\). In a short time \(h\), it changes by about \(\sigma_s\sqrt h\), and \(\sigma_s\) is called the volatility. The goal is to make the mean of \(\log\sigma_s\) as large as possible, where the mean is over the time and over all possible courses of the game. The logarithm comes from entropy. Backhoff-Veraguas and Beiglböck found the best game, and they proved that the largest mean is \(\log\big(\sin(\pi x)/(\pi\sqrt T)\big)\). In other words, the geometric mean of \(\sigma_s\) is at most \(\sin(\pi x)/(\pi\sqrt T)\), and this bound is sharp. For \(x = 1/2\) and \(T = 1\), this is \(1/\pi \approx 0.32\).</p>
+<p>The quadratic mean of \(\sigma_s\) cannot be used to compare games, because it is \(\sqrt{x(1-x)/T}\) for all of them. The geometric mean is small if a game has quiet periods. If a game is decided before the time \(T\), then \(\sigma_s = 0\) from that moment on. If this happens with positive probability, the geometric mean is 0. So the best game stays open until the end.</p>
+<p>As in the entry on <a href="../goal-by-deadline/index.html">reaching a goal by a deadline</a>, the second variable of the Bellman function is the time that is left. The martingales in the entry on the <a href="../square-function-indicator/index.html">square function of an indicator function</a> also end at 0 or 1. There the question is how small the mean of the square function can be. If the geometric mean of \(\sigma_s\) is replaced by the arithmetic mean, the sharp bound is \(I(x)/\sqrt T\), where \(I\) is the function from the entry on <a href="../bobkov/index.html">Bobkov’s isoperimetric inequality</a>.</p>
+<p>Notation: \(W\) is a Brownian motion on the line with \(W_0 = 0\), and \(\log\) is the natural logarithm, with \(\log 0 = -\infty\). The numbers \(0 &lt; x &lt; 1\) and \(T &gt; 0\) are fixed. A game that starts at \(x\) is a martingale
+\[ M_s = x + \int_0^s \sigma_r\,dW_r, \qquad 0 \le s \le T, \]
+that stays in the interval \([0, 1]\) and ends at \(M_T = 0\) or \(M_T = 1\). The volatility \(\sigma\) is a progressively measurable process with \(\sigma_s \ge 0\). So it may depend on the past, but not on the future. Since \(\mathbb E\,M_T^2 = \mathbb E\,M_T = x\),
+\[ \mathbb E\int_0^T \sigma_s^2\,ds = x(1-x) \]
+for every game. This gives the quadratic mean. Since \(\log a \le a^2/2\) for \(a &gt; 0\), the mean of \(\int_0^T \log\sigma_s\,ds\) is well defined, but it can be \(-\infty\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, t) = t\,\log\frac{\sin(\pi x)}{\pi\sqrt t} \]
+<p>The variable \(x\) stands for the current probability that the home team wins, and \(t\) for the time that is left. For \(t = 0\), let \(B(x, 0) = 0\). \(B\) is the value of an optimal control problem:
+\[ B(x, T) = \sup\, \mathbb E\int_0^T \log\sigma_s\,ds. \]
+The supremum is over all games that start at \(x\). Exactly one game attains it. This game is the solution of the equation
+\[ dM_s = \frac{\sin(\pi M_s)}{\pi\sqrt{T-s}}\;dW_s, \qquad M_0 = x, \]
+and it is called the Aldous martingale. It does not reach 0 or 1 before the time \(T\). At the end, it is 1 with probability \(x\) and 0 with probability \(1-x\). For this game, \(\log\sigma_s\) is a martingale. So its mean is the same at every time \(s &lt; T\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 &lt; x &lt; 1\), \(t &gt; 0\) and every \(a &gt; 0\),
+\[ \log a + \frac{a^2}{2}\,B_{xx} \ \le\ B_t. \]
+Equality holds if and only if \(a = \sin(\pi x)/(\pi\sqrt t)\). This is the volatility of the best game.</p>
+<p>The number \(a\) stands for the volatility. By Itô’s formula, the main inequality makes the process
+\[ \int_0^s \log\sigma_r\,dr + B(M_s, T-s) \]
+a supermartingale for every game, as long as \(M_s\) stays away from 0 and 1. For the best game, it is a martingale.</p>
+<p>The derivatives of \(B\) are
+\[ B_t = \log\frac{\sin(\pi x)}{\pi\sqrt t} - \frac12, \qquad B_{xx} = -\frac{\pi^2 t}{\sin^2(\pi x)}. \]
+Let \(r = \pi\sqrt t\,a/\sin(\pi x)\). Then the right side of the main inequality minus the left side is
+\[ \frac{r^2 - 1}{2} - \log r. \]
+This is 0 for \(r = 1\), and it is positive for all other \(r &gt; 0\). So \(B\) solves the equation
+\[ 2B_t + \log(-B_{xx}) + 1 = 0. \]</p>
+<p>The main inequality has a discrete version. Let \(0 &lt; h &lt; t\) and \(0 &lt; d &lt; \min\{x, 1-x\}\). Then
+\[ \tfrac12 B(x+d,\, t-h) + \tfrac12 B(x-d,\, t-h) + h\,\log\frac{\sin(\pi d)}{\pi\sqrt h} \ \le\ B(x, t). \]
+Equality holds if and only if \(\sin^2(\pi d) = (h/t)\,\sin^2(\pi x)\). Here the probability goes up or down by \(d\) during the time \(h\). For \(d = a\sqrt h\) and \(h \to 0\), this becomes the main inequality.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, t) \,:\, 0 &lt; x &lt; 1,\ t \ge 0 \}. \]
+<p>At the time \(s\), the game is at the point \((M_s, T-s)\). \(B\) is continuous on the domain, and it is smooth for \(t &gt; 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>For \(0 &lt; x &lt; 1\),
+\[ B(x, 0) = 0, \]
+because no time is left. For every \(t &gt; 0\), \(B(x, t)\) tends to \(-\infty\) as \(x \to 0\) and as \(x \to 1\). The reason is that a martingale with values in \([0, 1]\) stays at 0 or 1 once it is there. So if the game is decided too early, then \(\sigma_s = 0\) for the rest of the time.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Backhoff-Veraguas and Beiglböck). Let \(0 &lt; x &lt; 1\) and \(T &gt; 0\). For every game that starts at \(x\),
+\[ \mathbb E\int_0^T \log\sigma_s\,ds \ \le\ T\,\log\frac{\sin(\pi x)}{\pi\sqrt T}. \]
+Equality holds if and only if, with probability 1,
+\[ \sigma_s = \frac{\sin(\pi M_s)}{\pi\sqrt{T-s}} \]
+for almost every \(s\).</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(F\) be a continuous function on the domain with \(F(x, 0) \ge 0\) for all \(x\). Suppose that \(F\) is smooth for \(t &gt; 0\), and that the main inequality holds with \(F\) in place of \(B\). Then
+\[ \mathbb E\int_0^T \log\sigma_s\,ds \ \le\ F(x, T) \]
+for every game that starts at \(x\). So \(B\) is the least function with these properties. Another example is the function
+\[ F(x, t) = \frac t2\,\log\frac{x(1-x)}{t}. \]
+It gives the bound that follows from Jensen’s inequality and the quadratic mean. This bound is weaker, because \(\sin(\pi x)/\pi &lt; \sqrt{x(1-x)}\).</p>
+<p class="zoo-note">The discrete version of the main inequality gives a theorem for games with \(n\) rounds. Let the probability be \(x\) at the start. In the round \(k\), it goes up or down by \(d_k &gt; 0\), each with probability 1/2, and it stays in \([0, 1]\). The step \(d_k\) may depend on the earlier rounds. Then
+\[ \mathbb E\,\sum_{k=1}^n \log\sin(\pi d_k) \ \le\ n\,\log\frac{\sin(\pi x)}{\sqrt n}. \]
+If the probability before the round \(k\) is \(y\), then the best step satisfies \(\sin(\pi d_k) = \sin(\pi y)/\sqrt{n-k+1}\). These games do not have to end at 0 or 1. The theorem above does not need this condition either. Its bound holds for every martingale \(M_s = x + \int_0^s \sigma_r\,dW_r\) that stays in \([0, 1]\).</p>
+<p class="zoo-note">Why the logarithm? In a short time \(h\), the change of \(M_s\) is approximately Gaussian with the standard deviation \(\sigma_s\sqrt h\). The entropy of such a random variable is \(\log(\sigma_s\sqrt h)\) plus a constant. There is also a version with relative entropy. For \(T = 1\), the number
+\[ \frac12\,\mathbb E\int_0^1 \big( \sigma_s^2 - \log\sigma_s^2 - 1 \big)\,ds \]
+is called the specific relative entropy of \(M\) with respect to Brownian motion. This notion goes back to Gantert. The mean of \(\int_0^1 \sigma_s^2\,ds\) is the same for all games that start at \(x\). So the best game is the one with the least specific relative entropy. In this sense, it is as close as possible to a Brownian motion. The least value is
+\[ \frac{x(1-x) - 1}{2} - \log\frac{\sin(\pi x)}{\pi}. \]</p>
+<p class="zoo-note">The geometric mean belongs to a family of means. For \(p &gt; 0\), let
+\[ m_p = \Big( \frac1T\,\mathbb E\int_0^T \sigma_s^p\,ds \Big)^{1/p}. \]
+For \(0 &lt; p &lt; 2\), Backhoff-Veraguas and Zhang proved that \(m_p \le g_p(x)/\sqrt T\) for every game that starts at \(x\), and that exactly one game attains this bound. Its volatility is \(g_p(M_s)/\sqrt{T-s}\). Here \(g = g_p\) is the positive solution of
+\[ (g^p)'' = -p\,g^{p-2} \]
+on the interval \((0, 1)\) with \(g(0) = g(1) = 0\). The Bellman function is \(t^{1-p/2}\,g_p(x)^p\). For \(p = 1/2\), \(g_p(x) = \sqrt2\,x(1-x)\). For \(p = 1\), \(g_p\) is Bobkov’s function \(I\), and the volatility of the best game has the same formula as the best stake in the entry on <a href="../goal-by-deadline/index.html">reaching a goal by a deadline</a>. For \(p = 2\), all games have the same mean. As \(p \to 0\), the equation becomes \((\log g)'' = -1/g^2\), and its solution is \(g(x) = \sin(\pi x)/\pi\).</p>
+<p class="zoo-note">Guo, Howison, Possamaï and Reisinger study games that may be decided before the time \(T\). Let \(\tau\) be the first time at which \(M\) is 0 or 1, and let \(\tau = T\) if this does not happen before \(T\). Now the goal is the largest value of \(\mathbb E\int_0^\tau (\log\sigma_s + \frac12)\,ds\). This value is \(e(x, T)\), where \(e\) is the only smooth solution of the equation
+\[ 2e_t + \log(-e_{xx}) = 0 \]
+that is 0 for \(t = 0\), for \(x = 0\) and for \(x = 1\). This equation is part of Aldous’s question. The authors did not find a closed form for \(e\). The function \(B + t/2\) solves the same equation, but it tends to \(-\infty\) as \(x \to 0\) and as \(x \to 1\). It is at most \(e\). When little time is left and \(x\) is not close to 0 or 1, it is a good approximation of \(e\).</p>
+<p class="zoo-note">Backhoff, Wang and Zhang study games with \(d + 1\) teams. Now \(M_s\) is the vector of the probabilities that the first \(d\) teams win. It is a martingale in a simplex in \(\mathbb R^d\), and it ends at a vertex. The number \(\log\sigma_s^2\) is replaced by \(\log\det\Sigma_s\), where \(\Sigma_s\,ds\) is the covariance matrix of the change of \(M\) in a short time \(ds\). For \(T = 1\), the largest value of \(\mathbb E\int_0^1 \log\det\Sigma_s\,ds\) is \(-g(x)\), where \(g\) solves the Monge–Ampère equation
+\[ g = \log\det\big( \tfrac12 \nabla^2 g \big) \]
+on the simplex and tends to \(+\infty\) at its boundary. For two teams, \(g(x) = -2B(x, 1)\). For three or more teams, the authors know no explicit formula.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>J. Backhoff-Veraguas and M. Beiglböck, <a href="https://doi.org/10.1214/24-ECP574">The most exciting game</a>, Electron. Commun. Probab. 29 (2024), paper no. 6, 12 pp. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/2305.14037">arXiv version</a>, where \(T = 1\). Theorem 1.1: the best game. (1.3) and Section 1.2: the specific relative entropy and its least value. Section 2: entropy in discrete time. Lemma 4.1, (4.2) and (4.3): for the best game, \(\log\sigma_s\) must be a martingale, and this leads to the formula with the sine. In (4.3), \(\sigma(1, x)\) should be \(\sigma(0, x)\). Lemmas 5.1–5.3: the properties of the best game. Lemma 5.4: the function \(B\), in the form \(\frac12(x - x^2 - 1 + s) - B(x, 1-s)\). Lemmas 5.5 and 5.6: the main inequality and the case of equality. Lemma 5.7: the bound from Jensen’s inequality. Lemma 5.8 and the end of Section 5: the proof of the theorem, and why there is only one best game. The inequality for \(F\), the discrete version of the main inequality, the games with \(n\) rounds, the remark on martingales that do not end at 0 or 1, and the comparison with the best stake are not in the papers listed here. They follow by short arguments.</span></li>
+<li>G. Guo, S. D. Howison, D. Possamaï and C. Reisinger, <a href="https://doi.org/10.1007/s00440-024-01340-x">Randomness and early termination: What makes a game exciting?</a>, Probab. Theory Related Fields 192 (2025), no. 1–2, 135–162. <span class="zoo-what">(1.4)–(1.6): the equation for \(e\). (1.8)–(1.10): the best game of the theorem for every \(T\), and the function \(B + t/2\), called \(\bar e\), where \(t\) is the time that is left. (2.1) and (2.2): the control problem and its equation. Theorems 1.3 and 1.4: the function \(e\) and the best game. Section 5, with Proposition 5.1: the comparison of \(e\) with \(\bar e\).</span></li>
+<li>J. Backhoff-Veraguas and X. Zhang, <a href="https://doi.org/10.1287/moor.2025.0896">Specific Wasserstein divergence between continuous martingales</a>, Math. Oper. Res. 51 (2026), no. 4, 3387–3415. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/2404.19672">arXiv version</a>, where \(T = 1\). (3.5) and Proposition 3.4: the function \(g_p\), in the form \(y = g_p^p\). Remark 3.7: the explicit cases. (4.1) and Lemma 4.2: the Bellman function and its equation. Theorem 4.5: the sharp bound and the only best game. Section 4.1: the limit \(p \to 0\).</span></li>
+<li>J. Backhoff, Z. Wang and X. Zhang, <a href="https://arxiv.org/abs/2412.01995">Exciting games and Monge–Ampère equations</a>, arXiv:2412.01995, 2024. <span class="zoo-what">Numbered as in the second arXiv version (2025). Section 1, with Theorems 1.1 and 1.2: more than two teams. Section 1.1: the function \(g\) for two teams.</span></li>
+<li>D. Aldous, <a href="https://www.stat.berkeley.edu/~aldous/Research/OP/max_ent_mg.html">What is the max-entropy win-probability martingale?</a>, an open problem on the author’s web page. <span class="zoo-what">The question and the equation for \(e\). The <a href="https://www.stat.berkeley.edu/~aldous/Research/OP/ent-MG.pdf">notes</a> linked there derive the equation from entropy by a heuristic argument.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
