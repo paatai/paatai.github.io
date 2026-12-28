@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Bold play in an unfair game — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Bold play in an unfair game</h1>
+<p class="zoo-tag">Entry 68</p>
+<p>A gambler has 900 dollars and needs 1000 dollars. The only way to get the money is to bet on red at a roulette wheel with 38 numbers, of which 18 are red. Each game is won with probability \(18/38\), and then the fortune grows by the stake. Otherwise the stake is lost. If every stake is 1 dollar, the gambler reaches 1000 dollars with probability about 0.00003. It is much better to play boldly: stake everything, or just as much as is needed to reach the goal. Then the probability is about 0.88. Dubins and Savage proved that no strategy is better than bold play, in every game of this kind in which the probability of winning is at most \(1/2\). With small stakes, the gambler has to play many games, and each of them has an expected loss. So the law of large numbers works against the gambler.</p>
+<p>The same Bellman function solves a problem about the Hamming cube \(\{0,1\}^n\). A subset of the cube is called increasing if its points stay in the set when some of their coordinates are changed from 0 to 1. Let the coordinates of a random point be independent and equal to 1 with probability \(p \le 1/2\). How likely is it that the random point lies in an increasing set with a given number of points? Ellis, Keller and Lifshitz found the sharp upper bound. The two problems are related, because every increasing set gives a strategy for the gambler. Bold play comes from one of the best sets.</p>
+<p>In the entry on <a href="../goal-by-deadline/index.html">reaching a goal by a deadline</a>, the game is favorable and the time is limited. Here the game is not favorable, and there is no deadline. In the entry on the <a href="../dubins-savage-inequality/index.html">Dubins–Savage inequality</a>, the gambler may make any bet whose expected loss is at least a fixed multiple of its variance. Here all bets have the same odds, and the gambler only chooses the stakes. If \(p\) is close to \(1/2\), the Bellman function is close to \(x - (1-2p)\,T(x)\), where \(T\) is the Takagi function, the Bellman function in the entry on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a>.</p>
+<p>Notation: The games are independent, and each of them is won with probability \(p\), where \(0 &lt; p \le 1/2\). The gambler starts with \(X_0 = x\) dollars, where \(0 \le x \le 1\), and wants to have 1 dollar. The fortune after \(n\) games is \(X_n\). Before game \(n\), the gambler chooses a stake \(s_n\) with
+\[ 0 \ \le\ s_n \ \le\ \min\{ X_{n-1},\ 1 - X_{n-1} \}. \]
+The stake may depend on the results of the earlier games, but not on later results. If the game is won, then \(X_n = X_{n-1} + s_n\). If it is lost, then \(X_n = X_{n-1} - s_n\). A strategy is a rule for the stakes. Bold play is the strategy with the largest stakes \(s_n = \min\{ X_{n-1}, 1 - X_{n-1} \}\). Success means that \(X_n = 1\) for some \(n\).</p>
+<p>Let \(\varepsilon_i = 1\) if game \(i\) is won, and \(\varepsilon_i = 0\) if it is lost. For a set \(A \subset \{0,1\}^n\), \(|A|\) is the number of its points, and \(\mu_p(A)\) is the probability that the point \((\varepsilon_1, \dots, \varepsilon_n)\) lies in \(A\). We also read a point \((a_1, \dots, a_n)\) of the cube as the binary number with the digits \(a_1, \dots, a_n\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(x = 2^{-k_1} + 2^{-k_2} + \dots\), where \(k_1 &lt; k_2 &lt; \dots\) are positive integers. The sum can be finite or infinite, and it is empty for \(x = 0\). Then
+\[ B(x) = \sum_j p^{\,k_j - j + 1}\, (1-p)^{\,j-1}. \]
+Some numbers have two expansions of this kind, for example \(1/2 = 1/4 + 1/8 + \dots\), but both give the same value. For \(0 &lt; x &lt; 1\), take the finite expansion if there is one. Then term \(j\) of the sum is the probability that bold play succeeds in game \(k_j\).</p>
+<p>The first game of bold play gives a functional equation. For \(0 \le x \le 1/2\),
+\[ B(x) = p\,B(2x), \]
+and for \(1/2 \le x \le 1\),
+\[ B(x) = p + (1-p)\,B(2x-1). \]
+\(B\) is the only bounded function on \([0,1]\) with this property.</p>
+<p>\(B(x)\) is the largest probability of success:
+\[ B(x) = \sup\, \mathbb P(\text{success}). \]
+The supremum is over all strategies that start with \(x\) dollars, and bold play attains it. The values of \(B\) at the points \(k/2^n\) with integers \(0 \le k \le 2^n\) also solve the problem on the cube:
+\[ B(k/2^n) = \max\, \mu_p(A). \]
+The maximum is over all increasing sets \(A \subset \{0,1\}^n\) with \(k\) points. The set of the \(k\) largest binary numbers attains it.</p>
+<p>There is also a direct description. Let \(Y = \sum_{i \ge 1} \varepsilon_i 2^{-i}\) be the random number whose binary digits are the results of the games. Bold play succeeds if \(Y &gt; 1-x\), and it fails if \(Y &lt; 1-x\). So
+\[ B(x) = \mathbb P(Y \ge 1-x), \]
+and \(B\) is the distribution function of \(1-Y\).</p>
+<p>For example, \(B(1/4) = p^2\), \(B(1/3) = p^2/(1-p+p^2)\), \(B(1/2) = p\) and \(B(3/4) = p\,(2-p)\). For \(p = 1/2\), \(B(x) = x\). For the gambler at the roulette wheel, \(p = 9/19\) and \(B(9/10) \approx 0.879\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For \(0 \le x \le 1\) and \(0 \le s \le \min\{x, 1-x\}\),
+\[ p\,B(x+s) + (1-p)\,B(x-s) \ \le\ B(x). \]
+The number \(s\) stands for the stake. The main inequality makes \(B(X_n)\) a supermartingale for every strategy. For bold play, it is a martingale.</p>
+<p>For \(p = 1/2\), both sides are equal to \(x\). For \(p &lt; 1/2\), equality holds if and only if \(s = 0\) or \(s\) is the distance from \(x\) to the nearest integer multiple of \(2^{-m}\) for some integer \(m \ge 0\). For \(m = 0\), this is the stake of bold play.</p>
+<p>Let \(y = x+s\) and \(z = x-s\). Then the main inequality becomes
+\[ p\,B(y) + (1-p)\,B(z) \ \le\ B\Big( \frac{y+z}{2} \Big) \]
+for \(0 \le z \le y \le 1\). On the cube, \(y\) is the proportion of points of \(A\) in the half of the cube where the first coordinate is 1, and \(z\) is the proportion in the other half. If \(A\) is increasing, then \(z \le y\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(0 \le x \le 1\). The variable \(x\) stands for the fortune of the gambler, or for the proportion \(|A|/2^n\) of the points of the cube that lie in \(A\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+\[ B(0) = 0, \qquad B(1) = 1. \]
+<p>With 0 dollars, the gambler has lost everything. With 1 dollar, the goal is reached.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Dubins and Savage). Let \(0 &lt; p \le 1/2\) and \(0 \le x \le 1\). For every strategy that starts with \(x\) dollars,
+\[ \mathbb P(\text{success}) \ \le\ B(x). \]
+For bold play, equality holds.</p>
+<p><strong>Corollary</strong> (Ellis, Keller and Lifshitz). Let \(0 &lt; p \le 1/2\). For every increasing set \(A \subset \{0,1\}^n\),
+\[ \mu_p(A) \ \le\ B\Big( \frac{|A|}{2^n} \Big). \]
+Equality holds if \(A\) consists of the \(|A|\) largest binary numbers.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M \ge 0\) be a function on \([0,1]\) with \(M(1) \ge 1\), and suppose that the main inequality holds with \(M\) in place of \(B\). Then
+\[ \mathbb P(\text{success}) \ \le\ M(x) \]
+for every strategy that starts with \(x\) dollars, and
+\[ \mu_p(A) \ \le\ M\Big( \frac{|A|}{2^n} \Big) \]
+for every increasing set \(A \subset \{0,1\}^n\). So \(B\) is the least function with these properties. Another one is \(M(x) = x^{\log_2(1/p)}\). It gives a simpler bound, which is sharp for \(x = 2^{-k}\) with an integer \(k \ge 0\), because then \(M(x) = B(x) = p^k\).</p>
+<p class="zoo-note">Every increasing set \(A \subset \{0,1\}^n\) gives a strategy. Let \(X_j\) be the proportion of points of \(A\) among all points of the cube whose first \(j\) coordinates are \(\varepsilon_1, \dots, \varepsilon_j\). Then \(X_0 = |A|/2^n\), and \(X_j\) is the fortune after \(j\) games for some strategy. Its stakes are not negative, because \(A\) is increasing. After \(n\) games, the fortune is 1 if the point \((\varepsilon_1, \dots, \varepsilon_n)\) lies in \(A\), and 0 otherwise. So the probability of success is \(\mu_p(A)\), and the theorem implies the corollary. The set of the \(k\) largest binary numbers gives bold play.</p>
+<p class="zoo-note">For \(p = 1/2\), the main inequality and the corollary are equalities. So we can take the derivative of both sides with respect to \(p\) at this point. The derivative of \(B(x)\) is \(2T(x)\), where \(T\) is the Takagi function. For an increasing set \(A\), the derivative of \(\mu_p(A)\) is \(2^{1-n}\,|\partial A|\), where \(|\partial A|\) is the number of edges of the cube between \(A\) and its complement. This gives
+\[ T(x) \ \le\ \frac{T(x+s) + T(x-s)}{2} + s, \qquad |\partial A| \ \ge\ 2^n\, T\Big( \frac{|A|}{2^n} \Big). \]
+These are the main inequality and Harper’s theorem from the entry on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a>. Here Harper’s theorem comes out for increasing sets only. This is enough, because every set can be changed into an increasing set with the same number of points and with at most as many edges to the complement. This way from the corollary to Harper’s theorem is due to Ellis, Keller and Lifshitz.</p>
+<p class="zoo-note">For \(p &lt; 1/2\), \(B\) is continuous and strictly increasing, but its derivative is 0 at almost every point. So \(B\) does not come from a differential equation. It is known as Lebesgue’s singular function.</p>
+<p class="zoo-note">Small stakes are bad in an unfair game. Let \(x = k/N\) with integers \(0 \le k &lt; N\), and let every stake be \(1/N\) until the fortune is 0 or 1. For \(p &lt; 1/2\), the probability of success is
+\[ \frac{r^k - 1}{r^N - 1}, \qquad r = \frac{1-p}{p}. \]
+It is at most \(r^{-(1-x)N}\), so it tends to 0 if \(x\) is fixed and \(N \to \infty\).</p>
+<p class="zoo-note">In a favorable game, the opposite is true. For \(p &gt; 1/2\), the sum in Section 1 is still the probability \(B(x)\) that bold play succeeds. But the main inequality and the corollary hold with \(\ge\) in place of \(\le\), and bold play is the worst of all strategies that end at 0 or 1 with probability 1. A gambler who always stakes a small fixed part of the fortune, or what is needed to reach the goal if this is less, succeeds with probability 1 for every \(x &gt; 0\).</p>
+<p class="zoo-note">For \(p &lt; 1/2\), bold play is not the only best strategy. Consider a strategy whose stakes are positive until the fortune is 0 or 1. It is a best one if and only if every stake gives equality in the main inequality. For example, a gambler with 3/8 of a dollar can stake 3/8 or 1/8. For \(p = 1/2\), all strategies that end at 0 or 1 with probability 1 are equally good.</p>
+<p class="zoo-note">If at most \(n\) games are allowed, bold play is still a best strategy for \(p \le 1/2\). This is a theorem of Dvoretzky. The largest probability of success is then \(B(\lfloor 2^n x \rfloor / 2^n)\).</p>
+<p class="zoo-note">A casino can also limit the stakes. Suppose that no stake may be larger than \(\ell\), where \(\ell &lt; 1/2\). Then bold play has the stakes \(\min\{ \ell, X_{n-1}, 1 - X_{n-1} \}\). In 1909, Coolidge claimed that this is the best strategy in an unfair game. Dubins and Savage found a mistake in his proof. If \(1/\ell\) is an integer, the claim is true (Dvoretzky; Wilkins). If \(\ell\) is irrational, it is false for every \(p &lt; 1/2\) (Schweinsberg). It is also false for \(\ell = 2/5\) and every \(p &lt; 1/2\). A gambler with 303/640 of a dollar may stake up to 256/640. But it is better to stake 255/640 and to play boldly after that (Heath, Pruitt and Sudderth).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. E. Dubins and L. J. Savage, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC223086/">Optimal gambling systems</a>, <a href="https://doi.org/10.1073/pnas.46.12.1597">Proc. Nat. Acad. Sci. U.S.A. 46 (1960), 1597–1598</a>. <span class="zoo-what">Theorem 2: bold play is a best strategy, but not the only one. The gain may also be a fixed multiple of the stake. Theorem 1: in a favorable game, the fortune tends to infinity with probability 1 if every stake is a small fixed part of the fortune. The results are stated without proofs. The proof for bold play is in Chapter 5 of the authors’ book <a href="https://books.google.com/books?vid=ISBN9780486780641">How to Gamble If You Must</a> (McGraw-Hill, New York, 1965; Dover, 2014). This chapter also treats the other best strategies and a limited number of games. Section 1.3 of the book discusses Coolidge’s paper.</span></li>
+<li>P. Billingsley, <a href="https://books.google.com/books?vid=ISBN0471007102">Probability and Measure</a>, third edition, Wiley, New York, 1995. <span class="zoo-what">Section 7 has a complete proof, and \(B\) is called \(Q\) there. Theorem 7.3: the theorem, for strategies that are certain to end at 0 or 1. The proof also works for all other strategies. (7.28) and pp. 105–106: the main inequality, with a proof in four cases that also gives the cases of equality. (7.30) and Problem 7.13: the functional equation and its only bounded solution. (7.31)–(7.33): the values at \(k/2^n\) and the distribution function. Problem 7.12: the same argument for a general utility function. Example 7.8: roulette with 900 and 1000 dollars. Page 107: another best strategy. Page 108: small stakes. The footnote there says that the stakes of a best strategy can be arbitrarily small. This is not true for \(p &lt; 1/2\) and \(x = 1/2\), where the only positive stake of a best strategy is \(1/2\). Example 31.1: for \(p \ne 1/2\), the derivative is 0 at almost every point. The statement for \(M\), the main inequality for \(x^{\log_2(1/p)}\), the rule with \(Y\) for the success of bold play, the link between increasing sets and strategies, the derivative of the main inequality at \(p = 1/2\), the reversed main inequality for \(p &gt; 1/2\), and the value for at most \(n\) games are not in this book, and not in the papers listed here. They follow by short arguments.</span></li>
+<li>D. Ellis, N. Keller and N. Lifshitz, <a href="https://doi.org/10.1016/j.jcta.2018.12.001">On a biased edge isoperimetric inequality for the discrete cube</a>, J. Combin. Theory Ser. A 163 (2019), 118–162. <span class="zoo-what">Numbered as in the second <a href="https://arxiv.org/abs/1702.01675">arXiv version</a>. Section 1.5: the sets of the largest binary numbers, with infinitely many digits. (5.3): the formula for \(B\). Corollary 5.11 compares two probabilities, called \(q &lt; p\) there, and its proof uses the Kruskal–Katona theorem. The case \(p = 1/2\) is the corollary, and the case \(q = 1/2\) is the reversed inequality for favorable games. Lemma 5.1: the formula of Margulis and Russo for the derivative of \(\mu_p(A)\). Theorem 1.9: the derivative of Corollary 5.11 with respect to the probability. For \(p = 1/2\), it is Harper’s theorem for increasing sets. Section 5 also has the step to all sets. The simpler bound with \(x^{\log_2(1/p)}\) for increasing sets follows from Lemma 2.6 in the <a href="https://arxiv.org/abs/1604.02160">arXiv version</a> of another paper of the authors, <a href="https://doi.org/10.4171/JEMS/915">Stability versions of Erdős–Ko–Rado type theorems via isoperimetry</a>, J. Eur. Math. Soc. 21 (2019), no. 12, 3857–3902. For this lemma, they refer to Theorem 2.38 in Grimmett’s book Percolation.</span></li>
+<li>P. C. Allaart and K. Kawamura, <a href="https://doi.org/10.14321/realanalexch.37.1.0001">The Takagi function: a survey</a>, Real Anal. Exchange 37 (2011/12), no. 1, 1–54. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/1110.1691">arXiv version</a>. (5.4): the functional equation of Lebesgue’s singular function \(L_r\), which is \(B\) for \(p = r\). (5.6): its derivative with respect to \(r\) at \(r = 1/2\) is \(2T\), a theorem of Hata and Yamaguti. (5.7): the formula for \(B\), due to Lomnicki and Ulam.</span></li>
+<li>Y.-C. Yao, <a href="https://doi.org/10.1239/jap/1175267173">On optimality of bold play for discounted Dubins–Savage gambling problems with limited playing times</a>, J. Appl. Probab. 44 (2007), no. 1, 212–225. <span class="zoo-what">Theorem 1: bold play is a best strategy if at most \(n\) games are allowed. The introduction says where Dvoretzky’s proof is in the book of Dubins and Savage.</span></li>
+<li>D. C. Heath, W. E. Pruitt and W. D. Sudderth, <a href="https://doi.org/10.1090/S0002-9939-1972-0309574-5">Subfair red-and-black with a limit</a>, Proc. Amer. Math. Soc. 35 (1972), no. 2, 555–560. <span class="zoo-what">The introduction: Coolidge’s claim, the mistake, and the results of Dvoretzky and of J. E. Wilkins, Jr., <a href="https://doi.org/10.1090/S0002-9939-1972-0292182-2">The bold strategy in presence of house limit</a>, Proc. Amer. Math. Soc. 32 (1972), no. 2, 567–570. Theorem 1: the claim is false for many other limits \(\ell\), if \(p\) is small. The end of the paper: the example with \(\ell = 2/5\).</span></li>
+<li>J. Schweinsberg, <a href="https://doi.org/10.1239/jap/1118777173">Improving on bold play when the gambler is restricted</a>, J. Appl. Probab. 42 (2005), no. 2, 321–333. <span class="zoo-what">Theorem 1.1: irrational limits \(\ell\). The paper is also on <a href="https://arxiv.org/abs/math/0412362">arXiv</a>.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
