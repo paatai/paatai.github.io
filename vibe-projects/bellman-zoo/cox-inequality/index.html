@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Cox’s inequality for the martingale square function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Cox’s inequality for the martingale square function</h1>
+<p class="zoo-tag">Entry 69</p>
+<p>The square function \(S(f)\) of a martingale \(f\) is the square root of the sum of the squares of its steps. The starting value counts as the first step. Suppose that a martingale makes at most \(N\) steps, for some fixed number \(N\), and that its square function is at least 1 at the end. How small can the mean of \(|f|\) be at the end? It is always greater than \(1/\sqrt e = 0.6065\ldots\), and for large \(N\) it can be as close to this number as we like. This is a special case of Burkholder’s weak-type inequality with the best constant: \(\lambda\, P(S(f) \ge \lambda)\) is at most \(\sqrt e = 1.6487\ldots\) times the \(L^1\) norm of \(f\). Burkholder proved the inequality in 1966, without an explicit constant. He showed in 1973 that the constant 3 is enough, and in 1979 that the constant 2 is enough. Cox found the best constant in 1982.</p>
+<p>Cox’s proof goes by induction on the number of steps, and it gives the best constant for every number of steps. In 2011, Osękowski gave a proof with one explicit function of the current value \(x\) of the martingale and the current value \(y\) of its square function. Where \(|x|^2 + y^2 &lt; 1\), this function is 1 minus the product of a square root and an exponential. Elsewhere it is \(1 - \sqrt e\,|x|\). The proof also works for martingales with values in a Hilbert space. Osękowski also proved that the best constant is larger than \(\sqrt e\) for every separable Banach space that is not a Hilbert space. So the inequality with the constant \(\sqrt e\) characterizes Hilbert spaces.</p>
+<p>The best constant depends on the class of martingales. For real-valued martingales that start at 0 and have continuous paths, it is \(\sqrt{\pi/2} = 1.2533\ldots\), if the square function is the square root of the quadratic variation. For dyadic martingales it is \(1.4621\ldots\), see the entry on the <a href="../square-function-weak-type/index.html">dyadic square function</a>. For nonnegative submartingales it is \(\pi/2 = 1.5707\ldots\), see the entry on the <a href="../square-function-submartingale/index.html">square function of a nonnegative submartingale</a>. In the entry on the <a href="../square-function-one-sided-maximum/index.html">square function and the one-sided maximum</a>, the maximum of \(f\) takes the place of \(|f|\). Two other martingale inequalities characterize Hilbert spaces in the same way: the <a href="../martingale-weak-type/index.html">weak-type inequality for martingale transforms</a> with the constant 2, and the inequality in the entry on <a href="../umd-spaces/index.html">biconcave functions</a>.</p>
+<p>Notation: \(\mathbb H\) is \(\mathbb R\) or, more generally, a real Hilbert space, with norm \(|\cdot|\) and inner product \(x \cdot y\). Let \(f = (f_n)_{n \ge 0}\) be a martingale with values in \(\mathbb H\). Its differences are \(df_0 = f_0\) and \(df_n = f_n - f_{n-1}\) for \(n \ge 1\), and
+\[ S_n(f) = \Big( \sum_{k=0}^{n} |df_k|^2 \Big)^{1/2}. \]
+The square function \(S(f)\) is the limit of \(S_n(f)\) as \(n \to \infty\), and \(\|f\|_1 = \sup_n E|f_n|\). The martingale is simple if every \(f_n\) takes finitely many values and there is an \(N\) with \(f_n = f_N\) for all \(n \ge N\); then \(f_\infty = f_N\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is defined for \(x \in \mathbb H\) and \(y \ge 0\). Where \(|x|^2 + y^2 &lt; 1\),
+\[ U(x, y) = 1 - \sqrt{1 - y^2}\ \exp\Big( \frac{|x|^2}{2(1 - y^2)} \Big), \]
+and where \(|x|^2 + y^2 \ge 1\),
+\[ U(x, y) = 1 - \sqrt e\, |x|. \]
+The variables \(x\) and \(y\) stand for the current values \(f_n\) and \(S_n(f)\). The function is continuous, and it is continuously differentiable except at the points \((0, y)\) with \(y \ge 1\). For \(y &lt; 1\), let
+\[ s = \frac{x}{\sqrt{1 - y^2}}. \]
+Then \(|x|^2 + y^2 &lt; 1\) means that \(|s| &lt; 1\), and the first formula becomes \(U(x, y) = 1 - \sqrt{1 - y^2}\ e^{|s|^2/2}\).</p>
+<p>\(U\) is the exact value of an extremal problem. For a martingale \(f\) with \(f_0 = x\), let \(T = y^2 - |x|^2 + S(f)^2\). This is the sum of \(y^2\) and the squares \(|df_k|^2\) of all differences after \(df_0 = x\). Then
+\[ U(x, y) = \sup_f \Big[ P( T \ge 1 ) - \sqrt e\ E|f_\infty| \Big], \]
+the supremum over all simple martingales \(f\) with values in \(\mathbb H\) and \(f_0 = x\). There is an equivalent problem, with a condition in place of the probability. Let \(W(x, y)\) be the infimum of \(E|f_\infty|\) over those martingales \(f\) for which \(T \ge 1\) almost surely. Then
+\[ W(x, y) = \frac{1 - U(x, y)}{\sqrt e}. \]
+So \(W(x, y) = |x|\) where \(|x|^2 + y^2 \ge 1\), and
+\[ W(x, y) = \sqrt{1 - y^2}\ e^{(|s|^2 - 1)/2} \]
+where \(|x|^2 + y^2 &lt; 1\). In particular, \(W(0, 0) = 1/\sqrt e\). For \(y &lt; 1\) the scaling is
+\[ W(x, y) = \sqrt{1 - y^2}\ W(s, 0). \]</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x, d \in \mathbb H\) and \(y \ge 0\),
+\[ U\big( x + d,\ \sqrt{y^2 + |d|^2} \big) \ \le\ U(x, y) + A(x, y) \cdot d. \]
+Here \(A(x, y)\) is the gradient of \(U\) in the variable \(x\). It is
+\[ A(x, y) = -\frac{x}{\sqrt{1 - y^2}}\ \exp\Big( \frac{|x|^2}{2(1 - y^2)} \Big) \]
+where \(|x|^2 + y^2 &lt; 1\), and \(-\sqrt e\, x/|x|\) where \(|x|^2 + y^2 \ge 1\) and \(x \ne 0\). At the points \((0, y)\) with \(y \ge 1\) there is no gradient, and \(A(0, y) = 0\). So for every integrable random vector \(d\) with values in \(\mathbb H\) and \(E\,d = 0\),
+\[ E\,U\big( x + d,\ \sqrt{y^2 + |d|^2} \big) \ \le\ U(x, y). \]
+Here \(d\) is the next difference of the martingale, given the past. So \(x + d\) is the next value of \(f\), and \(\sqrt{y^2 + |d|^2}\) is the next value of its square function.</p>
+<p>Where \(|x|^2 + y^2 &lt; 1\), the first inequality is an equality only for \(d = 0\) and for
+\[ d = -\frac{2x}{1 + |s|^2}. \]
+This is a jump through 0 to the other side, and it changes \(s\) into \(-s\). So such a jump costs nothing.</p>
+<p>On the real line, let \(\delta = d/\sqrt{1 - y^2}\). Suppose that \((x, y)\) and the next point both lie in the half-disc \(x^2 + y^2 &lt; 1\). Then \(1 + s\delta &gt; 0\), and the first inequality is the same as the elementary inequality
+\[ v \ \le\ e^{v - 1}, \qquad v = \frac{(1 + s\delta)^2}{1 - \delta^2}. \]
+The two values of \(d\) with equality are the ones with \(v = 1\).</p>
+<p>The infinitesimal form of the main inequality on the real line, for small steps with mean 0, is
+\[ U_{xx} + \frac 1y\, U_y \ =\ -\frac{2x^2}{(1 - y^2)^{3/2}}\ \exp\Big( \frac{x^2}{2(1 - y^2)} \Big) \ \le\ 0 \]
+where \(x^2 + y^2 &lt; 1\) and \(y &gt; 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y) : x \in \mathbb H,\ y \ge 0\}. \]
+<p>On the real line, this is a half-plane. The martingale starts on the set \(|x| = y\), because \(S_0(f) = |f_0|\). The difficult part of \(\Omega\) is the half-ball \(|x|^2 + y^2 &lt; 1\). At a point with \(|x|^2 + y^2 \ge 1\), one more step is enough to make the square function at least 1: a jump from \(x\) to 0 or to \(2x\), with probability \(1/2\) each. This step does not change the mean of \(|f|\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>Let \(\mathbf 1_{\{y \ge 1\}}\) be 1 if \(y \ge 1\) and 0 if \(y &lt; 1\). On \(\Omega\),
+\[ \mathbf 1_{\{y \ge 1\}} - \sqrt e\, |x| \ \le\ U(x, y) \ \le\ 1 - \sqrt e\, |x|. \]
+The left inequality is the obstacle condition. It is an equality exactly where \(y \ge 1\) and at the origin. The right inequality is an equality exactly where \(|x|^2 + y^2 \ge 1\). For \(x = 0\),
+\[ U(0, y) = 1 - \sqrt{1 - y^2} \]
+if \(y \le 1\), and \(U(0, y) = 1\) if \(y \ge 1\). At the starting points,
+\[ U(x, |x|) \ \le\ 0, \]
+with equality only for \(x = 0\). This is the main inequality at the origin, with \(d = x\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Cox; Osękowski). Let \(f\) be a martingale with values in \(\mathbb R\) or in a Hilbert space. Then for every \(\lambda &gt; 0\),
+\[ \lambda\, P\big( S(f) \ge \lambda \big) \ \le\ \sqrt e\ \|f\|_1. \]
+The constant \(\sqrt e\) is best possible, already for simple real-valued martingales with \(S(f) = \lambda\) almost surely. Conversely, let \(\mathbb X\) be a separable Banach space, and suppose that the inequality holds for all martingales \(f\) with values in \(\mathbb X\), where \(S(f)\) and \(\|f\|_1\) are defined with the norm of \(\mathbb X\). Then \(\mathbb X\) is a Hilbert space.</p>
+</div>
+<p>Cox proved the inequality for real-valued martingales. The inequality for Hilbert spaces and the converse are due to Osękowski.</p>
+<p>The existence of \(U\) implies the inequality. More precisely, given the past, the main inequality with \(x = f_n\), \(y = S_n(f)\) and \(d = df_{n+1}\) shows that \(U(f_n, S_n(f))\) is a supermartingale. By the obstacle condition and the values at the starting points,
+\[ P\big( S_n(f) \ge 1 \big) - \sqrt e\ E|f_n| \ \le\ E\,U\big( f_n, S_n(f) \big) \ \le\ E\,U(f_0, |f_0|) \ \le\ 0 \]
+for every \(n\). This is used for \(f/\mu\) in place of \(f\), where \(0 &lt; \mu &lt; \lambda\). Then \(n \to \infty\) and \(\mu \to \lambda\) give the theorem. The inequality is strict unless \(\|f\|_1 = 0\), because \(U(x, |x|) &lt; 0\) for \(x \ne 0\).</p>
+<p>\(U\) is also the least function that can be used here. More precisely, let \(M\) be a function on \(\Omega\) that satisfies the obstacle condition, and also the second inequality of Section 2 whenever \(d\) takes finitely many values and \(E\,d = 0\). Then \(M \ge U\) on \(\Omega\), because \(U\) is the supremum in Section 1.</p>
+<p class="zoo-note">This is where \(\sqrt e\) comes from. By the scaling, \(W(x, y) = \sqrt{1 - y^2}\ \psi(|s|)\) for \(y &lt; 1\), with a function \(\psi\) of one variable. Where \(|s| = 1\), we have \(W(x, y) = |x|\), so \(\psi(1) = 1\). An almost extremal martingale moves away from 0 in small steps. They are balanced by rare jumps through 0, which change \(s\) into \(-s\). Suppose that this costs nothing to first order. Then the main inequality is an equality for such a jump, and this gives the equation \(\psi'(t) = t\,\psi(t)\). So \(\psi(t) = e^{(t^2 - 1)/2}\), and \(W(0, 0) = \psi(0) = 1/\sqrt e\).</p>
+<p class="zoo-note">Small steps to both sides with equal probabilities are worse. By the infinitesimal form in Section 2, a step of size \(\varepsilon\) from a point \(x \ne 0\) costs about a constant times \(\varepsilon^2\). About \(\varepsilon^{-2}\) steps to both sides are needed to make the square function at least 1, so their total cost does not tend to 0 as \(\varepsilon \to 0\). With the jumps through 0, \(\varepsilon^{-1}\) small steps are enough, because each of them increases \(|s|\) by at least \(\varepsilon\), and a jump does not change \(|s|\). So the total cost tends to 0.</p>
+<p class="zoo-note">Cox solved the problem for a fixed number of steps. Let \(n \ge 2\), and let \(f_0, \dots, f_{n-1}\) be a real-valued martingale. It has \(n\) differences. Then
+\[ \lambda\, P\big( S_{n-1}(f) \ge \lambda \big) \ \le\ \Big( \frac{n}{n-1} \Big)^{(n-1)/2} E|f_{n-1}|, \]
+and equality is possible. The constant is \(\sqrt2\), \(3/2\) and \(1.5396\ldots\) for \(n = 2, 3, 4\), and it increases to \(\sqrt e\) as \(n \to \infty\). The Bellman function of this problem is also explicit. Let \(W_n(x, y)\) be defined like \(W(x, y)\), but on the real line and with at most \(n\) steps after \(f_0 = x\). Where \(x^2 + y^2 &lt; 1\), we have \(W_1(x, y) = \sqrt{1 - y^2}\) and
+\[ W_n(x, y) = \sqrt{1 - y^2}\ \Big( \frac{n-1}{n - s^2} \Big)^{(n-1)/2} \]
+for \(n \ge 2\). These functions decrease to \(W(x, y)\) as \(n \to \infty\).</p>
+<p class="zoo-note">Cox also found martingales for which equality holds in this inequality, with \(\lambda = 1\). Let \(f_0 = 1/\sqrt n\), and let \(s_k\) be the value of \(s\) at the point \((f_k, S_k(f))\). Then \(s_0^2 = 1/(n-1)\). In every step except the last one, \(s_k^2\) grows by \(1/(n-1)\). This leaves two possible values of \(f_k\), on different sides of 0, and the martingale property gives their probabilities. After \(n-2\) such steps we have \(s_{n-2}^2 = 1\), and the last step goes to 0 or to \(2f_{n-2}\), with probability \(1/2\) each. At the end, the square function is equal to 1, and
+\[ E|f_{n-1}| = \Big( \frac{n-1}{n} \Big)^{(n-1)/2}. \]
+For \(n = 3\), the martingale starts at \(1/\sqrt3\). It moves to \(0.7886\ldots\) with probability \(0.7886\ldots\), or to \(-0.2113\ldots\) with probability \(0.2113\ldots\). Then it moves to 0 or doubles its value, and \(E|f_2| = 2/3\). For large \(n\), most steps are small steps away from 0, and the jumps through 0 are rare.</p>
+<p class="zoo-note">Here is a Banach space with a larger constant. Let \(\mathbb X = \mathbb R^N\) with the norm \(\max_j |a_j|\). Let a martingale change one coordinate after the other from 0 to 1 or to \(-1\), with probability \(1/2\) each. Then \(|f_n| = 1\) for all \(n\), so \(\|f\|_1 = 1\). But there are \(N\) steps of norm 1, so \(S(f) = \sqrt N\). So the best constant for this space is at least \(\sqrt N\), and this is larger than \(\sqrt e\) for \(N \ge 3\). For the space \(c_0\) of all sequences that tend to 0, with the same norm, no constant is large enough.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://www.math.uni.wroc.pl/~pms/files/31.2/Article/31.2.4.pdf">Weak-type inequality for the martingale square function and a related characterization of Hilbert spaces</a>, Probab. Math. Statist. 31 (2011), no. 2, 227–238. <span class="zoo-what">Section 1: the inequality (1.2), the characterization of Hilbert spaces (Theorem 1.1), the characterization by martingale transforms and the constant 2, due to Burkholder and Lee, with (1.1), and the three conditions on \(U\) that give the inequality. (2.1): the function \(U\). Lemma 2.1 and its proof: the obstacle condition, the upper bound for \(U\), the function \(A\), the main inequality (2.2), and the values at the starting points. The elementary inequality for \(v\) is a step in this proof. Section 3: the infimum \(W\), called \(U^0\) there. Lemma 3.2: the scaling, and the small steps balanced by jumps through 0. They give the inequality (3.3), and the equation \(\psi'(t) = t\,\psi(t)\) is the case of equality. Remark 3.1: the constant is best possible. Lemma 3.3: the formula for \(W\). The supremum in Section 1 above, the cases of equality, the infinitesimal form, the remarks that the inequality is strict and that \(U\) is the least function, the comparison with small steps to both sides, and the example with the norm \(\max_j |a_j|\) are not in the paper. They follow by short arguments.</span></li>
+<li>D. C. Cox, <a href="https://doi.org/10.1090/S0002-9939-1982-0656117-9">The best constant in Burkholder’s weak-L<sup>1</sup> inequality for the martingale square function</a>, Proc. Amer. Math. Soc. 85 (1982), no. 3, 427–433. <span class="zoo-what">Introduction: the history, the inequality (1) with the best constant \(C = e^{1/2}\), and the sharp inequality (2) for \(n\) differences, which is (14) in Section 2. Theorem 2.2: the function \(\varphi_n(t) = W_n(t, |t|)\). The formula for \(W_n(x, y)\) follows from it by scaling. The construction after (14): the extremal martingales. The paper describes them with the numbers \(t^{(k+1)} = |s_k|/\sqrt{1 + s_k^2}\) and a recursive formula. It follows from this formula that \(s_k^2\) grows by the same amount in each step, but the paper does not say so. Example 2.1: the case \(n = 3\).</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1214/aoms/1177699141">Martingale transforms</a>, Ann. Math. Statist. 37 (1966), no. 6, 1494–1504; <a href="https://doi.org/10.1214/aop/1176997023">Distribution function inequalities for martingales</a>, Ann. Probab. 1 (1973), no. 1, 19–42; <a href="https://doi.org/10.1214/aop/1176994944">A sharp inequality for martingale transforms</a>, Ann. Probab. 7 (1979), no. 5, 858–863. <span class="zoo-what">According to Cox: the inequality without an explicit constant, with the constant 3, and with the constant 2.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.7153/mia-17-110">Functional equations and sharp weak-type inequalities for the martingale square function</a>, Math. Inequal. Appl. 17 (2014), no. 4, 1499–1513. <span class="zoo-what">Theorem 2.1 with \(p = 1\): the best constant \(\sqrt{\pi/2}\) for martingales with continuous paths.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
