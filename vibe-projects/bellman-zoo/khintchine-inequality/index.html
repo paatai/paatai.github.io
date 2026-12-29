@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Khintchine’s inequality — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Khintchine’s inequality</h1>
+<p class="zoo-tag">Entry 71</p>
+<p>Take real numbers \(a_1, \dots, a_n\), give them random signs and add them up. How large can the mean of the \(p\)-th power of the absolute value of this sum be, if \(a_1^2 + \dots + a_n^2\) is given? For \(p \ge 3\), the sharp bound is the mean of \(|X|^p\) for a normal random variable \(X\) with mean 0 and with the same variance \(a_1^2 + \dots + a_n^2\) as the sum. For example, if \(p = 4\) and \(a_1^2 + \dots + a_n^2 = 1\), the bound is 3. Khintchine proved the bound for even \(p\) in 1923, and Whittle for every \(p \ge 3\) in 1960. If the numbers are not all 0, the bound is not attained, but by the central limit theorem, sums of many equal numbers with random signs come arbitrarily close.</p>
+<p>The proof replaces the random signs by normal random variables, one at a time, and each step makes the mean larger. The Bellman function is the mean of \(|x + \sqrt t\,G|^p\), where \(G\) is a standard normal random variable, \(x\) is the sum so far, and \(t\) is the sum of the squares that are still to come. It is the solution of the heat equation that starts from \(|x|^p\) at the time \(t = 0\). The proof also works if every number \(a_k\) may depend on the signs before it. Then the sums form a dyadic martingale, and \(a_1^2 + \dots + a_n^2\) is the square of its square function. Karagulyan proved that the best constant for these martingales is the same.</p>
+<p>In the entry on the <a href="../burkholder-davis-gundy/index.html">sharp Burkholder–Davis–Gundy inequality</a>, the same martingales are compared with the \(L^p\) norm of the square function. Here they are compared with its largest value. The entry on <a href="../bounded-square-functions/index.html">tail estimates for martingales with bounded square functions</a> is about martingales with steps of every kind. Their tails can be much larger than the tails of dyadic martingales.</p>
+<p>Notation: \(p \ge 3\) is a real number. \(\varepsilon_1, \varepsilon_2, \dots\) are independent random signs, so each of them is \(1\) or \(-1\) with probability \(\frac12\). \(G\) is a standard normal random variable that is independent of the signs, and
+\[ C_p = \mathbb E|G|^p = \frac{2^{p/2}}{\sqrt\pi}\; \Gamma\Big( \frac{p+1}{2} \Big). \]
+So \(C_3 = 2\sqrt{2/\pi} = 1.5957\ldots\), \(C_4 = 3\) and \(C_6 = 15\). In this entry, a dyadic martingale is a sequence \(f_0, f_1, \dots\) such that \(f_0\) is a constant and \(f_k = f_{k-1} + a_k\varepsilon_k\) for \(k \ge 1\), where \(a_k\) is a function of \(\varepsilon_1, \dots, \varepsilon_{k-1}\). Its square function is
+\[ S_n(f) = \big( a_1^2 + \dots + a_n^2 \big)^{1/2}. \]
+It does not contain \(f_0\). \(\|S_n(f)\|_\infty\) is the largest value of \(S_n(f)\), and \(\|f_n\|_p = (\mathbb E|f_n|^p)^{1/p}\). If all \(a_k\) are constants, then \(f_n - f_0\) is a sum of numbers with random signs.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x, t) = \mathbb E\,\big| x + \sqrt t\,G \big|^p = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} \big| x + \sqrt t\,s \big|^p\, e^{-s^2/2}\,ds \]
+<p>The variable \(x\) stands for the sum so far, and \(t\) for the sum of the squares \(a_k^2\) that are still to come. For \(t &gt; 0\), \(B\) solves the heat equation \(B_t = \frac12 B_{xx}\). If \(p\) is even, \(B\) is a polynomial. For \(p = 4\) and \(p = 6\), it is
+\[ x^4 + 6x^2t + 3t^2 \quad\text{and}\quad x^6 + 15x^4t + 45x^2t^2 + 15t^3. \]
+For \(p = 3\) and \(t &gt; 0\),
+\[ B(x, t) = \sqrt{\frac{2t}{\pi}}\; (x^2 + 2t)\, e^{-x^2/(2t)} + \big( |x|^3 + 3|x|\,t \big)\, \mathrm{erf}\Big( \frac{|x|}{\sqrt{2t}} \Big), \]
+where \(\mathrm{erf}(y) = \frac{2}{\sqrt\pi} \int_0^y e^{-s^2}\,ds\). For every \(p \ge 3\) and \(t &gt; 0\),
+\[ B(x, t) = C_p\, t^{p/2}\; {}_1F_1\Big( {-\frac p2};\ \frac12;\ {-\frac{x^2}{2t}} \Big), \]
+where \({}_1F_1\) is the confluent hypergeometric function. \(B\) is homogeneous: \(B(\lambda x, \lambda^2 t) = \lambda^p B(x, t)\) for \(\lambda &gt; 0\).</p>
+<p>\(B\) is the value of two extremal problems:
+\[ B(x, t) = \sup\, \mathbb E\,\big| x + a_1\varepsilon_1 + \dots + a_n\varepsilon_n \big|^p = \sup\, \mathbb E|f_n|^p. \]
+The first supremum is over all \(n\) and all real numbers \(a_1, \dots, a_n\) with \(a_1^2 + \dots + a_n^2 \le t\). The second one is over all \(n\) and all dyadic martingales \(f\) with \(f_0 = x\) and \(S_n(f)^2 \le t\). For \(t &gt; 0\), the suprema are not attained. By the central limit theorem, the numbers \(a_1 = \dots = a_n = \sqrt{t/n}\) come arbitrarily close as \(n \to \infty\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all real \(x\) and \(a\) and all \(t \ge a^2\),
+\[ \frac{B(x+a,\, t-a^2) + B(x-a,\, t-a^2)}{2} \ \le\ B(x, t). \]
+Equality holds only for \(a = 0\). The main inequality says that the mean becomes larger if one random sign is replaced by a normal random variable:
+\[ \mathbb E\,\big| x + a\,\varepsilon_1 + \sqrt{t-a^2}\;G \big|^p \ \le\ \mathbb E\,\big| x + a\,G' + \sqrt{t-a^2}\;G \big|^p, \]
+where \(G'\) is a standard normal random variable that is independent of \(G\). The right side is \(B(x, t)\), because \(a\,G' + \sqrt{t-a^2}\;G\) has the same distribution as \(\sqrt t\,G\).</p>
+<p>The main inequality holds because the second derivative of \(|x|^p\) is convex for \(p \ge 3\). For this reason, \(|b + \sqrt s|^p + |b - \sqrt s|^p\) is a convex function of \(s \ge 0\) for every real \(b\). For \(t &gt; 0\) and small \(a\), the right side of the main inequality minus the left side is
+\[ \frac{a^4}{12}\, B_{xxxx}(x, t) + O(a^6), \]
+and \(B_{xxxx}(x, t) &gt; 0\). For \(p = 4\), the difference is exactly \(2a^4\).</p>
+<p>There is also a version for steps that are not symmetric. Let \(d\) be a random variable with mean 0 and \(|d| \le a\), where \(a^2 \le t\). Then \(\mathbb E\,B(x+d,\, t-a^2) \le B(x, t)\), because \(B\) is convex in \(x\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, t) \,:\, x \in \mathbb R,\ t \ge 0 \}. \]
+<p>For a dyadic martingale \(f\) with \(S_n(f)^2 \le t\), the point after \(k\) steps is \((f_k,\, t - S_k(f)^2)\). \(B\) is continuous on the domain, and it is smooth for \(t &gt; 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>For every real \(x\),
+\[ B(x, 0) = |x|^p. \]
+\(B(x, t)\) increases with \(t\), so \(B(x, t) &gt; |x|^p\) for \(t &gt; 0\). At \(x = 0\), \(B(0, t) = C_p\,t^{p/2}\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Whittle). Let \(p \ge 3\). For all real numbers \(a_1, \dots, a_n\),
+\[ \mathbb E\,\big| a_1\varepsilon_1 + \dots + a_n\varepsilon_n \big|^p \ \le\ C_p\, \big( a_1^2 + \dots + a_n^2 \big)^{p/2}. \]
+The constant \(C_p = \mathbb E|G|^p\) is best possible.</p>
+<p><strong>Theorem</strong> (Karagulyan). Let \(p \ge 3\). For every dyadic martingale \(f\) with \(f_0 = 0\) and every \(n\),
+\[ \|f_n\|_p \ \le\ C_p^{1/p}\, \|S_n(f)\|_\infty. \]
+The constant \(C_p^{1/p}\) is best possible.</p>
+</div>
+<p>The existence of \(B\) implies the inequality, for random signs and for dyadic martingales. More precisely, let \(M\) be a function on the domain with \(M(x, 0) \ge |x|^p\) for all \(x\), and suppose that the main inequality holds with \(M\) in place of \(B\). Let \(f\) be a dyadic martingale with \(S_n(f)^2 \le t\). Then \(\mathbb E\,M(f_k,\, t - S_k(f)^2)\) does not increase with \(k\), and
+\[ \mathbb E|f_n|^p \ \le\ M(f_0, t). \]
+So \(B\) is the least function with these properties. For \(M = B\), \(f_0 = 0\) and \(t = \|S_n(f)\|_\infty^2\), this is Karagulyan’s theorem. Whittle’s theorem is the case in which all \(a_k\) are constants.</p>
+<p>Karagulyan’s theorem also holds for martingales that are not dyadic, if \(|f_k - f_{k-1}|\) is replaced in the square function by its largest possible value, given what is known after \(k-1\) steps. This larger square function is due to Chang, Wilson and Wolff. Here the version of the main inequality for steps that are not symmetric is needed.</p>
+<p class="zoo-note">For \(2 &lt; p &lt; 3\), the second derivative of \(|x|^p\) is not convex, and the main inequality fails, for example for \(a^2 = t\) if \(|x|\) is large compared with \(\sqrt t\). Haagerup proved that the bound for random signs is still true with the constant \(C_p\), but his proof is much harder. For dyadic martingales, the bound is false. Karagulyan had asked about this case, and Eriksson answered the question in a recent note, which is not peer reviewed. For every \(p\) between 2 and 3, the best constant for dyadic martingales is larger than the constant for random signs. For example, \(C_{5/2} = 1.2332\ldots\), but there is a dyadic martingale with \(f_0 = 0\), \(S_n(f) = 1\) and \(\mathbb E|f_n|^{5/2} = 1.2405\ldots\) It takes steps of size \(\frac1{10}\) until \(f_k^2 \ge 2\,(1 - S_k(f)^2)\). Then it uses all that is left of the square function for one last step. For \(0 &lt; p \le 2\), the best constant is 1 for random signs and for dyadic martingales.</p>
+<p class="zoo-note">For martingales with continuous paths, the heat equation takes the place of the main inequality, and the condition \(p \ge 3\) is not needed. Let \(p \ge 1\), and define \(B\) as in Section 1. If \(X\) is a martingale with continuous paths that starts at \(x\) and whose quadratic variation at the time \(T\) is at most \(t\), then \(\mathbb E|X_T|^p \le B(x, t)\). A Brownian motion at the time \(T = t\) gives equality.</p>
+<p class="zoo-note">If the number \(n\) of steps is fixed, equal numbers are best. Komorowski proved this for random signs, and Karagulyan for dyadic martingales. Let \(B_0(x, t) = |x|^p\), and for \(n \ge 1\) let
+\[ B_n(x, t) = \frac{1}{2^n} \sum_{k=0}^{n} \binom nk\, \Big| x + (n-2k)\sqrt{\frac tn}\, \Big|^p. \]
+This is the mean of \(|x + a_1\varepsilon_1 + \dots + a_n\varepsilon_n|^p\) for \(a_1 = \dots = a_n = \sqrt{t/n}\). It is the largest mean for \(n\) numbers with \(a_1^2 + \dots + a_n^2 \le t\), and also for \(n\) steps of a dyadic martingale. For \(a^2 \le t\) and \(n \ge 1\),
+\[ \frac{B_{n-1}(x+a,\, t-a^2) + B_{n-1}(x-a,\, t-a^2)}{2} \ \le\ B_n(x, t), \]
+with equality for \(a^2 = t/n\). \(B_n\) does not decrease as \(n\) grows, and it tends to \(B\). For \(p = 4\) and \(n \ge 1\), \(B_n(x, t) = B(x, t) - 2t^2/n\).</p>
+<p class="zoo-note">The proof works for every function \(g\) with a convex second derivative in place of \(|x|^p\). Then \(B(x, t) = \mathbb E\,g(x + \sqrt t\,G)\). For \(g(x) = e^{\lambda x}\), this is \(e^{\lambda x + \lambda^2 t/2}\), and it leads to the bound
+\[ \mathbb P(a_1\varepsilon_1 + \dots + a_n\varepsilon_n \ge u) \ \le\ e^{-u^2/2} \]
+for \(u \ge 0\) and \(a_1^2 + \dots + a_n^2 = 1\). The functions \(g(x) = \max\{|x| - s,\, 0\}^3\) with \(s \ge 0\) give a better bound for large \(u\). Pinelis proved that the probability is less than \(\frac{2e^3}{9}\, \mathbb P(G \ge u)\) for every \(u \ge 0\), where \(2e^3/9 = 4.463\ldots\) Bentkus and Dzindzalieta proved that the best constant in place of \(2e^3/9\) is \(1/(4\,\mathbb P(G \ge \sqrt2)) = 3.178\ldots\)</p>
+<p class="zoo-note">The random signs can be replaced by other random variables, too. For \(p \ge 3\),
+\[ \mathbb E\,\big| a_1\varepsilon_1 + \dots + a_n\varepsilon_n \big|^p \ \le\ \mathbb E\,\big| X_1 + \dots + X_n \big|^p \]
+for all independent symmetric random variables \(X_1, \dots, X_n\) with \(\mathbb E X_k^2 = a_k^2\). Whittle’s theorem is the case of normal random variables. Figiel, Hitczenko, Johnson, Schechtman and Zinn, and independently Pinelis, proved the following. For an even convex function \(g\) in place of \(|x|^p\), this inequality always holds if and only if \(g\) has a convex second derivative. For the powers \(|x|^p\), this means that \(p \ge 3\) or \(p = 2\).</p>
+<p class="zoo-note">The constant \(C_p^{1/p}\) grows like \(\sqrt{p/e}\) as \(p \to \infty\). If \(\|S_n(f)\|_\infty\) is replaced by the smaller number \(\|S_n(f)\|_p\), then the best constant for dyadic martingales is the number \(\mu_p\) from the entry on the <a href="../burkholder-davis-gundy/index.html">sharp Burkholder–Davis–Gundy inequality</a>. For \(p = 4\), \(C_4^{1/4} = 1.3160\ldots\) and \(\mu_4 = 2.3344\ldots\)</p>
+<p class="zoo-note">For small \(a\), the two sides of the main inequality differ by about \(\frac{a^4}{12} B_{xxxx}\). The numbers \(a_k^4\) also appear in sharper bounds. Let \(a_1^2 + \dots + a_n^2 = 1\). For \(p = 4\), the left side of Whittle’s theorem is exactly \(3 - 2\,(a_1^4 + \dots + a_n^4)\). Jakimiuk proved that for every \(p \ge 3\) it is at most \(C_p - c\,(a_1^4 + \dots + a_n^4)\), where \(c &gt; 0\) depends only on \(p\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>T. Figiel, P. Hitczenko, W. B. Johnson, G. Schechtman and J. Zinn, <a href="https://doi.org/10.1090/S0002-9947-97-01789-3">Extremal properties of Rademacher functions with applications to the Khintchine and Rosenthal inequalities</a>, Trans. Amer. Math. Soc. 349 (1997), no. 3, 997–1027. <span class="zoo-what">Section 1: the convex function of \(s\) in Section 2 above, called \(\Psi_b\), the main inequality, and the proof that replaces the random variables one at a time. Theorem 1.1 and the remarks after it: random signs and other symmetric random variables, the powers \(|x|^p\), and Whittle’s theorem as the case of normal random variables. Proposition 3.1: the function \(\Psi_b\) is convex for every \(b\) if and only if the second derivative is convex. The following statements are not in the papers listed here. They follow by short arguments: the formulas for \(p = 3\), 4 and 6, the second supremum in Section 1 for \(x \ne 0\), the term with \(a^4\) and the steps that are not symmetric in Section 2, the least function in Section 5, the inequality for \(B_n\), and the note on continuous paths.</span></li>
+<li>I. Pinelis, <a href="https://doi.org/10.1214/aos/1176325373">Extremal probabilistic problems and Hotelling’s \(T^2\) test under a symmetry condition</a>, Ann. Statist. 22 (1994), no. 1, 357–368. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/math/0701806">arXiv version</a>. Theorem 4.1: random signs and other symmetric random variables, for even functions. (4.1) and its average (4.2) give the main inequality for \(\eta_0 = x + \sqrt{t-a^2}\;G\) and \(b = a\). Corollary 4.4: the case of normal random variables. Corollary 4.6 and Proposition 4.7: the bound for probabilities, from the functions \(1\), \(x^2\) and \(\max\{|x| - s,\, 0\}^3\).</span></li>
+<li>I. Pinelis, <a href="https://doi.org/10.7153/mia-05-02">Spherically symmetric functions with a convex second derivative and applications to extremal probabilistic problems</a>, Math. Inequal. Appl. 5 (2002), no. 1, 7–26. <span class="zoo-what">(1): Whittle’s theorem, with the best constant from the central limit theorem. (2): the bound for every function with a convex second derivative. For the function \(|x + \sqrt t\,y|^p\) of \(y\), it gives the first supremum in Section 1 for every \(x\).</span></li>
+<li>G. A. Karagulyan, <a href="https://arxiv.org/abs/2401.16153">On the best constants in Khintchine type inequalities for martingales</a>, <a href="https://doi.org/10.1090/proc/17420">Proc. Amer. Math. Soc. 154 (2026), no. 1, 267–281</a>. <span class="zoo-what">Numbered as in the arXiv version. (1.1): the larger square function. Theorem 1.2: equal numbers are best for \(n\) steps. Corollaries 1.1 and 1.2: his theorem for martingales, and for dyadic martingales in the form of Haar series. Lemma 3.3: for \(p &gt; 3\), equal numbers are best for every \(x\). Section 5: the question for \(2 &lt; p &lt; 3\).</span></li>
+<li>U. Haagerup, <a href="https://doi.org/10.4064/sm-70-3-231-283">The best constants in the Khintchine inequality</a>, Studia Math. 70 (1981), no. 3, 231–283. <span class="zoo-what">Theorem B: the best constant for every \(p \ge 2\). Introduction: the best constant for \(p \le 2\), and the opposite inequality, which is not discussed here.</span></li>
+<li>P. Whittle, <a href="https://doi.org/10.1137/1105028">Bounds for the moments of linear and quadratic forms in independent variables</a>, Theory Probab. Appl. 5 (1960), no. 3, 302–305. <span class="zoo-what">According to the first source: the bound for \(p \ge 3\). The paper states it for every \(p \ge 2\), but the proof is not correct for \(2 &lt; p &lt; 3\).</span></li>
+<li>A. Khintchine, <a href="https://doi.org/10.1007/BF01192399">Über dyadische Brüche</a>, Math. Z. 18 (1923), 109–116. <span class="zoo-what">According to Karagulyan and Jakimiuk: the bound for even \(p\).</span></li>
+<li>R. Komorowski, <a href="https://doi.org/10.1112/blms/20.1.73">On the best possible constants in the Khintchine inequality for \(p \ge 3\)</a>, Bull. London Math. Soc. 20 (1988), no. 1, 73–75. <span class="zoo-what">According to Karagulyan: equal numbers are best if \(n\) is fixed.</span></li>
+<li>L. Eriksson, <a href="https://airr.science/papers/ARR-2026-0EKDFSZQTJ8GGBW7/">The Gaussian constant is not the martingale Khintchine constant for \(2 &lt; p &lt; 3\): a negative answer to a problem of Karagulyan</a>, 2026, not peer reviewed. <span class="zoo-what">Theorem 1.3: the best constant for dyadic martingales is larger for every \(p\) between 2 and 3. Theorem 1.5 and the text after it: explicit martingales that take small steps until they are far from 0, and then one large step. The example above with steps of size \(\frac1{10}\) is not in the note. Lemma 3.1: the main inequality fails for \(a^2 = t\) if \(|x|\) is large. Section 6: the supremum over dyadic martingales as a Bellman function.</span></li>
+<li>V. K. Bentkus and D. Dzindzalieta, <a href="https://arxiv.org/abs/1307.3451">A tight Gaussian bound for weighted sums of Rademacher random variables</a>, <a href="https://doi.org/10.3150/14-BEJ603">Bernoulli 21 (2015), no. 2, 1231–1237</a>. <span class="zoo-what">Theorem 1.1 and the remark after it: the best constant in the bound for probabilities.</span></li>
+<li>J. Jakimiuk, <a href="https://arxiv.org/abs/2503.07001">Stability of Khintchine inequalities with optimal constants between the second and the \(p\)-th moment for \(p \ge 3\)</a>, arXiv:2503.07001, 2025. <span class="zoo-what">Theorem 1: the bound with the numbers \(a_k^4\).</span></li>
+<li>A. Winkelbauer, <a href="https://arxiv.org/abs/1209.4340">Moments and absolute moments of the normal distribution</a>, arXiv:1209.4340, 2012. <span class="zoo-what">Formula (17): the formula with \({}_1F_1\).</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
