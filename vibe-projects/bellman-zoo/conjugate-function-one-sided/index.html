@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The one-sided weak-type inequality for the Hilbert transform — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The one-sided weak-type inequality for the Hilbert transform</h1>
+<p class="zoo-tag">Entry 70</p>
+<p>The Hilbert transform \(Hf\) of an integrable function \(f\) need not be integrable. But Kolmogorov proved in 1925 that it cannot be large on a large set: the measure of the set where \(|Hf| \ge 1\) is at most a constant times \(\|f\|_1\). Davis found the best constant in 1974. It is \(1.3468\ldots\), see the entry on the <a href="../conjugate-function-weak-type/index.html">weak-type inequality for conjugate functions</a>. What happens without the absolute value? Osękowski proved that the measure of the set where \(Hf \ge 1\) is at most \(\|f\|_1\), and that the constant 1 is best possible. This is true for functions on the circle and for functions on the real line.</p>
+<p>His proof uses a superharmonic function on the plane. He writes it as a Poisson integral, together with a conformal map. The integral can be computed, and this gives the closed form below. The function also has a simple meaning. Remove from the upper half-plane \(y &gt; 0\) the vertical ray of all points \((0, y)\) with \(y \ge 1\). A planar Brownian motion starts at a point of this domain and stops when it leaves the domain. The value of the function at the starting point is the probability that the motion leaves through the line \(y = 0\), minus the mean of \(|x|\) at the point where it leaves.</p>
+<p>On the circle, the same function answers a finer question of Strzelecki. Suppose that \(Hf \ge 1\) on a set that fills a given fraction \(\alpha\) of the circle. How small can \(\|f\|_1\) be? His answer is
+\[ \frac2\pi\, \ln\tan\frac{\pi(1 + \alpha)}{4}. \]
+For small \(\alpha\) this is close to \(\alpha\), but for \(0 &lt; \alpha &lt; 1\) it is always larger than \(\alpha\), and it tends to infinity as \(\alpha \to 1\).</p>
+<p>Two other sharp bounds for the same operator are in the entries on <a href="../conjugate-function/index.html">M. Riesz’s conjugate function theorem</a> and on <a href="../conjugate-function-exponential/index.html">Zygmund’s exponential inequality</a>.</p>
+<p>Notation: all functions are real-valued. \(\mathbb T\) is the unit circle with the normalized arc length \(m\), so that \(m(\mathbb T) = 1\), and \(\|f\|_1 = \int_{\mathbb T} |f|\, dm\). The Hilbert transform of \(f \in L^1(\mathbb T)\) is
+\[ Hf(e^{i\theta}) = \frac{1}{2\pi}\ \mathrm{p.v.}\!\int_{-\pi}^{\pi} f(e^{it})\, \cot\frac{\theta - t}{2}\, dt. \]
+It is also called the conjugate function of \(f\). If \(u\) is the Poisson integral of \(f\) in the unit disc, and \(v\) is the harmonic conjugate of \(u\) with \(v(0) = 0\), then \(Hf\) is the boundary function of \(v\). On the real line, \(|E|\) is the length of a set \(E\), \(\|f\|_1 = \int_{\mathbb R} |f|\, dx\), and
+\[ Hf(x) = \frac1\pi\ \mathrm{p.v.}\!\int_{\mathbb R} \frac{f(t)}{x - t}\, dt. \]
+The processes \(X\) and \(Y\) are real-valued martingales with continuous paths, with respect to the same filtration, and \(\|X\|_1 = \sup_t E|X_t|\). They are orthogonal if their covariation \([X, Y]\) is constant. \(Y\) is differentially subordinate to \(X\) if \([X, X]_t - [Y, Y]_t\) is nonnegative and nondecreasing in \(t\). Finally, \(\Gamma\) is the ray of all points \((0, y)\) with \(y \ge 1\), and \(\Omega\) is the open half-plane \(y &gt; 0\) without \(\Gamma\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>The function \(B\) is defined on the whole plane. For \(y \le 0\),
+\[ B(x, y) = 1 - |x|. \]
+For \(y &gt; 0\), let \(w = y + i|x|\). Then
+\[ B(x, y) = 1 - \frac2\pi\, \mathrm{Re}\Big( \arcsin w + w\, \operatorname{arcosh}\frac1w \Big), \]
+with the principal values of \(\arcsin\) and of \(\operatorname{arcosh} z = \ln\big( z + \sqrt{z^2 - 1} \big)\). The variable \(x\) stands for the current value of \(u\), or of the martingale \(X\). The variable \(y\) is the distance that is still missing to the level. For the level 1, this is \(1 - v\) or \(1 - Y_t\). So \(y \le 0\) means that the level has been reached.</p>
+<p>For \(x = 0\) there are no complex numbers in the formula. If \(0 &lt; y \le 1\), then
+\[ B(0, y) = 1 - \frac2\pi \Big( \arcsin y + y\, \ln\frac{1 + \sqrt{1 - y^2}}{y} \Big), \]
+and \(B(0, y) = 0\) for \(y \ge 1\).</p>
+<p>The function \(B\) is continuous on the plane, and it is harmonic in \(\Omega\). Osękowski defines it there by a Poisson integral. Let
+\[ L(z) = 2z^2 + 1 + 2z\sqrt{z^2 + 1}. \]
+This is a conformal map of \(\Omega\) onto the upper half-plane, and the inverse map is \(\frac12 \big( \sqrt z - 1/\sqrt z \big)\). If \(L(x + iy) = a + ib\), then
+\[ B(x, y) = \frac1\pi \int_0^\infty \frac{b\, \varphi(t)}{(t - a)^2 + b^2}\, dt, \]
+where \(\varphi(t) = 1 - \frac12 \big| \sqrt t - 1/\sqrt t\, \big|\).</p>
+<p>The two terms of the closed form have a meaning. Let a planar Brownian motion start at a point \((x, y)\) of \(\Omega\) and stop when it leaves \(\Omega\). Let \(\xi\) be the first coordinate of the point where it stops. The probability that it stops on the line \(y = 0\) is \(1 - \frac2\pi\, \mathrm{Re} \arcsin w\), and
+\[ E|\xi| = \frac2\pi\, \mathrm{Re}\Big( w\, \operatorname{arcosh}\frac1w \Big). \]
+So \(B(x, y)\) is this probability minus \(E|\xi|\).</p>
+<p>\(B\) is the exact value of an extremal problem. For all \(x\) and \(y\),
+\[ B(x, y) = \sup_f \Big[ m\{Hf \ge y\} - \|f\|_1 \Big], \]
+the supremum over all \(f \in L^1(\mathbb T)\) with \(\int_{\mathbb T} f\, dm = x\). It is attained. If \(\|f\|_1\) is replaced by \(c\,\|f\|_1\) with a constant \(c &gt; 0\), the supremum is \(B(cx, cy)\). In the same way, \(B(x, y)\) is the supremum of \(P(\sup_t Y_t \ge y) - \|X\|_1\) over all orthogonal martingales \(X\) and \(Y\) with \(X_0 = x\) and \(Y_0 = 0\) for which \(Y\) is differentially subordinate to \(X\).</p>
+<p>\(B\) is also the value of an optimal stopping problem. Stop a planar Brownian motion that starts at \((x, y)\) at a bounded stopping time. The reward is 1 if the motion is then in the half-plane \(y \le 0\), and the price is the distance to the line \(x = 0\). The supremum of the mean reward minus the mean price is \(B(x, y)\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all points \((x, y)\) of the plane and all real \(h\) and \(k\) with \(|k| \le |h|\),
+\[ \frac{1}{2\pi} \int_0^{2\pi} B\big( x + h\cos t,\ y + k\sin t \big)\, dt \ \le\ B(x, y). \]
+So the mean of \(B\) over an ellipse is at most the value at its centre, if the ellipse is not higher than it is wide. The case \(k = h\) says that \(B\) is superharmonic, and the case \(k = 0\) says that \(B\) is concave in \(x\). For small \(h\) and \(k\), the inequality becomes
+\[ B_{xx}\, h^2 + B_{yy}\, k^2 \ \le\ 0. \]</p>
+<p>In \(\Omega\), the function is harmonic, and
+\[ B_{yy} = -B_{xx} = \frac2\pi\, \mathrm{Re}\, \frac{1}{w\sqrt{1 - w^2}} \ &gt;\ 0. \]
+So the left-hand side is \(-B_{yy}\, (h^2 - k^2)\) there. For \(y &lt; 0\), \(B\) is linear on both sides of the line \(x = 0\). On the lines where \(B\) is not smooth, its slope jumps down. When \(y\) increases through 0, \(B_y\) jumps from 0 to
+\[ -\frac2\pi\, \operatorname{arsinh}\frac{1}{|x|}. \]
+When \(x\) increases through 0, \(B_x\) changes by \(-2\) if \(y \le 0\), and by \(-\frac4\pi \arccos\frac1y\) if \(y \ge 1\).</p>
+<p>In Itô’s formula for \(B(X_t, 1 - Y_t)\), orthogonality removes the term with \(B_{xy}\), and differential subordination plays the role of \(|k| \le |h|\). For functions on the circle, the main inequality is used in the integrated form
+\[ \int_{\mathbb T} B\big( f,\ y - Hf \big)\, dm \ \le\ B\Big( \int_{\mathbb T} f\, dm,\ y \Big), \]
+because \(B(u, y - v)\) is superharmonic in the unit disc.</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The whole plane \(\mathbb R^2\). It has three parts. For \(y \le 0\) the level has been reached, and it is best to stop. On the ray \(\Gamma\) it is also best to stop: there is nothing to pay, because \(x = 0\), and the level is too far away. In \(\Omega\) it is best to go on. In the theorem below, the level is 1, so the starting point is on the line \(y = 1\).</p>
+<p>The ray is necessary. A Brownian motion in the half-plane \(y &gt; 0\) reaches the line \(y = 0\) with probability 1. But the mean of \(|x|\) at the point where it arrives is infinite.</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>Let \(\mathbf 1_{\{y \le 0\}}\) be 1 if \(y \le 0\) and 0 if \(y &gt; 0\). On the whole plane,
+\[ \mathbf 1_{\{y \le 0\}} - |x| \ \le\ B(x, y) \ \le\ 1 - |x|. \]
+The left inequality is the obstacle condition. It is an equality exactly for \(y \le 0\) and on the ray \(\Gamma\). The right inequality is an equality exactly for \(y \le 0\). \(B\) is the least superharmonic function on the plane that satisfies the obstacle condition.</p>
+<p>The boundary values of the harmonic function in \(\Omega\) are \(B(x, 0) = 1 - |x|\) on the line \(y = 0\) and \(B(0, y) = 0\) on \(\Gamma\). For all \(x\) and \(y\),
+\[ B(x, y) \ \le\ B(0, y). \]
+In particular, \(B(x, 1) \le B(0, 1) = 0\) at the starting points.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski; Strzelecki). For every \(f \in L^1(\mathbb T)\),
+\[ m\{Hf \ge 1\} \ \le\ \|f\|_1. \]
+For every \(g \in L^1(\mathbb R)\),
+\[ \big| \{Hg \ge 1\} \big| \ \le\ \|g\|_1. \]
+If \(X\) and \(Y\) are orthogonal martingales with continuous paths, \(Y_0 = 0\), and \(Y\) is differentially subordinate to \(X\), then
+\[ P\big( \sup_t Y_t \ge 1 \big) \ \le\ \|X\|_1. \]
+In all three inequalities the constant 1 is best possible. On the circle, more is true. If \(0 &lt; c \le 1\), then for every \(f \in L^1(\mathbb T)\),
+\[ m\{Hf \ge 1\} \ \le\ c\,\|f\|_1 + B(0, c), \]
+and \(B(0, c)\) is the smallest number with this property. Moreover, for every \(f \in L^1(\mathbb T)\),
+\[ m\{Hf \ge 1\} \ \le\ \frac4\pi \arctan\big( e^{\pi\|f\|_1/2} \big) - 1, \]
+and for every \(\alpha\) with \(0 \le \alpha &lt; 1\) there is a function \(f\) for which both sides are equal to \(\alpha\).</p>
+</div>
+<p>The first three inequalities are due to Osękowski, and the last two are due to Strzelecki. The last two also hold for martingales, with \(P(\sup_t Y_t \ge 1)\) and \(\|X\|_1\) on the two sides. For a level \(\lambda &gt; 0\) in place of 1, replace \(f\) by \(f/\lambda\).</p>
+<p>The existence of \(B\) implies the inequality. More precisely, the obstacle condition, the integrated form of the main inequality and the values at the starting points give
+\[ m\{Hf \ge 1\} - \|f\|_1 \ \le\ \int_{\mathbb T} B(f, 1 - Hf)\, dm \ \le\ B\Big( \int_{\mathbb T} f\, dm,\ 1 \Big) \ \le\ 0. \]
+With \(cf\) in place of \(f\) and the level \(c\) in place of 1, the same argument gives the bound with \(c\). The right-hand side of this bound is smallest for \(c = 1/\cosh(\pi\|f\|_1/2)\), and this gives the last bound. For martingales, both authors use Itô’s formula. Osękowski gets the inequality on the line from the inequality on the circle by a method of Zygmund: a long interval of the line is bent into a circle.</p>
+<p>The right-hand side of the last bound is also equal to \(\frac2\pi \arctan \sinh(\pi\|f\|_1/2)\). This is the probability that a planar Brownian motion that starts at the origin leaves the strip \(|y| &lt; 1\) at a point with \(|x| \le \|f\|_1\).</p>
+<p class="zoo-note">The extremal functions on the circle are explicit. Let \(0 &lt; \alpha &lt; 1\). For \(|\theta| &lt; \pi\alpha\), let
+\[ f(e^{i\theta}) = -\frac{\sin(\theta/2)}{\sqrt{\sin^2(\pi\alpha/2) - \sin^2(\theta/2)}}, \]
+and let \(f = 0\) on the rest of the circle. Then \(Hf = 1\) for \(|\theta| &lt; \pi\alpha\). For \(\pi\alpha &lt; |\theta| \le \pi\), the value of \(Hf\) is
+\[ 1 - \frac{|\sin(\theta/2)|}{\sqrt{\sin^2(\theta/2) - \sin^2(\pi\alpha/2)}} \ &lt;\ 0. \]
+So \(m\{Hf \ge 1\} = \alpha\), and \(\|f\|_1\) is the number from the introduction,
+\[ \|f\|_1 = \frac2\pi\, \ln\tan\frac{\pi(1 + \alpha)}{4}. \]
+This is an equality in the last bound of the theorem. It is also an equality in the bound with \(c\), if \(c = \cos(\pi\alpha/2)\). For this \(c\), the points \((cf, c - c\,Hf)\) are on the line \(y = 0\) or on the ray \(\Gamma\).</p>
+<p class="zoo-note">On the circle, \(m\{Hf \ge 1\} &lt; \|f\|_1\) unless \(f = 0\), by the last bound. On the real line, there is equality for the function \(g(x) = -x/\sqrt{1 - x^2}\) for \(|x| &lt; 1\) and \(g(x) = 0\) for \(|x| \ge 1\). Here \(Hg = 1\) for \(|x| &lt; 1\), and
+\[ Hg(x) = 1 - \frac{|x|}{\sqrt{x^2 - 1}} \ &lt;\ 0 \]
+for \(|x| &gt; 1\). So \(|\{Hg \ge 1\}| = 2 = \|g\|_1\). This function is the limit of the functions on the circle for short arcs, with \(\theta = \pi\alpha x\) and \(\alpha \to 0\). By scaling, a bound \(c\,\|g\|_1 + D\) with \(c &lt; 1\) and a finite constant \(D\) is not possible on the line.</p>
+<p class="zoo-note">This is where the constant 1 comes from. Let the ray start at a height \(b\) in place of 1. Let \(V(x, y)\) be the probability that the Brownian motion leaves through the line \(y = 0\), minus the mean of \(|x|\) at the point where it leaves. Just below the end of the ray, for small \(\varepsilon &gt; 0\),
+\[ V\big( 0,\ b(1 - \varepsilon) \big) \ \approx\ \frac2\pi\, (1 - b)\, \sqrt{2\varepsilon}. \]
+For \(b &gt; 1\) this is negative, so it would be better to stop at these points at once. For \(b &lt; 1\) it is positive and much larger than \(\varepsilon\), so it would be better to go on also from the lowest points of the ray. Only for \(b = 1\) do the square roots in the probability and in the mean cancel. If \(\|f\|_1\) is replaced by \(C\,\|f\|_1\), the ray starts at the height \(1/C\) by scaling. So the starting point \((0, 1)\) is on the ray exactly for \(C \ge 1\).</p>
+<p class="zoo-note">For \(p = 2\) the corresponding function is simple. It is \(1 - x^2\) for \(y \le 0\), \((1 - y)^2 - x^2\) for \(0 \le y \le 1\), and \(-x^2\) for \(y \ge 1\). With it, Strzelecki proves that
+\[ m\{Hf \ge 1\} \ \le\ \frac{\|f\|_2^2}{1 + \|f\|_2^2} \]
+for \(f \in L^2(\mathbb T)\), where \(\|f\|_2^2 = \int_{\mathbb T} f^2\, dm\). Again, for every \(\alpha\) with \(0 \le \alpha &lt; 1\) there is a function \(f\) for which both sides are equal to \(\alpha\). This bound is also Cantelli’s inequality for \(Hf\), because \(Hf\) has mean 0 and \(\|Hf\|_2 \le \|f\|_2\). For \(1 &lt; p &lt; 2\), Strzelecki expects that \(m\{Hf \ge 1\} \le \int_{\mathbb T} |f|^p\, dm\), but he leaves this question open.</p>
+<p class="zoo-note">The bounds for \(f\) and for \(-f\) together give only the constant 2 for the set where \(|Hf| \ge 1\), and Davis’s constant is smaller. In his problem, the level is reached on the two lines \(y = \pm 1\), and the Brownian motion starts between them. No ray is needed there, because the mean of \(|x|\) at the exit from a strip is finite.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.1090/S0002-9939-2012-11994-X">A sharp one-sided bound for the Hilbert transform</a>, Proc. Amer. Math. Soc. 141 (2013), no. 3, 873–882. <span class="zoo-what">Theorem 1.1, (1.3): the inequalities on the circle and on the line, and their sharpness. Theorem 1.3, (1.4): the inequality for martingales. Theorem 2.1: the obstacle condition, the values on the line \(y = 1\), the concavity in \(x\) and the superharmonicity of \(B\), which is called \(U\) there. Section 2: the proofs of the inequalities, and the step from the circle to the line. Section 3: the definition of \(B\) by the Poisson integral, the conformal map (3.2) and its inverse \(L\). Lemmas 3.1–3.3: \(B\) is harmonic in \(\Omega\) and even in \(x\), \(B + |x|\) is bounded, \(B(0, y)\) is convex for \(y \ge 0\) with derivative 0 at the end of the ray, and \(B_{xx} \le 0\) in \(\Omega\). Section 4: the constant 1 is best possible.</span></li>
+<li>M. Strzelecki, <a href="https://arxiv.org/abs/1411.4551">A note on sharp one-sided bounds for the Hilbert transform</a>, <a href="https://doi.org/10.1090/proc/12773">Proc. Amer. Math. Soc. 144 (2016), no. 3, 1171–1181</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1.1, (1.2): the bound with \(c\). Corollary 1.2, (1.3): the last bound of the theorem, its sharpness, and the smallest norm for a given \(\alpha\). Theorem 2.1, (2.1): the bound with \(c\) for martingales. Lemma 3.2: the formula for \(B(0, c)\). Section 4: the function \(B(cx, cy)/c\) and the proof of the bound with \(c\). Section 5: the extremal martingales, which come from the Brownian motion that starts at \((0, 1)\) with the ray above the point \((0, 1/c)\); in Remark 5.1, their probability and mean; the extremal functions, defined by a conformal map of the disc; and the best choice of \(c\). Theorem 1.3, Corollary 1.4 and Section 6: the case \(p = 2\). Section 8: the question for \(1 &lt; p &lt; 2\), and in Remark 8.3 the scaling argument on the line. There are three misprints. In the function for \(p = 2\), the first case should be \(y \le 0\), not \(y \ge 0\). In Remark 5.1, the middle expression for \(\|X\|_1\) has the wrong sign. In Section 5, the function \(v\) is the harmonic conjugate of \(-u\), not of \(u\). This does no harm, because the domain is symmetric, and the minus sign in the formula for \(f\) above takes care of it. The following statements are not in the two papers. They follow by short arguments or computations: the closed form of \(B\) for \(x \ne 0\) and the meaning of its two terms, the suprema and the optimal stopping problem in Section 1, the ellipses, the second derivatives and the jumps in Section 2, the least superharmonic function in Section 4, and in Section 5 the probability for the strip, the explicit extremal functions on the circle and on the line, the ray that starts at the height \(b\), and the remark on Cantelli’s inequality.</span></li>
+<li>A. Kolmogoroff, <a href="https://doi.org/10.4064/fm-7-1-24-29">Sur les fonctions harmoniques conjuguées et les séries de Fourier</a>, Fund. Math. 7 (1925), 24–29; B. Davis, <a href="https://doi.org/10.1090/S0002-9939-1974-0348381-6">On the weak type (1, 1) inequality for conjugate functions</a>, Proc. Amer. Math. Soc. 44 (1974), 307–311. <span class="zoo-what">According to Osękowski: the inequality for \(|Hf|\) with some constant, and with the best constant.</span></li>
+<li>A. Zygmund, <a href="https://doi.org/10.1017/CBO9781316036587">Trigonometric Series</a>, Vols. I and II, Cambridge University Press. <span class="zoo-what">According to Osękowski: Volume II, Chapter XVI, Theorem 3.8, the method that leads from the circle to the line.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
