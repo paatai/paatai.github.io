@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Muckenhoupt’s inequality for the dyadic maximal operator — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Muckenhoupt’s inequality for the dyadic maximal operator</h1>
+<p class="zoo-tag">Entry 73</p>
+<p>Muckenhoupt found the weights \(w\) for which the maximal operator is bounded on the weighted space \(L^p(w)\). They are the weights with a finite \(A_p\) characteristic \([w]_{A_p}\). Buckley proved that the norm is at most a constant times \([w]_{A_p}^{1/(p-1)}\), and that this power is the best one. For the dyadic maximal operator, Osękowski found the sharp bound. If \([w]_{A_p} = c\), then the constant \(p/(p-1)\) of Doob’s inequality is multiplied by a number \(s\), which is the root of a simple equation. For \(p = 2\), the sharp bound for the norm is \(2\big(c + \sqrt{c^2 - c}\,\big)\).</p>
+<p>The main step is a sharp bound for the maximal function of one function only: the dual weight \(\sigma = w^{-1/(p-1)}\), restricted to a cube. Osękowski proves it with the explicit Bellman function below. Its variables are the averages of \(w\) and \(\sigma\) over a cube and the largest average of \(\sigma\) so far. The bound for all functions then follows from a weighted form of the theorem in the entry on the <a href="../carleson-embedding/index.html">dyadic Carleson embedding theorem</a>. For \(w = 1\), we get back the bound \(p/(p-1)\) from the entry on <a href="../dyadic-maximal/index.html">Doob’s inequality for the dyadic maximal operator</a>.</p>
+<p>Notation: \(1 &lt; p &lt; \infty\). For a cube \(Q\) in \(\mathbb R^n\), \(\langle f\rangle_Q = \frac{1}{|Q|}\int_Q f\) is the average of \(f\) over \(Q\). The dyadic maximal operator is
+\[ Mf(x) = \sup_{Q \ni x}\, \langle|f|\rangle_Q, \]
+where the supremum is over the dyadic cubes \(Q\) that contain \(x\). A weight is a function \(w\) that is positive almost everywhere. Its dual weight is \(\sigma = w^{-1/(p-1)}\), and both functions are assumed to be integrable over every cube. The norm in \(L^p(w)\) is \(\|f\|_{L^p(w)} = \big( \int |f|^p\, w \big)^{1/p}\). The dyadic \(A_p\) characteristic of \(w\) is
+\[ [w]_{A_p} = \sup_Q\, \langle w\rangle_Q\, \langle\sigma\rangle_Q^{p-1}, \]
+where the supremum is over all dyadic cubes. By Hölder’s inequality, \(\langle w\rangle_Q\, \langle\sigma\rangle_Q^{p-1} \ge 1\) for every \(Q\). The function \(1_Q\) is 1 on \(Q\) and 0 elsewhere.</p>
+<p>For \(c \ge 1\), let \(s = s(p, c)\) be the number with \(s \ge 1\) and
+\[ s^p = c\,(ps - p + 1). \]
+There is exactly one such number, because \(s^p/(ps-p+1)\) increases from 1 to \(\infty\) as \(s\) grows from 1 to \(\infty\). For \(p = 2\), \(s = c + \sqrt{c^2 - c}\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Let \(c &gt; 1\). Then \(s &gt; 1\), and Osękowski’s function is
+\[ B(x, y, z) = \frac{s^p}{(p-1)(s-1)}\, \Big( \frac{z^p x}{c} + (p-1)\,s\,y - p\,z \Big). \]
+The variables \(x\) and \(y\) stand for the averages of \(w\) and \(\sigma\) over a cube. The variable \(z\) stands for the largest average of \(\sigma\) so far. In the paper, the function is written with the number \(d = p - \frac{p-1}{s}\) instead of \(s\):
+\[ B(x, y, z) = \frac{d}{d-1}\, z^p x + \frac{p-1}{d-1}\, (cd)^{p/(p-1)}\, y - \frac{pcd}{d-1}\, z. \]
+Here \(1 &lt; d &lt; p\), \(s = \frac{p-1}{p-d}\) and \(s^{p-1} = cd\).</p>
+<p>\(B\) is an upper bound for the following supremum. For a dyadic cube \(Q\), let
+\[ \mathbf B(x, y, z) = \sup\, \Big\langle \max\big\{ M(\sigma 1_Q),\, z \big\}^p\, w \Big\rangle_Q, \]
+where the supremum is over all weights \(w\) with \([w]_{A_p} \le c\), \(\langle w\rangle_Q = x\) and \(\langle\sigma\rangle_Q = y\). Then \(\mathbf B \le B\). Equality holds if \(y = z\) and \(xy^{p-1} = c\), and these are the points that give the best constant. At other points, \(\mathbf B\) can be smaller. For example, if \(xy^{p-1} = 1\), then \(w\) is constant on \(Q\), so \(\mathbf B(x, y, z) = z^p x\).</p>
+<p>\(B\) is homogeneous:
+\[ B\big( \lambda x,\ \lambda^{-1/(p-1)}\, y,\ \lambda^{-1/(p-1)}\, z \big) = \lambda^{-1/(p-1)}\, B(x, y, z) \]
+for \(\lambda &gt; 0\). This corresponds to the passage from the weight \(w\) to \(\lambda w\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>Let \((x, y, z)\) be a point of the domain in Section 3. Let \((x_-, y_-)\) and \((x_+, y_+)\) be two points with midpoint \((x, y)\) and with \(1 \le x_\pm\, y_\pm^{p-1} \le c\). Then
+\[ B(x, y, z) \ \ge\ \frac12\, B\big( x_-,\, y_-,\, \max\{y_-, z\} \big) + \frac12\, B\big( x_+,\, y_+,\, \max\{y_+, z\} \big). \]
+Here \((x_\pm, y_\pm)\) stand for the averages of \(w\) and \(\sigma\) over the two halves of an interval. A cube in \(\mathbb R^n\) has \(2^n\) dyadic children, and the same inequality holds with \(2^n\) points, each of weight \(2^{-n}\).</p>
+<p>For a fixed \(z\), \(B\) is affine in \((x, y)\). So equality holds if both \(y_-\) and \(y_+\) are at most \(z\). If one of them is larger than \(z\), the inequality is strict. The reason is the formula
+\[ \frac{\partial B}{\partial z} = \frac{p\,s^p}{(p-1)(s-1)}\, \Big( \frac{z^{p-1} x}{c} - 1 \Big), \]
+which is negative if \(z^{p-1} x &lt; c\). This is where the \(A_p\) condition is used: if \(z &lt; y_+\), then \(z^{p-1} x_+ &lt; y_+^{p-1} x_+ \le c\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \big\{ (x, y, z) \,:\, x &gt; 0,\ 0 &lt; y \le z,\ 1 \le x\,y^{p-1} \le c \big\}. \]
+<p>The bound \(xy^{p-1} \ge 1\) is Hölder’s inequality, and \(xy^{p-1} \le c\) is the \(A_p\) condition. So the point \((x, y)\) lies between two curves. The numbers \(s\) and \(d\) can be seen in this picture. Take the tangent line to the upper curve \(xy^{p-1} = c\) at a point \((x_0, y_0)\). It meets the lower curve \(xy^{p-1} = 1\) at two points. The one with the larger first coordinate is \((d\,x_0,\, y_0/s)\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>The obstacle is \(z^p x\). On the whole domain,
+\[ B(x, y, z) \ \ge\ z^p x. \]
+Equality holds if and only if \(xy^{p-1} = 1\) and \(z = s\,y\). With \(r = \frac{z}{sy}\), the difference of the two sides is
+\[ \frac{s^p}{(p-1)(s-1)}\, \Big( \frac{z^p}{s^{p-1}}\, \big( x - y^{1-p} \big) + s\,y\, \big( r^p - 1 - p\,(r-1) \big) \Big), \]
+and \(r^p \ge 1 + p\,(r-1)\) is Bernoulli’s inequality.</p>
+<p>At the start, there is only one average of \(\sigma\), so \(z = y\). There, the boundary condition is
+\[ B(x, y, y) = s^p\, y - \frac{s^p\, y}{(p-1)(s-1)}\, \Big( 1 - \frac{xy^{p-1}}{c} \Big) \ \le\ s^p\, y. \]
+Equality holds if and only if \(xy^{p-1} = c\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(1 &lt; p &lt; \infty\) and \(c \ge 1\), and let \(w\) be a weight on \(\mathbb R^n\) with \([w]_{A_p} \le c\). Then for every dyadic cube \(Q\),
+\[ \int_Q M(\sigma 1_Q)^p\, w \ \le\ s^p \int_Q \sigma, \]
+and for every \(f \in L^p(w)\),
+\[ \|Mf\|_{L^p(w)} \ \le\ \frac{p}{p-1}\; s\; \|f\|_{L^p(w)}. \]
+For all \(p\), \(c\) and \(n\), both constants are best possible. For \(p = 2\), the second one is \(2\big(c + \sqrt{c^2 - c}\,\big)\).</p>
+</div>
+<p>The existence of \(B\) implies the first inequality. For dyadic intervals, there is also a converse. Let \(\kappa &gt; 0\). The first inequality holds with \(\kappa\) in place of \(s^p\), for every dyadic interval \(Q\) and every weight \(w\) with \([w]_{A_p} \le c\), if and only if there is a function \(B\) on the domain that satisfies the main inequality, \(B(x, y, z) \ge z^p x\) and \(B(x, y, y) \le \kappa\,y\) (Osękowski, Section 4).</p>
+<p>Note that \(\int (\sigma 1_Q)^p\, w = \int_Q \sigma\). So the first inequality tests \(M\) only on the functions \(\sigma 1_Q\). Sawyer proved that this is enough, even for two different weights \(v\) and \(w\). With \(\sigma = v^{-1/(p-1)}\), such an inequality holds with some constant if and only if \(M\) is bounded from \(L^p(v)\) to \(L^p(w)\).</p>
+<p class="zoo-note">The second inequality follows from the first one and a weighted Carleson embedding theorem. Let \(K &gt; 0\), and let \(\alpha_Q \ge 0\) be numbers, one for each dyadic cube \(Q\), such that
+\[ \sum_{Q \subseteq R} \alpha_Q\, \langle\sigma\rangle_Q^p \ \le\ K \int_R \sigma \]
+for every dyadic cube \(R\). Then
+\[ \sum_Q \alpha_Q\, \langle f\rangle_Q^p \ \le\ K\, \Big( \frac{p}{p-1} \Big)^p \int f^p\, w \]
+for every \(f \ge 0\). This theorem has its own Bellman function. For \(K = 1\), it is
+\[ A(g, h, y, m) = \Big( \frac{p}{p-1} \Big)^p\, \bigg( g - h^p\, \Big( y + \frac{m}{p-1} \Big)^{1-p} \bigg). \]
+Here \(g\), \(h\) and \(y\) stand for the averages of \(f^p w\), \(f\) and \(\sigma\) over a cube \(R\), and \(m\) stands for the sum over \(Q \subseteq R\) above, divided by \(|R|\). The function \(A\) is concave, and \(\partial A/\partial m \ge h^p/y^p\) for \(0 \le m \le y\). To bound \(Mf\), use only cubes with side length at least \(\varepsilon\) in the definition of \(M\), and let \(\alpha_Q\) be the integral of \(w\) over the set where \(Q\) is the largest cube with \(Mf = \langle f\rangle_Q\). Then the first inequality of the theorem gives \(K = s^p\) for every \(\varepsilon &gt; 0\). For \(p = 2\) and \(w = 1\), \(A\) is the function of Nazarov and Treil in the entry on the <a href="../carleson-embedding/index.html">dyadic Carleson embedding theorem</a>.</p>
+<p class="zoo-note">Where does the equation for \(s\) come from? Buckley used power weights to show that the power \([w]_{A_p}^{1/(p-1)}\) is the best one. The same weights explain the sharp constants. On \((0, 1]\), let \(\sigma(t) = t^{-1+1/s}\) and \(w = \sigma^{1-p}\). The average of \(\sigma\) over \((0, t)\) is \(s\,\sigma(t)\), and on each of these intervals \(\langle w\rangle\, \langle\sigma\rangle^{p-1} = s^p/(ps-p+1) = c\). So if \(M\) used only the intervals \((0, t)\), then \(M\sigma\) would be \(s\,\sigma\), and the first inequality would be an equality. For the second one, let \(f(t) = t^{-a}\), where \(a\) is slightly less than \(1 - \frac{p-1}{ps}\). Then \(f\) is in \(L^p(w)\), and its average over \((0, t)\) is \(\frac{1}{1-a}\,f(t)\), where \(\frac{1}{1-a}\) is close to \(\frac{p}{p-1}\,s\). For example, for \(p = 2\) and \(w(t) = \sqrt t\), we have \(s = 2\) and \(c = \frac43\), and the bound for the norm is 4.</p>
+<p class="zoo-note">Dyadic cubes are different from the intervals \((0, t)\), but Osękowski constructs weights on them that behave in the same way. The pair of averages \((x, y)\) starts close to the upper curve \(xy^{p-1} = c\). On a small part of the cube, it goes to the lower curve, almost along the tangent line. There, \(w\) is constant, and \(M(\sigma 1_Q)\) is almost \(s\,\sigma\). On the rest of the cube, it goes to another point close to the upper curve, where \(y\) is a little larger. Then the same step is repeated.</p>
+<p class="zoo-note">The equation for \(s\) gives \(s^{p-1} &lt; pc\). So the theorem contains Buckley’s bound for the dyadic maximal operator, with an explicit constant:
+\[ \|Mf\|_{L^p(w)} \ \le\ \frac{p^{p/(p-1)}}{p-1}\; [w]_{A_p}^{1/(p-1)}\, \|f\|_{L^p(w)}. \]
+This constant is the best one, because \(s^{p-1}/c\) tends to \(p\) as \(c\) tends to infinity. For \(p = 2\), the bound is \(4\,[w]_{A_2}\,\|f\|_{L^2(w)}\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.5186/aasfm.2017.4256">Best constants in Muckenhoupt’s inequality</a>, Ann. Acad. Sci. Fenn. Math. 42 (2017), 889–904; <a href="https://www.acadsci.fi/mathematica/Vol42/vol42pp0889-0904.pdf">PDF</a>. <span class="zoo-what">(1.3) and Figure 1: the number \(d\) and the tangent line. Theorem 1.2: the second inequality, with the sharp constant in the form \(p/(p-d)\). Page 891: Buckley’s bound with the explicit constant. Section 2: the function \(B(u, w, v)\), where \(u = z\), \(w = x\) and \(v = y\). Lemma 2.1: the derivative in \(z\), the boundary condition and the obstacle. Theorem 2.2 and its proof: the first inequality and the main inequality. Remark 2.4: the constant in the first inequality is sharp. Theorem 2.3 and the text after it: the weighted Carleson embedding theorem, the function \(A\), and the proof of the second inequality. Section 3: the weights on dyadic cubes. Section 4: the function \(\mathbf B\), the homogeneity, the converse, and how \(B\) was found. The paper works with trees of sets in a probability space. The dyadic subcubes of a cube are an example, and the case of \(\mathbb R^n\) follows by dilation. In (1.3), the interval \([0, p)\) should be \([1, p)\), because for \(c &gt; 1\) the equation has a second root between 0 and 1. The following statements are not in the papers listed here. They follow by short arguments: the formulas with the number \(s\), the explicit constants for \(p = 2\), the cases of equality, the points where \(\mathbf B = B\) and where \(\mathbf B\) is smaller, the formula for the difference in Section 4, the computation with the intervals \((0, t)\), and the fact that the constant in the last note is the best one.</span></li>
+<li>S. M. Buckley, <a href="https://doi.org/10.1090/S0002-9947-1993-1124164-0">Estimates for operator norms on weighted spaces and reverse Jensen inequalities</a>, Trans. Amer. Math. Soc. 340 (1993), no. 1, 253–272; <a href="https://mural.maynoothuniversity.ie/id/eprint/2558/">open copy</a> in the repository of Maynooth University. <span class="zoo-what">Theorem 2.5: the bound for the Hardy–Littlewood maximal operator with the best power of \([w]_{A_p}\). Its proof uses the power weights \(|x|^{(p-1)(1-\delta)}\). The weight in the note is the case \(\delta = 1/s\).</span></li>
+<li>E. T. Sawyer, <a href="https://doi.org/10.4064/sm-75-1-1-11">A characterization of a two-weight norm inequality for maximal operators</a>, Studia Math. 75 (1982), no. 1, 1–11. <span class="zoo-what">Theorem A: the testing condition for dyadic maximal operators and two weights.</span></li>
+<li>B. Muckenhoupt, <a href="https://doi.org/10.1090/S0002-9947-1972-0293384-6">Weighted norm inequalities for the Hardy maximal function</a>, Trans. Amer. Math. Soc. 165 (1972), 207–226. <span class="zoo-what">According to Osękowski: the weights for which the maximal operator is bounded.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
