@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Martingales with volatility between two bounds — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Martingales with volatility between two bounds</h1>
+<p class="zoo-tag">Entry 72</p>
+<p>A martingale with continuous paths starts at 0. How likely is it that it is at or above a level \(c\) at the time \(T\)? The volatility of the martingale measures how strongly it fluctuates at each moment. Suppose we only know that the volatility always lies between two numbers \(a\) and \(b\), where \(0 &lt; a &lt; b\). With the constant volatility \(b\), the probability is \(\Phi(-c/(b\sqrt T))\), where \(\Phi\) is the distribution function of a standard normal random variable. For \(c \ge 0\), the sharp upper bound is this number times \(2b/(a+b)\), which lies between 1 and 2. For \(c = 0\), the bound is \(b/(a+b)\). So if the volatility lies between 1 and 2, the probability of ending at or above 0 can be 2/3, but not larger.</p>
+<p>McNamara proved in 1983 which volatility is the best one. It is as large as possible below the level, and as small as possible above it. In other words, take risks if you are behind, and play it safe if you are ahead. A simple game shows the same effect. A gambler makes \(n\) fair bets. The stake is 2 dollars if the gambler has lost more than won so far, and 1 dollar otherwise. In exactly \((2^{n+1} + (-1)^n)/3\) of the \(2^n\) possible cases, the gambler ends without a loss. For large \(n\), the probability of this is close to 2/3.</p>
+<p>In the entry on <a href="../goal-by-deadline/index.html">reaching a goal by a deadline</a>, a gambler also wants to reach a level by a fixed time. There the game is favorable, the stake can be arbitrarily large, and the gambler must not go into debt. In the entry on <a href="../most-exciting-game/index.html">the most exciting game</a>, the volatility is chosen in order to make its geometric mean as large as possible. The entry on <a href="../bounded-square-functions/index.html">tail estimates for martingales with bounded square functions</a> is about a similar question for martingales that jump. There the sum of the squares of the jumps is bounded.</p>
+<p>Notation: \(\Phi\) is the distribution function of a standard normal random variable, and \(\varphi = \Phi'\) is its density. The numbers \(0 &lt; a &lt; b\) and \(T &gt; 0\) are fixed. \(W\) is a Brownian motion on the line with \(W_0 = 0\). In this entry, \(X\) is always a martingale of the form
+\[ X_s = x + \int_0^s \sigma_r\,dW_r, \qquad 0 \le s \le T, \]
+where the volatility \(\sigma\) is a progressively measurable process with \(a \le \sigma_s \le b\) for all \(s\). So it may depend on the past, but not on the future. The number \(x\) is the starting point. By a theorem of Lévy, every martingale with continuous paths has this form if it starts at \(x\) and its quadratic variation grows at a rate between \(a^2\) and \(b^2\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>For \(t &gt; 0\), let
+\[ B(x, t) = \frac{2b}{a+b}\; \Phi\Big( \frac{x}{b\sqrt t} \Big) \]
+if \(x \le 0\), and let
+\[ B(x, t) = 1 - \frac{2a}{a+b}\; \Phi\Big( {-\frac{x}{a\sqrt t}} \Big) \]
+if \(x \ge 0\). For \(x = 0\), both formulas give \(b/(a+b)\). The variable \(x\) stands for the current value of the martingale, measured from the level, and \(t\) for the time that is left. \(B\) is the value of an optimal control problem:
+\[ B(x, T) = \sup\, \mathbb P(X_T \ge 0). \]
+The supremum is over all martingales \(X\) that start at \(x\). It is attained if \(\sigma_s = b\) whenever \(X_s &lt; 0\), and \(\sigma_s = a\) whenever \(X_s \ge 0\). This martingale is called oscillating Brownian motion.</p>
+<p>\(B\) is homogeneous: \(B(\lambda x, \lambda^2 t) = B(x, t)\) for \(\lambda &gt; 0\). For martingales that start at 0, \(B(x, T)\) is also the largest possible value of \(\mathbb P(X_T \le x)\), because \(-X\) is a martingale of the same kind.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For every real \(x\), every \(t &gt; 0\) and every number \(\sigma\) with \(a \le \sigma \le b\),
+\[ \frac{\sigma^2}{2}\,B_{xx} \ \le\ B_t. \]
+For \(x &lt; 0\), equality holds only for \(\sigma = b\), and for \(x &gt; 0\), only for \(\sigma = a\). This is the volatility of the best martingale. For \(x = 0\), both sides are 0.</p>
+<p>The number \(\sigma\) stands for the volatility. By Itô’s formula, the main inequality makes \(B(X_s, T-s)\) a supermartingale for every choice of the volatility between \(a\) and \(b\). For the best choice, it is a martingale.</p>
+<p>Let \(m = b\) for \(x &lt; 0\), and let \(m = a\) for \(x \ge 0\). Then
+\[ B_x = \frac{2}{(a+b)\sqrt t}\; \varphi\Big( \frac{x}{m\sqrt t} \Big), \qquad B_{xx} = -\frac{x}{m^2 t}\,B_x, \qquad B_t = -\frac{x}{2t}\,B_x. \]
+So the right side of the main inequality minus the left side is
+\[ \frac{(\sigma^2 - m^2)\,x}{2m^2 t}\; B_x. \]
+In other words, \(B\) is convex in \(x\) for \(x \le 0\), where it solves the heat equation \(B_t = \frac{b^2}{2} B_{xx}\), and it is concave in \(x\) for \(x \ge 0\), where it solves \(B_t = \frac{a^2}{2} B_{xx}\). Both equations are contained in
+\[ B_t = \frac12\, \max_{a \le \sigma \le b} \sigma^2 B_{xx}. \]</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \{ (x, t) \,:\, x \in \mathbb R,\ t \ge 0 \}. \]
+<p>At the time \(s\), the martingale is at the point \((X_s, T-s)\). For \(t &gt; 0\), the derivatives \(B_t\), \(B_x\) and \(B_{xx}\) are continuous, also at \(x = 0\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>For \(t = 0\), no time is left. So \(B(x, 0) = 1\) if \(x \ge 0\), and \(B(x, 0) = 0\) if \(x &lt; 0\). \(B\) is continuous on the domain except at the point \((0, 0)\). At the level itself, \(B(0, t) = b/(a+b)\) for every \(t &gt; 0\), no matter how little time is left.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (McNamara). Let \(X\) be a martingale as above that starts at 0, with a volatility between \(a\) and \(b\). Then for every \(c \ge 0\),
+\[ \mathbb P(X_T \ge c) \ \le\ \frac{2b}{a+b}\; \Phi\Big( {-\frac{c}{b\sqrt T}} \Big) \]
+and
+\[ \mathbb P(X_T \ge -c) \ \le\ 1 - \frac{2a}{a+b}\; \Phi\Big( {-\frac{c}{a\sqrt T}} \Big). \]
+In particular, \(\mathbb P(X_T \ge 0) \le b/(a+b)\). Equality holds if the volatility is \(b\) below the level and \(a\) above it. The level is \(c\) in the first inequality and \(-c\) in the second one.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M \ge 0\) be a function of \(x \in \mathbb R\) and \(t &gt; 0\) with continuous derivatives \(M_t\), \(M_x\) and \(M_{xx}\). Suppose that the main inequality holds with \(M\) in place of \(B\), and that for every \(y &gt; 0\), the lower limit of \(M(x, t)\) as \(x \to y\) and \(t \to 0\) is at least 1. Then
+\[ \mathbb P(X_T \ge 0) \ \le\ M(x, T) \]
+for every martingale \(X\) that starts at \(x\). So \(B\) is the least function with these properties. The theorem is the case \(M = B\), applied to the martingales \(X - c\) and \(X + c\).</p>
+<p class="zoo-note">The main inequality also shows how much is lost with another volatility. For every martingale \(X\) that starts at \(x\),
+\[ B(x, T) - \mathbb P(X_T \ge 0) = \mathbb E\int_0^T \Big( B_t - \frac{\sigma_s^2}{2}\,B_{xx} \Big)\,ds, \]
+where the derivatives are taken at the point \((X_s, T-s)\). The integrand is not negative. If \(X\) attains the bound, then with probability 1 the integrand is 0 for almost every \(s\). So no other volatility attains the bound.</p>
+<p class="zoo-note">For \(x = 0\), the best martingale ends below 0 with probability \(a/(a+b)\) and above 0 with probability \(b/(a+b)\). Let \(G\) be a standard normal random variable. If the martingale ends below 0, then \(|X_T|\) is distributed like \(b\sqrt T\,|G|\). If it ends above 0, then \(X_T\) is distributed like \(a\sqrt T\,|G|\). So it is above 0 more often, but then it is closer to 0. Its mean is 0, and \(\mathbb E\,X_T^2 = abT\).</p>
+<p class="zoo-note">The function \(B\) also gives the smallest probability. For every martingale \(X\) that starts at \(x\),
+\[ \mathbb P(X_T \ge 0) \ \ge\ 1 - B(-x, T). \]
+Equality holds for the opposite choice, with the volatility \(a\) below 0 and \(b\) above 0. So for \(x = 0\), the probability always lies between \(a/(a+b)\) and \(b/(a+b)\).</p>
+<p class="zoo-note">If only the upper bound \(b\) is known, the volatility can also be 0. Then the sharp bound for \(c &gt; 0\) is \(2\,\Phi(-c/(b\sqrt T))\). This is the limit of the bound in the theorem as \(a \to 0\). By the reflection principle, it is the probability that the Brownian motion \(bW\) reaches the level \(c\) by the time \(T\). The best martingale follows \(bW\) and stops at the level.</p>
+<p class="zoo-note">The theorem is also a bound for quantiles. Let \(0 &lt; p \le b/(a+b)\), and let \(X\) start at 0. If \(\mathbb P(X_T \ge c) \ge p\), then
+\[ c \ \le\ -b\sqrt T\; \Phi^{-1}\Big( \frac{(a+b)\,p}{2b} \Big). \]
+In finance, \(X_T\) can be the loss from an investment whose volatility is not known exactly. Then this is a bound for the value at risk at the level \(p\). For \(a = 1\), \(b = 2\), \(T = 1\) and \(p = 0.05\), it is \(3.560\ldots\), while the constant volatility 2 gives \(3.289\ldots\)</p>
+<p class="zoo-note">Let \(g\) be a continuous function on the line that grows at most exponentially. When does the volatility from Section 1 also give the largest mean of \(g(X_T)\), for every starting point \(x\) and every \(T\)? McNamara proved that this is the case if and only if \(g\) is convex for \(x \le 0\) and concave for \(x \ge 0\), and
+\[ b\,g(ax) + a\,g(-bx) = (a+b)\,g(0) \]
+for all \(x \ge 0\). The function that is 1 for \(x &gt; 0\), 0 for \(x &lt; 0\) and \(b/(a+b)\) for \(x = 0\) has these properties, except that it is not continuous. If \(g\) is convex on the whole line, the constant volatility \(b\) is the best one. If \(g\) is concave on the whole line, it is the constant volatility \(a\).</p>
+<p class="zoo-note">There is also a game with two players. Each of them has a martingale of this kind and chooses its volatility, and the one with the larger value at the time \(T\) wins. The two Brownian motions are independent. Ankirchner, Kazi-Tani, Wendt and Zhou proved that both players should follow the same rule: volatility \(b\) for the player who is behind, and \(a\) for the player who is ahead. Then the difference of the two martingales has the constant volatility \(\sqrt{a^2+b^2}\). So a player who is ahead by \(x\) at the start wins with probability \(\Phi\big( x/\sqrt{(a^2+b^2)\,T}\, \big)\). If the correlation of the two Brownian motions is less than 1 but larger than \(\sqrt{(a+b)/(2b)}\), it matters who can react to the choice of the other one. For the player who can react, the largest probability of winning is again given by \(B\), with two other numbers in place of \(a\) and \(b\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>S. Ankirchner, N. Kazi-Tani and J. Wendt, <a href="https://doi.org/10.1137/23M1574336">The role of correlation in diffusion control ranking games</a>, SIAM J. Control Optim. 62 (2024), no. 3, 1465–1489. <span class="zoo-what">Numbered as in the <a href="https://hal.science/hal-03954608">HAL version</a>. Proof of Proposition 1.8: the function \(B\), in the form \(v^+(t, x) = B(x, T-t)\) with \(\sigma_- = a\) and \(\sigma_+ = b\), the best volatility, the equation with the maximum, and the fact that \(B\) is convex for \(x \le 0\) and concave for \(x \ge 0\). It is part of the study of the game with a large correlation. The function \(v^-\) in the same proof: the smallest probability. The following statements are not in the papers listed here. They follow by short arguments: the remark on the quadratic variation in the notation, the formula for the difference of the two sides in Section 2, the least function in Section 5, the formula for the loss and the fact that no other volatility attains the bound, the case in which only \(b\) is known, the numerical example for the value at risk, and the function \(g\) that is not continuous.</span></li>
+<li>S. Ankirchner, N. Kazi-Tani, J. Wendt and C. Zhou, <a href="https://doi.org/10.1287/moor.2023.1373">Large ranking games with diffusion control</a>, Math. Oper. Res. 49 (2024), no. 2, 675–696. <span class="zoo-what">Numbered as in the <a href="https://hal.science/hal-03434678">HAL version</a>. Lemma 3.4: the best volatility among all progressively measurable ones. Proof of Theorem 3.5: the two bounds of the theorem, as the probabilities for the best volatility. (10): the quantiles. Remark 3.6: the question whether the best volatility is unique. Remark 3.7: the condition on \(g\). Theorem 6.1 and Lemma 6.3: the game with two players.</span></li>
+<li>S. Peng, S. Yang and J. Yao, <a href="https://doi.org/10.1093/jjfinec/nbaa022">Improving value-at-risk prediction under model uncertainty</a>, J. Financ. Econom. 21 (2023), no. 1, 228–259. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/1805.03890">arXiv version</a>. (3.3) and (3.4): the equation, and after it the case of convex and concave functions \(g\). (4.6): the function \(B(x, 1)\), as the largest value of \(\mathbb P(X_1 \le x)\). (4.7) and (4.8): the value at risk. Proposition A.1 and its proof: the derivatives of \(B\), and the equation also at \(x = 0\). In the proof, the second condition \(x &lt; 0\) should be \(x &gt; 0\).</span></li>
+<li>J. M. McNamara, <a href="https://doi.org/10.1287/moor.8.3.373">Optimal control of the diffusion coefficient of a simple diffusion process</a>, Math. Oper. Res. 8 (1983), no. 3, 373–380. <span class="zoo-what">According to the first two papers: the best volatility for the probability (Remark 8) and the condition on \(g\) (Theorem 6).</span></li>
+<li>J. Keilson and J. A. Wellner, <a href="https://doi.org/10.2307/3213403">Oscillating Brownian motion</a>, J. Appl. Probab. 15 (1978), no. 2, 300–310; <a href="https://sites.stat.washington.edu/jaw/JAW-papers/jaw-keilson.JAP-78.pdf">PDF</a> on the page of J. A. Wellner. <span class="zoo-what">Theorem 1: the distribution of oscillating Brownian motion at a fixed time, for every starting point. Corollary 1 and the text after it: the case \(x = 0\), with the mean and the second moment.</span></li>
+<li>J. Wendt, <a href="https://www.db-thueringen.de/receive/dbt_mods_00059061">Diffusion control and games</a>, dissertation, Friedrich-Schiller-Universität Jena, 2023. <span class="zoo-what">Proposition C.5 and its proof: the function \(B\) for every level, and the supermartingale. Theorem C.4: the condition on \(g\).</span></li>
+<li>S. Ankirchner, <a href="https://www.fmi.uni-jena.de/fmi_femedia/33121/part1-diff-control.pdf">Diffusion control ranking games, Part I</a>, slides, 2024. <span class="zoo-what">Page 4: the game with stakes of 1 and 2 dollars. Page 19: McNamara’s theorem on the functions \(g\), with the condition that is necessary and sufficient.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
