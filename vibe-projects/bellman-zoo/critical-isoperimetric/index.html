@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The isoperimetric inequality on the Hamming cube at the critical exponent — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The isoperimetric inequality on the Hamming cube at the critical exponent</h1>
+<p class="zoo-tag">Entry 75</p>
+<p>The Hamming cube \(\{0,1\}^n\) has \(2^n\) points. Two points are neighbours if they differ in exactly one coordinate. Let \(A\) be a set of points of the cube. For a point \(x\) in \(A\), let \(h_A(x)\) be the number of its neighbours outside \(A\). For a point \(x\) outside \(A\), let \(h_A(x) = 0\). Isoperimetric inequalities say that the boundary of \(A\) cannot be too small. One can measure the boundary by the number of points with \(h_A &gt; 0\), or by the sum of all numbers \(h_A(x)\). This sum is the number of edges between \(A\) and the rest of the cube. The sum of the square roots \(\sqrt{h_A(x)}\) lies between the two. In 1993, Talagrand found lower bounds for the mean of \(\sqrt{h_A}\) that do not depend on the dimension \(n\). For the powers \(h_A^\beta\) with \(0 &lt; \beta &lt; 1/2\), the mean can be arbitrarily small in high dimensions, even if \(A\) has half of the points. So 1/2 is the critical exponent.</p>
+<p>For example, let \(n = 3\), and let \(A\) have 4 of the 8 points. If \(A\) is a face of the cube, then each point of \(A\) has one neighbour outside \(A\), and the mean of \(\sqrt{h_A}\) is \(4/8 = 0.5\). If \(A\) consists of a point and its three neighbours, then \(h_A\) is 0 at this point and 2 at its neighbours, and the mean of \(\sqrt{h_A}\) is \(3\sqrt2/8\), which is about 0.53. Can the mean be less than 0.5 in a high dimension, if \(A\) has half of the points? Durcik, Ivanisvili, Roos and Xie proved in 2026 that it cannot. They found a lower bound for all sets with at most half of the points. For every subcube, it is an equality.</p>
+<p>The entry on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a> is about the mean of \(h_A\) itself. The entry on the <a href="../kahn-park/index.html">Kahn–Park inequality</a> is about the exponent \(\log_2(3/2)\), which is about 0.585. The bound for the exponent 1/2 implies a bound of the same kind for every larger exponent.</p>
+<p>Notation: \(\mathbb E\) is the mean over the \(2^n\) points of the cube, and \(\mu(A) = \mathbb E\,\mathbf 1_A\) is the fraction of the points that belong to \(A\). A subcube of codimension \(k\) consists of all points for which \(k\) of the coordinates have given values. If \(A\) is such a subcube, then \(\mu(A) = 2^{-k}\), and \(h_A = k\) on \(A\). So \(\mathbb E \sqrt{h_A} = 2^{-k} \sqrt k\). A half-cube is a subcube of codimension 1. Further, \(I\) is the Gaussian isoperimetric profile, as in the entry on <a href="../bobkov/index.html">Bobkov’s inequality</a>. This means that \(I(t) = \varphi(\Phi^{-1}(t))\) for \(0 &lt; t &lt; 1\) and \(I(0) = I(1) = 0\), where \(\Phi\) is the distribution function of a standard normal random variable and \(\varphi = \Phi'\) is its density.</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>The variable \(x\) stands for the fraction \(\mu(A)\). Let \(w = 29/32\). The function \(B\) has three pieces, and \(B(0) = 0\). For \(0 &lt; x \le 1/4\),
+\[ B(x) = x\, \sqrt{\log_2 \frac{1}{x}}. \]
+For \(1/4 \le x \le 1/2\),
+\[ B(x) = \frac{2}{3}\, x(1-x) \Big( 4\sqrt2 - 3 + 4\,\big( 3 - 2\sqrt2 \big)\, x \Big). \]
+For \(1/2 \le x \le 1\),
+\[ B(x) = \frac{I\big( (1-x)/w \big)}{2\, I\big( 1/(2w) \big)}. \]</p>
+<p>The second formula is the cubic polynomial with the values 0, \(\sqrt2/4\), 1/2 and 0 at the points 0, 1/4, 1/2 and 1. The function \(B\) is continuous, with \(B(1/4) = \sqrt2/4 = 0.353\ldots\) and \(B(1/2) = 1/2\). It increases up to \(x = 35/64\), where its value is \(0.504\ldots\), and then it decreases to \(B(1) = 0\). Each of the three pieces is concave. But at 1/4 and at 1/2, the slope of \(B\) jumps up. So \(B\) is not concave.</p>
+<p>Let \(x\) be a number of the form \(m/2^N\) with \(0 \le m \le 2^N\). Then
+\[ B(x) \ \le\ \inf\, \mathbb E \sqrt{h_A}, \]
+where the infimum is over all \(n \ge 1\) and all sets \(A \subset \{0,1\}^n\) with \(\mu(A) = x\). If \(x = 2^{-k}\) with \(k = 0, 1, 2, \dots\), then both sides are equal to \(2^{-k} \sqrt k\), and the infimum is attained by the subcubes of codimension \(k\). For \(x\) close to 1, a slightly better bound is known.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(0 \le x \le y \le 1\),
+\[ \max\{P, R\} + B(x) \ \ge\ 2B\Big( \frac{x+y}{2} \Big), \]
+where
+\[ P = \sqrt{(y-x)^2 + B(y)^2} \]
+and \(R = y - x + (\sqrt2 - 1)\, B(y)\). The maximum is \(P\) if \(B(y) \ge y-x\), and it is \(R\) if \(B(y) \le y-x\).</p>
+<p>This is about a set \(A\) in the cube \(\{0,1\}^{n+1}\). The last coordinate cuts this cube into two copies of \(\{0,1\}^n\). Let \(x\) and \(y\) be the fractions of the points of the two copies that belong to \(A\), with \(x \le y\). Then \(\mu(A) = (x+y)/2\). In the copy with the fraction \(y\), there are points that belong to \(A\) while their neighbours in the other copy do not. They make up at least the fraction \(y-x\) of this copy. At each of these points, the other copy adds 1 to the number \(h_A\).</p>
+<p>Equality holds for \(x = y\). For \(x = 0\), equality holds if \(y \le 1/4\), if \(y = 1/2\) and if \(y = 1\). In particular, it holds if \(y = 2^{-k}\) for an integer \(k \ge 0\). This is the case of a subcube that lies in one of the two copies.</p>
+<p>Let \(0 &lt; x &lt; 1\), and suppose that \(B\) has a continuous second derivative near \(x\). As \(y \to x\), the main inequality becomes
+\[ B(x)\, B''(x) \ \ge\ {-2}. \]
+For \(1/2 &lt; x &lt; 1\), the left side is constant, and its value is about \(-1.945\). So for these \(x\), there is only a little room in the main inequality if \(y\) is close to \(x\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(0 \le x \le 1\), and \(0 \le x \le y \le 1\) in the main inequality.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(0) = B(1) = 0\), because \(h_A = 0\) if \(A\) is empty or the whole cube. For \(x = 0\) and \(y = 1\), the main inequality then says that \(B(1/2) \le 1/2\). Here \(B(1/2) = 1/2\).</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Durcik–Ivanisvili–Roos–Xie). For every \(n \ge 1\) and every set \(A \subset \{0,1\}^n\),
+\[ \mathbb E \sqrt{h_A} \ \ge\ B(\mu(A)). \]
+In particular, if \(0 &lt; \mu(A) \le 1/2\), then
+\[ \mathbb E \sqrt{h_A} \ \ge\ \mu(A)\, \sqrt{\log_2 \frac{1}{\mu(A)}}, \]
+with equality if \(A\) is a subcube.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(Q : [0,1] \to [0,\infty)\) be a function with \(Q(0) = Q(1) = 0\). Suppose that the main inequality holds with \(Q\) in place of \(B\) for all \(0 \le x \le y \le 1\). Then \(\mathbb E \sqrt{h_A} \ge Q(\mu(A))\) for every \(n \ge 1\) and every \(A \subset \{0,1\}^n\). Kahn and Park proved this by induction on \(n\). For \(Q = B\), this gives the first bound of the theorem. The second bound follows from the first one, because \(B(x) \ge x \sqrt{\log_2(1/x)}\) for \(0 &lt; x \le 1/2\). The main inequality for \(B\) was proved with the help of a computer. The whole proof has also been checked with the proof assistant Lean.</p>
+<p class="zoo-note">The second bound can fail for sets with more than half of the points. For example, let \(A\) be the cube \(\{0,1\}^3\) without one point. Then \(\mathbb E \sqrt{h_A} = 3/8 = 0.375\), but the right side would be about 0.384.</p>
+<p class="zoo-note">Let \(\beta \ge 1/2\) and \(0 &lt; \mu(A) \le 1/2\). Then
+\[ \mathbb E\, h_A^\beta \ \ge\ \mu(A) \Big( \log_2 \frac{1}{\mu(A)} \Big)^\beta, \]
+with equality for subcubes. This follows from the theorem by Hölder’s inequality. For \(\beta = 1\), it is the classical edge-isoperimetric inequality. By the Cauchy–Schwarz inequality, the theorem also gives a stronger form of the classical inequality:
+\[ \mathbb E\, h_A \ \ge\ \frac{\mu(A)}{\mu(\partial A)}\; \mu(A) \log_2 \frac{1}{\mu(A)}, \]
+where \(\partial A\) is the set of the points of \(A\) that have a neighbour outside \(A\). For \(0 &lt; \beta &lt; 1/2\), there is no positive bound that does not depend on \(n\). For example, let \(n\) be odd, and let \(A\) consist of the points with fewer than \(n/2\) ones. Then \(\mu(A) = 1/2\), but \(\mathbb E\, h_A^\beta \to 0\) as \(n \to \infty\). For \(\beta = 1/2\), the limit is \(1/\sqrt\pi\), which is about 0.564.</p>
+<p class="zoo-note">Suppose that we want to separate a set \(A\) with exactly half of the points from the other points of the cube. We may remove points outside \(A\) at the price \(\sqrt n\) each, and edges at the price 1 each. Then the total price is at least \(2^{n-1}\). In formulas, let \(W\) be the set of the removed points, and let \(C\) be the set of the other points outside \(A\). Then
+\[ e(A, C) + \sqrt n \cdot \#W \ \ge\ 2^{n-1}, \]
+where \(e(A, C)\) is the number of edges between \(A\) and \(C\), and \(\#W\) is the number of points of \(W\). This follows from the theorem for the set \(C \cup W\). Kahn and Park had conjectured such a bound, with a constant factor in front of \(\sqrt n\). If \(A\) is a half-cube and only edges are removed, then the total price is exactly \(2^{n-1}\). The price \(\sqrt n\) cannot be replaced by a smaller power of \(n\). To see this, let \(n\) be odd, let \(A\) consist of the points with fewer than \(n/2\) ones, and remove all points with exactly \((n+1)/2\) ones. Their number is about \(\sqrt{2/(\pi n)}\; 2^n\).</p>
+<p class="zoo-note">For a function \(f\) on the cube, let \(|\nabla f(x)|\) be the square root of the sum of \(\frac14 (f(x) - f(y))^2\) over the \(n\) neighbours \(y\) of \(x\). If \(f\) takes only the values 0 and 1, then
+\[ \mathbb E\, |\nabla f| \ \ge\ \mathbb E\, |f - \mathbb E f|, \]
+with equality if \(f\) is the indicator function of a half-cube. This follows from the first bound of the theorem for a set and for its complement, because \(B(x) + B(1-x) \ge 4x(1-x)\). For real-valued functions \(f\), one has to multiply the right side by a constant less than 1. According to a preprint of Han and Wang, the best constant is \(\sqrt{2/\pi}\), which is about 0.798.</p>
+<p class="zoo-note">One of the bounds of Talagrand is \(\mathbb E \sqrt{h_A} \ge C\, \mu(A)(1 - \mu(A))\) with \(C = \sqrt2\). Bobkov and Götze improved the constant to \(\sqrt3\), and Beltran, Ivanisvili and Madrid improved it to about 1.82. The theorem gives \(C = 4\sqrt2/3\), which is about 1.886. This is the best constant, because equality holds for subcubes of codimension 2. For sets with at least half of the points, the theorem gives \(C = 2\), with equality for half-cubes.</p>
+<p class="zoo-note">Why is \(w = 29/32\)? This number is about 0.906. In an earlier paper, Durcik, Ivanisvili and Roos used a value of about 0.896, for which \(B(x)\, B''(x) = -2\) for \(1/2 &lt; x &lt; 1\). Then the main inequality just fails for \(x = 1/2\) and some \(y &gt; 1/2\), and they had to multiply \(B\) by 0.997. With \(w = 29/32\), there is a little room. Other values of \(w\) near 29/32 also work. According to numerical evidence of the authors, the smallest one is between 0.897 and 0.898.</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>P. Durcik, P. Ivanisvili, J. Roos and X. Xie, <a href="https://arxiv.org/abs/2602.20462">Sharp isoperimetric inequalities on the Hamming cube II: The critical exponent</a>, arXiv:2602.20462, 2026. <span class="zoo-what">\(\mu(A)\) is called \(|A|\) there, and \(B\) is called \(B_{w_1}\). Theorem 1.1 and (2.5): the theorem. The text after Theorem 1.1: subcubes, the critical exponent, larger exponents. (1.2): the stronger form of the edge-isoperimetric inequality. Theorem 1.2: the separation of a set with half of the points. Theorem 1.3 and (4.1): functions with the values 0 and 1. Section 2.1: the induction of Kahn and Park and the three formulas. (2.1) and (2.4): the main inequality. Remark 2.1: other values of \(w\). Remark 2.2: a better bound for \(x\) close to 1. Section 2.2: the constant \(-1.945\) and the maximum at 35/64. Sections 2.2 and 2.3: the three pieces are concave. Sections 2.4 and 3: the proof of the main inequality. The following statements are not in the papers listed here. They follow by short arguments: the examples with \(n = 3\), the jump of the slope at 1/2, the equality in the main inequality for \(x = 0\) and \(y \le 1/4\), the bounds of Talagrand’s form with the constants \(4\sqrt2/3\) and 2, and the limit \(1/\sqrt\pi\).</span></li>
+<li>P. Durcik, P. Ivanisvili and J. Roos, <a href="https://doi.org/10.1016/j.aim.2026.111264">Sharp isoperimetric inequalities on the Hamming cube near the critical exponent</a>, Adv. Math. 503 (2026), 111264. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/2407.12674">arXiv version</a>. Definition 1.3: the infimum. Section 1.2: the constants in the bounds of Talagrand’s form, and why they cannot be larger than \(4\sqrt2/3\). Proposition 2.1: the induction. Theorem 2.2: the factor 0.997. Remark 2.4: the condition \(B B'' \ge -2\), and where the main inequality fails. Remark 2.6: a constant above \(-2\) helps. (3.4): the earlier value of \(w\). Lemma 5.1: larger exponents. Lemma 5.9 and its proof: \(B(x) \ge x \sqrt{\log_2(1/x)}\) for \(1/4 \le x \le 1/2\), and the jump of the slope at 1/4.</span></li>
+<li>J. Roos, <a href="https://github.com/roos-j/lean-isoperim">Formalization of sharp isoperimetric inequalities on the Hamming cube</a>, GitHub repository, 2026. <span class="zoo-what">The proofs of both papers above in Lean.</span></li>
+<li>J. Kahn and J. Park, <a href="https://doi.org/10.1090/proc/15105">An isoperimetric inequality for the Hamming cube and some consequences</a>, Proc. Amer. Math. Soc. 148 (2020), 4213–4224; <a href="https://arxiv.org/abs/1909.04274">arXiv:1909.04274</a>. <span class="zoo-what">Section 2: the induction. Conjecture 1.3: the separation of a set with half of the points.</span></li>
+<li>D. Beltran, P. Ivanisvili and J. Madrid, <a href="https://doi.org/10.1090/tran/9743">On sharp isoperimetric inequalities on the hypercube</a>, Trans. Amer. Math. Soc., published online 2026. <span class="zoo-what">Numbered as in the <a href="https://arxiv.org/abs/2303.06738">arXiv version</a>. Lemma 2.1 and Remark 5: the induction and the two cases of the maximum. (1.4), (1.14) and Section 3: exponents less than 1/2, and why the price \(\sqrt n\) cannot be replaced by a smaller power of \(n\). (1.7) and the text after it: the constants \(\sqrt2\) and \(\sqrt3\). Theorem 1.3: the constant 1.82.</span></li>
+<li>M. Talagrand, <a href="https://doi.org/10.1007/BF01895691">Isoperimetry, logarithmic Sobolev inequalities on the discrete cube, and Margulis’ graph connectivity theorem</a>, Geom. Funct. Anal. 3 (1993), 295–314. <span class="zoo-what">According to the papers above: the first bounds for the mean of \(\sqrt{h_A}\), with the constant \(\sqrt2\).</span></li>
+<li>S. G. Bobkov and F. Götze, <a href="https://doi.org/10.1007/s004400050225">Discrete isoperimetric and Poincaré-type inequalities</a>, Probab. Theory Related Fields 114 (1999), 245–277. <span class="zoo-what">According to the paper of Beltran, Ivanisvili and Madrid: the constant \(\sqrt3\).</span></li>
+<li>B.-X. Han and Y.-H. Wang, <a href="https://arxiv.org/abs/2611.09620">Fourier positivity and sharp Poincaré inequalities on graphs</a>, arXiv:2611.09620, 2026. <span class="zoo-what">Theorem 1.1 and the text after it: the best constant for real-valued functions.</span></li>
+</ul>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
