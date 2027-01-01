@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>Additive energies on the Hamming cube — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">Additive energies on the Hamming cube</h1>
+<p class="zoo-tag">Entry 76</p>
+<p>Let \(A\) be a finite set of points in \(\mathbb Z^d\), and let \(|A|\) be the number of its points. How many quadruples \((a_1, a_2, b_1, b_2)\) of points of \(A\) satisfy \(a_1 + a_2 = b_1 + b_2\)? This number is the additive energy of \(A\). It is large if many sums of two points of \(A\) coincide. It is at most \(|A|^3\), because three of the points determine the fourth one. Kane and Tao proved in 2017 that it is at most \(|A|^{\log_2 6}\) if \(A\) is a subset of the Hamming cube \(\{0,1\}^d\), and that this exponent, which is \(2.58496\ldots\), is the best possible.</p>
+<p>For example, let \(A = \{0, 1\}\). The sums 0, 1 and 2 can be written in 1, 2 and 1 ways, so the energy is \(1 + 4 + 1 = 6\). For the whole cube \(\{0,1\}^d\), the coordinates are independent of each other, and the energy is \(6^d\). This is exactly \(|A|^{\log_2 6}\), because \(|A| = 2^d\). So the theorem says that no set in the cube has more energy for its size than the cube itself.</p>
+<p>De Dios Pont, Greenfeld, Ivanisvili and Madrid studied sums of \(k\) points instead of two, and Kovač completed the proof for every \(k\). The Bellman function is a power of the number of points. As in the entries on <a href="../disjoint-partitions/index.html">disjoint partitions</a>, which is about the first part of the paper of Kane and Tao, on the <a href="../edge-isoperimetric/index.html">edge-isoperimetric inequality</a> and on the <a href="../kahn-park/index.html">Kahn–Park inequality</a>, its main inequality leads from the cube of dimension \(d\) to the cube of dimension \(d + 1\).</p>
+<p>Notation: \(k \ge 2\) is an integer. For a function \(f : \{0,1\}^d \to \mathbb R\), let
+\[ E_k(f) = \sum_{a_1 + \dots + a_k = b_1 + \dots + b_k} f(a_1) \cdots f(a_k)\, f(b_1) \cdots f(b_k). \]
+The sum is over all points \(a_1, \dots, a_k, b_1, \dots, b_k\) of the cube with this property, and the points are added in \(\mathbb Z^d\). For a set \(A\), let \(E_k(A) = E_k(\mathbf 1_A)\). This is the number of such \(2k\)-tuples of points of \(A\), and \(E_2(A)\) is the additive energy. The exponent in the theorem is
+\[ p_k = \log_2 \binom{2k}{k}. \]
+The first values are \(p_2 = \log_2 6 = 2.58496\ldots\), \(p_3 = \log_2 20 = 4.32192\ldots\) and \(p_4 = \log_2 70 = 6.12928\ldots\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x) = x^{p_k}. \]
+<p>The variable \(x\) stands for the number of points of \(A\) or, for a function \(f\), for the sum of \(|f|^{2k/p_k}\) over the cube. For \(k = 2\), the function is \(x^{2.58496\ldots}\). By the theorem below, \(B\) is the exact value of an extremal problem. For every \(d \ge 1\) and every \(x \ge 0\),
+\[ B(x) = \sup\, E_k(f), \]
+where the supremum is over all nonnegative functions \(f\) on \(\{0,1\}^d\) for which the sum of \(f^{2k/p_k}\) is \(x\). It is attained if \(f\) is \(x^{p_k/(2k)}\) at one point and 0 at all other points.</p>
+<p>If \(x = 2^m\) with \(0 \le m \le d\), then \(B(x)\) is also the largest value of \(E_k(A)\) for sets \(A \subset \{0,1\}^d\) with \(x\) points. For other numbers of points, it is an upper bound. For example, every set of three points in the cube has the additive energy 15, and \(B(3) = 17.11\ldots\) for \(k = 2\).</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(u, v \ge 0\), with \(0^0 = 1\),
+\[ \sum_{j=0}^k \binom{k}{j}^{2} B(u)^{(k-j)/k}\, B(v)^{j/k} \ \le\ B(u+v). \]
+For \(k = 2\), this is
+\[ B(u) + 4\,\sqrt{B(u)\,B(v)} + B(v) \ \le\ B(u+v). \]
+Here \(u\) and \(v\) stand for the numbers of points of \(A\) in the two halves of the cube, in which the last coordinate is 0 and 1. If \(a_1 + \dots + a_k = b_1 + \dots + b_k\), then the number \(j\) of points in the second half is the same among \(a_1, \dots, a_k\) and among \(b_1, \dots, b_k\). There are \(\binom kj^2\) ways to choose their positions.</p>
+<p>Equality holds if \(u = v\), because the sum of the numbers \(\binom kj^2\) is \(\binom{2k}{k} = 2^{p_k}\). If \(p_k\) is replaced by a smaller number, the inequality fails for \(u = v &gt; 0\). Equality also holds if \(u = 0\) or \(v = 0\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>\(x \ge 0\). For sets, only the integers \(x = 0, 1, 2, \dots\) are needed.</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(0) = 0\) and \(B(1) = 1\). These are the values of \(E_k\) for the empty set and for a set with one point.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Kane and Tao for \(k = 2\); de Dios Pont, Greenfeld, Ivanisvili and Madrid for \(k \le 10\); Kovač for every \(k\)). Let \(k \ge 2\) and \(d \ge 1\). For every set \(A \subset \{0,1\}^d\),
+\[ E_k(A) \ \le\ |A|^{p_k}. \]
+The exponent \(p_k\) cannot be replaced by a smaller number. For every function \(f : \{0,1\}^d \to \mathbb R\),
+\[ E_k(f) \ \le\ \bigg( \sum_{a \in \{0,1\}^d} |f(a)|^{2k/p_k} \bigg)^{p_k}. \]</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, let \(M\) be a nonnegative function on the integers \(0, 1, 2, \dots\) with \(M(1) \ge 1\), and suppose that the main inequality holds with \(M\) in place of \(B\) for all integers \(u, v \ge 0\). Then \(E_k(A) \le M(|A|)\) for every \(d\) and every set \(A \subset \{0,1\}^d\). For \(M = B\), this is the theorem for sets. It also follows that \(M(2^m) \ge B(2^m)\) for every \(m\). So no such function is smaller than \(B\) at a power of two.</p>
+<p class="zoo-note">Equality holds if \(A\) is a face of the cube, that is, if some of the coordinates are fixed and the others are free. It also holds for every set with two points. The trivial bounds are \(|A|^k \le E_k(A) \le |A|^{2k-1}\), and \(p_k\) lies between the two exponents.</p>
+<p class="zoo-note">There is a similar theorem for differences. Let \(\widetilde E_k(A)\) be the number of \(2k\)-tuples of points of \(A\) with \(a_1 - b_1 = a_2 - b_2 = \dots = a_k - b_k\). De Dios Pont, Greenfeld, Ivanisvili and Madrid proved for every \(k \ge 2\) that \(\widetilde E_k(A) \le |A|^{q_k}\) for all \(A \subset \{0,1\}^d\), where \(q_k = \log_2(2^k + 2)\) is the best possible exponent. Here the Bellman function is \(\widetilde B(x) = x^{q_k}\), and its main inequality is
+\[ \big( \widetilde B(u)^{1/k} + \widetilde B(v)^{1/k} \big)^k + 2\,\sqrt{\widetilde B(u)\,\widetilde B(v)} \ \le\ \widetilde B(u+v). \]
+For \(k = 2\), both theorems are the same. For \(k = 3\), the exponents are \(p_3 = 4.32192\ldots\) and \(q_3 = \log_2 10 = 3.32192\ldots\).</p>
+<p class="zoo-note">The theorem for functions is a bound for trigonometric polynomials. Let \(F(\theta)\) be the sum of \(f(a)\,e^{2\pi i \langle a, \theta\rangle}\) over the points \(a\) of the cube. Then \(E_k(f)\) is the integral of \(|F|^{2k}\) over \([0,1]^d\). So the \(L^{2k}\) norm of \(F\) is at most the \(\ell^s\) norm of \(f\) with \(s = 2k/p_k\). For \(k = 2\), this is \(s = 1.54741\ldots\), while the Hausdorff–Young inequality gives only \(s = 4/3\).</p>
+<p class="zoo-note">Kovač found a probabilistic form of the main inequality. A random walk on the integers starts at 0. In each step, it stays where it is with probability 1/2, and otherwise it moves by 1 to the left or to the right, with any fixed probabilities whose sum is 1/2. Let \(S_k\) be its position after \(k\) steps. Then
+\[ \mathbb P(S_k = 0)^{1/p_k} \ \le\ \mathbb P(S_k = -k)^{1/p_k} + \mathbb P(S_k = k)^{1/p_k}, \]
+and \(p_k\) is the smallest number for which this is true for all such walks.</p>
+<p class="zoo-note">For the larger cube \(\{0,1,2\}^d\), the whole cube is no longer extremal. Its additive energy is \(19^d\), which would lead to the exponent \(\log_3 19 = 2.68014\ldots\). But the best exponent for all subsets is larger than this number. It is larger than \(2.719\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>D. Kane and T. Tao, <a href="https://arxiv.org/abs/1702.00912">A bound on partitioning clusters</a>, <a href="https://doi.org/10.37236/6797">Electron. J. Combin. 24 (2017), no. 2, Paper No. 2.31</a>. <span class="zoo-what">Theorem 7: the theorem for sets and \(k = 2\), and the sharpness of the exponent. Lemma 8: the main inequality for \(k = 2\). The proof of Theorem 7: the induction on the dimension. Remark 9: the theorem for functions and \(k = 2\).</span></li>
+<li>J. de Dios Pont, R. Greenfeld, P. Ivanisvili and J. Madrid, <a href="https://arxiv.org/abs/2112.09352">Additive energies on discrete cubes</a>, <a href="https://discreteanalysisjournal.com/article/84737-additive-energies-on-discrete-cubes">Discrete Anal. 2023, Paper No. 13</a>. <span class="zoo-what">Theorem 3: the theorem for sets and \(2 \le k \le 10\), and the sharpness of the exponent. Lemma 5: the main inequality (1.2). Section 1.2: the trivial bounds, and \(p_k &lt; 2k - 1\). Section 3: the induction on the dimension. Theorem 1 and (2.2): the theorem for differences and its main inequality. Lemma 16: the form with trigonometric polynomials. Lemma 18: the theorem for functions follows from the case \(d = 1\), which is the main inequality. Proposition 6 and its proof: the cube \(\{0,1,2\}^d\).</span></li>
+<li>V. Kovač, <a href="https://arxiv.org/abs/2206.01591">On binomial sums, additive energies, and lazy random walks</a>, <a href="https://doi.org/10.1016/j.jmaa.2023.127510">J. Math. Anal. Appl. 528 (2023), no. 1, Paper No. 127510</a>. <span class="zoo-what">Theorem 1: the main inequality for every \(k\). Corollary 2: the theorem for sets and every \(k\). Corollary 3: the random walk.</span></li>
+</ul>
+<p>The papers do not use the term Bellman function. They also do not state the formula for \(B\) as a supremum, the inequality for \(M\), the remark on sets with two or three points or the comparison with the Hausdorff–Young inequality. These follow from the theorem, from the same induction and from short computations.</p>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
