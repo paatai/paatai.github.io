@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The first moments of a martingale and its square function — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The first moments of a martingale and its square function</h1>
+<p class="zoo-tag">Entry 78</p>
+<p>A gambler plays fair games. The stakes may change from game to game, and they may depend on the earlier results. Let \(f_n\) be the total gain after \(n\) games, and let \(S_n(f)\) be the square root of the sum of the squares of the gains and losses in these games. This is the square function of the martingale \(f\). The mean of \(f_n^2\) is equal to the mean of \(S_n(f)^2\). In other words, \(f_n\) and \(S_n(f)\) have the same \(L^2\) norm.</p>
+<p>This entry compares their \(L^1\) norms. Osękowski proved in 2005 that the mean of \(|f_n|\) is at most twice the mean of \(S_n(f)\), and that the constant 2 is best possible. Since \(f_n\) has mean 0, this also means that the mean of \(\max\{f_n, 0\}\) is at most the mean of \(S_n(f)\). There is no such bound in the opposite direction. For example, let \(f_n\) now be the fortune of a gambler who starts with one dollar and plays double or nothing. Then the mean of \(|f_n|\) is always 1, but the mean of \(S_n(f)\) tends to infinity. In this direction, <a href="../cox-inequality/index.html">Cox’s inequality</a> uses the mean of \(|f_n|\) to bound the probability that \(S_n(f)\) is large.</p>
+<p>The proof uses an explicit function of the current value \(x\) of the martingale and the current value \(y\) of its square function. Where \(|x| \le y\), it is the square root of \(2y^2 - |x|^2\). Elsewhere it is \(2y - |x|\). The proof also works for martingales with values in a Hilbert space. The method is due to Burkholder. With it, he found the best constant \(\sqrt3\) in <a href="../davis-inequality/index.html">Davis’s inequality</a>, which bounds the mean of the square function by the mean of the largest \(|f_n|\).</p>
+<p>The best constant depends on the class of martingales. For dyadic martingales it is \(1.3069\ldots\), by theorems of Davis and Wang. If the <a href="../conditional-square-function/index.html">conditional square function</a> takes the place of \(S_n(f)\), it is \(\sqrt2\), by another theorem of Wang. The best constant also depends on the norm. For the \(L^p\) norms of \(f_n\) and \(S_n(f)\) it is \(p - 1\) if \(p \ge 2\), by a theorem of Burkholder. If \(1 &lt; p &lt; 2\), it was not known in 2013. If \(p &lt; 1\), no constant is large enough.</p>
+<p>Notation: \(\mathbb H\) is \(\mathbb R\) or, more generally, a real Hilbert space, with norm \(|\cdot|\) and inner product \(x \cdot y\). Let \(f = (f_n)_{n \ge 0}\) be a martingale with values in \(\mathbb H\). Its differences are \(df_0 = f_0\) and \(df_n = f_n - f_{n-1}\) for \(n \ge 1\), and
+\[ S_n(f) = \Big( \sum_{k=0}^{n} |df_k|^2 \Big)^{1/2}. \]
+The martingale is simple if every \(f_n\) takes finitely many values and there is an \(N\) with \(f_n = f_N\) for all \(n \ge N\); then \(f_\infty = f_N\) and \(S(f) = S_N(f)\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+<p>Osękowski’s function is defined for \(x \in \mathbb H\) and \(y \ge 0\). Where \(|x| \le y\),
+\[ B(x, y) = \sqrt{2y^2 - |x|^2}, \]
+and where \(|x| \ge y\),
+\[ B(x, y) = 2y - |x|. \]
+The variables \(x\) and \(y\) stand for the current values \(f_n\) and \(S_n(f)\). Where \(|x| = y\), both formulas give \(y\). The function is continuously differentiable except at the origin, and \(B(tx, ty) = t\,B(x, y)\) for \(t &gt; 0\).</p>
+<p>\(B\) is not the exact value of the extremal problem behind the inequality. For a martingale \(f\) with \(f_0 = x\), let \(T = y^2 - |x|^2 + S(f)^2\). This is the sum of \(y^2\) and the squares \(|df_k|^2\) of all differences after \(df_0 = x\). Let
+\[ W(x, y) = \inf_f\, E\big[ 2\sqrt T - |f_\infty| \big], \]
+the infimum over all simple martingales \(f\) with values in \(\mathbb H\) and \(f_0 = x\). Where \(|x| \ge y\), \(W(x, y) = B(x, y)\), and the infimum is attained by the constant martingale. Where \(|x| &lt; y\), \(W(x, y)\) is larger than \(B(x, y)\), and
+\[ W(x, y) = y\, \exp\Big( \frac{y^2 - |x|^2}{2y^2} \Big). \]
+For example, \(B(0, 1) = \sqrt2 = 1.4142\ldots\) and \(W(0, 1) = \sqrt e = 1.6487\ldots\). More generally, where \(|x| \le y\) and \(y &gt; 0\), let \(t = 1 - |x|^2/y^2\). Then \(B(x, y) = y\,\sqrt{1 + t}\) and \(W(x, y) = y\,\sqrt{e^t}\).</p>
+<p>For the theorem below, the difference between \(B\) and \(W\) does not matter. A martingale starts at a point with \(|x| = y\), and there both functions are equal.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>For all \(x, d \in \mathbb H\) and \(y \ge 0\),
+\[ B\big( x + d,\ \sqrt{y^2 + |d|^2} \big) \ \ge\ B(x, y) + A(x, y) \cdot d. \]
+Here \(A(x, y)\) is the gradient of \(B\) in the variable \(x\). It is
+\[ A(x, y) = -\frac{x}{\sqrt{2y^2 - |x|^2}} \]
+where \(|x| \le y\) and \(y &gt; 0\), and \(-x/|x|\) where \(|x| &gt; y\). At the origin there is no gradient, and \(A(0, 0) = 0\). So for every integrable random vector \(d\) with values in \(\mathbb H\) and \(E\,d = 0\),
+\[ E\,B\big( x + d,\ \sqrt{y^2 + |d|^2} \big) \ \ge\ B(x, y). \]
+Here \(d\) is the next difference of the martingale, given the past. So \(x + d\) is the next value of \(f\), and \(\sqrt{y^2 + |d|^2}\) is the next value of its square function.</p>
+<p>The first inequality is an equality for \(d = 0\). If \(|x| = y\), it is also an equality for \(d = -\lambda x\) with \(\lambda &gt; 0\). This is a step towards 0 or through 0 to the other side. In all other cases the first inequality is strict.</p>
+<p>Where \(|x| \le y\), the main inequality has a geometric meaning. There \(B(x, y)\) is the length of the vector
+\[ X = \big( x,\ \sqrt{2(y^2 - |x|^2)} \big) \]
+in \(\mathbb H \times \mathbb R\). If \(|x + d|\) is at most \(\sqrt{y^2 + |d|^2}\), then the left side of the first inequality is the length of the vector \(X - (d, 0)\), by the parallelogram law. So in this case the inequality says that the length of a vector is a convex function.</p>
+<p>The infinitesimal form of the main inequality on the real line, for small steps with mean 0, is
+\[ B_{xx} + \frac 1y\, B_y \ \ge\ 0 \]
+where \(y &gt; 0\) and \(|x| \ne y\). The left side is
+\[ \frac{2(y^2 - x^2)}{(2y^2 - x^2)^{3/2}} \]
+where \(|x| &lt; y\), and \(2/y\) where \(|x| &gt; y\).</p>
+<p>The function \(W\) also satisfies the first two inequalities, with its own gradient in place of \(A(x, y)\). Where \(|x| &lt; y\), the first one is then an equality only for \(d = 0\) and for
+\[ d = -\frac{2y^2}{y^2 - |x|^2}\ x. \]
+This is a jump through 0 to the other side, and it changes \(x/y\) into \(-x/y\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+\[ \Omega = \{(x, y) : x \in \mathbb H,\ y \ge 0\}. \]
+<p>On the real line, this is a half-plane. The martingale starts on the cone \(|x| = y\), because \(S_0(f) = |f_0|\). Later, the point \((f_n, S_n(f))\) can be on either side of the cone. For example, let \(f_0 = 0\). After two wins of one dollar each, \(f_2 = 2\) and \(S_2(f) = \sqrt2\). After a win and a loss of one dollar each, \(f_2 = 0\) and \(S_2(f) = \sqrt2\).</p>
+
+<h2 class="zoo-h">4. Obstacle and boundary condition</h2>
+<p>On \(\Omega\),
+\[ B(x, y) \ \le\ 2y - |x|. \]
+The right side is the obstacle. Equality holds exactly where \(|x| \ge y\). Where \(|x| \le y\),
+\[ \big( 2y - |x| \big)^2 - B(x, y)^2 = 2\big( y - |x| \big)^2. \]
+On the two axes, \(B(0, y) = \sqrt2\,y\) and \(B(x, 0) = -|x|\). At the starting points,
+\[ B(x, |x|) = |x| \ \ge\ 0. \]
+The function \(W\) satisfies the same obstacle condition and has the same values at the starting points.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Osękowski). Let \(f\) be a martingale with values in \(\mathbb R\) or in a Hilbert space. Then for every \(n \ge 0\),
+\[ E|f_n| \ \le\ 2\,E\,S_n(f). \]
+The constant 2 is best possible, already for real-valued martingales. The inequality is strict unless \(f_n = 0\) almost surely.</p>
+</div>
+<p>The existence of \(B\) implies the inequality. More precisely, given the past, the main inequality with \(x = f_n\), \(y = S_n(f)\) and \(d = df_{n+1}\) shows that \(B(f_n, S_n(f))\) is a submartingale. By the obstacle condition and the values at the starting points,
+\[ 2\,E\,S_n(f) - E|f_n| \ \ge\ E\,B\big( f_n, S_n(f) \big) \ \ge\ E\,B(f_0, |f_0|) \ =\ E|f_0| \]
+for every \(n\). So a little more is true: \(E|f_0| + E|f_n| \le 2\,E\,S_n(f)\). This is an equality for constant martingales.</p>
+<p class="zoo-note">The following example shows that a constant smaller than 2 is not enough. A gambler starts with \(f_0 = 0\) and plays at most \(n\) games. In each game she wins one dollar with probability \(1 - \varepsilon\), or loses \((1 - \varepsilon)/\varepsilon\) dollars with probability \(\varepsilon\). She stops after the first loss. Let \(\varepsilon\) tend to 0. The probability that she wins all \(n\) games tends to 1, and then \(|f_n| = n\) and \(S_n(f) = \sqrt n\). A loss is rare, but it is so large that the losses add \(n\) to the limits of both means. So \(E|f_n|\) tends to \(2n\), and \(E\,S_n(f)\) tends to \(n + \sqrt n\). For \(n = 100\), the ratio of these limits is \(1.8181\ldots\), and for large \(n\) it is close to 2.</p>
+<p class="zoo-note">In 2013, Osękowski found the best constant for real-valued martingales with a fixed number of differences. Let \(C_1 = 1\) and
+\[ C_{n+1} = 1 + \frac{C_n^2}{4}. \]
+Then \(C_2 = 5/4\), \(C_3 = 89/64\) and \(C_4 = 1.4834\ldots\), and \(C_n\) increases to 2 as \(n \to \infty\). Let \(f_0, \dots, f_{n-1}\) be a real-valued martingale. It has \(n\) differences. Then
+\[ E|f_{n-1}| \ \le\ C_n\,E\,S_{n-1}(f), \]
+and \(C_n\) is best possible. For \(n = 2\), let \(f_0 = 1\). In the next game, the gambler wins \(3/4\) with probability \(1 - \varepsilon\), or loses \(3(1 - \varepsilon)/(4\varepsilon)\) with probability \(\varepsilon\). As \(\varepsilon \to 0\), \(E|f_1|\) tends to \(5/2\) and \(E\,S_1(f)\) tends to 2.</p>
+<p class="zoo-note">For this bound, the function changes after each game. For \(1 \le C \le 2\), let
+\[ B_C(x, y) = \frac C2\, \sqrt{\Big( 1 + \frac{C^2}{4} \Big)\, y^2 - x^2} \]
+where \(|x| \le Cy/2\), and \(B_C(x, y) = Cy - |x|\) elsewhere. For \(C = 2\), this is \(B\). The random variables \(B_C(f_k, S_k(f))\) with \(C = C_{k+1}\) and \(k = 0, \dots, n - 1\) form a submartingale. The first one is 0, and the last one is at most \(C_n S_{n-1}(f) - |f_{n-1}|\).</p>
+<p class="zoo-note">The function \(B\) also gives a bound for the maximum \(f_n^* = \max_{k \le n} |f_k|\). The process \(B\big( f_n^* - |f_n|,\ S_n(f) \big)\) is a submartingale, too. It starts at \(\sqrt2\,|f_0|\), and it is at most \(2S_n(f) - f_n^* + |f_n|\). So
+\[ E f_n^* \ \le\ E|f_n| + 2\,E\,S_n(f) \ \le\ 4\,E\,S_n(f). \]
+The first inequality is Osękowski’s second theorem from 2005. The constant 4 is not best possible for real-valued martingales: Garsia had proved in 1973 that \(\sqrt{10} = 3.1622\ldots\) is enough.</p>
+<p class="zoo-note">In 2018, Osękowski used the function \(B\) for bases of \(L^1\). Let \(e_0, e_1, \dots\) be a monotone basis of the real space \(L^1(\mu)\), where \(\mu\) is a nonatomic measure. Monotone means that the norm of \(a_0 e_0 + \dots + a_n e_n\) does not decrease if one more term is added. The Haar basis is an example. Then
+\[ \Big\| \sum_{k=0}^{n} a_k e_k \Big\|_1 \ \le\ 2\, \bigg\| \Big( \sum_{k=0}^{n} |a_k e_k|^2 \Big)^{1/2} \bigg\|_1 \]
+for all real numbers \(a_0, \dots, a_n\), and 2 is the best constant for the class of all monotone bases. In general, the partial sums do not form a martingale, so this does not follow from the theorem above.</p>
+<p class="zoo-note">\(W\) is the largest function that can be used in the proof of the theorem. More precisely, let \(M\) be a function on \(\Omega\) that satisfies the obstacle condition, and also the second inequality of Section 2 whenever \(d\) takes finitely many values and \(E\,d = 0\). Then \(M \le W\) on \(\Omega\), because \(W\) is the infimum in Section 1.</p>
+<p class="zoo-note">The formula for \(W\) comes from the following strategy. At a point with \(|x| &lt; y\), the martingale moves away from 0 in small steps. They are balanced by rare jumps through 0 to the other side, which change \(x/y\) into \(-x/y\). The martingale stops when \(|x| \ge y\). By homogeneity, \(W(x, y) = y\,g(|x|/y)\) with a function \(g\) of one variable, and \(g(1) = 1\). Suppose that the main inequality for \(W\) is an equality for these jumps. This gives the equation \(g'(s) = -s\,g(s)\), and so \(g(s) = e^{(1 - s^2)/2}\). Almost extremal martingales for <a href="../cox-inequality/index.html">Cox’s inequality</a> have steps of the same kind, and its best constant is also \(\sqrt e\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>A. Osękowski, <a href="https://doi.org/10.4064/ba53-4-9">Two inequalities for the first moments of a martingale, its square function and its maximal function</a>, Bull. Polish Acad. Sci. Math. 53 (2005), no. 4, 441–449. <span class="zoo-what">Theorem 1, (1.1): the inequality, the best constant, and when the inequality is strict. Theorem 3: the method, with the obstacle condition (2.1) and the main inequality (2.3). Theorem 4, (2.5): the infimum \(W\), for any obstacle and without a formula. (3.3) and (3.4): the function \(B\), called \(u\) and \(\widehat U\) there, and the obstacle. Lemma 2 and its proof: the obstacle condition (3.5) and the main inequality, (3.7)–(3.10). (3.11): how the function gives the theorem. After (3.11): the proof that 2 is best possible, with steps like those in the first example above, and the proof that the inequality is strict. Theorem 2, Corollary 1 and Section 4: the bounds for \(f_n^*\). In (3.6) and in the last formula on page 445, the sign of the inner product is misprinted. It should be a minus sign, as in Section 2 above, and the proofs use it in this form.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.4064/ba61-2-11">Moment inequality for the martingale square function</a>, Bull. Polish Acad. Sci. Math. 61 (2013), no. 2, 169–180. <span class="zoo-what">Introduction: Burkholder’s constant \(p - 1\), what was not known for \(1 &lt; p &lt; 2\), and the cases in which there is no bound. Theorem 1.1: the constants \(C_n\). (3.4): the functions \(B_C\), with the opposite sign and called \(U^C\) there, and the remark that \(B_2\) is the function from 2005. Lemmas 3.4 and 3.5: their properties. Section 4: the proof that \(C_n\) is best possible, with steps like those in the second example above.</span></li>
+<li>A. Osękowski, <a href="https://doi.org/10.1215/17358787-2018-0004">Square function inequalities for monotone bases in \(L^1\)</a>, Banach J. Math. Anal. 12 (2018), no. 3, 693–708. <span class="zoo-what">Theorem 1.2, (1.4): the inequality for monotone bases, with the best constant. (4.2) and (4.3): the function \(B\), with the opposite sign, and the main inequality on the real line, without the misprint.</span></li>
+<li>D. L. Burkholder, <a href="https://doi.org/10.1090/S0002-9947-01-02887-2">The best constant in the Davis inequality for the expectation of the martingale square function</a>, Trans. Amer. Math. Soc. 354 (2002), no. 1, 91–105. <span class="zoo-what">Theorem 2.1 and Lemma 4.1: the method.</span></li>
+<li>G. Wang, <a href="https://doi.org/10.1090/S0002-9947-1991-1018577-3">Sharp square-function inequalities for conditionally symmetric martingales</a>, Trans. Amer. Math. Soc. 328 (1991), no. 1, 393–419. <span class="zoo-what">Theorem 1, (1.6) with \(p = 1\): the constant \(1.3069\ldots\), for conditionally symmetric martingales with values in a Hilbert space and for Haar functions. It is the smallest positive zero of a confluent hypergeometric function.</span></li>
+<li>B. Davis, <a href="https://doi.org/10.1215/S0012-7094-76-04354-4">On the L<sup>p</sup> norms of stochastic integrals and other martingales</a>, Duke Math. J. 43 (1976), no. 4, 697–704. <span class="zoo-what">According to Wang: the same constant for real-valued conditionally symmetric martingales.</span></li>
+<li>A. M. Garsia, <a href="https://doi.org/10.1007/BF02388519">The Burgess Davis inequalities via Fefferman’s inequality</a>, Ark. Mat. 11 (1973), 229–237. <span class="zoo-what">Introduction: the constant \(\sqrt{10}\), called \(C_1\) there, for martingales that start at 0.</span></li>
+</ul>
+<p>The papers do not print the formula for \(W\) and its properties, the cases of equality, the geometric meaning of the main inequality, its infinitesimal form, the bound with \(E|f_0|\) or the examples with gamblers. These follow by short arguments.</p>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
