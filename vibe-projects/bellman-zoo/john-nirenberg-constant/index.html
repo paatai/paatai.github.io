@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B5RJQSZGRT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B5RJQSZGRT');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>The John–Nirenberg constant of BMOᵖ — Paata Ivanisvili</title>
+<meta name="description" content="Paata Ivanisvili, Professor of Mathematics, University of California, Irvine.">
+<link rel="stylesheet" href="../../../css/site.css">
+<link rel="stylesheet" href="../zoo.css">
+<script src="../mathjax-config.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="stage">
+<article class="folio">
+<header class="mast">
+  <div>
+    <p class="role">Professor of Mathematics</p>
+    <h1><a href="../../../index.html">Paata Ivanisvili</a></h1>
+    <p class="meta"><a href="mailto:pivanisv@uci.edu">pivanisv@uci.edu</a>
+      · <a href="https://x.com/PI010101">x.com/PI010101</a></p>
+    <p class="dept">Department of Mathematics, University of California, Irvine</p>
+  </div>
+  <img src="../../../images/paata-portrait.jpg" width="134" height="166" alt="Paata Ivanisvili">
+  <nav class="primary" aria-label="Primary"><ul><li><a href="../../../index.html">Home</a></li><li><a href="../../../papers.html">Papers</a></li><li><a href="../../../talks.html">Talks</a></li><li><a href="../../../teaching.html">Teaching</a></li><li><a href="../../../students.html">Students</a></li><li><a href="../../../slides.html">Slides</a></li><li><a href="../../../coauthors.html">Co-authors</a></li><li><a href="../../../organization.html">Organization</a></li><li><a href="../../../awards.html">Awards</a></li><li><a href="../../../vibe-projects/index.html" aria-current="page">Vibe projects</a></li><li><a href="../../../ai-proofs/index.html">Vibe proofs</a></li></ul></nav>
+  <ul class="also">
+    <li><a href="https://extremal010101.wordpress.com/">Zeros and Ones</a></li>
+    <li><a href="https://sites.google.com/view/paw-seminar">Probability and Analysis Webinar</a>
+      <span class="sub">(<a href="https://twitter.com/PAW_seminar">twitter</a>,
+      <a href="https://www.youtube.com/channel/UCO7mXgeoAFYG2Q17XDRQobA">youtube</a>)</span></li>
+    <li><a href="https://sites.uci.edu/analysis/">Harmonic Analysis Seminar</a>
+      <span class="sub">(<a href="https://www.youtube.com/channel/UChrqwsi-cQsUWfo7ASAgKtw">youtube</a>)</span></li>
+  </ul>
+</header>
+<div class="page" id="content">
+<p><a href="../index.html">← Bellman Zoo</a></p>
+<h1 class="page-title">The John–Nirenberg constant of BMO<sup>p</sup></h1>
+<p class="zoo-tag">Entry 77</p>
+<p>A function \(\varphi\) on an interval \(Q\) has bounded mean oscillation (BMO) if, on every subinterval of \(Q\), the average distance between \(\varphi\) and its mean is at most a fixed number. By a theorem of John and Nirenberg from 1961, \(e^{\varphi}\) is integrable if this number is small enough. How small must it be? The answer depends on how the distance is measured. If it is measured in the \(L^p\) norm, the critical value is called the John–Nirenberg constant of \(\mathrm{BMO}^p\) and is denoted by \(\varepsilon_0(p)\).</p>
+<p>The logarithm shows that \(\varepsilon_0(p)\) cannot be too large. Let \(\varphi(t) = c \log(1/t)\) on \((0, 1)\) with \(c &gt; 0\). Then \(e^{\varphi(t)} = t^{-c}\), and this is integrable only if \(c &lt; 1\). So \(\varepsilon_0(p)\) is at most the \(\mathrm{BMO}^p\) norm of \(\log(1/t)\). Slavin proved for \(1 \le p \le 2\) that \(\varepsilon_0(p)\) is equal to this norm, and Slavin and Vasyunin proved it for \(p &gt; 2\). Only two values were known before: \(\varepsilon_0(1) = 2/e\), by a theorem of Korenovskii, and \(\varepsilon_0(2) = 1\), by a theorem of Slavin and Vasyunin.</p>
+<p>For \(p = 2\), the entry on the <a href="../john-nirenberg/index.html">integral John–Nirenberg inequality</a> gives the answer. The variables of its Bellman function are the averages of \(\varphi\) and \(\varphi^2\). For other \(p\), the oscillation of \(\varphi\) is not a function of two such averages, and this method does not work. So Slavin turned the question around. Suppose that the averages of \(\varphi\) and \(e^{\varphi}\) are given, and that the \(A_\infty\) characteristic of the weight \(e^{\varphi}\) is at most a given number \(C\). How small can the average of \(|\varphi|^p\) be? The two variables and their domain are those of the entry on the <a href="../reverse-holder/index.html">reverse Hölder inequality</a> for the weight \(w = e^{\varphi}\), in the opposite order.</p>
+<p>Notation: \(\langle\varphi\rangle_J = \frac{1}{|J|}\int_J \varphi\) is the average of \(\varphi\) over an interval \(J\). For a bounded interval \(Q\) and \(p \ge 1\), let
+\[ \|\varphi\|_{\mathrm{BMO}^p(Q)} = \sup_{J \subset Q}\, \big\langle |\varphi - \langle\varphi\rangle_J|^p \big\rangle_J^{1/p}, \qquad [e^{\varphi}]_{A_\infty(Q)} = \sup_{J \subset Q}\, \langle e^{\varphi}\rangle_J\, e^{-\langle\varphi\rangle_J}, \]
+where the suprema are over all intervals \(J \subset Q\). The second number is the \(A_\infty\) characteristic of \(e^{\varphi}\). By Jensen’s inequality, it is at least 1.</p>
+<p>Fix \(p \ge 1\) and \(C &gt; 1\). The equation \((1 - s)\,e^{s} = 1/C\) has two real solutions, \(s = \xi\) in \((0, 1)\) and \(s = \xi^- &lt; 0\). For a point \((x_1, x_2)\) of the domain below, let \(\eta\) be the solution in \([0, \xi]\) of the equation
+\[ (1 - \eta)\,e^{\eta} = \frac{x_2\,e^{-x_1}}{C}, \]
+and let \(u = x_1 - \xi + \eta\). In terms of the Lambert function \(W_0\), this means that \(\xi = 1 + W_0(-1/(eC))\) and \(\eta = 1 + W_0(-x_2 e^{-x_1}/(eC))\).</p>
+
+<h2 class="zoo-h">1. Bellman function</h2>
+\[ B(x_1, x_2) = \inf\big\{ \langle|\varphi|^p\rangle_Q \,:\, \langle\varphi\rangle_Q = x_1,\ \langle e^{\varphi}\rangle_Q = x_2,\ [e^{\varphi}]_{A_\infty(Q)} \le C \big\}. \]
+<p>It does not depend on the interval \(Q\). For \(1 &lt; p \le 2\) and \(C \ge e^{p-2}/(p-1)\),
+\[ B(x_1, x_2) = \frac{\eta}{\xi}\, |u|^p + \Big(1 - \frac{\eta}{\xi}\Big) \int_0^\infty |u + \xi s|^p\, e^{-s}\, ds. \]
+The condition on \(C\) means that \(\xi \ge 2 - p\). For smaller \(C\), the right side is still an upper bound for \(B\). In this notation, Slavin’s formula for the same function is
+\[ B(x_1, x_2) = |u|^p + p\,\Big(1 - \frac{\eta}{\xi}\Big) \int_u^\infty |s|^{p-1}\, \operatorname{sgn}(s)\, e^{(u-s)/\xi}\, ds. \]</p>
+<p>For \(p = 2\), there is no condition on \(C\), and the formula becomes
+\[ B(x_1, x_2) = x_1^2 + \xi^2 - \eta^2. \]</p>
+<p>For \(p = 1\), there is also no condition on \(C\). If \(x_1 \le \xi^-\) or \(x_1 \ge \xi\), then \(B(x_1, x_2) = |x_1|\). If \(\xi^- \le x_1 \le \xi\), then \(B(x_1, x_2)\) is the larger one of the two numbers \(|x_1|\) and
+\[ \frac{2\,(1 - \xi)(1 - \xi^-)(x_2 - 1) - (2 - \xi - \xi^-)\,x_1}{\xi - \xi^-}. \]</p>
+<p>In all these cases, the infimum is attained. For \(1 &lt; p \le 2\), \(C \ge e^{p-2}/(p-1)\) and \(Q = (0, 1)\), it is attained by the function
+\[ \varphi(t) = u + \xi \log\frac{\alpha}{t} \]
+for \(0 &lt; t \le \alpha\) and \(\varphi(t) = u\) for \(\alpha &lt; t &lt; 1\), where \(\alpha = 1 - \eta/\xi\). For \(p = 1\), it is attained by a function with at most three values.</p>
+
+<h2 class="zoo-h">2. Main inequality</h2>
+<p>\(B\) is locally convex in the domain \(\Omega_C\) below: for every segment \([x^-, x^+]\) that lies entirely in \(\Omega_C\) and all \(\alpha^\pm \ge 0\) with \(\alpha^- + \alpha^+ = 1\),
+\[ B(\alpha^- x^- + \alpha^+ x^+) \ \le\ \alpha^- B(x^-) + \alpha^+ B(x^+). \]
+As \(\Omega_C\) is not convex, this is weaker than convexity. \(B\) is the largest locally convex function in \(\Omega_C\) with the boundary values below.</p>
+<p>Let \(1 &lt; p \le 2\) and \(C \ge e^{p-2}/(p-1)\). Where \(u \ne 0\) and \(\eta &gt; 0\), the quadratic form of the Hessian of \(B\) is
+\[ \sum_{i,j=1}^{2} \frac{\partial^2 B}{\partial x_i\, \partial x_j}\, \Delta_i \Delta_j = \frac{\kappa(u)}{\eta}\, \big(\Delta_1 - (1 - \xi)\,e^{-u} \Delta_2\big)^2, \]
+where \(\kappa(u)\) is the positive number
+\[ \kappa(u) = \frac{p(p-1)}{\xi^2} \bigg( \xi\,|u|^{p-2} - (1 - \xi) \int_u^\infty |s|^{p-2}\, e^{(u-s)/\xi}\, ds \bigg). \]
+For \(p = 2\), this is \(\kappa(u) = 2\). So the Hessian is positive semidefinite and degenerate: \(B\) solves the homogeneous Monge–Ampère equation. Each point of the domain lies on one segment that starts at the point \((u, e^u)\) of the lower boundary and ends at the point \((u + \xi, C e^{u + \xi})\), where it touches the upper boundary. \(B\) is linear on each of these segments.</p>
+<p>For \(p = 1\), \(B\) is affine in each of three regions. They are separated by the two segments that start at the point \((0, 1)\) and touch the upper boundary at the points with \(x_1 = \xi\) and \(x_1 = \xi^-\).</p>
+
+<h2 class="zoo-h">3. Domain</h2>
+<p>The curved strip in the plane
+\[ \Omega_C = \big\{ (x_1, x_2) \,:\, e^{x_1} \le x_2 \le C\,e^{x_1} \big\}. \]
+These are exactly the points \(\big(\langle\varphi\rangle_Q, \langle e^{\varphi}\rangle_Q\big)\) for the functions \(\varphi\) with \([e^{\varphi}]_{A_\infty(Q)} \le C\).</p>
+
+<h2 class="zoo-h">4. Boundary condition</h2>
+<p>\(B(x_1, e^{x_1}) = |x_1|^p\) on the lower boundary of \(\Omega_C\), where \(\varphi\) must be constant. There is no condition on the upper boundary.</p>
+
+<h2 class="zoo-h">5. Theorem</h2>
+<div class="zoo-theorem">
+<p><strong>Theorem</strong> (Slavin). Let \(1 \le p \le 2\), and let
+\[ \varepsilon_0(p) = \bigg( \int_0^1 |1 + \log t|^p\, dt \bigg)^{1/p}. \]
+If \(0 \le \varepsilon &lt; \varepsilon_0(p)\), then there is a number \(K\) such that
+\[ \langle e^{\varphi}\rangle_Q \ \le\ K\, e^{\langle\varphi\rangle_Q} \]
+for every bounded interval \(Q\) and every function \(\varphi\) with \(\|\varphi\|_{\mathrm{BMO}^p(Q)} \le \varepsilon\). If \(\varepsilon \ge \varepsilon_0(p)\), then there is no such number. If \(1 &lt; p \le 2\) and \((2 - p)\,\varepsilon_0(p) \le \varepsilon &lt; \varepsilon_0(p)\), then the best possible number is
+\[ K = \frac{e^{-r}}{1 - r} \]
+with \(r = \varepsilon/\varepsilon_0(p)\), and equality holds for \(\varphi(t) = r \log(1/t)\) on \(Q = (0, 1)\).</p>
+</div>
+<p>The number \(\varepsilon_0(p)\) is the norm of \(\log(1/t)\) in \(\mathrm{BMO}^p\) on the interval \((0, 1)\). For example, \(\varepsilon_0(1) = 2/e = 0.7357\ldots\), \(\varepsilon_0(3/2) = 0.8590\ldots\) and \(\varepsilon_0(2) = 1\). Slavin writes it with the gamma function:
+\[ \varepsilon_0(p)^p = \frac{p}{e}\, \bigg( \Gamma(p) - \int_0^1 t^{p-1}\, e^{t}\, dt \bigg) + 1. \]</p>
+<p>The existence of \(B\) implies the inequality. More precisely, the main inequality and the boundary condition give
+\[ B\big(\langle\varphi\rangle_J, \langle e^{\varphi}\rangle_J\big) \ \le\ \langle|\varphi|^p\rangle_J \]
+for every function \(\varphi\) with \([e^{\varphi}]_{A_\infty(Q)} \le C\) and every interval \(J \subset Q\). Take \(C = [e^{\varphi}]_{A_\infty(Q)}\), and apply this to the function \(\varphi - \langle\varphi\rangle_J\). The point on the left side is then \(\big(0, \langle e^{\varphi}\rangle_J\, e^{-\langle\varphi\rangle_J}\big)\), and for suitable \(J\) it is as close to \((0, C)\) as we like. For \(1 &lt; p \le 2\) and \(C \ge e^{p-2}/(p-1)\), the value there is \(B(0, C) = \xi^p\, \varepsilon_0(p)^p\), and the result is the sharp bound
+\[ \|\varphi\|_{\mathrm{BMO}^p(Q)} \ \ge\ \xi\, \varepsilon_0(p). \]
+For large \(C\), the number \(\xi\) is close to 1. So the characteristic of \(e^{\varphi}\) can be very large or infinite only if the norm of \(\varphi\) is close to \(\varepsilon_0(p)\) or larger. For \(p = 1\), the same argument shows that the norm is at least \(B(0, C)\), which increases to \(2/e\) as \(C \to \infty\).</p>
+<p class="zoo-note">For every \(p \ge 1\) and every \(\varepsilon &lt; \varepsilon_0(p)\), the function \(r \log(1/t)\) shows that \(K\) cannot be smaller than \(e^{-r}/(1 - r)\). For \(p = 1\), Slavin proved that the best \(K\) is at most \(1/(1 - r)\). Its exact value is left open.</p>
+<p class="zoo-note">The first two statements of the theorem are also true for \(p &gt; 2\), with the same formula for \(\varepsilon_0(p)\). This is the theorem of Slavin and Vasyunin. They found \(B\) for every \(p &gt; 2\) and all large \(C\). It is then given by four formulas in four regions. They did not find the best \(K\). If \(p\) is an even number, then \(\varepsilon_0(p)^p\) is the number of permutations of \(p\) objects that move every object. It is 1 for \(p = 2\), 9 for \(p = 4\) and 265 for \(p = 6\).</p>
+<p class="zoo-note">For \(1 &lt; p \le 2\), the number \(\varepsilon_0(p)\) is also the best rate in the <a href="../john-nirenberg-weak/index.html">weak form</a> of the inequality. Slavin proved that
+\[ \frac{1}{|J|}\,\big|\{t \in J : |\varphi(t) - \langle\varphi\rangle_J| \ge \lambda\}\big| \ \le\ (p - 1)^{-1/(2 - p)}\, e^{-\varepsilon_0(p)\,\lambda/\|\varphi\|} \]
+for every interval \(J \subset Q\) and every \(\lambda \ge 0\), where \(\|\varphi\|\) is the norm of \(\varphi\) in \(\mathrm{BMO}^p(Q)\). For \(p = 2\), the first factor is replaced by its limit \(e\).</p>
+<p class="zoo-note">The constant also measures the distance from \(\varphi\) to the bounded functions. Let \(\varepsilon_\varphi\) be the supremum of the numbers \(\varepsilon &gt; 0\) for which the characteristic of \(e^{\varepsilon\varphi}\) is finite. For every \(p \ge 1\) and every function \(\varphi\) of bounded mean oscillation on \(Q\),
+\[ \inf_{f \in L^\infty(Q)} \|\varphi - f\|_{\mathrm{BMO}^p(Q)} \ \ge\ \frac{\varepsilon_0(p)}{\min\{\varepsilon_\varphi, \varepsilon_{-\varphi}\}}. \]
+Equality holds for \(\log(1/t)\) on \((0, 1)\). Garnett and Jones had proved bounds of this form from both sides, without sharp constants.</p>
+<p class="zoo-note">For \(p = 2\), the function \(x_2 \mapsto B(0, x_2)\) is the inverse of the function \(x_2 \mapsto B_\xi(0, x_2)\) in the entry on the <a href="../john-nirenberg/index.html">integral John–Nirenberg inequality</a>. For \(1 &lt; p \le 2\) and \(C \to \infty\), the number \(\xi\) tends to 1, and the formula for \(B\) in terms of \(x_1\) and \(u\) becomes Osękowski’s function in the entry on the <a href="../blo-bmo-p/index.html">embedding of BLO into BMO<sub>p</sub></a>. The best constant in that entry is also \(\varepsilon_0(p)\).</p>
+
+<h2 class="zoo-h">6. Source</h2>
+<ul class="zoo-sources">
+<li>L. Slavin, <a href="https://arxiv.org/abs/1506.04969">The John–Nirenberg constant of \(\mathrm{BMO}^p\), \(1 \le p \le 2\)</a>, preprint, arXiv:1506.04969 (2015). <span class="zoo-what">Numbered as in the arXiv version. Theorem 1.1: the theorem, and the bounds for \(K\) if \(p = 1\), with Remark 1.2. Theorem 1.3: the weak form. Corollary 1.5: the distance to \(L^\infty\). (1.4) and (1.5): the numbers \(\xi\) and \(\xi^-\), called \(\xi^+\) and \(\xi^-\) there, and the value \(B(0, C)\) for \(p = 1\), called \(k(C)\). Theorem 1.7: the lower bounds for the norm. (1.24)–(1.26): the domain and the Bellman function, called \(\boldsymbol b_{p,C}\). Theorem 1.12: how it gives the inequality. (2.5)–(2.7), (2.9) and (2.10): the number \(u\), called \(u^+\), and the formulas. Theorem 2.1: these formulas give the Bellman function. (2.15): the boundary condition. Section 2.1: \(B\) is the largest locally convex function with these boundary values, and the relation with the function for the quadratic norm. Lemma 3.2: the norm of \(\log(1/t)\). Lemma 4.5: the local convexity. (5.2) and (5.4)–(5.7): the extremal functions. Lemma 5.1: the formula is an upper bound for every \(C\); the inequality signs are printed there in the wrong direction.</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/1601.03848">The John–Nirenberg constant of \(\mathrm{BMO}^p\), \(p &gt; 2\)</a>, Algebra i Analiz 28 (2016), no. 2, 72–96 (in Russian); English translation in <a href="https://doi.org/10.1090/spmj/1445">St. Petersburg Math. J. 28 (2017), no. 2, 181–196</a>. <span class="zoo-what">Numbered as in the arXiv version. Theorem 1.2: the formula for \(\varepsilon_0(p)\). Theorem 1.3: the distance to \(L^\infty\). (2.12), (2.15) and (2.18): how large \(C\) must be, the four regions and the four formulas. Theorem 3.1: they give the Bellman function.</span></li>
+<li>F. John and L. Nirenberg, <a href="https://doi.org/10.1002/cpa.3160140317">On functions of bounded mean oscillation</a>, Comm. Pure Appl. Math. 14 (1961), no. 3, 415–426. <span class="zoo-what">According to Slavin: the inequality with some constants.</span></li>
+<li>A. A. Korenovskii, On the connection between mean oscillation and exact integrability classes of functions, Mat. Sb. 181 (1990), no. 12, 1721–1727 (in Russian); English translation in <a href="https://doi.org/10.1070/SM1992v071n02ABEH001409">Math. USSR-Sb. 71 (1992), no. 2, 561–567</a>. <span class="zoo-what">According to Slavin: \(\varepsilon_0(1) = 2/e\).</span></li>
+<li>L. Slavin and V. Vasyunin, <a href="https://arxiv.org/abs/0709.4332">Sharp results in the integral-form John–Nirenberg inequality</a>, <a href="https://doi.org/10.1090/S0002-9947-2011-05112-3">Trans. Amer. Math. Soc. 363 (2011), no. 8, 4135–4169</a>. <span class="zoo-what">According to Slavin: the theorem for \(p = 2\), with the best \(K\).</span></li>
+<li>J. B. Garnett and P. W. Jones, <a href="https://doi.org/10.2307/1971171">The distance in BMO to \(L^\infty\)</a>, Ann. of Math. (2) 108 (1978), no. 2, 373–393. <span class="zoo-what">According to Slavin: bounds from both sides for the distance to \(L^\infty\), for functions on \(\mathbb R^n\) and \(p = 1\).</span></li>
+</ul>
+<p>The papers do not print the formulas with \(\eta\), the maximum for \(p = 1\), the quadratic form of the Hessian, the remark on permutations or the relation with the entry on BLO. These follow from their formulas by short computations.</p>
+<p><a href="../index.html">All entries</a></p>
+</div>
+<footer class="site">
+  <p>This site was created with AI and is maintained by the author’s assistants.</p>
+</footer>
+
+</article>
+</div>
+</body>
+</html>
