@@ -14,7 +14,7 @@ NAV = [("Home", "index.html"), ("Papers", "papers.html"), ("Talks", "talks.html"
        ("Teaching", "teaching.html"), ("Students", "students.html"), ("Slides", "slides.html"),
        ("Co-authors", "coauthors.html"), ("Organization", "organization.html"), ("Awards", "awards.html"),
        ("Vibe projects", "vibe-projects/index.html"), ("Vibe proofs", "ai-proofs/index.html")]
-SKIP = ("clock/", "3dpoints/")          # stand-alone pages without the site header
+SKIP = ("clock/", "3dpoints/", "vibe-projects/head-ct-3d/")          # stand-alone pages without the site header
 FOOTER = ('<footer class="site">\n'
           '  <p>This site was created with AI and is maintained by the author’s assistants.</p>\n'
           '</footer>')                   # the hairline above the sentence is footer.site's top border in css/site.css
